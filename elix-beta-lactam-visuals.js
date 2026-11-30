@@ -1,3 +1,4 @@
+import {renderPenicillinComparison} from './elix-penicillins-visuals.js';
 /* Original, qualitative teaching model. No experimental structure or patient prediction. */
 export const WALL_SCENARIOS = {
  synthesis: {label:'Sintesi della parete', title:'La PBP collega i peptidi', steps:['Due catene di glicano portano brevi catene peptidiche.','La transpeptidasi riconosce il substrato peptidico.','La reazione crea un legame tra peptidi di catene vicine.','Il collegamento contribuisce alla rete del peptidoglicano.'], outcome:'Collegamento formato', quiz:'Il substrato è il peptide della parete; il bersaglio del β-lattamico è la PBP.'},
@@ -7,7 +8,7 @@ export const WALL_SCENARIOS = {
 };
 const links=`<a href="#/molecule/CHEMBL174">Ampicillina →</a><a href="#/molecule/CHEMBL1435">Cefazolina →</a><a href="#/molecule/CHEMBL127">Meropenem →</a>`;
 export function betaGallery(){return `<section class="bl-gallery"><span class="eyebrow">Nuovo laboratorio · antibiotici</span><h2>Un bersaglio, due vie di resistenza.</h2><p>Segui il farmaco fino alla PBP e confronta l’inattivazione enzimatica con il cambiamento del bersaglio.</p><a class="eli-button" href="#/receptors/PBP_BACTERIAL">Esplora la parete batterica →</a></section>`;}
-export function renderBetaLab(id){return id==='PBP_BACTERIAL'?'<elix-beta-lactam-lab></elix-beta-lactam-lab>':'';}
+export function renderBetaLab(id){return id==='PBP_BACTERIAL'?renderPenicillinComparison()+'<elix-beta-lactam-lab></elix-beta-lactam-lab>':'';}
 export function wallState(mode,step){return {crosslink:step===3&&mode!=='blockade',bound:mode==='blockade'&&step>=2,hydrolyzed:mode==='enzyme'&&step>=2,altered:mode==='altered',drug:mode!=='synthesis'};}
 function scene(){return `<svg viewBox="0 0 680 350" role="img" aria-label="Modello qualitativo della transpeptidazione e dell’interazione con un β-lattamico">
  <text x="24" y="27" class="bl-zone">PEPTIDOGLICANO · SCHEMA INGRANDITO</text>

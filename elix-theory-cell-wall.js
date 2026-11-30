@@ -196,6 +196,30 @@ export const THEORY_CELL_WALL = {
         "AMOX-SMPC"
       ],
       "text": "Le infezioni urinarie, polmonari e del sistema nervoso centrale consentono di mettere alla prova il ragionamento senza trasformare la classificazione in una lista di prescrizioni. Il batterio può possedere la stessa via di sintesi della parete in sedi differenti, mentre cambiano il compartimento da raggiungere, la formulazione utilizzabile e le prove cliniche pertinenti.\n\nLa revisione europea della fosfomicina del 2020 distingue gli impieghi delle preparazioni orali da quelli endovenosi. Fra gli impieghi orali compare la cistite acuta non complicata in donne e adolescenti; per la via endovenosa l’ambito riguarda determinate infezioni gravi quando altri trattamenti non sono adatti. L’esempio mostra perché il nome del principio attivo e il bersaglio MurA non bastino a rendere equivalenti vie di somministrazione e situazioni cliniche. Non è una revisione completa delle indicazioni attuali di ogni prodotto nazionale.\n\nAnche un dato di distribuzione deve essere interpretato con cautela. La scheda statunitense consultata di imipenem/cilastatina non ne indica l’impiego nella meningite, perché sicurezza ed efficacia non sono state stabilite. Rilevare un farmaco nel liquor e disporre di un’indicazione clinica sono due livelli di evidenza differenti: non si può dedurre il secondo dal primo.\n\nPer collegare una scheda di molecola a un capitolo di patologia, la sequenza utile è quindi: identificare il bersaglio, verificare l’attività sul patogeno, considerare sede ed esposizione, poi controllare indicazioni, sicurezza e raccomandazioni specifiche. Questo capitolo sviluppa i primi collegamenti farmacologici; le fonti cliniche sono state confrontate soltanto nei passaggi dichiarati e la sintesi non costituisce una revisione clinica indipendente.\n\nAnche gli elenchi storici di impiego delle penicilline richiedono questa distinzione. La gonorrea è un esempio netto: i CDC non raccomandano penicillina per i ceppi circolanti negli Stati Uniti, per insufficiente sensibilità. La pagina clinica CDC indica ceftriaxone per la gonorrea non complicata; il fatto che entrambi appartengano ai β-lattamici non li rende intercambiabili. Qui il confronto serve a correggere l’attribuzione generica alla classe, senza introdurre uno schema terapeutico.\n\nPer la sifilide, le raccomandazioni NIH consultate per adulti e adolescenti con HIV sottolineano invece la scelta della preparazione di penicillina in rapporto a stadio e sedi interessate, compreso il sistema nervoso centrale. Per Staphylococcus aureus, lo SmPC dell’amoxicillina distingue la resistenza dovuta a penicillinasi e quella associata alla meticillino-resistenza: il solo nome della specie non predice sensibilità ad amoxicillina, e resistenza e virulenza non sono sinonimi. Infine, l’etichetta «polmonite pneumococcica» identifica agente e sede, ma non rende equivalenti tutte le penicilline. In ciascun esempio occorre tornare dal nome della classe al composto, alla formulazione e al contesto clinico."
+    },
+    {
+      "id": "penicilline-proprieta-distinte",
+      "title": "Tre proprietà da tenere separate: acido, enzimi e bersaglio",
+      "refs": [
+        "DAB-PEN-COMP",
+        "KATZ-PEN-COMP",
+        "FLUCLOX-SMPC"
+      ],
+      "text": "La classificazione delle penicilline diventa più utile quando risponde a domande distinte. Una molecola sopporta l’ambiente acido prima dell’assorbimento? Resiste all’idrolisi da parte di una specifica β-lattamasi? Riconosce le PBP del batterio considerato? Queste proprietà riguardano passaggi diversi e non si possono ricavare l’una dall’altra.\n\nPenicillina V offre un esempio: la possibilità di usarla per via orale non dimostra protezione dalle penicillinasi. Viceversa, definire una penicillina resistente alla penicillinasi non significa renderla resistente a ogni β-lattamasi. Le isoxazolilpenicilline sono studiate per la loro stabilità nei confronti delle penicillinasi stafilococciche; la flucloxacillina permette di collegare questo concetto a una scheda concreta. Lo spettro resta delimitato e la modificazione del bersaglio nei ceppi meticillino-resistenti costituisce un problema distinto.\n\nLe modifiche della catena laterale possono cambiare proprietà chimiche e biologiche, ma non esiste una sola modifica che spieghi tutte le penicilline a spettro esteso. Il gruppo amminico aiuta a riconoscere le aminopenicilline, come ampicillina e amoxicillina; non deve essere attribuito indistintamente a carbossi- e ureidopenicilline. Anche i nomi devono restare precisi: piperacillina è una penicillina, mentre piperazina non è un suo sinonimo farmacologico.\n\nUna classificazione per sottogruppi è dunque una mappa di proprietà, non una graduatoria dal farmaco debole al farmaco forte. La sensibilità dell’isolato, l’accesso alla sede e l’esposizione appropriata restano necessari per collegare il meccanismo a un’infezione. Nel laboratorio PBP confronta prima l’enzima che inattiva il farmaco e poi il bersaglio modificato: soltanto dopo sovrapponi la classificazione delle penicilline.",
+      "formula": "Stabilità all’acido ≠ stabilità a una β-lattamasi ≠ affinità per una PBP modificata."
+    },
+    {
+      "id": "penicilline-cibo-e-misure",
+      "title": "Cibo e assorbimento: leggere il dato del singolo prodotto",
+      "refs": [
+        "DAB-PEN-COMP",
+        "KATZ-PEN-COMP",
+        "PENV-SMPC",
+        "FLUCLOX-SMPC",
+        "AMOX-SMPC"
+      ],
+      "text": "L’espressione «il cibo riduce l’assorbimento delle penicilline» è troppo ampia. Il confronto deve indicare la molecola e la formulazione: per un prodotto parenterale il passaggio gastrointestinale non esiste, mentre tra prodotti orali il rapporto con il pasto può differire. L’amoxicillina in capsule selezionata nel confronto è un controesempio alla generalizzazione: il suo documento riporta che il cibo non compromette l’assorbimento.\n\nPer le compresse di penicillina V e le capsule di flucloxacillina qui considerate, i documenti indicano un’assunzione lontano dai pasti o a stomaco vuoto. Queste indicazioni appartengono ai prodotti dichiarati. Non sono una ragione per spostare autonomamente gli orari di qualsiasi antibiotico né per dedurre una percentuale di perdita dell’effetto.\n\nOccorre inoltre riconoscere quale grandezza viene descritta. La concentrazione massima, Cmax, misura un picco; il tempo al picco, Tmax, descrive quando si raggiunge; l’area sotto la curva, AUC, descrive l’esposizione nel tempo. Un picco più basso può accompagnarsi a un ingresso più lento senza dimostrare, da solo, una minore quantità complessivamente assorbita. Nel documento della penicillina V i paragrafi sull’assunzione e sulla farmacocinetica usano formulazioni diverse: il confronto conserva questa distinzione invece di trasformarla in una percentuale unica.\n\nAnche «frazione assorbita» e «biodisponibilità assoluta» non sono sinonimi automatici. La seconda riguarda il farmaco che raggiunge la circolazione sistemica e richiede un confronto adeguato; la prima descrive il passaggio dalla sede di somministrazione. Per questo i nuovi profili non riciclano come F assoluta i numeri descritti soltanto come assorbimento. Analogamente, il recupero urinario di parentale più metabolita non va etichettato come percentuale di farmaco immodificato. Identificare la sostanza misurata rende il numero utilizzabile nello studio.",
+      "formula": "Prima del numero: prodotto → via → popolazione → grandezza misurata → intervallo di raccolta."
     }
   ],
   "drugs": [],
@@ -269,6 +293,18 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Perché il nome «penicilline» non basta per collegare un trattamento a una patologia?",
       "answer": "Perché sensibilità del patogeno, molecola, formulazione e accesso alla sede cambiano. La gonorrea e la sifilide mostrano problemi diversi; un elenco storico non equivale a una raccomandazione attuale."
+    },
+    {
+      "question": "Resistenza all’acido gastrico e resistenza alle penicillinasi indicano la stessa proprietà?",
+      "answer": "No. Ambiente gastrico e idrolisi enzimatica batterica sono ostacoli distinti; la penicillina V mostra perché una proprietà non implica l’altra."
+    },
+    {
+      "question": "Un picco più basso dimostra una minore quantità assorbita?",
+      "answer": "Non da solo. Cmax, Tmax e AUC descrivono aspetti diversi del profilo di concentrazione."
+    },
+    {
+      "question": "Un recupero urinario del40% di parentale più metabolita equivale al40% di farmaco immodificato?",
+      "answer": "No. La sostanza misurata e l’intervallo di raccolta devono restare espliciti."
     }
   ],
   "references": [
@@ -395,7 +431,7 @@ export const THEORY_CELL_WALL = {
       "id": "AMOX-SMPC",
       "title": "Amoxicillin 500 mg hard capsules · Sandoz, SmPC UK",
       "url": "https://www.medicines.org.uk/emc/product/15728/smpc",
-      "detail": "Testo revisionato il 13 marzo 2026, pubblicato su emc il 26 marzo; consultato il 28 novembre 2026. Selezioni §4.3–4.4 e §5.2; non revisione integrale né indicazione nazionale italiana. Nessuna dose o soglia microbiologica importata. Ricontrollati §4.6, §5.1 (meccanismi, senza breakpoint) e §5.2 per distribuzione e limiti di sensibilità."
+      "detail": "Testo revisionato il 13 marzo 2026, pubblicato su emc il 26 marzo; consultato il 28 novembre 2026. Selezioni §4.3–4.4 e §5.2; non revisione integrale né indicazione nazionale italiana. Nessuna dose o soglia microbiologica importata. Riletto il30/11/2026 il rapporto con il cibo in §4.2 e5.2. Ricontrollati §4.6, §5.1 (meccanismi, senza breakpoint) e §5.2 per distribuzione e limiti di sensibilità."
     },
     {
       "id": "ZAV-SMPC",
@@ -446,13 +482,35 @@ export const THEORY_CELL_WALL = {
       "title": "NIH · Syphilis, adulti e adolescenti con HIV",
       "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/syphilis",
       "detail": "Aggiornamento 27 maggio 2026, revisione 18 novembre 2026; consultato il 28 novembre. Selezione General Considerations for Treating Syphilis: preparazione, stadio e sedi. Guida non letta integralmente; nessuna posologia o estensione automatica ad altre popolazioni."
+    },
+    {
+      "id": "DAB-PEN-COMP",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "detail": "PDF77–80 letti e controllati visivamente: classificazione, cibo e limiti delle generalizzazioni. PDF76 letto ma non integrato nel nuovo confronto."
+    },
+    {
+      "id": "KATZ-PEN-COMP",
+      "title": "Katzung · penicilline naturali e antistafilococciche",
+      "detail": "IX italiana2014 / XII originale2012. PDF913, stampa893: testo e tabella letti; posologie e adeguamenti renali storici esclusi."
+    },
+    {
+      "id": "PENV-SMPC",
+      "title": "Phenoxymethylpenicillin · Flamingo UK",
+      "url": "https://www.medicines.org.uk/emc/product/15480/smpc",
+      "detail": "Testo16/07/2025; §§4.2 e5.2 sul cibo e sulle grandezze PK. Controllo30/11/2026; formulazioni non perfettamente coincidenti fra paragrafi, conflitto dichiarato."
+    },
+    {
+      "id": "FLUCLOX-SMPC",
+      "title": "Flucloxacillin · Brown & Burk UK",
+      "url": "https://www.medicines.org.uk/emc/product/12636/smpc",
+      "detail": "Testo19/06/2025; sezioni selezionate4.2,5.1–5.2 sul prodotto orale. Nessuna protezione contro MRSA inferita."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
-  "reviewedAt": "2026-11-28",
-  "readingManifest": "./data/cell-wall-reading.json",
-  "coverage": "Intervallo circoscritto: 34 posizioni PDF complete, 7 nuove letture e ispezioni in questo lotto e 27 già registrate; 33 con passaggi integrati e una di solo titolo. Le tabelle ripetute non sono evidenze indipendenti. Nessun intero libro o corso letto; riconciliazione complessiva e revisione clinica indipendente aperte.",
+  "reviewedAt": "2026-11-30",
+  "readingManifest": "./data/penicillins-reading.json",
+  "coverage": "Registro cumulativo precedente conservato. In questo lotto:7 nuove pagine PDF complete e1parziale,8 ispezioni visive;5 nuove pagine con passaggi integrati. Il capitolo raggiunge41 posizioni complete e38 integrate; letture di contesto e pagina parziale restano distinte. Nessun intero libro o corso dichiarato letto; revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -477,6 +535,18 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL766",
       "label": "CILASTATIN"
+    },
+    {
+      "id": "CHEMBL29",
+      "label": "PENICILLIN G"
+    },
+    {
+      "id": "CHEMBL615",
+      "label": "PENICILLIN V"
+    },
+    {
+      "id": "CHEMBL222645",
+      "label": "FLOXACILLIN"
     }
   ],
   "relatedExistingChapterIds": [
@@ -485,5 +555,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 4639
+  "wordCount": 5141
 };
