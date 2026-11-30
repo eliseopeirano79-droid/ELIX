@@ -1,76 +1,65 @@
 {
   "schemaVersion": 1,
-  "batch": "news-evidence-recovery",
-  "status": "local_verified_pending_publication",
-  "baseCommit": "6836985865e947cdbea9caac5facaf623858fc18",
-  "candidateRelease": "0.140.0",
+  "batch": "beta-lactam-inhibitors",
+  "status": "local_verified_awaiting_ci_and_publication",
+  "baseCommit": "6f4a9c58a79c263d6a9df7c8b61364e5050f7606",
+  "candidateRelease": "0.141.0",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "lastVerifiedRelease": "0.139.0",
-  "updatedAt": "2026-11-30T13:25:04.396926+00:00",
+  "lastVerifiedRelease": "0.140.0",
+  "branch": "feat/beta-lactam-inhibitors",
   "scope": [
-    "Cinque news di ottobre ricontrollate e deduplicate; un aggiornamento AIFA di novembre su daraxonrasib.",
-    "Ricerca, date distinte, selezione del lotto e collegamenti molecola/notizie.",
-    "Ampliamento del capitolo esistente sulle evidenze con esercizio interattivo."
+    "Tre sintesi su identità esistenti: piperacillina, tazobactam e acido clavulanico.",
+    "Laboratorio animato: inibitore presente/assente e quattro ostacoli distinti.",
+    "Ampliamento del capitolo sulla parete e collegamenti bidirezionali."
   ],
-  "baselineCounts": {
-    "identities": 4226,
-    "editorial": 106,
-    "productPKContexts": 72,
-    "pkFields": 432,
-    "importedLabelsWithoutEditorial": 91,
-    "targetProfiles": 37,
-    "chapters": 67,
-    "extendedChapters": 26,
-    "briefChapters": 41,
-    "news": 7
-  },
   "plannedChanges": {
     "newIdentities": 0,
-    "newDrugSummaries": 0,
+    "newDrugSummaries": 3,
     "newProductPKContexts": 0,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveComparisons": 0,
-    "newNews": 6,
     "newInteractiveLabs": 1,
-    "newInteractiveCases": 4
+    "newNews": 0
   },
-  "completed": [
-    "Lettura delle fonti primarie per le sei notizie; abstract completi per i due trial, comunicati completi per i quattro eventi regolatori.",
-    "Sei notizie, ricerca e filtri, collegamenti storici, capitolo di 1075 parole e quattro casi interattivi implementati.",
-    "57 verifiche dati/contenuti superate.",
-    "Ricerca, filtri, date, collegamenti e quattro casi verificati in otto configurazioni; offline funzionante.",
-    "Testata e accessi precedenti verificati in 16 configurazioni; aggiornamento reale139→140 conserva preferiti, progressi e tema.",
-    "66 capitoli e dati di catalogo, sintesi, PK, bersagli e laboratori precedenti preservati esattamente."
-  ],
+  "reading": {
+    "newFullPages": 6,
+    "partialPageRevisited": [
+      38
+    ],
+    "newlyIntegratedPages": [
+      "DAB83",
+      "DAB84",
+      "KATZ914"
+    ]
+  },
   "remaining": [
-    "Commit, CI proposta, integrazione, CI principale, deploy e verifica online."
+    "Commit e CI del candidato",
+    "Merge, CI principale e deploy",
+    "Verifica online e ricevuta successiva al deploy"
   ],
   "limits": [
-    "Nessuna nuova lettura di libri o corsi; DAB81–85 non iniziato e FII-B38 parziale restano aperti.",
-    "JAMA e Lancet: abstract, non articoli integrali né supplementi. EMA/AMA: comunicato, non position paper completo.",
-    "Autorizzazione europea del daraxonrasib riferita dal comunicato AIFA, atto EC non verificato separatamente.",
-    "Inventario FDA di novembre non equivale a revisione completa; bezuclastinib resta fuori da questo lotto."
+    "FII-B38 resta parziale; nuove letture complete non equivalgono a integrazione.",
+    "Nessun protocollo di valutazione delle allergie o dosaggio trasferito.",
+    "Sezioni selezionate di due prodotti UK e domanda1.4 IDSA2026; nessuna verifica della disponibilità italiana."
   ],
   "nextInterval": {
     "source": "DAB",
     "pages": [
-      81,
-      85
+      86,
+      90
     ],
     "status": "not_started"
   },
-  "release": "0.140.0",
-  "branch": "feat/news-evidence-recovery",
+  "outputDirectory": "../../outputs/ELIX-beta-lactam-inhibitors-2026-11-30",
+  "updatedAt": "2026-11-30T14:29:43.615252+00:00",
   "counts": {
     "identities": 4226,
-    "editorial": 106,
+    "editorial": 109,
     "productPKContexts": 72,
     "pkFields": 432,
-    "importedLabelsWithoutEditorial": 91,
     "targetProfiles": 37,
     "chapters": 67,
     "extendedChapters": 27,
@@ -79,49 +68,22 @@
   },
   "changes": {
     "newIdentities": 0,
-    "newDrugSummaries": 0,
+    "newDrugSummaries": 3,
     "newProductPKContexts": 0,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveComparisons": 0,
-    "newNews": 6,
     "newInteractiveLabs": 1,
-    "newInteractiveCases": 4
+    "newNews": 0
   },
-  "reading": {
-    "newBookPagesRead": 0,
-    "newBookFiguresInspected": 0,
-    "trialAbstractsRead": 2,
-    "newsCommunicationsRead": 4,
-    "manifest": "data/news-evidence-reading.json"
-  },
-  "localVerification": {
-    "passed": true,
-    "validators": 57,
-    "reports": [
-      "browser/report.json",
-      "branding/report.json",
-      "existing-lab/report.json",
-      "upgrade-report.json",
-      "preservation.json",
-      "visual-review.json"
-    ]
-  },
-  "localIssues": [
-    {
-      "issue": "Una prova con il server Python locale non ha completato l’installazione offline; rilevato ERR_CONNECTION_RESET nel caricamento del modulo.",
-      "resolution": "Server Python chiuso; anteprima Node del repository e ripetizione del controllo completate con successo. Nessuna modifica al worker necessaria.",
-      "resolved": true
-    }
-  ],
-  "ciIssues": [
-    {
-      "run": 46428265864,
-      "issue": "Tre test browser mantenevano il conteggio precedente di 26 capitoli estesi; il contenuto attuale ne espone 27.",
-      "resolution": "Attese di conteggio aggiornate a 27; verifiche dei contenuti e interazioni conservate.",
-      "rerunRequired": true,
-      "localRetestPassed": true
-    }
-  ]
+  "verification": {
+    "dataValidators": 58,
+    "browserMatrix": 8,
+    "brandingMatrix": 16,
+    "offline": true,
+    "realUpgrade": "0.140.0 → 0.141.0",
+    "savedDataPreserved": true,
+    "previousContentPreserved": true,
+    "clinicalValidation": false
+  }
 }

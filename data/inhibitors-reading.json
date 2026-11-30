@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "batch": "beta-lactam-inhibitors",
+  "checkedAt": "2026-11-30",
+  "previousReadingManifest": "data/penicillins-reading.json",
+  "newReadPdfPages": 6,
+  "newVisualInspections": 7,
+  "newlyIntegratedPdfPages": 3,
+  "previousPartialPagesRevisited": 1,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "DAB",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "extractedPages": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "renderedPages": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "fullTextReadPages": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "visuallyCheckedPages": [
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "allContentsRead": false,
+      "partialPages": [],
+      "integratedPages": [
+        83,
+        84
+      ],
+      "readNotIntegratedPages": [
+        81,
+        82,
+        85
+      ],
+      "title": "FarmacologiaII · diapositive AA2026–27"
+    },
+    {
+      "id": "FII-B",
+      "sha256": "507f96d4b65f15159c912ed9d9d666fcc60e560c42f205f8e48cf82963ce4f39",
+      "extractedPages": [
+        38
+      ],
+      "renderedPages": [
+        38
+      ],
+      "fullTextReadPages": [],
+      "visuallyCheckedPages": [
+        38
+      ],
+      "partialPages": [
+        38
+      ],
+      "allContentsRead": false,
+      "integratedPages": [],
+      "readNotIntegratedPages": [],
+      "title": "FarmacologiaII · appunti AA2024–25, lezione3 del14/10/2024"
+    },
+    {
+      "id": "KATZ",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "extractedPages": [
+        914
+      ],
+      "renderedPages": [
+        914
+      ],
+      "fullTextReadPages": [
+        914
+      ],
+      "visuallyCheckedPages": [
+        914
+      ],
+      "printedPages": [
+        894
+      ],
+      "allContentsRead": false,
+      "partialPages": [],
+      "integratedPages": [
+        914
+      ],
+      "readNotIntegratedPages": [],
+      "title": "Katzung IX italiana2014 / XII originale2012"
+    }
+  ],
+  "inventoryOnlyPages": {
+    "KATZ": [
+      915,
+      916
+    ]
+  },
+  "officialSources": [
+    {
+      "url": "https://www.medicines.org.uk/emc/product/14896/smpc",
+      "sections": [
+        "4.1",
+        "4.3",
+        "4.4 selected paragraphs",
+        "5.1"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/281/smpc",
+      "sections": [
+        "4.1",
+        "4.3",
+        "4.4",
+        "4.5",
+        "5.1"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "sections": [
+        "1.4"
+      ],
+      "version": "2026-07-30",
+      "fullDocumentRead": false
+    }
+  ],
+  "conflicts": [
+    {
+      "issue": "Pseudomonas accostato agli enterobatteri nella diapositiva83",
+      "resolution": "Nessuna classificazione tassonomica trasferita; elenco storico non trasformato in antibiogramma."
+    },
+    {
+      "issue": "Intervalli generici di biodisponibilità e spettri nelle slide81–83",
+      "resolution": "Non trasferiti a singoli prodotti né convertiti in profiliPK."
+    },
+    {
+      "issue": "Allergia: percentuali e de-labeling nella slide85",
+      "resolution": "Lettura di contesto; nessuna raccomandazione integrata in questo lotto."
+    },
+    {
+      "issue": "FII-B38: elenco minuscolo e contrasto sullo spettro delle cefalosporine",
+      "resolution": "Pagina ancora parziale e non integrata. Nessuna esclusione universale delle cefalosporine per qualsiasi allergia alla penicillina trasferita."
+    },
+    {
+      "issue": "Guida IDSA2024 superata",
+      "resolution": "Riferimento alla versione2026 corrente, domanda1.4; nessuna revisione di tutte le sezioni o degli studi sottostanti."
+    }
+  ],
+  "nextInterval": {
+    "source": "DAB",
+    "pages": [
+      86,
+      90
+    ],
+    "status": "not_started"
+  }
+}

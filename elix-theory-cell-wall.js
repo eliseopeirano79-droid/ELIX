@@ -220,6 +220,26 @@ export const THEORY_CELL_WALL = {
       ],
       "text": "L’espressione «il cibo riduce l’assorbimento delle penicilline» è troppo ampia. Il confronto deve indicare la molecola e la formulazione: per un prodotto parenterale il passaggio gastrointestinale non esiste, mentre tra prodotti orali il rapporto con il pasto può differire. L’amoxicillina in capsule selezionata nel confronto è un controesempio alla generalizzazione: il suo documento riporta che il cibo non compromette l’assorbimento.\n\nPer le compresse di penicillina V e le capsule di flucloxacillina qui considerate, i documenti indicano un’assunzione lontano dai pasti o a stomaco vuoto. Queste indicazioni appartengono ai prodotti dichiarati. Non sono una ragione per spostare autonomamente gli orari di qualsiasi antibiotico né per dedurre una percentuale di perdita dell’effetto.\n\nOccorre inoltre riconoscere quale grandezza viene descritta. La concentrazione massima, Cmax, misura un picco; il tempo al picco, Tmax, descrive quando si raggiunge; l’area sotto la curva, AUC, descrive l’esposizione nel tempo. Un picco più basso può accompagnarsi a un ingresso più lento senza dimostrare, da solo, una minore quantità complessivamente assorbita. Nel documento della penicillina V i paragrafi sull’assunzione e sulla farmacocinetica usano formulazioni diverse: il confronto conserva questa distinzione invece di trasformarla in una percentuale unica.\n\nAnche «frazione assorbita» e «biodisponibilità assoluta» non sono sinonimi automatici. La seconda riguarda il farmaco che raggiunge la circolazione sistemica e richiede un confronto adeguato; la prima descrive il passaggio dalla sede di somministrazione. Per questo i nuovi profili non riciclano come F assoluta i numeri descritti soltanto come assorbimento. Analogamente, il recupero urinario di parentale più metabolita non va etichettato come percentuale di farmaco immodificato. Identificare la sostanza misurata rende il numero utilizzabile nello studio.",
       "formula": "Prima del numero: prodotto → via → popolazione → grandezza misurata → intervallo di raccolta."
+    },
+    {
+      "id": "associazioni-inibitori",
+      "title": "Antibiotico e inibitore: riconoscere due ruoli",
+      "refs": [
+        "KATZ-PEN-ASS",
+        "DAB-PEN-ASS",
+        "INHIB-PIPTAZ",
+        "INHIB-AMOXCLAV"
+      ],
+      "text": "Un’associazione antibatterica si comprende seguendo separatamente ciascuna molecola. Piperacillina è una ureidopenicillina: il suo percorso termina sulle PBP coinvolte nella costruzione della parete. Tazobactam affronta un problema a monte, l’inattivazione da parte di determinati enzimi batterici. Amoxicillina e acido clavulanico offrono un secondo esempio della stessa organizzazione funzionale. La presenza dell’anello β-lattamico non rende uguali i compiti.\n\nImmaginiamo un batterio con una PBP sensibile, un accesso sufficiente al bersaglio e una sola β-lattamasi che inattiva l’antibiotico. Se l’inibitore scelto neutralizza quell’enzima nelle condizioni considerate, il farmaco può conservare l’attività sul bersaglio. Il ragionamento è condizionale: occorre verificare sia che l’enzima attacchi l’antibiotico, sia che l’inibitore agisca su quell’enzima. Non basta sapere che il batterio produce una «β-lattamasi».\n\nCambiamo una sola condizione. Se la β-lattamasi non è inibita, l’idrolisi può proseguire. Se cambia la PBP, proteggere il farmaco dall’idrolisi non ripristina automaticamente il riconoscimento del bersaglio. Se è limitato l’ingresso, il farmaco può restare integro ma non raggiungere un’esposizione sufficiente. Sono ostacoli diversi, che nel batterio reale possono presentarsi insieme. Il laboratorio li separa per rendere visibile il nesso fra causa e conseguenza.\n\nAnche l’identità chimica deve restare distinta dal medicinale: le schede di piperacillina e tazobactam descrivono componenti; il documento di prodotto consultato riguarda l’associazione endovenosa. Le indicazioni dell’associazione non diventano indicazioni della monoterapia con il solo inibitore. Analogamente, il clavulanato presente in una preparazione orale non autorizza a trasferire ogni caratteristica di quella preparazione ad altre proporzioni o vie di somministrazione.\n\nPer usare il confronto, osserva prima la scena senza inibitore e formula una previsione. Ripeti con l’inibitore, mantenendo invariato l’ostacolo. Se il risultato non cambia, chiediti quale passaggio sia rimasto irrisolto. Questo esercizio spiega la funzione dei componenti; non simula concentrazioni, dosi o probabilità di guarigione."
+    },
+    {
+      "id": "associazioni-evidenza",
+      "title": "Dalla protezione del farmaco alla prova clinica",
+      "refs": [
+        "INHIB-IDSA",
+        "DAB-PEN-ASS"
+      ],
+      "text": "Una spiegazione biochimica plausibile non è da sola una dimostrazione di beneficio clinico. Fra l’esperimento e l’infezione intervengono sede, esposizione, carica batterica, caratteristiche dell’ospite e qualità della misura di sensibilità. Un risultato ottenuto in un contesto non si trasferisce senza verifica a tutti gli altri.\n\nLa guida IDSA del 30 luglio 2026, domanda 1.4, considera piperacillina/tazobactam un’alternativa nelle infezioni urinarie complicate da Enterobacterales produttori di ESBL in pazienti non critici e senza batteriemia concomitante; non la suggerisce per infezioni da ESBL fuori dal tratto urinario, anche con sensibilità in vitro. È un esempio circoscritto di come sede e gravità cambino l’interpretazione della stessa associazione. La guida 2026 sostituisce quella 2024: conservare soltanto la vecchia sintesi perderebbe questa distinzione.\n\nAnche la sicurezza appartiene al medicinale completo e al suo contesto. L’inibitore non cancella i possibili effetti indesiderati dell’antibiotico e non trasforma un rischio allergico in un problema di resistenza batterica. Nell’app le fonti delle schede restano accessibili, con prodotto e giurisdizione dichiarati. Questo approfondimento non propone dosi o un algoritmo terapeutico e non rappresenta una revisione clinica indipendente."
     }
   ],
   "drugs": [],
@@ -305,6 +325,14 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Un recupero urinario del40% di parentale più metabolita equivale al40% di farmaco immodificato?",
       "answer": "No. La sostanza misurata e l’intervallo di raccolta devono restare espliciti."
+    },
+    {
+      "question": "Aggiungere un inibitore supera qualsiasi β-lattamasi?",
+      "answer": "No. Bisogna distinguere il farmaco attaccato, l’enzima e la capacità del particolare inibitore di neutralizzarlo. Il laboratorio non modella dosi."
+    },
+    {
+      "question": "Una PBP modificata e una β-lattamasi sono lo stesso ostacolo?",
+      "answer": "No: la prima cambia il bersaglio dell’antibiotico; la seconda può inattivare il farmaco. L’inibitore non ripara automaticamente la PBP."
     }
   ],
   "references": [
@@ -504,13 +532,41 @@ export const THEORY_CELL_WALL = {
       "title": "Flucloxacillin · Brown & Burk UK",
       "url": "https://www.medicines.org.uk/emc/product/12636/smpc",
       "detail": "Testo19/06/2025; sezioni selezionate4.2,5.1–5.2 sul prodotto orale. Nessuna protezione contro MRSA inferita."
+    },
+    {
+      "id": "KATZ-PEN-ASS",
+      "title": "Katzung · IX italiana 2014 / XII originale 2012",
+      "detail": "PDF914, stampa894: testo completo e pagina ispezionati. Integrata la distinzione fra penicilline e inibitori. Dosi, percentuali di allergia e indicazioni storiche escluse."
+    },
+    {
+      "id": "DAB-PEN-ASS",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "detail": "PDF81–85 letti e controllati. Integrati soltanto passaggi da83–84: piperacillina e distinzione fra spettro e rischio. PDF81,82,85 letti come contesto; nessun protocollo di de-labeling trasferito."
+    },
+    {
+      "id": "INHIB-PIPTAZ",
+      "title": "Piperacillin/Tazobactam · Esteve UK",
+      "url": "https://www.medicines.org.uk/emc/product/14896/smpc",
+      "detail": "Testo luglio2026; §5.1 e sezioni cliniche selezionate; consultato30/11/2026."
+    },
+    {
+      "id": "INHIB-AMOXCLAV",
+      "title": "Augmentin625mg · GSK UK",
+      "url": "https://www.medicines.org.uk/emc/product/281/smpc",
+      "detail": "Testo24/02/2026; §5.1 e sezioni cliniche selezionate; consultato30/11/2026."
+    },
+    {
+      "id": "INHIB-IDSA",
+      "title": "IDSA AMR Guidance2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "detail": "Pubblicata30/07/2026; letta domanda1.4 completa. Non intera guida o studi sottostanti. Contesto statunitense."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-11-30",
-  "readingManifest": "./data/penicillins-reading.json",
-  "coverage": "Registro cumulativo precedente conservato. In questo lotto:7 nuove pagine PDF complete e1parziale,8 ispezioni visive;5 nuove pagine con passaggi integrati. Il capitolo raggiunge41 posizioni complete e38 integrate; letture di contesto e pagina parziale restano distinte. Nessun intero libro o corso dichiarato letto; revisione clinica indipendente aperta.",
+  "readingManifest": "./data/inhibitors-reading.json",
+  "coverage": "Registri precedenti conservati. In questo lotto:6 nuove pagine complete (5diapositive e1pagina di libro),7ispezioni visive inclusa una pagina già parziale che resta tale;3 nuove pagine con passaggi integrati. Fonti cliniche: sezioni selezionate di prodotti UK e domanda1.4 della guida IDSA2026. Nessun corso o libro dichiarato interamente letto; revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -547,6 +603,18 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL222645",
       "label": "FLOXACILLIN"
+    },
+    {
+      "id": "CHEMBL702",
+      "label": "PIPERACILLIN"
+    },
+    {
+      "id": "CHEMBL404",
+      "label": "TAZOBACTAM"
+    },
+    {
+      "id": "CHEMBL777",
+      "label": "CLAVULANIC ACID"
     }
   ],
   "relatedExistingChapterIds": [
@@ -555,5 +623,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 5141
+  "wordCount": 5606
 };
