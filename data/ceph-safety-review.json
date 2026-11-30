@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-30",
+  "independentClinicalReview": false,
+  "editorialReviewCompleted": true,
+  "moduleSha256": "54ab0eb4fb8e5de483a2819e8782f53bb0e7d567a919ea3d54330d364596e682",
+  "newSections": [
+    "rischi-struttura-storia",
+    "cefepime-esposizione-rischio",
+    "ceftriaxone-neonato-processi"
+  ],
+  "previousSectionsPreserved": 29,
+  "previousChecksPreserved": 32,
+  "reviewScope": "Riconciliazione selettiva: relazioni R1, prodotto e giurisdizione, popolazioni PK, rischio dopo adeguamento, meccanismi neonatali distinti. Revisione del singolo integratore."
+}

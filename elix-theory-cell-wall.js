@@ -344,6 +344,38 @@ export const THEORY_CELL_WALL = {
         "DAB-CONTEXT"
       ],
       "text": "Ceftobiprole permette di distinguere il bersaglio molecolare dalla formulazione e dal documento regolatorio. Medocaril è il profarmaco; il prodotto contiene il suo sale sodico. La componente attiva liberata riconosce le PBP. Quando leggiamo una misura farmacocinetica dobbiamo nominare la sostanza misurata: non attribuire automaticamente al profarmaco i dati della componente attiva.\n\nIl confronto UK/USA aggiunge un secondo livello. Il documento britannico comprende la polmonite ospedaliera escludendo quella associata a ventilazione, VAP. La prescrizione statunitense include la batteriemia da S. aureus, anche con endocardite destra. Nel documento USA, MRSA compare nella batteriemia e nelle infezioni acute di cute e tessuti; la riga della polmonite comunitaria limita S. aureus a MSSA. Un’unica etichetta «attivo su MRSA» nasconderebbe queste differenze.\n\nNel laboratorio segui due percorsi paralleli. La prima posizione identifica la stessa componente attiva; la seconda precisa la sede o sindrome; la terza espone il limite del documento. La sequenza rappresenta il ragionamento, non la diffusione del farmaco nel corpo. Il movimento non calcola una probabilità di successo e non confronta l’efficacia dei due prodotti.\n\nLe fonti di paesi diversi non vanno fuse in una lista cumulativa di indicazioni. Un’autorizzazione USA non prova disponibilità o rimborsabilità italiana. Allo stesso modo, una differenza fra documenti non dimostra da sola una differenza biologica fra le molecole. La sintesi didattica mantiene visibili queste distinzioni e rimanda alle fonti selezionate; non costituisce una revisione clinica indipendente."
+    },
+    {
+      "id": "rischi-struttura-storia",
+      "title": "Allergia: struttura e storia della reazione rispondono a domande diverse",
+      "refs": [
+        "DAB-SAFETY",
+        "KATZ-SAFETY",
+        "safety-allergy-2022",
+        "safety-cefadroxil-uk",
+        "safety-aztreonam-uk"
+      ],
+      "text": "Una scheda con la sola parola «allergia» lascia aperte molte domande. Quale medicinale è stato assunto? Che cosa è accaduto, dopo quanto tempo e con quale gravità? Il confronto fra strutture arriva dopo questa ricostruzione: può aiutare a interpretare una relazione, ma non completa una storia clinica mancante. Anche un evento comparso durante la terapia richiede una valutazione causale; la successione temporale, da sola, non identifica il meccanismo.\n\nLa catena laterale R1 è rilevante nella cross-reattività di alcuni β-lattamici. Amoxicillina e cefadroxil la condividono; un altro esempio è ceftazidime con aztreonam. Queste coppie attraversano i confini delle famiglie farmacologiche. Il confronto con cefazolina, strutturalmente diversa dalle penicilline, chiarisce perché la generazione sia una classificazione troppo grossolana per descrivere questo problema. Le forme del laboratorio indicano soltanto una relazione: non sono formule chimiche né una simulazione del sistema immunitario.\n\nKatzung, nell’edizione storica già letta, riporta una percentuale aggregata e un divieto generale dopo anafilassi da penicillina. Il parametro AAAAI/ACAAI distingue invece fenotipo, verifica dell’allergia e relazione strutturale; alcune raccomandazioni sono condizionali. I documenti di prodotto consultati mantengono controindicazioni ampie. Questi livelli non vanno appiattiti in una nuova percentuale universale o in un semaforo «si può usare». La discrepanza resta dichiarata: la sintesi non modifica la prescrizione autorizzata.\n\nLe reazioni tardive gravi, comprese quelle con interessamento cutaneo esteso o d’organo, non seguono automaticamente il percorso di una storia remota e non grave. Il laboratorio serve a formulare la domanda corretta: «quale informazione manca?». Non fornisce protocolli di esposizione o prove domestiche di tolleranza."
+    },
+    {
+      "id": "cefepime-esposizione-rischio",
+      "title": "Cefepime: eliminazione, esposizione ed effetti neurologici",
+      "refs": [
+        "DAB-SAFETY",
+        "KATZ-SAFETY",
+        "safety-cefepime-uk",
+        "safety-cefepime-us"
+      ],
+      "text": "Il bersaglio antibatterico e il processo che determina un evento avverso non sono necessariamente lo stesso. L’inibizione delle PBP spiega l’effetto sulla parete; la permanenza del farmaco nell’organismo dipende anche dalla sua eliminazione. Studiare un β-lattamico richiede quindi due percorsi paralleli: che cosa accade nel batterio e che cosa accade all’esposizione dell’ospite.\n\nCefepime è eliminato in larga parte per via renale. Il profilo di prodotto ora disponibile separa l’emivita nell’adulto con funzione renale conservata dalle condizioni in cui l’eliminazione rallenta. L’animazione confronta soltanto la direzione del cambiamento: a parità di ingresso, una rimozione più lenta può lasciare più farmaco presente. I punti disegnati non misurano milligrammi o livelli plasmatici. Non sono un modello validato di un paziente.\n\nL’avvertenza FDA descrive encefalopatia, mioclonie, convulsioni e stato epilettico non convulsivo. Molti casi si associano a compromissione renale e mancato adeguamento, ma sono riportati anche dopo adeguamento appropriato. Ne deriva un punto didattico preciso: correggere un determinante dell’esposizione non rende impossibile ogni evento avverso. La comparsa di disturbi neurologici richiede valutazione clinica e non viene diagnosticata dal laboratorio.\n\nLe diapositive citano valori di concentrazione provenienti da studi diversi. Una soglia osservata in una coorte non diventa automaticamente una frontiera universale fra sicurezza e tossicità. Occorrerebbe verificare popolazione, momento del prelievo, metodo analitico, definizione dell’evento e prestazioni della stima. Le pubblicazioni sottostanti non sono state riesaminate in questo lotto: la curva numerica non viene trasferita e non è proposto alcun obiettivo di monitoraggio."
+    },
+    {
+      "id": "ceftriaxone-neonato-processi",
+      "title": "Ceftriaxone nel neonato: precipitazione e legame all’albumina",
+      "refs": [
+        "DAB-SAFETY",
+        "safety-ceftriaxone-uk"
+      ],
+      "text": "Due avvertenze possono riguardare lo stesso medicinale senza descrivere lo stesso processo. Nel caso della ceftriaxone, il confronto fra calcio e bilirubina permette di riconoscere una differenza essenziale: formazione di un precipitato e competizione per un legame proteico. Non sono sinonimi di allergia e non derivano dal semplice numero della generazione.\n\nIl prodotto UK consultato controindica ceftriaxone nei neonati fino a 28 giorni che richiedono, o potrebbero richiedere, calcio endovenoso, per il rischio di precipitazione. Un altro gruppo di controindicazioni riguarda i prematuri fino a età postmestruale di 41 settimane e i neonati a termine fino a 28 giorni con condizioni che compromettono il legame della bilirubina, fra cui iperbilirubinemia, ittero, ipoalbuminemia o acidosi. La fonte distingue questi contesti; il disegno non li riduce a una generica interazione con qualsiasi alimento contenente calcio.\n\nNella prima scena due sostanze possono formare un sale poco solubile. Nella seconda la ceftriaxone può spiazzare bilirubina dai siti di legame all’albumina: la sostanza liberata è la bilirubina. La frazione libera di un composto e quella di un altro devono restare distinte. Le posizioni e le distanze disegnate sono simboliche e non rappresentano affinità misurate.\n\nQuesto esempio collega farmacocinetica e sicurezza senza costruire una regola terapeutica. Una buona spiegazione identifica la sostanza, il processo e la popolazione; una decisione sulla somministrazione richiede inoltre tutte le condizioni del prodotto e la valutazione clinica. Le istruzioni per miscelazione, linee infusionali e somministrazione sequenziale non sono ricostruite a partire dall’animazione."
     }
   ],
   "drugs": [],
@@ -477,6 +509,18 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Perché non basta annotare ceftobiprole = anti-MRSA?",
       "answer": "Perché le indicazioni riportano sindrome, popolazione e microrganismi specifici. Nella prescrizione USA la polmonite comunitaria comprende S. aureus MSSA, mentre MRSA compare in altre indicazioni."
+    },
+    {
+      "question": "Condividere R1 dimostra che si verificherà una reazione allergica?",
+      "answer": "No. È una relazione strutturale rilevante, da interpretare insieme alla storia e al tipo di reazione; non una probabilità individuale."
+    },
+    {
+      "question": "Perché non c’è una soglia di sicurezza del cefepime nel laboratorio?",
+      "answer": "Le concentrazioni delle coorti non sono automaticamente trasferibili a ogni paziente. Il modello descrive solo il senso del cambiamento dell’esposizione."
+    },
+    {
+      "question": "Nella scena ceftriaxone–albumina quale sostanza viene liberata?",
+      "answer": "La bilirubina. È un processo diverso dalla precipitazione di ceftriaxone con calcio endovenoso."
     }
   ],
   "references": [
@@ -817,13 +861,59 @@ export const THEORY_CELL_WALL = {
       "title": "ZEVTERA · ceftobiprole medocaril sodium · FDA",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218275s001lbl.pdf",
       "detail": "Prescribing Information §§1.1–1.4 e avvertenze iniziali; nessuna posologia trasferita; Revisione 06/2026; PDF pagine 1–2 lette nelle sezioni indicate il 30/11/2026."
+    },
+    {
+      "id": "DAB-SAFETY",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "detail": "PDF101–105 letti e ispezionati; integrate103–105. Testo di101 letto nell’immagine;101–102 confrontati senza duplicare contenuti."
+    },
+    {
+      "id": "KATZ-SAFETY",
+      "title": "Katzung · IX italiana2014 / XII originale2012",
+      "detail": "PDF919–920, stampa899–900, già letti e riletti per riconciliazione; nessuna nuova copertura. Percentuali e consigli storici non trasferiti."
+    },
+    {
+      "id": "safety-cefadroxil-uk",
+      "title": "Cefadroxil 500 mg capsule · UK",
+      "url": "https://www.medicines.org.uk/emc/product/6543/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.4, 5.1 (meccanismo); nessuna posologia trasferita; emc 07/11/2025; sezioni selezionate consultate 30/11/2026."
+    },
+    {
+      "id": "safety-aztreonam-uk",
+      "title": "Aztreonam 1 g e 2 g · Kent Pharma · iniezione/infusione UK",
+      "url": "https://medicines.kentpharma.co.uk/wp-content/uploads/2026/01/uk-spc-0001-25302.pdf",
+      "detail": "SmPC §§4.1, 4.3–4.4, 5.1 e data di revisione; nessuna posologia trasferita; Revisione del testo 26/02/2026, distinta dal percorso del file; consultato 30/11/2026."
+    },
+    {
+      "id": "safety-cefepime-uk",
+      "title": "Renapime 2 g · cefepime · Renascience UK",
+      "url": "https://www.medicines.org.uk/emc/product/9672/smpc",
+      "detail": "SmPC §5.2, dati generali nell’adulto; dati pediatrici esclusi dal profilo; Testo 02/09/2025; emc 11/11/2025; consultato 30/11/2026."
+    },
+    {
+      "id": "safety-cefepime-us",
+      "title": "Cefepime e destrosio · DUPLEX · FDA",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050821s012lbl.pdf",
+      "detail": "Prescribing Information §5.2: neurotossicità; Revisione 04/2026; PDF9, §5.2 consultato 30/11/2026."
+    },
+    {
+      "id": "safety-ceftriaxone-uk",
+      "title": "Ceftriaxone 1 g · AS Kalceks UK",
+      "url": "https://www.medicines.org.uk/emc/product/15100/smpc",
+      "detail": "SmPC §§4.3–4.4: bilirubina e calcio nei neonati; Testo 13/07/2026; emc 03/08/2026; consultato 30/11/2026."
+    },
+    {
+      "id": "safety-allergy-2022",
+      "title": "AAAAI/ACAAI · Drug Allergy Practice Parameter",
+      "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-PP-9-2022.pdf",
+      "detail": "Sezioni cefalosporine/monobattami e tabella XII; nessun protocollo di provocazione trasferito; Versione pre-publicazione 07/09/2022; ancora elencata nel catalogo ufficiale consultato 30/11/2026. Lettura selettiva."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-11-30",
-  "readingManifest": "./data/ceph-context-reading.json",
-  "coverage": "Registro corrente: cinque pagine di diapositive lette e controllate visivamente, due integrate e tre ridondanti rispetto ai contenuti precedenti. Una pagina di Katzung già letta è riutilizzata. FII-B39 resta parziale per la tabella posologica. Documenti ufficiali consultati per sezioni; nessun libro, corso o guida interamente letto e nessuna revisione clinica indipendente.",
+  "readingManifest": "./data/ceph-safety-reading.json",
+  "coverage": "Cinque nuove pagine di diapositive lette e ispezionate, tre integrate. Due pagine già lette di Katzung riutilizzate per il confronto storico. Fonti ufficiali e linee guida consultate per sezioni; nessun libro o corso interamente letto. FII-B39 resta parziale. Revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -908,6 +998,14 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL1652606",
       "label": "CEFTOBIPROLE MEDOCARIL FREE ACID"
+    },
+    {
+      "id": "CHEMBL1644",
+      "label": "CEFADROXIL"
+    },
+    {
+      "id": "CHEMBL158",
+      "label": "AZTREONAM"
     }
   ],
   "relatedExistingChapterIds": [
@@ -916,5 +1014,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 7807
+  "wordCount": 8538
 };
