@@ -1,78 +1,71 @@
 {
-  "updatedAt": "2026-11-28T07:37:16.810742+00:00",
-  "batch": "theory-dab-071-075",
-  "status": "local_verified_pending_publication",
-  "release": "0.137.0",
-  "branch": "feat/theory-dab-071-075",
-  "baseCommit": "4272de50a9d345bbfbf846c28dd19c0798997cac",
-  "previousBatch": {
-    "batch": "theory-dab-066-070",
-    "release": "0.136.0",
-    "commit": "4272de50a9d345bbfbf846c28dd19c0798997cac",
-    "status": "published_and_live_verified"
-  },
-  "scope": [
-    "Ampliare il capitolo esistente con distribuzione, V/AUC, rapporti di penetrazione e raccordo critico agli impieghi."
-  ],
-  "completed": [
-    "Due sezioni nuove e una ampliata: 816 parole aggiunte, tre quesiti e due schemi originali;14 testi precedenti conservati.",
-    "Sette nuove letture e ispezioni: DAB71–75,Katzung912,appunti37; deduplicazione e conflitti documentati.",
-    "54 controlli dati/contenuti e8 configurazioni browser superati; ricerca, tastiera, collegamenti e offline verificati.",
-    "Aggiornamento reale0.136.0→0.137.0 verificato con preferiti, progressi e tema conservati;8 immagini ispezionate."
-  ],
-  "remaining": [
-    "Commit e CI della proposta, integrazione, deploy e verifica online."
-  ],
-  "counts": {
-    "identities": 4225,
-    "editorial": 100,
-    "productPKContexts": 70,
-    "pkFields": 420,
-    "importedLabelsWithoutEditorial": 93,
-    "targetProfiles": 36,
-    "chapters": 67,
-    "extendedChapters": 26,
-    "briefChapters": 41
-  },
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 0,
-    "newProductPKContexts": 0,
-    "newPKFields": 0,
-    "newTargetProfiles": 0,
-    "newChapters": 0,
-    "newInteractiveLabs": 0,
-    "expandedChapters": 1,
-    "expandedSections": 1,
-    "newSections": 2,
-    "newLinksToExistingIdentities": 0,
-    "newRelatedChapterLinks": 1,
-    "newStaticOriginalSchemas": 2,
-    "newSelfChecks": 3,
-    "unchangedExistingChapters": 66,
-    "unchangedExistingSectionTexts": 13,
-    "retainedExistingSectionTexts": 14
-  },
-  "readingManifests": [
-    "data/cell-wall-reading.json"
-  ],
-  "limits": [
-    "DAB71–75 read in full: extracted text plus all visible labels, table cells and notes. Seven new PDF positions including KATZ912 and APP-II37; seven first visual inspections. No partial page counted as complete.",
-    "DAB71 conceptual compartments are not measured concentration data. Nix1991 is an attribution in the slide, not an independently read paper. Higher apparent volume does not necessarily reduce plasma AUC: original one-compartment linear derivation makes fixed dose and clearance explicit.",
-    "DAB72 hydrophilic/lipophilic classification retained only as a heuristic. Blanket intracellular efficacy, hepatic/renal elimination and ELF guarantees excluded. Host-cell entry, bacterial-envelope entry and ELF are separate concepts.",
-    "DAB73 table8.II repeats the table already inspected in APP-II36. DAB74 table8.IV repeats APP-II37. Separate PDF positions counted, never independent scientific evidence; Rossi-Cuomo-Riccardi III edition known only from slide attribution, original book not read.",
-    "DAB73 oral amoxicillin bioavailability90 differs from the selected current UK product information70; benzathine route/formulation labeling is ambiguous. Numeric table cells and fixed PK ranges not validated or published. DAB74 ratios do not identify sampling time or free/total fraction; no numeric penetration, milk-safety or dose inference.",
-    "KATZ912 printed892 fully read and visually checked. Completes preceding PK sentence from911. Qualitative polarity, distribution and compound differences used. Historical doses, renal adjustment fractions, a95% binding significance threshold, tissue-serum equivalence and classwide clinical recommendations excluded.",
-    "APP-II37 printed36 fully read, including both upper tables (dose table enlarged) and lower slide. Dose table attributed to Katzung XIII2015 is not the IX Italian2014 book used here. No dose or renal-adjustment table transferred. General food/CSF claims, amino-group explanation for all listed penicillins, piperazine classification and resistance/virulence conflation excluded or corrected within scope.",
-    "DAB75 historical indication list reconciled selectively: CDC gonorrhea passage and2024 clinical page; NIH syphilis general considerations updatedMay2026/reviewedNovember2026 for adults/adolescents with HIV; Sandoz amoxicillin UK SmPC selected4.6,5.1 mechanisms and5.2. No new regimen, dose, current Italian indication review or independent clinical review.",
-    "Direct CDC syphilis page timed out in web and direct retrieval; not declared fully read. Indexed passage located, NIH primary guidance used for the public formulation statement. NICE NG250 indexed adult table screened; direct page403. No recommendation or dose from that table integrated.",
-    "V and AUC model is an original mathematical derivation reconciled with the already verified ELIX modelli-pk chapter and its reading/formula audit. No additional textbook page credited for this reuse. Rang956–957 reconciliation from the verified preceding batch retained, not declared newly reread.",
-    "Only a sole-integrator educational/editorial review. Remaining books, Farmaco I/II intervals and other lecturers remain unreconciled. New identities, summaries, PK fields/profiles, target profiles and interactive labs all zero."
-  ],
-  "nextBatch": "Completare DAB71–75; poi DAB76–80, non iniziato. Farmaci, profili e laboratori nel backlog.",
   "previousSourceOnlyBatches": [
     "theory-course-746-750",
     "theory-course-751-755",
     "theory-course-851-855"
-  ]
+  ],
+  "updatedAt": "2026-11-30T09:39:38.331292+00:00",
+  "batch": "integrated-beta-lactams-news",
+  "status": "local_verified_pending_publication",
+  "release": "0.138.0",
+  "branch": "feat/integrated-beta-lactams-news",
+  "baseCommit": "7291759f93c29e313201c4ee4d9116133cee72a3",
+  "previousBatch": {
+    "batch": "theory-dab-071-075",
+    "release": "0.137.0",
+    "commit": "7291759f93c29e313201c4ee4d9116133cee72a3",
+    "status": "published_and_live_verified"
+  },
+  "scope": [
+    "Tre sintesi di farmaci già presenti, laboratorio animato PBP con quattro scenari, tre news EMA e riepilogo visibile in home."
+  ],
+  "completed": [
+    "Tre sintesi collegate a fonti, bersaglio e teoria.",
+    "Laboratorio originale con riproduzione, pausa, avanzamento, confronto fra resistenze e domanda di verifica.",
+    "Tre notizie EMA di novembre; quattro precedenti conservate in archivio senza ridatarle.",
+    "55 controlli di dati e contenuti superati.",
+    "8 configurazioni del nuovo laboratorio e16 del marchio verificate; tastiera, ricerca, percorsi e news filtrabili funzionanti.",
+    "Aggiornamento reale0.137→0.138, preferiti/progressi/tema conservati; offline e fallback /PHARMA/ e /eli/ verificati.",
+    "100 sintesi precedenti,70 profili,67 capitoli e4 news preservati con confronto esatto. Quattro fonti originali ricontrollate per hash."
+  ],
+  "remaining": [
+    "Commit, CI della proposta, integrazione, CI main, deploy e verifica online."
+  ],
+  "counts": {
+    "identities": 4225,
+    "editorial": 103,
+    "productPKContexts": 70,
+    "pkFields": 420,
+    "importedLabelsWithoutEditorial": 92,
+    "targetProfiles": 37,
+    "chapters": 67,
+    "extendedChapters": 26,
+    "briefChapters": 41,
+    "news": 7
+  },
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 3,
+    "newProductPKContexts": 0,
+    "newPKFields": 0,
+    "newTargetProfiles": 1,
+    "newChapters": 0,
+    "expandedChapters": 0,
+    "newInteractiveLabs": 1,
+    "newLabScenarios": 4,
+    "newNews": 3,
+    "preservedNews": 4,
+    "unchangedExistingChapters": 67
+  },
+  "readingManifests": [
+    "data/beta-lactams-integrated-reading.json"
+  ],
+  "limits": [
+    "Nessuna nuova pagina di libro o corso: riuso del capitolo sulla parete già documentato.",
+    "Sintesi selettiva di SmPC UK per prodotti e formulazioni dichiarati; non revisione clinica indipendente o completa delle indicazioni italiane.",
+    "Tre comunicazioni EMA, non revisione integrale dei trial. Decisioni CHMP distinte da autorizzazione e disponibilità nazionale.",
+    "Modello PBP qualitativo originale: non simulazione atomica o previsione di sensibilità.",
+    "Il candidato news del 27 ottobre resta da riconciliare."
+  ],
+  "nextBatch": "Completare e verificare la consegna integrata 0.138.0; poi un solo lotto coerente scelto dalle lacune. DAB76–80 resta il prossimo intervallo teorico, non iniziato; farmaci, profili e laboratori non sono rinviati automaticamente dietro la teoria."
 }

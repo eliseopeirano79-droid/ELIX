@@ -1,10 +1,10 @@
 /* ELIX • servizio offline e aggiornamenti delle versioni pubblicate */
 // Scoped caches let old links coexist without deleting another app or path.
 const CACHE_PREFIX = 'elix@'+new URL(self.registration.scope).pathname+'::';
-const CACHE = CACHE_PREFIX+'0.137.0';
+const CACHE = CACHE_PREFIX+'0.138.0';
 const RUNTIME=CACHE+'-runtime';
 const MAX_RUNTIME=120;
-const FILES = ['./elix-theory-contraception.js',
+const FILES = ['./elix-beta-lactam-batch.js','./elix-beta-lactam-visuals.js','./elix-beta-lactam.css','./data/beta-lactams-integrated-reading.json','./elix-theory-contraception.js',
   './elix-theory-menopause.js',
   './elix-theory-uterotonics.js',
   './elix-theory-thyroid.js',
