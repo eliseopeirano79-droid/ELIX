@@ -10,7 +10,7 @@ L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia
 
 ## Lotto corrente
 
-`beta-lactam-inhibitors`, candidato 0.141.0: tre nuove sintesi su identità già esistenti (piperacillina, tazobactam, acido clavulanico), un laboratorio animato con quattro ostacoli confrontabili con e senza inibitore, e due nuove sezioni del capitolo sulla parete. La home espone i collegamenti al percorso e conserva accesso a news, laboratorio PBP e confronto fra penicilline.
+`beta-lactam-inhibitors`, candidato 0.141.1: tre nuove sintesi su identità già esistenti (piperacillina, tazobactam, acido clavulanico), un laboratorio animato con quattro ostacoli confrontabili con e senza inibitore, e due nuove sezioni del capitolo sulla parete. La home espone i collegamenti al percorso e conserva accesso a news, laboratorio PBP e confronto fra penicilline.
 
 Totali: 4.226 identità, 109 sintesi, 72 contesti PK e 432 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 13 news. Nessuna nuova identità, profilo PK, bersaglio, notizia o capitolo in questo lotto. Il capitolo esistente arriva a 20 sezioni, 22 controlli di comprensione e 5.606 parole. Gli inibitori non sono classificati come ligandi delle PBP; le indicazioni del medicinale associato non diventano indicazioni della monoterapia con il componente.
 
@@ -24,7 +24,9 @@ Fonti cliniche: sezioni selezionate degli SmPC UK di piperacillina/tazobactam e 
 
 ## Verifiche e continuità
 
-Le verifiche locali comprendono 58 controlli di dati/contenuti, otto configurazioni del laboratorio con tastiera e offline, regressioni di news e laboratori precedenti, e aggiornamento reale 0.140→0.141 con preferiti, progressi e tema conservati. Grafica e accessi /PHARMA/ e /eli/ controllati in 16 configurazioni. Confronto con il commit precedente: preservati 106 sintesi, 72 profili PK, 13 news, 66 altri capitoli e tutte le identità; le 18 sezioni e i 20 controlli precedenti del capitolo sono conservati.
+Le verifiche locali comprendono 58 controlli di dati/contenuti, otto configurazioni del laboratorio con tastiera e offline, regressioni di news e laboratori precedenti, e aggiornamento reale 0.140→0.141.1 con preferiti, progressi e tema conservati. Grafica e accessi /PHARMA/ e /eli/ controllati in 16 configurazioni. Confronto con il commit precedente: preservati 106 sintesi, 72 profili PK, 13 news, 66 altri capitoli e tutte le identità; le 18 sezioni e i 20 controlli precedenti del capitolo sono conservati.
+
+Il candidato 0.141.0 è stato pubblicato provvisoriamente ma la verifica online ha rilevato un reset della scena all’arrivo del catalogo. Riprodotto con caricamento ritardato; corretto evitando di ricostruire i laboratori indipendenti quando arrivano i dati del catalogo. La ricerca aperta continua ad aggiornarsi. Aggiunta prova browser deterministica; la ricevuta resta alla 0.140 fino alla verifica della correzione 0.141.1.
 
 Prove private in `../../outputs/ELIX-beta-lactam-inhibitors-2026-11-30/`. Questo documento è un checkpoint preparatorio: commit, CI, deploy e verifica online devono essere conclusi prima di dichiarare pubblicato il candidato. La ricevuta non viene aggiornata prima della verifica online.
 

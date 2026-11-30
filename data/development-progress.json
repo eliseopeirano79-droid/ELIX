@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "batch": "beta-lactam-inhibitors",
-  "status": "local_verified_awaiting_ci_and_publication",
+  "status": "correction_locally_verified_awaiting_ci_and_publication",
   "baseCommit": "6f4a9c58a79c263d6a9df7c8b61364e5050f7606",
-  "candidateRelease": "0.141.0",
+  "candidateRelease": "0.141.1",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
   "lastVerifiedRelease": "0.140.0",
-  "branch": "feat/beta-lactam-inhibitors",
+  "branch": "fix/inhibitor-loading-state",
   "scope": [
     "Tre sintesi su identità esistenti: piperacillina, tazobactam e acido clavulanico.",
     "Laboratorio animato: inibitore presente/assente e quattro ostacoli distinti.",
@@ -36,9 +36,8 @@
     ]
   },
   "remaining": [
-    "Commit e CI del candidato",
-    "Merge, CI principale e deploy",
-    "Verifica online e ricevuta successiva al deploy"
+    "CI della correzione",
+    "Deploy corretto e verifica online"
   ],
   "limits": [
     "FII-B38 resta parziale; nuove letture complete non equivalgono a integrazione.",
@@ -54,7 +53,7 @@
     "status": "not_started"
   },
   "outputDirectory": "../../outputs/ELIX-beta-lactam-inhibitors-2026-11-30",
-  "updatedAt": "2026-11-30T14:29:43.615252+00:00",
+  "updatedAt": "2026-11-30T19:25:34.679686+00:00",
   "counts": {
     "identities": 4226,
     "editorial": 109,
@@ -81,9 +80,17 @@
     "browserMatrix": 8,
     "brandingMatrix": 16,
     "offline": true,
-    "realUpgrade": "0.140.0 → 0.141.0",
+    "realUpgrade": "0.140.0 → 0.141.1",
     "savedDataPreserved": true,
     "previousContentPreserved": true,
-    "clinicalValidation": false
+    "clinicalValidation": false,
+    "slowCatalogPreservesInteraction": true,
+    "openSearchUpdatesAfterCatalog": true
+  },
+  "onlineIssue": {
+    "reproduced": true,
+    "issue": "Catalog completion reset interactive receptor scenes",
+    "fix": "Skip background catalog redraw on independent receptor pages; retain open search updates",
+    "verified": true
   }
 }

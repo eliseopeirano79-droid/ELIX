@@ -1,7 +1,7 @@
 /* ELIX • servizio offline e aggiornamenti delle versioni pubblicate */
 // Scoped caches let old links coexist without deleting another app or path.
 const CACHE_PREFIX = 'elix@'+new URL(self.registration.scope).pathname+'::';
-const CACHE = CACHE_PREFIX+'0.141.0';
+const CACHE = CACHE_PREFIX+'0.141.1';
 const RUNTIME=CACHE+'-runtime';
 const MAX_RUNTIME=120;
 const FILES = ['./elix-inhibitors-batch.js','./elix-inhibitors-visuals.js','./elix-inhibitors.css','./data/inhibitors-reading.json','./data/inhibitors-review.json','./data/news-evidence-review.json','./elix-news-tools.js','./elix-evidence-explorer.js','./elix-evidence.css','./elix-theory-evidence.js','./data/news-evidence-reading.json','./elix-penicillins-batch.js','./elix-penicillins-visuals.js','./elix-penicillins.css','./data/penicillins-reading.json','./data/penicillins-review.json','./elix-beta-lactam-batch.js','./elix-beta-lactam-visuals.js','./elix-beta-lactam.css','./data/beta-lactams-integrated-reading.json','./elix-theory-contraception.js',

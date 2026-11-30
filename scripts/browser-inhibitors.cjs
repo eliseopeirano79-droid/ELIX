@@ -6,6 +6,20 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
  try{
   const {INHIBITORS_BATCH:batch}=await import('../elix-inhibitors-batch.js');
   const ctx=await browser.newContext({serviceWorkers:'block',reducedMotion:'reduce'}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));await ctx.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort());
+  // Reproduce a slow first catalog load while the learner is already using the lab.
+  let releaseCatalog;const catalogGate=new Promise(resolve=>releaseCatalog=resolve);
+  await p.route('**/data/catalog.json',async route=>{await catalogGate;await route.continue();});
+  await p.goto(base+'#/receptors/PBP_BACTERIAL');await p.waitForSelector('elix-inhibitor-lab');
+  await p.locator('[data-bi="inhibitor"]').click();await p.locator('[data-bi="next"]').click();
+  await p.evaluate(()=>window.labDuringCatalogLoad=document.querySelector('elix-inhibitor-lab'));
+  const indexResponse=p.waitForResponse(r=>r.url().endsWith('/data/verified/index.json'));releaseCatalog();await(await indexResponse).finished();
+  await p.waitForTimeout(500); // Let the catalog parsing and its completion callback run.
+  assert.deepEqual(await p.evaluate(()=>({sameNode:window.labDuringCatalogLoad===document.querySelector('elix-inhibitor-lab'),step:window.labDuringCatalogLoad.step,enabled:window.labDuringCatalogLoad.enabled})),{sameNode:true,step:1,enabled:true});
+  await p.unroute('**/data/catalog.json');await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(x=>Number(x.replace(/[^0-9]/g,''))),[4226,109,72,91]);
+  const searchPage=await ctx.newPage();let releaseSearchCatalog;const searchGate=new Promise(resolve=>releaseSearchCatalog=resolve);
+  await searchPage.route('**/data/catalog.json',async route=>{await searchGate;await route.continue();});
+  await searchPage.goto(base+'#/receptors/PBP_BACTERIAL');await searchPage.waitForSelector('elix-inhibitor-lab');await searchPage.locator('[data-act="search-open"]').click();await searchPage.locator('#global-search').fill('Piperacillin');releaseSearchCatalog();
+  await searchPage.locator('#global-results a[href="#/molecule/CHEMBL702"]').first().waitFor();await searchPage.close();
   for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
    await p.setViewportSize({width,height:1000});await p.goto(base+'#/receptors/PBP_BACTERIAL');await p.waitForSelector('elix-inhibitor-lab');if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act="theme"]').click();
    for(const obstacle of ['susceptible','insensitive','target','access'])for(const enabled of [false,true]){
@@ -28,8 +42,8 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   for(const [query,id] of [['Piperacillin','CHEMBL702'],['Tazobactam','CHEMBL404'],['Clavulanato','CHEMBL777']]){await p.locator('[data-act="search-open"]').click();await p.locator('#global-search').fill(query);await p.locator('#global-results a[href="#/molecule/'+id+'"]').first().click();await p.waitForSelector('#search-overlay',{state:'hidden'});await p.waitForSelector('[data-ev="expand-all"]');}
   await p.goto(base+'#/textbook/antibiotici-beta-lattamici');await p.waitForSelector('[data-section]');assert.equal(await p.locator('[data-section]').count(),20);assert.match(await p.locator('body').innerText(),/Antibiotico e inibitore: riconoscere due ruoli/);await ctx.close();
   const offline=await browser.newContext(),q=await offline.newPage();q.on('pageerror',e=>errors.push(e.message));await q.goto(base+'#/home');await q.waitForFunction(()=>!!navigator.serviceWorker.controller);await offline.setOffline(true);
-  for(const route of ['receptors/PBP_BACTERIAL',...batch.drugs.map(d=>'molecule/'+d.chembl),'textbook/antibiotici-beta-lattamici']){await q.goto(base+'#/'+route);await q.reload();await q.waitForSelector('h1');if(route.startsWith('receptors')){await q.locator('[data-bi="inhibitor"]').click();for(let n=0;n<3;n++)await q.locator('[data-bi="next"]').click();assert.ok((await q.locator('.bi-stage').getAttribute('class')).includes('is-bound'));}if(route.startsWith('molecule')){await q.locator('[data-ev="expand-all"]').click();await q.waitForSelector('[data-batch-pharmacology]');}}
+  for(const route of ['receptors/PBP_BACTERIAL',...batch.drugs.map(d=>'molecule/'+d.chembl),'textbook/antibiotici-beta-lattamici']){await q.goto(base+'#/'+route,{waitUntil:'domcontentloaded'});await q.reload({waitUntil:'domcontentloaded'});await q.waitForSelector('h1');if(route.startsWith('receptors')){await q.locator('[data-bi="inhibitor"]').click();for(let n=0;n<3;n++)await q.locator('[data-bi="next"]').click();assert.ok((await q.locator('.bi-stage').getAttribute('class')).includes('is-bound'));}if(route.startsWith('molecule')){await q.locator('[data-ev="expand-all"]').click();await q.waitForSelector('[data-batch-pharmacology]');}if(route.startsWith('textbook')){await q.waitForSelector('[data-section]');assert.equal(await q.locator('[data-section]').count(),20);}}
   assert.equal(await q.evaluate(async()=> (await fetch('./data/inhibitors-reading.json').then(r=>r.json())).newReadPdfPages),6);await offline.close();assert.deepEqual(errors,[]);
-  fs.writeFileSync(out+'/report.json',JSON.stringify({passed:true,base,matrix,summaries:3,chapterSections:20,offline:true,playPause:true,cleanup:true,errors},null,2));console.log('INHIBITORS_BROWSER_PASS');
+  fs.writeFileSync(out+'/report.json',JSON.stringify({passed:true,base,matrix,summaries:3,chapterSections:20,offline:true,playPause:true,cleanup:true,slowCatalogPreservesInteraction:true,openSearchUpdatesAfterCatalog:true,errors},null,2));console.log('INHIBITORS_BROWSER_PASS');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});
