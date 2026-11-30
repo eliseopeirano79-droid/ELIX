@@ -1,0 +1,39 @@
+{
+  "baseCommit": "6836985865e947cdbea9caac5facaf623858fc18",
+  "baselineNews": [
+    {
+      "id": "ema-2026-11-baxdrostat",
+      "sha256": "d9d83243080a75fe945ff671a172d964444ed3f11f05b29b0237bcc657540fec"
+    },
+    {
+      "id": "ema-2026-11-obinutuzumab-lupus",
+      "sha256": "044475fe9418f5e174a2281d8faa2d90ce4833b666c88875f5558d9fe6e20134"
+    },
+    {
+      "id": "ema-2026-11-tirzepatide-contraception",
+      "sha256": "baa1c7cc7446e9e4a746ac3d477e8300167910d1fa0ca51bfbf188bf30bdc948"
+    },
+    {
+      "id": "jama-2026-21322",
+      "sha256": "646629a3c5edfa5cd4841b732f9b255d15e6b3b9c61df495b96ef8fd6ce3dc52"
+    },
+    {
+      "id": "jama-2026-18471",
+      "sha256": "927a328532ce852d30a62211706fa8fd9325d0f3439de8f870b5f47002231b57"
+    },
+    {
+      "id": "ema-chmp-2026-10-orforglipron",
+      "sha256": "a2668aabe0327e5873c50806d62e5465682c787c739d5762f5b6a889feb9aaec"
+    },
+    {
+      "id": "ema-chmp-2026-10-daraxonrasib",
+      "sha256": "b6b9202e4b74d7d3e90326f3a0c5324d7c6b06a808a5aa3d76fdc2a199a8020e"
+    }
+  ],
+  "independentClinicalReview": false,
+  "sourceLimits": [
+    "Two trial abstracts; no full papers or supplements.",
+    "Four institutional news communications; no EMA technical position paper.",
+    "No new book or course reading."
+  ]
+}

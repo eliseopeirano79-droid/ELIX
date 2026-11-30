@@ -22,7 +22,7 @@ for(const mode of Object.keys(WALL_SCENARIOS))for(let step=0;step<4;step++){
  const s=wallState(mode,step);assert.equal(s.crosslink,step===3&&mode!=='blockade');assert.equal(s.bound,mode==='blockade'&&step>=2);
  assert.equal(s.hydrolyzed,mode==='enzyme'&&step>=2);assert.ok(!(s.hydrolyzed&&s.bound));
 }
-const news=read('data/news.json');assert.equal(news.items.filter(n=>n.reviewed==='2026-11-30').length,3);assert.equal(news.items.filter(n=>n.reviewed==='2026-10-20').length,4);
+const news=read('data/news.json');assert.equal(news.items.filter(n=>['ema-2026-11-baxdrostat','ema-2026-11-obinutuzumab-lupus','ema-2026-11-tirzepatide-contraception'].includes(n.id)&&n.reviewed==='2026-11-30').length,3);assert.equal(news.items.filter(n=>n.reviewed==='2026-10-20').length,4);
 assert.equal(news.schedule.status,'integrated');assert.equal(news.schedule.automationId,'segui-lo-sviluppo-di-pharma');
 assert.equal(new Set(news.items.map(n=>n.id)).size,news.items.length);assert.ok(news.items.some(n=>n.kind==='Sicurezza'));
 const ledger=read('data/beta-lactams-integrated-reading.json');assert.equal(ledger.newBookPagesRead,0);assert.equal(ledger.newBookFiguresInspected,0);

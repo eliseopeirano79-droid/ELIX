@@ -37,7 +37,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
    if(target==='ADRB2')await page.screenshot({path:out+'/eli-cinema-desktop.png',fullPage:true});
    await page.locator('[data-elix="cinema-mode"][data-mode="3d"]').click();assert.match(await page.locator('.ex-cinema-atom-viewer').getAttribute('src'),/^https:\/\/molstar.org\/viewer\//);
   }
-  await page.goto(base+'#/news');await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),7);
+  await page.goto(base+'#/news');await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),13);
   await page.goto(base+'#/home');await page.waitForSelector('.eli-news-preview article');await page.locator('.eli-news-preview h3 a').first().click();await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),1,'A story link must show that story');
   await page.setViewportSize({width:390,height:1000});await page.goto(base+'#/cinema/ADRA2A');await page.waitForSelector('.ex-cell-canvas');await noOverflow('mobile cinema');await page.screenshot({path:out+'/eli-cinema-mobile.png',fullPage:true});
   await context.close();

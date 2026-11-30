@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {currentNewsIds,selectNews,relatedNews} from '../elix-news-tools.js';
+import {THEORY_EVIDENCE as c} from '../elix-theory-evidence.js';
+import {EVIDENCE_CASES} from '../elix-evidence-explorer.js';
+import {ELIX_CHAPTERS} from '../elix-content.js';
+const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(read(f));
+const n=json('data/news.json'),review=json('data/news-evidence-review.json');
+assert.equal(n.items.length,13);assert.equal(new Set(n.items.map(x=>x.id)).size,13);assert.equal(currentNewsIds(n).size,6);
+const stable=value=>JSON.stringify(value,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
+for(const old of review.baselineNews)assert.equal(createHash('sha256').update(stable(n.items.find(x=>x.id===old.id))).digest('hex'),old.sha256,'Historical news must remain unchanged');
+const sameDay={...n,lastReviewed:'2026-11-30'};assert.equal(selectNews(sameDay,{scope:'current'}).length,6);assert.equal(sameDay.items.filter(x=>x.reviewed===sameDay.lastReviewed).length,9);
+assert.equal(selectNews(n,{query:'pembrolizumab',kind:'Autorizzazione USA'}).length,1);assert.equal(selectNews(n,{query:'impossibile-zxy'}).length,0);assert.equal(selectNews(n,{query:'depressione'}).length,1);
+assert.equal(selectNews(n,{id:'jama-2026-18380',query:'zzz',kind:'Accesso in Italia',scope:'current'}).length,1,'Deep links ignore list filters');
+assert.equal(relatedNews(n,'ema-chmp-2026-10-daraxonrasib')[0].item.id,'aifa-2026-11-26-daraxonrasib-accesso');assert.equal(relatedNews(n,'aifa-2026-11-26-daraxonrasib-accesso')[0].item.id,'ema-chmp-2026-10-daraxonrasib');
+const pemb=n.items.find(x=>x.id==='fda-2026-10-22-pembrolizumab-tmb13');assert.equal(pemb.date,'2026-10-22');assert.equal(pemb.eventDate,'2026-10-16');assert.equal(pemb.reviewed,'2026-11-30');
+assert.equal(ELIX_CHAPTERS.find(x=>x.id===c.id),c);assert.equal(ELIX_CHAPTERS.length,67);assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,27);assert.ok(c.wordCount>1000);assert.equal(c.wordCount,c.sections.map(x=>x.text).join(' ').split(/\s+/).length);
+assert.equal(new Set(c.sections.map(x=>x.id)).size,c.sections.length);for(const s of c.sections)for(const r of s.refs)assert.ok(c.references.some(x=>x.id===r));
+const catalog=json('data/catalog.json').molecules;assert.equal(catalog.length,4226);for(const m of c.moleculeLinks)assert.ok(catalog.some(x=>x.id===m.id&&x.name===m.label));
+assert.equal(EVIDENCE_CASES.length,4);for(const x of EVIDENCE_CASES){assert.ok(x.options[x.correct]);assert.ok(n.items.some(y=>y.id===x.newsId));}
+assert.equal(json('data/news-evidence-reading.json').newBookOrCoursePagesRead,0);assert.equal(review.independentClinicalReview,false);
+for(const f of ['elix-news-tools.js','elix-evidence-explorer.js','elix-evidence.css','elix-theory-evidence.js','data/news-evidence-reading.json','data/news-evidence-review.json'])assert.ok(read('sw.js').includes('./'+f));
+console.log('NEWS_EVIDENCE_PASS: 6 additions; 7 historical entries unchanged; explicit batch/date semantics; 4 cases; one existing chapter expanded.');
