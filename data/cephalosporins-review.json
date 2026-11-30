@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-30",
+  "independentClinicalReview": false,
+  "moduleSha256": "40b0341e3d087dcb478d8146f882d00d1c3ca3ae6c31286495307575647ac930",
+  "newSections": [
+    "cefalosporine-generazioni",
+    "cefalosporine-ampc",
+    "cefalosporine-pbp2a",
+    "cefalosporine-sicurezza"
+  ],
+  "editorialReview": "Revisione mirata del singolo integratore: distinte identità/profarmaco, generazione/spettro, induzione/idrolisi, bersaglio/indicazione; riconciliate le discordanti classificazioni delle fonti. Nessuna revisione clinica indipendente.",
+  "previousSectionsPreserved": 20,
+  "previousChecksPreserved": 22
+}
