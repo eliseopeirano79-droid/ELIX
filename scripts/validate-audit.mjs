@@ -71,4 +71,4 @@ assert.match(source('app.js'),/preserveReading\(renderPage\)/);
 assert.doesNotMatch(source('app.js'),/'\$\{CASES.length\} casi/);
 for(const file of ['elix-usability.js','elix-audit.css'])assert.ok(source('sw.js').includes(file));
 assert.match(source('sw.js'),/MAX_RUNTIME=120/);
-console.log('AUDIT_PASS',JSON.stringify({moleculeRoutes:4225,chapters:ELIX_CHAPTERS.length,targets:targets.size,quiz:ELIX_QUESTIONS.length,sourceLabels:checkedLabels,sourceSections:checkedSections,baselineAnswerPositions:baselineDistribution,shuffled:true}));
+console.log('AUDIT_PASS',JSON.stringify({moleculeRoutes:4226,chapters:ELIX_CHAPTERS.length,targets:targets.size,quiz:ELIX_QUESTIONS.length,sourceLabels:checkedLabels,sourceSections:checkedSections,baselineAnswerPositions:baselineDistribution,shuffled:true}));

@@ -1,0 +1,16 @@
+{
+  "batch": "penicillins-comparison",
+  "reviewedAt": "2026-11-30T10:36:12.058056+00:00",
+  "outcome": "pass",
+  "scope": "Due sezioni originali su proprietà distinte, classificazione e misure di assorbimento; tre sintesi, due contesti PK e confronto qualitativo. Revisione editoriale mirata del solo integratore.",
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "moduleSha256": "55c39c9a8a94549141cd585e8bbc92f95c097d469efe1e7c6087d0f208bb71b8",
+  "previousReview": "data/cell-wall-review.json",
+  "sourceLedger": "data/penicillins-reading.json",
+  "limitations": [
+    "Due campi F assoluta non riportata: valori di assorbimento non promossi a F.",
+    "PaginaFII-B38 parziale; Rang958 e DAB76 letti ma non integrati.",
+    "Indicazioni selettive UK; nessun protocollo o dose nuova, disponibilità italiana non verificata."
+  ]
+}

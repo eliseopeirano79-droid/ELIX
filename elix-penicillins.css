@@ -1,0 +1,10 @@
+.pen-compare{padding:clamp(18px,3vw,32px);margin:0 0 24px;border:1px solid var(--line);border-radius:20px;background:var(--panel)}
+.pen-compare>h2{font-size:clamp(23px,3vw,34px);line-height:1.18;max-width:840px;margin:10px 0 14px}.pen-compare p{line-height:1.65}
+.pen-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 12px}.pen-tabs button,.pen-question button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);padding:12px 15px;border-radius:12px;cursor:pointer}
+.pen-tabs button[aria-pressed=true]{background:var(--accent,#39b99a);color:var(--bg);border-color:transparent}
+.pen-tabs button:focus-visible,.pen-question button:focus-visible,.pen-compare a:focus-visible{outline:3px solid var(--accent,#39b99a);outline-offset:3px}
+.pen-status{font-size:13px;opacity:.8}.pen-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pen-card{min-width:0;border:1px solid var(--line);border-radius:15px;padding:20px}.pen-card h3{font-size:24px;margin:9px 0}.pen-product{font-size:13px;opacity:.8}
+.pen-path{display:flex;list-style:none;padding:0;gap:6px;margin:18px 0;align-items:stretch}.pen-path li{flex:1;min-width:0;padding:9px 6px;text-align:center;background:color-mix(in srgb,var(--accent,#39b99a) 12%,transparent);border-radius:9px;font-size:12px}.pen-path li+li:before{content:'→';margin-right:4px}
+.pen-card-links{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin-top:18px}.pen-compare a{color:var(--accent,#39b99a)}.pen-question{margin:24px 0;padding:20px;border-left:3px solid var(--accent,#39b99a);background:color-mix(in srgb,var(--accent,#39b99a) 7%,transparent)}.pen-question button{margin:0 6px 8px 0}.pen-compare details{font-size:13px;margin:20px 0}.pen-compare summary{cursor:pointer;padding:8px 0}.pen-theory{display:inline-block;margin-top:8px;font-weight:600}
+@media(max-width:600px){.pen-grid{grid-template-columns:1fr}.pen-card{padding:16px}.pen-tabs button{width:100%;text-align:left}.pen-question{padding:14px}.pen-question button{width:100%;text-align:left}}
+

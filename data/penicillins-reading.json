@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "batch": "penicillins-comparison",
+  "checkedAt": "2026-11-30",
+  "chapterId": "antibiotici-beta-lattamici",
+  "status": "editorial_review_completed_pending_publication",
+  "previousReadingManifest": "data/cell-wall-reading.json",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "newReadPdfPages": 7,
+  "newPartiallyReadPdfPages": 1,
+  "newVisualInspections": 8,
+  "newlyIntegratedPdfPages": 5,
+  "sources": [
+    {
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive sugli antibatterici",
+      "academicYear": "2026-27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "fullTextReadPages": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "visuallyCheckedPages": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "integratedPages": [
+        77,
+        78,
+        79,
+        80
+      ],
+      "readNotIntegratedPages": [
+        76
+      ],
+      "partialPages": [],
+      "allContentsRead": false,
+      "notes": "Testo e immagini letti. PDF76 è prevalentemente grafico. Curva liquor/siero non riprodotta né quantificata; intervalli e contesti mancanti."
+    },
+    {
+      "id": "KATZ",
+      "title": "Katzung · Farmacologia generale e clinica",
+      "edition": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullTextReadPages": [
+        913
+      ],
+      "printedPages": [
+        893
+      ],
+      "visuallyCheckedPages": [
+        913
+      ],
+      "integratedPages": [
+        913
+      ],
+      "readNotIntegratedPages": [],
+      "partialPages": [],
+      "allContentsRead": false,
+      "notes": "Tabella43-1, note e testo letti; dosi e adeguamenti renali storici esclusi. Continuazione in PDF914 non letta."
+    },
+    {
+      "id": "RANG",
+      "title": "Rang & Dale · Farmacologia",
+      "edition": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullTextReadPages": [
+        958
+      ],
+      "visuallyCheckedPages": [
+        958
+      ],
+      "integratedPages": [],
+      "readNotIntegratedPages": [
+        958
+      ],
+      "partialPages": [],
+      "allContentsRead": false,
+      "notes": "Pagina di contesto sulle cefalosporine e introduzione ai carbapenemi: letta e ispezionata, non integrata nel confronto penicilline. Stima storica di allergia crociata non trasferita."
+    },
+    {
+      "id": "FII-B",
+      "title": "Farmacologia II · Appunti del corso",
+      "academicYear": "2024-25",
+      "lesson": "3 · 14 ottobre 2024",
+      "sha256": "507f96d4b65f15159c912ed9d9d666fcc60e560c42f205f8e48cf82963ce4f39",
+      "fullTextReadPages": [],
+      "partialPages": [
+        38
+      ],
+      "printedPages": [
+        37
+      ],
+      "visuallyCheckedPages": [
+        38
+      ],
+      "integratedPages": [],
+      "readNotIntegratedPages": [],
+      "allContentsRead": false,
+      "notes": "Letti testo estraibile e schema superiore sulla tossicità. Non tutti i nomi nella figura inferiore sulle generazioni sono stati letti; pagina classificata parziale."
+    }
+  ],
+  "deduplication": {
+    "ledgerFiles": 209,
+    "uniqueLedgerHashes": 208,
+    "noPriorOverlapForRequestedPages": true,
+    "unit": "source SHA256 plus PDF page",
+    "duplicateFigures": "Le ripetizioni di tabelle o diapositive non costituiscono evidenze indipendenti."
+  },
+  "conflicts": [
+    {
+      "id": "food",
+      "resolution": "Non generalizzare il cibo a tutte le penicilline: amoxicillina come controesempio; penicillinaV Cmax distinta da entità assorbita.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "id": "stability",
+      "resolution": "Separare ambiente acido, penicillinasi stafilococcica e PBP modificata; nessuna protezione universale contro β-lattamasi o MRSA.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "id": "names",
+      "resolution": "Non attribuire un gruppo amminico a tutte le penicilline a spettro esteso; piperazina esclusa come penicillina.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "id": "historic-numbers",
+      "resolution": "Biodisponibilità e dosi delle tabelle storiche non importate. Assorbimento descritto nei due SmPC non convertito in F assoluta.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "id": "historical-indications",
+      "resolution": "Nessuna raccomandazione per gonorrea o equivalenza fra preparati sodici e depot; riuso dei limiti CDC/NIH già registrati.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "id": "source-age",
+      "resolution": "Le sezioni cliniche sono selezioni di prodotti UK; non nuova revisione di linee guida, RCP italiani o disponibilità nazionale.",
+      "status": "documented_limit"
+    },
+    {
+      "id": "chembl-phase",
+      "resolution": "CHEMBL222645 ha max_phase3 nei metadati. Non usato come stato autorizzativo; aggiunta curata fondata su identità ChEMBL e prodotto UK corrente, distinta dall’importazione originale max_phase4.",
+      "status": "resolved_for_scope"
+    }
+  ],
+  "officialSources": [
+    {
+      "url": "https://www.medicines.org.uk/emc/product/3828/smpc",
+      "product": "Genus benzylpenicillin sodium600mg IM/EV",
+      "textRevision": "2026-04-21",
+      "pageUpdated": "2026-05-08",
+      "sections": [
+        "4.1",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.8",
+        "5.1",
+        "5.2"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/15480/smpc",
+      "product": "Flamingo phenoxymethylpenicillin250mg tablets",
+      "textRevision": "2025-07-16",
+      "pageUpdated": "2025-09-08",
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.8",
+        "5.1",
+        "5.2"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/12636/smpc",
+      "product": "Brown&Burk flucloxacillin500mg capsules",
+      "textRevision": "2025-06-19",
+      "pageUpdated": "2025-07-02",
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.8",
+        "5.1",
+        "5.2"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/15728/smpc",
+      "product": "Sandoz amoxicillin500mg capsules",
+      "textRevision": "2026-03-13",
+      "sections": [
+        "4.2 food",
+        "5.2 food"
+      ],
+      "fullDocumentRead": false
+    }
+  ],
+  "excluded": "Nessuna posologia, nuovo protocollo clinico, breakpoint storico, stima universale di allergia crociata o indicazione italiana inferita. Nessun PDF, trascrizione o figura di fonte ripubblicato.",
+  "nextInterval": {
+    "source": "DAB",
+    "pages": [
+      81,
+      85
+    ],
+    "status": "not_started",
+    "prerequisite": "Completare e verificare il lotto integrato corrente prima di nuove letture."
+  }
+}
