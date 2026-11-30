@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "batch": "cephalosporin-safety-contexts",
+  "checkedAt": "2026-11-30",
+  "previousReadingManifest": "data/ceph-context-reading.json",
+  "newReadPdfPages": 5,
+  "newVisualInspections": 5,
+  "newIntegratedPages": 3,
+  "newPartialPages": 0,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "academicYear": "2026–27",
+      "sourceKind": "Diapositive",
+      "requestedPages": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "deduplication": [
+        {
+          "file": "data/antibatterici-principi-reading.json",
+          "overlap": {
+            "pdfPagesRead": [],
+            "partiallyReadPdfPages": [],
+            "integratedPdfPages": [],
+            "newlyReadTextPages": [],
+            "reusedPreviouslyReadPages": [],
+            "readButNotIntegratedPdfPages": [],
+            "newlyPartiallyReadPdfPages": [],
+            "newlyIntegratedPdfPages": [],
+            "directVisualTextReadPagesThisBatch": []
+          }
+        },
+        {
+          "file": "data/inhibitors-reading.json",
+          "overlap": {
+            "fullTextReadPages": [],
+            "partialPages": [],
+            "integratedPages": [],
+            "readNotIntegratedPages": []
+          }
+        },
+        {
+          "file": "data/cell-wall-reading.json",
+          "overlap": {
+            "pdfPagesRead": [],
+            "partiallyReadPdfPages": [],
+            "integratedPdfPages": [],
+            "newlyReadTextPages": [],
+            "reusedPreviouslyReadPages": [],
+            "readButNotIntegratedPdfPages": [],
+            "newlyIntegratedPdfPages": [],
+            "directVisualTextReadPagesThisBatch": [],
+            "newlyPartiallyReadPdfPages": []
+          }
+        },
+        {
+          "file": "data/contraccezione-ormonale-reading.json",
+          "overlap": {
+            "pdfPagesRead": [],
+            "newlyReadTextPages": [],
+            "reusedPreviouslyReadPages": [],
+            "integratedPdfPages": [],
+            "readButNotIntegratedPdfPages": []
+          }
+        },
+        {
+          "file": "data/penicillins-reading.json",
+          "overlap": {
+            "fullTextReadPages": [],
+            "integratedPages": [],
+            "readNotIntegratedPages": [],
+            "partialPages": []
+          }
+        },
+        {
+          "file": "data/cephalosporins-reading.json",
+          "overlap": {
+            "partialPages": [],
+            "fullTextReadPages": [],
+            "integratedPages": [],
+            "readNotIntegratedPages": [],
+            "newlyReadTextPages": [],
+            "reusedPreviouslyReadPages": []
+          }
+        },
+        {
+          "file": "data/ceph-pathways-reading.json",
+          "overlap": {
+            "fullTextReadPages": [],
+            "imageOnlyTextReadPages": [],
+            "integratedPages": [],
+            "partialPages": []
+          }
+        },
+        {
+          "file": "data/ceph-context-reading.json",
+          "overlap": {
+            "fullTextReadPages": [],
+            "integratedPages": [],
+            "imageOnlyTextReadPages": [],
+            "readNotIntegratedPages": []
+          }
+        }
+      ],
+      "extractedPages": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "renderedPages": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "fullTextReadPages": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "visuallyCheckedPages": [
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "integratedPages": [
+        103,
+        104,
+        105
+      ],
+      "allContentsRead": false,
+      "editorialReviewCompleted": true,
+      "imageOnlyTextReadPages": [
+        101
+      ],
+      "notes": [
+        "101: testo nel riquadro letto visivamente; 103 e 104 figure controllate; 105 curva schematica non trasferibile come calcolatore di rischio.",
+        "101–102 in gran parte ridondanti: confrontare senza ricontare il contenuto."
+      ],
+      "readNotIntegratedPages": [
+        101,
+        102
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "id": "KATZ",
+      "title": "Katzung IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "reusedPreviouslyReadPages": [
+        919,
+        920
+      ],
+      "printedPages": [
+        899,
+        900
+      ],
+      "newlyReadTextPages": [],
+      "originalHashRecheckedThisBatch": false,
+      "allContentsRead": false
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "safety-cefadroxil-uk",
+      "product": "Cefadroxil 500 mg capsule · UK",
+      "url": "https://www.medicines.org.uk/emc/product/6543/smpc",
+      "section": "SmPC §§4.1, 4.3–4.4, 5.1 (meccanismo); nessuna posologia trasferita",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "emc 07/11/2025; sezioni selezionate consultate 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "safety-aztreonam-uk",
+      "product": "Aztreonam 1 g e 2 g · Kent Pharma · iniezione/infusione UK",
+      "url": "https://medicines.kentpharma.co.uk/wp-content/uploads/2026/01/uk-spc-0001-25302.pdf",
+      "section": "SmPC §§4.1, 4.3–4.4, 5.1 e data di revisione; nessuna posologia trasferita",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Revisione del testo 26/02/2026, distinta dal percorso del file; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "safety-cefepime-uk",
+      "product": "Renapime 2 g · cefepime · Renascience UK",
+      "url": "https://www.medicines.org.uk/emc/product/9672/smpc",
+      "section": "SmPC §5.2, dati generali nell’adulto; dati pediatrici esclusi dal profilo",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 02/09/2025; emc 11/11/2025; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "safety-cefepime-us",
+      "product": "Cefepime e destrosio · DUPLEX · FDA",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/050821s012lbl.pdf",
+      "section": "Prescribing Information §5.2: neurotossicità",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Revisione 04/2026; PDF9, §5.2 consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "safety-ceftriaxone-uk",
+      "product": "Ceftriaxone 1 g · AS Kalceks UK",
+      "url": "https://www.medicines.org.uk/emc/product/15100/smpc",
+      "section": "SmPC §§4.3–4.4: bilirubina e calcio nei neonati",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 13/07/2026; emc 03/08/2026; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "safety-allergy-2022",
+      "product": "AAAAI/ACAAI · Drug Allergy Practice Parameter",
+      "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-PP-9-2022.pdf",
+      "section": "Sezioni cefalosporine/monobattami e tabella XII; nessun protocollo di provocazione trasferito",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Versione pre-publicazione 07/09/2022; ancora elencata nel catalogo ufficiale consultato 30/11/2026. Lettura selettiva.",
+      "fullDocumentRead": false
+    }
+  ],
+  "officialReadingDetail": {
+    "allergy": {
+      "fullTextReadPdfPages": [
+        66,
+        67,
+        68,
+        71,
+        72,
+        181
+      ],
+      "selectedSectionsRead": "PDF63–65: cefalosporine; PDF22: reazioni tardive gravi",
+      "visuallyCheckedPdfPages": [
+        181
+      ],
+      "version": "pre-publicazione 07/09/2022; tabellaXII",
+      "underlyingStudiesRead": false
+    },
+    "aztreonam": {
+      "sectionsRead": [
+        "4.1",
+        "4.3",
+        "4.4",
+        "5.1",
+        "10"
+      ],
+      "tableDosesExcluded": true
+    },
+    "cefepime": {
+      "renalAdultPK": true,
+      "neurotoxicityFDA": true,
+      "concentrationThresholdStudiesRead": false
+    }
+  },
+  "conflicts": [
+    {
+      "source": "DAB103; Katzung PDF919; SmPC cefadroxil",
+      "issue": "Percentuali generiche di cross-allergia e divieti aggregati discordano con il parametro basato su fenotipo e R1.",
+      "resolution": "Nessuna percentuale universale; distinzione fra documento regolatorio e raccomandazione condizionale; nessun algoritmo di prescrizione."
+    },
+    {
+      "source": "DAB104",
+      "issue": "Ceftriaxone: spiegazioni aggregate di legame proteico, calcio e bilirubina.",
+      "resolution": "Separati i due processi e le popolazioni riportate nelle controindicazioni del prodotto; nessuna regola di sostituzione o preparazione infusionale."
+    },
+    {
+      "source": "DAB105",
+      "issue": "Curva schematica e soglie da coorti diverse; rischio anche dopo adeguamento.",
+      "resolution": "Nessuna soglia trasferita; confronto qualitativo dell’eliminazione e avvertenza FDA che include casi dopo adeguamento."
+    },
+    {
+      "source": "Katzung PDF920",
+      "issue": "Affermazione storica di assenza di tossicità gravi da aztreonam.",
+      "resolution": "Rischi attuali del prodotto dichiarati, compresi quelli neurologici e cutanei."
+    }
+  ],
+  "deduplication": {
+    "existingIdentities": [
+      "CHEMBL1644",
+      "CHEMBL158"
+    ],
+    "newIdentities": 0,
+    "newSummaries": 2,
+    "expandedSummaries": 2,
+    "newProductPKContexts": 1,
+    "priorNewsPreserved": 14
+  },
+  "limits": [
+    "FII-B39 ancora parziale per la tabella posologica.",
+    "Nessuna nuova lettura completa di altri libri o corsi; intervalli già integrati non ricontati.",
+    "Nessuna verifica della disponibilità italiana né indicazione a eseguire prove di tolleranza.",
+    "Nessuna nuova notizia in questo lotto.",
+    "Prescrizioni e linee guida non lette integralmente; studi citati nelle slide non riesaminati."
+  ]
+}

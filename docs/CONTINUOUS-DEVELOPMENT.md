@@ -10,23 +10,23 @@ L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia
 
 ## Lotto corrente
 
-`cephalosporin-use-context`, candidato0.144.0: cefotaxima e ceftobiprole medocaril ricevono una sintesi; un nuovo contesto PK di ceftobiprole aggiunge sei campi. Un quarto confronto guidato distingue gli impieghi UK/USA e l’esclusione VAP. Il capitolo della parete aggiunge due sezioni e due domande:29 sezioni,32 domande,7.807 parole. Una comunicazione FDA su bezuclastinib più sunitinib diventa una nuova notizia. La home collega direttamente queste novità.
+`cephalosporin-safety-contexts`, candidato 0.145.0: nuove sintesi di cefadroxil e aztreonam su identità esistenti; ampliati i rischi di cefepime e ceftriaxone. Un nuovo contesto PK di cefepime adulto aggiunge sei campi. Il nuovo laboratorio distingue riconoscimento immune, esposizione renale e due interazioni neonatali, con sette confronti e 21 stati. Il capitolo della parete aggiunge tre sezioni e tre domande: 32 sezioni, 35 domande, 8.538 parole. La home collega direttamente queste novità.
 
-Totali candidati:4.226 identità,117 sintesi,75 contesti PK e450 campi,37 bersagli,67 capitoli (27 estesi,40 brevi),14 news. Nessuna nuova identità, bersaglio o capitolo; ampliato un laboratorio esistente, non contato come nuovo.
+Totali candidati: 4.226 identità, 119 sintesi, 76 contesti PK e 456 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 14 news. Nessuna nuova identità, bersaglio, capitolo o notizia. Le 14 news sono preservate.
 
-Ultima pubblicazione verificata:0.143.0, commit `5f941dbe3d0fccf65096ac66fb1241b6a6ead3b2`, PR138. Ricevuta30novembre21:40UTC, CI e deploy conclusi, asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul precedente checkpoint preparatorio.
+Ultima pubblicazione verificata: 0.144.0, commit `c076c2dbe035187af820976761e655a0e64b2496`, PR139. Ricevuta 30 novembre 22:39 UTC, CI e deploy conclusi, asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul precedente checkpoint preparatorio.
 
 ## Letture e limiti
 
-Registro `data/ceph-context-reading.json`: DAB96–100 lette integralmente e controllate visivamente;100 contiene testo in immagine. Integrate96 e99, le altre tre confrontate ma non duplicate perché già coperte dai lotti precedenti. Katzung PDF918/stampa898 riutilizzata senza nuova copertura. FII-B39 resta parziale per la tabella posologica. Nessun libro o corso dichiarato interamente letto.
+Registro `data/ceph-safety-reading.json`: DAB101–105 lette integralmente e controllate visivamente; 101 contiene testo in immagine. Integrate 103–105, le prime due confrontate senza duplicare contenuti. Katzung PDF919–920/stampa899–900 riutilizzate senza nuova copertura. FII-B39 resta parziale per la tabella posologica. Nessun libro o corso dichiarato interamente letto.
 
-Prodotti UK cefotaxima e Zevtera, prescrizione USA Zevtera giugno2026 per sezioni e domanda2.2 IDSA luglio2026. Nessun nuovo dosaggio o breakpoint. Il testo cefotaxima conserva breakpoint2019, esclusi dalla sintesi. La notizia FDA24novembre è derivata dal comunicato completo, non da una revisione del trial PEAK o della prescrizione. Le13 notizie precedenti sono preservate. Revisione clinica indipendente aperta.
+Sezioni selezionate dei prodotti UK cefadroxil, aztreonam, cefepime e ceftriaxone; avvertenza neurotossicità FDA aprile2026 e parametro allergologico AAAAI/ACAAI2022. Conflitti registrati: percentuali generiche di cross-allergia, rischio anche dopo adeguamento, due meccanismi neonatali distinti, tossicità di aztreonam aggiornata rispetto al libro storico. Nessun protocollo di provocazione, dose, breakpoint o soglia di concentrazione. Dati pediatrici IM esclusi dal profilo adulto. Revisione clinica indipendente aperta.
 
 ## Verifiche e continuità
 
-Superati61 controlli di dati, otto configurazioni ciascuno per confronto, news, capitolo e animazione precedente;16 per marchio e navigazione. Offline e aggiornamento reale0.143→0.144 verificati con dati salvati conservati. Preservate115 sintesi,74 profili,13 news e66 altri capitoli. Commit, CI, deploy e funzionamento online da verificare. Risultati nel checkpoint e in `data/development-progress.json`. Ricevuta mantenuta alla0.143.0 fino a deploy e funzionamento online verificati. Prove private in `../../outputs/ELIX-cephalosporin-use-context-2026-11-30/`.
+Superati 62 controlli di dati, otto configurazioni del nuovo laboratorio e del capitolo, 16 per marchio e navigazione. Offline e aggiornamento reale 0.144→0.145 verificati con dati salvati conservati. Preservate 115 sintesi integralmente e due per ampliamento, 75 profili, 14 news, 29 sezioni/32 domande precedenti e 66 altri capitoli. Superate anche le regressioni PBP, confronti, vie di accesso e home/PK/cinema. Commit, CI, deploy e funzionamento online da verificare. Ricevuta mantenuta alla 0.144.0 fino a deploy e funzionamento online verificati. Prove private in `../../outputs/ELIX-antibacterial-continuation-2026-11-30/`.
 
-Completare questo lotto prima di iniziare DAB101–105. Non imporre una notizia per ogni consegna. L’inventario non equivale a verifica.
+Completare questo lotto prima di iniziare DAB106–110. Collegare ogni intervallo a una consegna coerente: non imporre una versione o una notizia per intervallo. L’inventario non equivale a verifica.
 
 ## Regole
 
