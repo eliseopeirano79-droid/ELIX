@@ -289,6 +289,40 @@ export const THEORY_CELL_WALL = {
         "ceph-ceftriaxone-uk"
       ],
       "text": "La stessa classificazione non stabilisce come un antibiotico si distribuisca e venga eliminato. La presenza nel liquor, per esempio, dipende dal composto e dalle condizioni della barriera. Non equivale a un’indicazione universale per la meningite. Le tabelle storiche descrivono un contesto didattico; per l’impiego occorrono prodotto, patogeno, popolazione e raccomandazioni pertinenti. Questo percorso non propone un algoritmo di trattamento della meningite.\n\nPer cefepime, la funzione renale collega eliminazione e sicurezza: una ridotta eliminazione può prolungare l’esposizione e contribuire alla neurotossicità. Nel prodotto consultato sono descritti encefalopatia e convulsioni. La lezione non consiste nell’attribuire una dose a una classe di pazienti, ma nel riconoscere che bersaglio batterico e rischio nell’ospite sono livelli differenti. Il numero della generazione non riassume entrambi.\n\nAnche «allergia alla penicillina» richiede una descrizione dell’evento. I CDC distinguono intolleranza, reazioni immediate e forme ritardate gravi; queste ultime richiedono valutazione specialistica e non un comune percorso di provocazione. Le fonti di prodotto conservano le proprie controindicazioni. Non è corretto dedurre dal solo anello β-lattamico né un divieto indistinto di tutte le cefalosporine per qualsiasi sintomo, né la sicurezza del cambio di farmaco.\n\nCeftriaxone aggiunge cautele specifiche per neonati, bilirubina e calcio endovenoso. Sono proprietà del prodotto e della popolazione, non effetti ricavabili dal meccanismo sulle PBP. Per studiare una scheda, separa quindi quattro livelli: interazione molecolare, attività microbiologica, esposizione nella sede e condizioni di sicurezza. La scheda è più utile quando rende visibili i passaggi ancora da verificare."
+    },
+    {
+      "id": "cefalosporine-due-ingressi",
+      "title": "Due ingressi diversi: nell’organismo e nel batterio",
+      "refs": [
+        "CEPH-KATZ",
+        "CEPH-RANG",
+        "PATH-DAB",
+        "path-cefalexin-uk",
+        "path-cefuroxime-uk"
+      ],
+      "text": "Per comprendere una cefalosporina bisogna prima indicare il confine che sta attraversando. L’assorbimento intestinale porta un farmaco, o il suo precursore, verso la circolazione dell’ospite. L’attraversamento della membrana esterna di un Gram-negativo porta invece l’antibiotico verso il periplasma batterico. Una molecola può essere adatta al secondo passaggio senza essere assorbibile per bocca: sono barriere con strutture e sistemi di trasporto diversi.\n\nCefalexina e cefazolina mostrano perché anche la via appartiene al singolo composto. La prima è impiegata in formulazioni orali; la seconda in prodotti parenterali. Entrambe vengono collocate nella prima generazione, ma la classificazione non rende equivalenti le vie, le esposizioni e gli impieghi. La capsula di cefalexina contiene una forma idrata: riconoscere quella forma evita di moltiplicare le sintesi contando il parentale e ogni sale o idrato come nuovi trattamenti.\n\nCefuroxima axetil aggiunge il concetto di profarmaco. La struttura assunta per bocca viene idrolizzata nella mucosa intestinale e nel sangue, liberando cefuroxima. Il processo favorisce un percorso di somministrazione della componente attiva; non è lo stesso evento con cui una β-lattamasi batterica apre l’anello e compromette l’azione antibatterica. Il verbo «idrolizzare» descrive una reazione, ma per capirne l’esito bisogna sapere quale legame cambia e quale prodotto si forma.\n\nNel laboratorio segui prima il percorso nell’organismo, poi passa al batterio. Il cambio di scala non rappresenta una seconda dose né una trasformazione fra cefuroxima e cefiderocol: sono due esempi distinti. I collegamenti alle schede mantengono visibili identità, formulazione e bersaglio."
+    },
+    {
+      "id": "cefalosporine-pk-contesto",
+      "title": "Leggere un profilo PK senza trasformarlo in una proprietà di classe",
+      "refs": [
+        "PATH-DAB",
+        "CEPH-KATZ",
+        "path-cefuroxime-uk",
+        "path-fetcroja-eu"
+      ],
+      "text": "Una tabella generale può aiutare a riconoscere che molte cefalosporine vengono eliminate per via renale. Diventa fuorviante quando il suo intervallo numerico viene attribuito a qualunque molecola. Via, preparazione, sostanza misurata e popolazione sono parte del dato. Un’emivita non appartiene alla parola «cefalosporina»: appartiene a un composto misurato in determinate condizioni.\n\nPer le compresse di cefuroxima axetil, il pasto favorisce l’assorbimento; la riduzione farmacologica dell’acidità gastrica può modificarlo. Il dato sulla cefuroxima nel sangue descrive ciò che è stato liberato dal profarmaco. Da un picco plasmatico non si ricava da solo il valore della biodisponibilità assoluta, e dal contenuto della compressa non si deduce una conversione con il prodotto iniettabile. Il profilo mantiene esplicita la percentuale non riportata nella sezione consultata.\n\nCefiderocol viene invece somministrato per infusione. Il profilo distingue le misure di legame proteico, l’emivita negli adulti sani e il bilancio di una dose radiomarcata. «Quota della radioattività plasmatica», «radioattività recuperata nelle urine» e «farmaco immodificato nelle urine» hanno denominatori e significati diversi. Sommare o sostituire queste percentuali cancellerebbe la distinzione tra esposizione, trasformazione ed escrezione.\n\nLa funzione renale collega cinetica e sicurezza, ma il profilo non calcola una prescrizione. Le informazioni ottenute nel soggetto sano non descrivono automaticamente il paziente critico, la dialisi o la funzione renale in rapido cambiamento. Il confronto utile consiste nell’identificare che cosa è misurato e che cosa rimane da valutare, prima di confrontare due numeri."
+    },
+    {
+      "id": "cefalosporine-sideroforo",
+      "title": "Cefiderocol: sfruttare il ferro per raggiungere il periplasma",
+      "refs": [
+        "PATH-DAB",
+        "PATH-APP",
+        "path-fetcroja-eu",
+        "path-idsa-crab"
+      ],
+      "text": "I Gram-negativi hanno una membrana esterna che separa l’ambiente dal periplasma. Per un β-lattamico non basta possedere una struttura capace di interagire con una PBP: deve raggiungerla mantenendo attività. Cefiderocol associa alla struttura cefalosporinica una componente siderofora capace di legare ferro extracellulare e sfruttare i sistemi batterici di captazione. Il trasporto sideroforo si aggiunge alla diffusione attraverso porine; non trasforma il farmaco in un nutriente innocuo né dimostra che ogni batterio lo trasporti allo stesso modo.\n\nIl laboratorio scompone il percorso in quattro posizioni: legame al ferro, membrana esterna, periplasma e PBP. Introduci poi un ostacolo alla volta. Se cambia la captazione, può diminuire l’accesso. Se un enzima riesce a idrolizzare il farmaco, arrivare nel periplasma non basta a mantenerlo attivo. Se cambia la PBP, ingresso e stabilità possono essere conservati mentre il riconoscimento del bersaglio diventa sfavorevole. Nei batteri reali più meccanismi possono coesistere.\n\nLa stabilità verso molte β-lattamasi, comprese numerose metallo-β-lattamasi, è una proprietà rilevante ma non assoluta. Il documento europeo elenca possibili resistenze che coinvolgono trasporto, regolazione del ferro, enzimi e PBP. Per questo una matrice didattica colorata non deve diventare un antibiogramma universale. Anche il termine «quinta generazione avanzata» aggiunge meno informazione di «cefalosporina siderofora» quando la domanda riguarda il modo di ingresso.\n\nL’interpretazione clinica richiede un ulteriore passaggio. Fetcroja ha un’indicazione europea nell’adulto con infezioni da Gram-negativi aerobi e opzioni limitate; l’attività non si estende indiscriminatamente a Gram-positivi e anaerobi. Il RCP segnala maggiore mortalità in uno studio su infezioni da Gram-negativi resistenti ai carbapenemi, senza averne stabilito la causa. La domanda 5.3 della guida IDSA 2026 considera cefiderocol un’alternativa in associazione per specifiche infezioni invasive da Acinetobacter resistente ai carbapenemi, con limiti espliciti. Questi elementi impediscono di trasformare l’eleganza del meccanismo in una promessa di superiorità clinica. La sintesi non riesamina gli studi originali né sostituisce una revisione clinica indipendente."
     }
   ],
   "drugs": [],
@@ -398,6 +432,22 @@ export const THEORY_CELL_WALL = {
     {
       "question": "La generazione stabilisce da sola il rischio allergico o neurologico?",
       "answer": "No. Contano il medicinale, la storia della reazione, la funzione d’organo e le condizioni del paziente."
+    },
+    {
+      "question": "Assorbimento intestinale e ingresso nel periplasma sono lo stesso passaggio?",
+      "answer": "No. Cambiano la barriera, il compartimento e i sistemi di trasporto; un farmaco endovenoso può sfruttare un ingresso batterico specifico."
+    },
+    {
+      "question": "Quale sostanza descrive la PK dopo cefuroxima axetil?",
+      "answer": "Le misure sistemiche selezionate descrivono la cefuroxima liberata, mantenendo distinto il profarmaco orale."
+    },
+    {
+      "question": "Radioattività urinaria e antibiotico immodificato nelle urine sono intercambiabili?",
+      "answer": "No. La prima può comprendere prodotti di trasformazione; sostanza e denominatore devono restare espliciti."
+    },
+    {
+      "question": "Perché la captazione siderofora non garantisce il successo clinico?",
+      "answer": "Possono cambiare ingresso, enzimi e PBP; inoltre il risultato microbiologico non sostituisce gli esiti clinici, che hanno limiti e segnali di sicurezza propri."
     }
   ],
   "references": [
@@ -681,13 +731,47 @@ export const THEORY_CELL_WALL = {
       "title": "CDC · Penicillin Allergy",
       "url": "https://www.cdc.gov/std/treatment-guidelines/penicillin-allergy.htm",
       "detail": "Cross-Reactivity with Cephalosporins; Recommendations; nessun protocollo trasferito; STI Guidelines 2021; pagina rivista 21/09/2022, consultata 30/11/2026."
+    },
+    {
+      "id": "PATH-DAB",
+      "title": "Farmacologia II · diapositive AA 2026–27",
+      "detail": "PDF91–95: testo completo e ispezione visiva. Pagina92 interamente grafica letta visivamente; intervalli PK e matrice di sensibilità non trasferiti come regole universali."
+    },
+    {
+      "id": "PATH-APP",
+      "title": "Farmacologia II · appunti AA 2024–25",
+      "detail": "Lezione3 del14/10/2024, PDF39/stampa38: testo narrativo letto; tabelle ispezionate ma controllo numerico completo non effettuato. Pagina registrata parziale. Matrice inferiore duplicata della diapositiva92; nessuna tabella riprodotta."
+    },
+    {
+      "id": "path-cefalexin-uk",
+      "title": "Keflex / Cefalexin 500 mg · Flynn Pharma · capsule",
+      "url": "https://www.medicines.org.uk/emc/product/9141/smpc",
+      "detail": "SmPC §§2, 4.1, 4.3–4.5, 5.1–5.2; nessuna posologia trasferita; Testo 02/06/2025; emc 05/06/2025; consultato 30/11/2026."
+    },
+    {
+      "id": "path-cefuroxime-uk",
+      "title": "Cefuroxime 250 mg · Sandoz · compresse di cefuroxima axetil",
+      "url": "https://www.medicines.org.uk/emc/product/426/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.5, 5.1 (resistenze), 5.2; nessuna conversione fra formulazioni; Testo 25/03/2025; emc 28/10/2025; consultato 30/11/2026."
+    },
+    {
+      "id": "path-fetcroja-eu",
+      "title": "Fetcroja · cefiderocol · infusione",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/fetcroja-epar-product-information_en.pdf",
+      "detail": "RCP §§4.1, 4.3–4.4, 5.1 (meccanismo e resistenza), 5.2 (distribuzione, biotrasformazione, eliminazione); Informazioni di prodotto EMA aggiornate 21/07/2026; sezioni selezionate consultate 30/11/2026."
+    },
+    {
+      "id": "path-idsa-crab",
+      "title": "IDSA · AMR Guidance 2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "detail": "Domanda 5.3: cefiderocol nelle infezioni invasive da A. baumannii resistente ai carbapenemi; Aggiornamento 30/07/2026; domanda 5.3 letta il 30/11/2026. Studi sottostanti non riesaminati."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-11-30",
-  "readingManifest": "./data/cephalosporins-reading.json",
-  "coverage": "Registri precedenti conservati. In questo lotto: 11 nuove pagine lette integralmente e una pagina prima parziale completata, tutte controllate visivamente; una pagina di Rang già letta riutilizzata senza ricontarla. Dieci posizioni di fonte integrate selettivamente. Il diagramma inferiore degli appunti duplica una diapositiva. Fonti ufficiali: sezioni selezionate di prodotti UK/UE, domande 2.2–2.3 IDSA 2026 e pagina CDC sulle allergie. Nessun libro o corso dichiarato interamente letto; revisione clinica indipendente aperta.",
+  "readingManifest": "./data/ceph-pathways-reading.json",
+  "coverage": "Registri precedenti conservati. Cinque nuove pagine di diapositive lette e ispezionate, compresa una pagina grafica letta visivamente; una pagina di appunti letta solo nel testo narrativo, con tabelle non controllate integralmente. Riutilizzate tre pagine già lette di Katzung e Rang senza nuova copertura. Fonti ufficiali: sezioni di prodotti UK/UE e domanda5.3 IDSA2026. Nessun libro o corso intero letto; nessuna revisione clinica indipendente.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -752,6 +836,18 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL501122",
       "label": "CEFTAROLINE FOSAMIL"
+    },
+    {
+      "id": "CHEMBL1727",
+      "label": "CEPHALEXIN ANHYDROUS"
+    },
+    {
+      "id": "CHEMBL1095930",
+      "label": "CEFUROXIME AXETIL"
+    },
+    {
+      "id": "CHEMBL3989974",
+      "label": "CEFIDEROCOL"
     }
   ],
   "relatedExistingChapterIds": [
@@ -760,5 +856,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 6557
+  "wordCount": 7335
 };
