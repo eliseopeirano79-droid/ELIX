@@ -33,8 +33,10 @@
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveComparisons": 1,
-    "newNews": 6
+    "newInteractiveComparisons": 0,
+    "newNews": 6,
+    "newInteractiveLabs": 1,
+    "newInteractiveCases": 4
   },
   "completed": [
     "Lettura delle fonti primarie per le sei notizie; abstract completi per i due trial, comunicati completi per i quattro eventi regolatori.",
@@ -82,8 +84,10 @@
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveComparisons": 1,
-    "newNews": 6
+    "newInteractiveComparisons": 0,
+    "newNews": 6,
+    "newInteractiveLabs": 1,
+    "newInteractiveCases": 4
   },
   "reading": {
     "newBookPagesRead": 0,
@@ -109,6 +113,15 @@
       "issue": "Una prova con il server Python locale non ha completato l’installazione offline; rilevato ERR_CONNECTION_RESET nel caricamento del modulo.",
       "resolution": "Server Python chiuso; anteprima Node del repository e ripetizione del controllo completate con successo. Nessuna modifica al worker necessaria.",
       "resolved": true
+    }
+  ],
+  "ciIssues": [
+    {
+      "run": 46428265864,
+      "issue": "Tre test browser mantenevano il conteggio precedente di 26 capitoli estesi; il contenuto attuale ne espone 27.",
+      "resolution": "Attese di conteggio aggiornate a 27; verifiche dei contenuti e interazioni conservate.",
+      "rerunRequired": true,
+      "localRetestPassed": true
     }
   ]
 }
