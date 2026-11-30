@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "batch": "penicillins-comparison",
+  "batch": "news-evidence-recovery",
   "status": "local_verified_pending_publication",
-  "release": "0.139.0",
-  "baseCommit": "affaace6fba392e8f093f624c2ad4e4fbaa99e0b",
-  "branch": "feat/penicillins-comparison",
-  "updatedAt": "2026-11-30T10:42:12.959932+00:00",
+  "baseCommit": "6836985865e947cdbea9caac5facaf623858fc18",
+  "candidateRelease": "0.140.0",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "lastVerifiedRelease": "0.138.0",
+  "lastVerifiedRelease": "0.139.0",
+  "updatedAt": "2026-11-30T13:25:04.396926+00:00",
   "scope": [
-    "Tre nuove sintesi, una identità mancante, due profiliPK, confronto interattivo fra quattro penicilline e due sezioni del capitolo.",
-    "News già aggiornate in0.138; cinque candidati di ottobre da riconciliare separatamente, senza ripubblicazione automatica."
+    "Cinque news di ottobre ricontrollate e deduplicate; un aggiornamento AIFA di novembre su daraxonrasib.",
+    "Ricerca, date distinte, selezione del lotto e collegamenti molecola/notizie.",
+    "Ampliamento del capitolo esistente sulle evidenze con esercizio interattivo."
   ],
-  "counts": {
+  "baselineCounts": {
     "identities": 4226,
     "editorial": 106,
     "productPKContexts": 72,
@@ -26,30 +26,32 @@
     "briefChapters": 41,
     "news": 7
   },
-  "reading": {
-    "newFullPages": 7,
-    "newPartialPages": 1,
-    "newVisualInspections": 8,
-    "newlyIntegratedPages": 5,
-    "manifest": "data/penicillins-reading.json"
+  "plannedChanges": {
+    "newIdentities": 0,
+    "newDrugSummaries": 0,
+    "newProductPKContexts": 0,
+    "newTargetProfiles": 0,
+    "newChapters": 0,
+    "expandedChapters": 1,
+    "newInteractiveComparisons": 1,
+    "newNews": 6
   },
   "completed": [
-    "Deduplicazione perfonti e pagine; lettura DAB76–80, Katzung913 e Rang958; FII-B38 parziale.",
-    "Identità flucloxacillina verificata con ChEMBL e prodottoUK, senza inferire autorizzazione dai metadati di fase.",
-    "Implementazione iniziale dei contenuti e del confronto.",
-    "56 verifiche dati/contenuti superate.",
-    "Confronto, schede, profili, ricerca e tastiera verificati in 8 configurazioni; animazione precedente e news verificate.",
-    "Testata e percorsi precedenti verificati in 16 configurazioni; aggiornamento reale 0.138→0.139 e offline riusciti.",
-    "4.225 identità, 103 sintesi, 70 profili, 66 capitoli e 16 sezioni precedenti del capitolo ampliato preservati; 7 news invariate.",
-    "Quattro PDF originali invariati; cinque candidati news ancora in attesa di ricontrollo primario."
+    "Lettura delle fonti primarie per le sei notizie; abstract completi per i due trial, comunicati completi per i quattro eventi regolatori.",
+    "Sei notizie, ricerca e filtri, collegamenti storici, capitolo di 1075 parole e quattro casi interattivi implementati.",
+    "57 verifiche dati/contenuti superate.",
+    "Ricerca, filtri, date, collegamenti e quattro casi verificati in otto configurazioni; offline funzionante.",
+    "Testata e accessi precedenti verificati in 16 configurazioni; aggiornamento reale139→140 conserva preferiti, progressi e tema.",
+    "66 capitoli e dati di catalogo, sintesi, PK, bersagli e laboratori precedenti preservati esattamente."
   ],
   "remaining": [
-    "Commit, CI della proposta, integrazione, CI principale, deploy e verifica online."
+    "Commit, CI proposta, integrazione, CI principale, deploy e verifica online."
   ],
   "limits": [
-    "Due campi F assoluta non riportata: valori di assorbimento non promossi a F.",
-    "PaginaFII-B38 parziale; Rang958 e DAB76 letti ma non integrati.",
-    "Indicazioni selettive UK; nessun protocollo o dose nuova, disponibilità italiana non verificata."
+    "Nessuna nuova lettura di libri o corsi; DAB81–85 non iniziato e FII-B38 parziale restano aperti.",
+    "JAMA e Lancet: abstract, non articoli integrali né supplementi. EMA/AMA: comunicato, non position paper completo.",
+    "Autorizzazione europea del daraxonrasib riferita dal comunicato AIFA, atto EC non verificato separatamente.",
+    "Inventario FDA di novembre non equivale a revisione completa; bezuclastinib resta fuori da questo lotto."
   ],
   "nextInterval": {
     "source": "DAB",
@@ -57,40 +59,56 @@
       81,
       85
     ],
-    "status": "not_started",
-    "prerequisite": "Completare prima questo lotto."
+    "status": "not_started"
+  },
+  "release": "0.140.0",
+  "branch": "feat/news-evidence-recovery",
+  "counts": {
+    "identities": 4226,
+    "editorial": 106,
+    "productPKContexts": 72,
+    "pkFields": 432,
+    "importedLabelsWithoutEditorial": 91,
+    "targetProfiles": 37,
+    "chapters": 67,
+    "extendedChapters": 27,
+    "briefChapters": 40,
+    "news": 13
   },
   "changes": {
-    "newIdentities": 1,
-    "newDrugSummaries": 3,
-    "newProductPKContexts": 2,
-    "newPKFields": 12,
-    "pkFieldsWithoutSeparateAbsoluteBioavailability": 2,
+    "newIdentities": 0,
+    "newDrugSummaries": 0,
+    "newProductPKContexts": 0,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
     "newInteractiveComparisons": 1,
-    "newNews": 0
+    "newNews": 6
+  },
+  "reading": {
+    "newBookPagesRead": 0,
+    "newBookFiguresInspected": 0,
+    "trialAbstractsRead": 2,
+    "newsCommunicationsRead": 4,
+    "manifest": "data/news-evidence-reading.json"
   },
   "localVerification": {
-    "validators": 56,
     "passed": true,
+    "validators": 57,
     "reports": [
       "browser/report.json",
       "branding/report.json",
       "existing-lab/report.json",
       "upgrade-report.json",
       "preservation.json",
-      "source-integrity.json"
+      "visual-review.json"
     ]
   },
-  "readingManifests": [
-    "data/penicillins-reading.json"
-  ],
-  "previousBatch": {
-    "batch": "integrated-beta-lactams-news",
-    "release": "0.138.0",
-    "commit": "affaace6fba392e8f093f624c2ad4e4fbaa99e0b",
-    "status": "published_and_live_verified"
-  }
+  "localIssues": [
+    {
+      "issue": "Una prova con il server Python locale non ha completato l’installazione offline; rilevato ERR_CONNECTION_RESET nel caricamento del modulo.",
+      "resolution": "Server Python chiuso; anteprima Node del repository e ripetizione del controllo completate con successo. Nessuna modifica al worker necessaria.",
+      "resolved": true
+    }
+  ]
 }

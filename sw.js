@@ -1,10 +1,10 @@
 /* ELIX • servizio offline e aggiornamenti delle versioni pubblicate */
 // Scoped caches let old links coexist without deleting another app or path.
 const CACHE_PREFIX = 'elix@'+new URL(self.registration.scope).pathname+'::';
-const CACHE = CACHE_PREFIX+'0.139.0';
+const CACHE = CACHE_PREFIX+'0.140.0';
 const RUNTIME=CACHE+'-runtime';
 const MAX_RUNTIME=120;
-const FILES = ['./elix-penicillins-batch.js','./elix-penicillins-visuals.js','./elix-penicillins.css','./data/penicillins-reading.json','./data/penicillins-review.json','./elix-beta-lactam-batch.js','./elix-beta-lactam-visuals.js','./elix-beta-lactam.css','./data/beta-lactams-integrated-reading.json','./elix-theory-contraception.js',
+const FILES = ['./data/news-evidence-review.json','./elix-news-tools.js','./elix-evidence-explorer.js','./elix-evidence.css','./elix-theory-evidence.js','./data/news-evidence-reading.json','./elix-penicillins-batch.js','./elix-penicillins-visuals.js','./elix-penicillins.css','./data/penicillins-reading.json','./data/penicillins-review.json','./elix-beta-lactam-batch.js','./elix-beta-lactam-visuals.js','./elix-beta-lactam.css','./data/beta-lactams-integrated-reading.json','./elix-theory-contraception.js',
   './elix-theory-menopause.js',
   './elix-theory-uterotonics.js',
   './elix-theory-thyroid.js',

@@ -8,22 +8,42 @@
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: tre comunicazioni EMA di novembre, lette il 30 novembre. Non copre tutte le pubblicazioni del periodo e non è una revisione sistematica dei trial. Le quattro notizie precedenti restano nell’archivio con la loro data di verifica; non sono dichiarate nuovamente revisionate.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente.",
   "screened": [
     {
-      "name": "EMA · Baxfendy",
-      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baxfendy",
-      "outcome": "Sintesi del parere favorevole letta; stato regolatorio distinto dalla disponibilità."
+      "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive",
+      "outcome": "Comunicazione FDA letta integralmente; trial e prescrizione completa non riesaminati"
     },
     {
-      "name": "EMA · Gazyvaro e lupus",
-      "url": "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus",
-      "outcome": "Comunicazione letta, endpoint e limiti separati; trial integrale non riesaminato."
+      "name": "FDA · Pembrolizumab e TMB: la soglia della conferma FDA è 13 mutazioni/Mb",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph",
+      "outcome": "Comunicazione FDA completa e data nell’indice delle approvazioni consultate"
     },
     {
-      "name": "EMA · CHMP 9–12 novembre",
-      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
-      "outcome": "Letto il passaggio di sicurezza su tirzepatide; nessuna attestazione della successiva diffusione nazionale."
+      "name": "JAMA · Mebufotenin nella depressione resistente: un risultato di fase 2b",
+      "url": "https://jamanetwork.com/journals/jama/article-abstract/2855796",
+      "outcome": "Abstract e punti chiave letti; articolo integrale, protocollo e supplementi non letti"
+    },
+    {
+      "name": "EMA · AMA · Vaccini contro Ebola Bundibugyo: come progettare gli studi",
+      "url": "https://www.ema.europa.eu/en/news/ama-ema-issue-joint-guidance-ebola-vaccine-development",
+      "outcome": "Comunicato EMA/AMA completo; documento tecnico collegato non letto"
+    },
+    {
+      "name": "The Lancet · abstract PubMed · Mitapivat nella malattia falciforme: emoglobina e crisi dolorose sono esiti diversi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913682/",
+      "outcome": "Abstract completo e metadati PubMed letti; articolo integrale e supplementi non letti"
+    },
+    {
+      "name": "AIFA · Daraxonrasib: AIFA descrive un percorso di accesso ancora in definizione",
+      "url": "https://www.aifa.gov.it/-/daraxonrasib-il-percorso-per-l-accesso-precoce-ai-sensi-della-legge-648/1996",
+      "outcome": "Comunicato AIFA letto integralmente; atti successivi e attuazione territoriale non verificati"
+    },
+    {
+      "name": "FDA · indice delle approvazioni oncologiche",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
+      "outcome": "Indice consultato per date e inventario selettivo. Le altre voci di novembre, compreso bezuclastinib, non sono integrate in questo lotto."
     }
   ],
   "items": [
@@ -143,6 +163,147 @@
       "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-12-15-october-2026",
       "access": "Resoconto regolatorio integrale consultato",
       "reviewed": "2026-10-20"
+    },
+    {
+      "id": "fda-2026-10-26-talazoparib-mapmns",
+      "date": "2026-10-26",
+      "eventDate": "2026-10-26",
+      "dateBasis": "Comunicazione e decisione FDA",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
+      "molecules": [
+        "TALAZOPARIB",
+        "ENZALUTAMIDE"
+      ],
+      "summary": "La FDA ha autorizzato la combinazione in adulti con carcinoma prostatico metastatico sensibile o non precedentemente trattato con modulazione della via androgenica, con mutazioni HRR identificate da test autorizzato.",
+      "result": "TALAPRO-3: 599 partecipanti; talazoparib o placebo aggiunti a enzalutamide e deprivazione androgenica. Per la sopravvivenza libera da progressione radiografica, HR 0,48 (IC95% 0,36–0,65).",
+      "limitations": "Sopravvivenza globale ancora immatura. Le avvertenze includono mielosoppressione, MDS/leucemia mieloide acuta e tossicità embriofetale. Decisione USA: disponibilità italiana non verificata.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive",
+      "trial": "NCT04821622",
+      "access": "Comunicazione FDA letta integralmente; trial e prescrizione completa non riesaminati",
+      "reviewed": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-10-22-pembrolizumab-tmb13",
+      "date": "2026-10-22",
+      "eventDate": "2026-10-16",
+      "dateBasis": "Pubblicazione della comunicazione FDA",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Pembrolizumab e TMB: la soglia della conferma FDA è 13 mutazioni/Mb",
+      "molecules": [
+        "PEMBROLIZUMAB"
+      ],
+      "summary": "L’approvazione tradizionale riguarda tumori solidi non resecabili o metastatici TMB-H ≥13 mutazioni/Mb, dopo progressione e senza alternative soddisfacenti, con test autorizzato. Include pembrolizumab e la formulazione con berahyaluronidase.",
+      "result": "KEYNOTE-158: 220 pazienti con TMB ≥13; risposta obiettiva 36% (IC95% 30–43). Il 58% dei rispondenti mantiene la risposta almeno 12 mesi. La conferma di efficacia nella fascia 10–<13 non è stata soddisfatta.",
+      "limitations": "Dati di coorti, senza confronto randomizzato qui riportato. Risposta e durata non dimostrano automaticamente un vantaggio di sopravvivenza. Restano rischi immunomediati. Non estendere questa soglia ad altre indicazioni o giurisdizioni.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph",
+      "trial": "NCT02628067",
+      "access": "Comunicazione FDA completa e data nell’indice delle approvazioni consultate",
+      "reviewed": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "jama-2026-18380",
+      "date": "2026-10-26",
+      "dateBasis": "Pubblicazione online",
+      "kind": "Trial randomizzato",
+      "publisher": "JAMA",
+      "title": "Mebufotenin nella depressione resistente: un risultato di fase 2b",
+      "molecules": [
+        "MEBUFOTENIN"
+      ],
+      "summary": "Uno studio in doppio cieco ha randomizzato 193 adulti con depressione non responsiva a 2–5 trattamenti. Confronta mebufotenin benzoato intranasale a tre dosi; tutti ricevono supporto psicologico.",
+      "result": "Al giorno 29, il confronto 12 mg contro 0,3 mg mostra una differenza nella variazione MADRS di −5,3 punti (IC95% −8,9 a −1,8; p=0,003). Eventi avversi durante il trattamento: 85% contro 73%.",
+      "limitations": "Le dosi descrivono bracci sperimentali, non istruzioni terapeutiche. Il comparatore non è un antidepressivo standard. Follow-up cieco di otto settimane; durata dei benefici e trasferibilità restano da valutare. Lo studio non stabilisce un’autorizzazione.",
+      "url": "https://jamanetwork.com/journals/jama/article-abstract/2855796",
+      "doi": "10.1001/jama.2026.18380",
+      "trial": "NCT05870540",
+      "access": "Abstract e punti chiave letti; articolo integrale, protocollo e supplementi non letti",
+      "reviewed": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "ema-ama-2026-10-23-ebola-bdbv",
+      "date": "2026-10-23",
+      "dateBasis": "Pubblicazione del comunicato",
+      "kind": "Orientamento regolatorio",
+      "publisher": "EMA · AMA",
+      "title": "Vaccini contro Ebola Bundibugyo: come progettare gli studi",
+      "molecules": [],
+      "summary": "EMA e African Medicines Agency hanno presentato orientamenti per sviluppare vaccini contro il virus Bundibugyo: requisiti minimi, disegno degli studi e confronto precoce con le autorità.",
+      "result": "Tra i disegni proposti figurano studi di fase III a cluster ad anello fra contatti, anche su piattaforme con più candidati. Eventuali deroghe precliniche richiedono una giustificazione legata alla piattaforma.",
+      "limitations": "È un orientamento allo sviluppo: non dimostra efficacia di un vaccino e non costituisce autorizzazione. Il comunicato è stato letto; il position paper tecnico EMA/228242/2026 non è stato esaminato integralmente.",
+      "url": "https://www.ema.europa.eu/en/news/ama-ema-issue-joint-guidance-ebola-vaccine-development",
+      "access": "Comunicato EMA/AMA completo; documento tecnico collegato non letto",
+      "reviewed": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "lancet-2026-01480-7",
+      "date": "2026-10-24",
+      "dateBasis": "Data del fascicolo; prima pubblicazione online non verificata",
+      "kind": "Trial randomizzato",
+      "publisher": "The Lancet · abstract PubMed",
+      "title": "Mitapivat nella malattia falciforme: emoglobina e crisi dolorose sono esiti diversi",
+      "molecules": [
+        "MITAPIVAT"
+      ],
+      "summary": "RISEUP, fase III in doppio cieco: 207 partecipanti sopra i 16 anni, randomizzati 2:1 a mitapivat o placebo. La risposta emoglobinica richiedeva un aumento medio ≥1 g/dL nelle settimane 24–52.",
+      "result": "Risposta: 56/138 (41%) contro 2/69 (3%); differenza aggiustata 38 punti percentuali (IC95% 29–47). Crisi dolorose annualizzate: 2,6 contro 3,1; p=0,1213.",
+      "limitations": "Non è dimostrata una riduzione statisticamente significativa delle crisi dolorose: non significa equivalenza. Il miglioramento ematologico non sostituisce questo esito. Finanziamento Agios. Non inferire autorizzazione per questa indicazione.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913682/",
+      "doi": "10.1016/S0140-6736(26)01480-7",
+      "trial": "NCT05031780",
+      "access": "Abstract completo e metadati PubMed letti; articolo integrale e supplementi non letti",
+      "reviewed": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "aifa-2026-11-26-daraxonrasib-accesso",
+      "date": "2026-11-26",
+      "dateBasis": "Pubblicazione del comunicato AIFA",
+      "kind": "Accesso in Italia",
+      "publisher": "AIFA",
+      "title": "Daraxonrasib: AIFA descrive un percorso di accesso ancora in definizione",
+      "molecules": [
+        "DARAXONRASIB"
+      ],
+      "summary": "Per l’adenocarcinoma pancreatico metastatico, AIFA comunica una proposta di accordo per accesso precoce ai sensi della legge 648/1996, sottoposta all’azienda e ancora in attesa di riscontro.",
+      "result": "Il comunicato riferisce l’autorizzazione europea del 16 novembre e distingue questo passaggio dalla definizione dell’accesso a carico del SSN. Non annuncia un accordo già concluso.",
+      "limitations": "Stato del percorso al 26 novembre, verificato il 30. Non equivale a rimborso o disponibilità già operativi. L’atto della Commissione europea non è stato consultato separatamente; la data è attribuita ad AIFA.",
+      "url": "https://www.aifa.gov.it/-/daraxonrasib-il-percorso-per-l-accesso-precoce-ai-sensi-della-legge-648/1996",
+      "access": "Comunicato AIFA letto integralmente; atti successivi e attuazione territoriale non verificati",
+      "reviewed": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "theoryId": "fonti-regolazione-evidenza"
+    }
+  ],
+  "currentReview": {
+    "id": "news-evidence-recovery-2026-11-30",
+    "addedAt": "2026-11-30",
+    "itemIds": [
+      "fda-2026-10-26-talazoparib-mapmns",
+      "fda-2026-10-22-pembrolizumab-tmb13",
+      "jama-2026-18380",
+      "ema-ama-2026-10-23-ebola-bdbv",
+      "lancet-2026-01480-7",
+      "aifa-2026-11-26-daraxonrasib-accesso"
+    ],
+    "note": "Cinque documenti di ottobre recuperati e un aggiornamento AIFA di novembre. Le date originali restano visibili."
+  },
+  "relations": [
+    {
+      "from": "ema-chmp-2026-10-daraxonrasib",
+      "to": "aifa-2026-11-26-daraxonrasib-accesso",
+      "label": "Dal parere al percorso italiano"
     }
   ]
 }

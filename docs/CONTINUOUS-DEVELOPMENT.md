@@ -10,27 +10,27 @@ L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia
 
 ## Lotto corrente
 
-`penicillins-comparison`, candidato 0.139.0: nuova identità flucloxacillina verificata per ID, sinonimi e InChIKey; tre sintesi (penicillina G, V e flucloxacillina); due profili PK di prodotti orali; confronto interattivo fra quattro penicilline su cibo e resistenza; due sezioni originali aggiunte al capitolo sulla parete.
+`news-evidence-recovery`, candidato 0.140.0: sei notizie con fonti primarie ricontrollate, ricerca e filtri della rassegna, date di evento/pubblicazione/verifica distinte, collegamento fra gli aggiornamenti su daraxonrasib, ampliamento del capitolo esistente sulle evidenze e quattro casi interattivi.
 
-Totali preparati: 4.226 identità, 106 sintesi, 72 contesti PK e 432 campi, 37 bersagli, 67 capitoli e 7 news. Dei dodici nuovi campi PK, due dichiarano che la biodisponibilità assoluta non è separatamente quantificata: non trasformare la frazione assorbita in F assoluta. Nessun nuovo bersaglio o capitolo. Le sette news restano invariate; il candidato di ottobre contiene quattro duplicati e cinque notizie da ricontrollare sulle fonti primarie.
+Le cinque notizie di ottobre recuperate riguardano talazoparib, pembrolizumab, mebufotenin, mitapivat e sviluppo dei vaccini Bundibugyo. La sesta riguarda il percorso di accesso italiano a daraxonrasib comunicato da AIFA il 26 novembre. Le sette notizie precedenti sono preservate esattamente. Il lotto corrente è identificato da ID espliciti: due rassegne nella stessa data non vengono sommate come nuove.
 
-Ultima pubblicazione verificata: 0.138.0, commit `affaace6fba392e8f093f624c2ad4e4fbaa99e0b`, PR131. Ricevuta privata successiva al deploy verificata il 30 novembre alle 10:20 UTC. La ricevuta successiva al deploy prevale sul checkpoint preparatorio dello stesso lotto/versione.
+Totali: 4.226 identità, 106 sintesi, 72 contesti PK e 432 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 13 news. Nessuna nuova identità, sintesi farmacologica, PK o profilo di bersaglio in questo lotto; un capitolo esistente ampliato a 10 sezioni e 1.075 parole. Le nuove notizie collegano le identità già presenti quando esiste una corrispondenza esatta. Nessuna identità viene creata dal solo nome in una notizia.
 
-Il filtro originario del catalogo ChEMBL era max_phase4. L’aggiunta curata CHEMBL222645 dichiara max_phase3 nella fonte: tale dato non è uno stato autorizzativo. Il prodotto UK corrente è verificato separatamente; nessuna disponibilità italiana inferita.
+Ultima pubblicazione verificata prima di questo candidato: 0.139.0, commit `6836985865e947cdbea9caac5facaf623858fc18`, PR132, ricevuta del 30 novembre alle 11:13 UTC. La ricevuta privata successiva al deploy prevale sul checkpoint preparatorio dello stesso lotto/versione.
 
 ## Letture e limiti
 
-Registro aggiuntivo `data/penicillins-reading.json`; il precedente `data/cell-wall-reading.json` resta storico. Nuove letture complete: DAB76–80, Katzung PDF913/stampa893, Rang&Dale PDF958. Otto ispezioni visive, includendo appunti FarmacoII PDF38/stampa37, che restano parziali per la figura inferiore. Cinque nuove pagine hanno passaggi integrati; DAB76 e Rang958 sono letture di contesto non integrate. Nessuna intera opera dichiarata letta.
+Registro `data/news-evidence-reading.json`: due abstract completi (JAMA e Lancet/PubMed), quattro comunicati istituzionali completi e pagine metodologiche FDA/EMA/AIFA. Articoli integrali, protocolli, supplementi e position paper EMA/AMA non dichiarati letti. Autorizzazione europea di daraxonrasib riferita da AIFA, senza verifica indipendente dell’atto EC. Accesso italiano ancora in definizione nel documento consultato. Nessuna nuova raccomandazione clinica o posologia. Revisione editoriale mirata del singolo integratore; revisione clinica indipendente aperta.
 
-Prodotti UK e sezioni consultate sono espliciti. Corrette le generalizzazioni su cibo, stabilità alle penicillinasi e nomi di sottogruppo; dosi storiche, breakpoint, algoritmi clinici e numeri privi di contesto non sono trasferiti. Revisione editoriale mirata del singolo integratore; revisione clinica indipendente aperta.
+Nessuna nuova lettura di libri o corsi in questo lotto. Restano validi i precedenti registri della parete e delle penicilline: DAB81–85 non iniziato e appunti FarmacoII PDF38/stampa37 ancora parziali nella figura inferiore. I candidati di ottobre sono deduplicati prima dell’integrazione; l’indice FDA di novembre è soltanto un inventario selettivo, non una revisione di tutte le voci. Bezuclastinib resta da esaminare in un lotto successivo.
 
 ## Verifiche e continuità
 
-56 controlli dati/contenuti superati. Verificati confronto e nuove schede in otto configurazioni desktop/mobile, temi e tastiera, profili e offline; laboratorio precedente e news conservati. Testata e percorsi /PHARMA/ e /eli/ controllati in 16 configurazioni. Aggiornamento reale 0.138→0.139 verificato con preferiti, progressi e tema conservati. Confronto esatto: 4.225 identità, 103 sintesi, 70 profili, 66 capitoli e 16 sezioni precedenti del capitolo ampliato preservati; sette news invariate. Quattro originali PDF ricontrollati per hash.
+Superate 57 verifiche dati/contenuti. Ricerca, filtri, date, collegamenti, quattro esercizi e capitolo controllati in otto configurazioni, con tastiera e offline. Aggiornamento reale 0.139→0.140 riuscito con dati salvati conservati. Testata, firma, logo e percorsi /PHARMA/ e /eli/ controllati in 16 configurazioni. Preservati esattamente sette notizie, 66 altri capitoli e dati di catalogo/sintesi/PK/bersagli. Un errore del server Python locale è stato risolto usando l’anteprima Node del progetto e ripetendo con successo la verifica offline.
 
-Prove private in `../../outputs/ELIX-beta-lactams-continuation-2026-11-30/`. Commit, CI, deploy e verifica online sono ancora da completare in questo checkpoint preparatorio. Non dichiarare pubblicato il candidato sulla base di questi controlli locali.
+Prove private in `../../outputs/ELIX-news-evidence-recovery-2026-11-30/`. Questo documento è un checkpoint preparatorio: commit, CI, deploy e verifica online devono essere conclusi prima di dichiarare pubblicato il candidato. La ricevuta non viene aggiornata prima della verifica online.
 
-Completare questo lotto prima del prossimo. DAB81–85 non è iniziato; tenere aperti la porzione inferiore degli appunti PDF38 e il ricontrollo delle cinque news di ottobre. Non imporre una nuova versione per ogni intervallo di lettura.
+Completare questo lotto prima del prossimo. Prossimo intervallo di corso: DAB81–85, non iniziato; FII-B38 parziale da conservare. Il prossimo lotto deve scegliere un ampliamento coerente di contenuti e strumenti, senza ripetere capitoli o identità già consegnati. La rassegna può essere aggiornata senza un altro pubblicatore.
 
 ## Regole
 

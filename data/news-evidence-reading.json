@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "chapterId": "fonti-regolazione-evidenza",
+  "reviewedAt": "2026-11-30",
+  "stage": "targeted_editorial_review",
+  "clinicalIndependentReview": false,
+  "newBookOrCoursePagesRead": 0,
+  "sources": [
+    {
+      "id": "FDA-STUDI",
+      "title": "FDA · Step 3: Clinical Research",
+      "url": "https://www.fda.gov/patients/drug-development-process/step-3-clinical-research",
+      "detail": "Pagina sui protocolli e sulle fasi letta il 30/11/2026; nessuna revisione di protocolli specifici.",
+      "fullDocumentRead": true,
+      "figuresReviewed": false
+    },
+    {
+      "id": "AIFA-AIC",
+      "title": "AIFA · Autorizzazione dei farmaci",
+      "url": "https://www.aifa.gov.it/autorizzazione-dei-farmaci",
+      "detail": "Testo introduttivo e percorsi di autorizzazione consultati il 30/11/2026.",
+      "fullDocumentRead": false,
+      "figuresReviewed": false
+    },
+    {
+      "id": "EMA-AUT",
+      "title": "EMA · Authorisation of medicines",
+      "url": "https://www.ema.europa.eu/en/about-us/what-we-do/authorisation-medicines",
+      "detail": "Testo della pagina consultato, compresi valutazione centralizzata, accesso e monitoraggio; allegati non letti.",
+      "fullDocumentRead": true,
+      "figuresReviewed": false
+    },
+    {
+      "id": "AIFA-RIMB",
+      "title": "AIFA · Negoziazione e rimborsabilità",
+      "url": "https://www.aifa.gov.it/negoziazione-e-rimborsabilit%C3%A0",
+      "detail": "Testo introduttivo letto il 30/11/2026; decreti collegati non esaminati integralmente.",
+      "fullDocumentRead": false,
+      "figuresReviewed": false
+    },
+    {
+      "id": "RISEUP",
+      "title": "The Lancet · abstract PubMed · Mitapivat nella malattia falciforme: emoglobina e crisi dolorose sono esiti diversi",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42913682/",
+      "detail": "Abstract completo e metadati PubMed letti; articolo integrale e supplementi non letti; verifica 30/11/2026.",
+      "fullDocumentRead": false,
+      "figuresReviewed": false
+    },
+    {
+      "id": "JAMA-MEB",
+      "title": "JAMA · Mebufotenin nella depressione resistente: un risultato di fase 2b",
+      "url": "https://jamanetwork.com/journals/jama/article-abstract/2855796",
+      "detail": "Abstract e punti chiave letti; articolo integrale, protocollo e supplementi non letti; verifica 30/11/2026.",
+      "fullDocumentRead": false,
+      "figuresReviewed": false
+    },
+    {
+      "id": "FDA-TALA",
+      "title": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-talazoparib-enzalutamide-metastatic-androgen-pathway-modulation-naive-or-sensitive",
+      "detail": "Comunicazione FDA letta integralmente; trial e prescrizione completa non riesaminati; verifica 30/11/2026.",
+      "fullDocumentRead": true,
+      "figuresReviewed": false
+    },
+    {
+      "id": "FDA-PEMB",
+      "title": "FDA · Pembrolizumab e TMB: la soglia della conferma FDA è 13 mutazioni/Mb",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-traditional-approval-pembrolizumab-or-pembrolizumab-and-berahyaluronidase-alfa-pmph",
+      "detail": "Comunicazione FDA completa e data nell’indice delle approvazioni consultate; verifica 30/11/2026.",
+      "fullDocumentRead": true,
+      "figuresReviewed": false
+    },
+    {
+      "id": "AIFA-DARA",
+      "title": "AIFA · Daraxonrasib: AIFA descrive un percorso di accesso ancora in definizione",
+      "url": "https://www.aifa.gov.it/-/daraxonrasib-il-percorso-per-l-accesso-precoce-ai-sensi-della-legge-648/1996",
+      "detail": "Comunicato AIFA letto integralmente; atti successivi e attuazione territoriale non verificati; verifica 30/11/2026.",
+      "fullDocumentRead": true,
+      "figuresReviewed": false
+    },
+    {
+      "id": "EMA-BDBV",
+      "title": "EMA · AMA · Vaccini contro Ebola Bundibugyo: come progettare gli studi",
+      "url": "https://www.ema.europa.eu/en/news/ama-ema-issue-joint-guidance-ebola-vaccine-development",
+      "detail": "Comunicato EMA/AMA completo; documento tecnico collegato non letto; verifica 30/11/2026.",
+      "fullDocumentRead": true,
+      "figuresReviewed": false
+    }
+  ],
+  "limits": "Sintesi originale di metodo, collegata a sei notizie. Due trial letti a livello di abstract; quattro comunicati letti integralmente. Nessuna nuova lettura di libri o corsi, nessuna revisione clinica indipendente."
+}
