@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "batch": "cephalosporin-use-context",
+  "checkedAt": "2026-11-30",
+  "previousReadingManifest": "data/ceph-pathways-reading.json",
+  "newReadPdfPages": 5,
+  "newVisualInspections": 5,
+  "newPartialPages": 0,
+  "newIntegratedPages": 2,
+  "readNotIntegratedPages": [
+    97,
+    98,
+    100
+  ],
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "academicYear": "2026–27",
+      "sourceKind": "Diapositive",
+      "requestedPages": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "deduplication": [
+        {
+          "file": "data/antibatterici-principi-reading.json",
+          "matches": {
+            "pdfPagesRead": [],
+            "partiallyReadPdfPages": [],
+            "integratedPdfPages": [],
+            "newlyReadTextPages": [],
+            "reusedPreviouslyReadPages": [],
+            "readButNotIntegratedPdfPages": [],
+            "newlyPartiallyReadPdfPages": [],
+            "newlyIntegratedPdfPages": [],
+            "directVisualTextReadPagesThisBatch": [],
+            "newlyIntegratedPreviouslyReadPdfPages": []
+          }
+        },
+        {
+          "file": "data/inhibitors-reading.json",
+          "matches": {
+            "fullTextReadPages": [],
+            "partialPages": [],
+            "integratedPages": [],
+            "readNotIntegratedPages": []
+          }
+        },
+        {
+          "file": "data/cell-wall-reading.json",
+          "matches": {
+            "pdfPagesRead": [],
+            "partiallyReadPdfPages": [],
+            "integratedPdfPages": [],
+            "newlyReadTextPages": [],
+            "reusedPreviouslyReadPages": [],
+            "readButNotIntegratedPdfPages": [],
+            "newlyIntegratedPdfPages": [],
+            "directVisualTextReadPagesThisBatch": [],
+            "newlyPartiallyReadPdfPages": [],
+            "completedPreviouslyPartialPdfPages": []
+          }
+        },
+        {
+          "file": "data/contraccezione-ormonale-reading.json",
+          "matches": {
+            "pdfPagesRead": [],
+            "substantiveExtractedTextReadPages": [],
+            "imageTextReadPages": [],
+            "newlyReadTextPages": [],
+            "reusedPreviouslyReadPages": [],
+            "integratedPdfPages": [],
+            "readButNotIntegratedPdfPages": [],
+            "partiallyOccludedPdfPages": []
+          }
+        },
+        {
+          "file": "data/penicillins-reading.json",
+          "matches": {
+            "fullTextReadPages": [],
+            "integratedPages": [],
+            "readNotIntegratedPages": [],
+            "partialPages": []
+          }
+        },
+        {
+          "file": "data/cephalosporins-reading.json",
+          "matches": {
+            "partialPages": [],
+            "fullTextReadPages": [],
+            "integratedPages": [],
+            "readNotIntegratedPages": [],
+            "newlyReadTextPages": [],
+            "previousPartialPagesCompleted": [],
+            "reusedPreviouslyReadPages": []
+          }
+        },
+        {
+          "file": "data/ceph-pathways-reading.json",
+          "matches": {
+            "fullTextReadPages": [],
+            "imageOnlyTextReadPages": [],
+            "integratedPages": [],
+            "partialPages": []
+          }
+        }
+      ],
+      "extractedPages": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "renderedPages": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "fullTextReadPages": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "visuallyCheckedPages": [
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "integratedPages": [
+        96,
+        99
+      ],
+      "allContentsRead": false,
+      "editorialReviewCompleted": true,
+      "imageOnlyTextReadPages": [
+        100
+      ],
+      "readNotIntegratedPages": [
+        97,
+        98,
+        100
+      ]
+    },
+    {
+      "id": "KATZ",
+      "title": "Katzung IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "reusedPreviouslyReadPages": [
+        918
+      ],
+      "printedPages": [
+        898
+      ],
+      "newlyReadTextPages": [],
+      "originalHashRecheckedThisBatch": false,
+      "allContentsRead": false
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "context-cefotaxime-uk",
+      "product": "Cefotaxime 1 g · Reig Jofre · iniezione/infusione UK",
+      "url": "https://www.medicines.org.uk/emc/product/100184/smpc",
+      "section": "SmPC §§2, 4.1, 4.4–4.5, 5.1 (esclusi breakpoint storici), 5.2 (distribuzione)",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 20/10/2025; emc 17/12/2025; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "context-zevtera-uk",
+      "product": "Zevtera · ceftobiprole medocaril sodico · UK",
+      "url": "https://www.medicines.org.uk/emc/product/9164/smpc",
+      "section": "SmPC §§4.1, 4.4 (VAP), 5.1 (bersaglio e livelli di prova), 5.2",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 03/02/2025; emc 23/09/2025; sezioni selezionate consultate 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "context-zevtera-us",
+      "product": "ZEVTERA · ceftobiprole medocaril sodium · FDA",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218275s001lbl.pdf",
+      "section": "Prescribing Information §§1.1–1.4 e avvertenze iniziali; nessuna posologia trasferita",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Revisione 06/2026; PDF pagine 1–2 lette nelle sezioni indicate il 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "context-idsa",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "sourceVersion": "30/07/2026",
+      "sectionsRead": [
+        "2.2"
+      ],
+      "fullDocumentRead": false,
+      "underlyingStudiesRead": false
+    },
+    {
+      "id": "context-fda-news",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+      "sourceVersion": "24/11/2026",
+      "fullCommunicationRead": true,
+      "fullTrialRead": false,
+      "fullPrescribingInformationRead": false
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "DAB96–97",
+      "issue": "Impieghi SNC e Gram-negativi generalizzati alla generazione.",
+      "resolution": "Indicazioni riferite al prodotto; cefotaxima distinta dalle formulazioni orali e limiti AmpC confrontati con IDSA2.2."
+    },
+    {
+      "source": "DAB99",
+      "issue": "Polmonite ospedaliera senza esclusione VAP; elenco in vitro interpretabile come efficacia universale.",
+      "resolution": "VAP esclusa nel prodotto UK, indicazioni USA separate; nessuna promessa su tutti i patogeni elencati."
+    },
+    {
+      "source": "DAB100",
+      "issue": "Testo incorporato in immagine con impieghi non attribuiti a giurisdizione.",
+      "resolution": "Letto visivamente, non duplicato: il lotto precedente ha già scheda e limiti EU/IDSA di cefiderocol."
+    }
+  ],
+  "deduplication": {
+    "existingIdentities": [
+      "CHEMBL1730",
+      "CHEMBL1652606"
+    ],
+    "existingSummariesForThese": 0,
+    "newIdentities": 0,
+    "newsDuplicates": 0,
+    "priorNewsPreserved": 13
+  },
+  "limits": [
+    "FII-B39 ancora parziale per tabella posologica, non riaperta né conteggiata.",
+    "Nessun nuovo intervallo di altri libri o corsi completato.",
+    "Nessuna dose o breakpoint aggiunti; tabella EUCAST2019 del prodotto cefotaxima non trasferita.",
+    "Prescrizioni e trial non letti integralmente; revisione clinica indipendente aperta."
+  ]
+}

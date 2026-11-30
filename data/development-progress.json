@@ -1,48 +1,52 @@
 {
   "schemaVersion": 1,
-  "batch": "cephalosporin-pathways",
+  "batch": "cephalosporin-use-context",
   "status": "locally_verified_awaiting_ci_and_publication",
-  "baseCommit": "d7053c80c52f7982e7f000ee1213dc080db04d7a",
-  "candidateRelease": "0.143.0",
+  "baseCommit": "5f941dbe3d0fccf65096ac66fb1241b6a6ead3b2",
+  "candidateRelease": "0.144.0",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "lastVerifiedRelease": "0.142.0",
-  "branch": "feat/cephalosporin-pathways",
+  "lastVerifiedRelease": "0.143.0",
+  "branch": "feat/cephalosporin-use-context",
   "scope": [
-    "Tre nuove sintesi su identità già presenti: cefalexina, cefuroxima axetil, cefiderocol.",
-    "Due profili PK legati a prodotto, via, sostanza e popolazione;12 campi.",
-    "Laboratorio animato: assorbimento e attivazione del profarmaco, ingresso sideroforo e tre ostacoli batterici;3 sezioni aggiunte al capitolo."
+    "Due nuove sintesi su identità già presenti: cefotaxima e ceftobiprole medocaril.",
+    "Un profilo PK di prodotto con sei campi, sostanza attiva distinta dal profarmaco.",
+    "Confronto interattivo degli impieghi UK/USA; due sezioni e due domande nel capitolo.",
+    "Una nuova notizia FDA su bezuclastinib più sunitinib nel GIST."
   ],
   "changes": {
     "newIdentities": 0,
-    "newDrugSummaries": 3,
+    "newDrugSummaries": 2,
     "expandedDrugSummaries": 0,
-    "newProductPKContexts": 2,
-    "newPKFields": 12,
+    "newProductPKContexts": 1,
+    "newPKFields": 6,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveLabs": 1,
-    "newNews": 0
+    "newInteractiveLabs": 0,
+    "expandedInteractiveLabs": 1,
+    "newNews": 1
   },
   "counts": {
     "identities": 4226,
-    "editorial": 115,
-    "productPKContexts": 74,
-    "pkFields": 444,
+    "editorial": 117,
+    "productPKContexts": 75,
+    "pkFields": 450,
     "targetProfiles": 37,
     "chapters": 67,
     "extendedChapters": 27,
     "briefChapters": 40,
-    "news": 13,
+    "news": 14,
     "importedLabelsWithoutEditorial": 91
   },
   "reading": {
     "newReadPdfPages": 5,
-    "newPartialPages": 1,
-    "newVisualInspections": 6,
-    "reusedPreviouslyReadPages": 3,
+    "newPartialPages": 0,
+    "newVisualInspections": 5,
+    "newIntegratedPages": 2,
+    "readNotIntegratedPages": 3,
+    "reusedPreviouslyReadPages": 1,
     "fullCorpusRead": false,
     "clinicalValidation": false
   },
@@ -51,39 +55,38 @@
     "Deploy e funzionamento online"
   ],
   "limits": [
-    "FII-B39 resta parziale per la tabella posologica: non dichiarata lettura integrale.",
-    "Nessun PDF, figura o trascrizione riprodotti.",
-    "Nessuna nuova dose, breakpoint, algoritmo clinico o disponibilità italiana verificati.",
-    "Revisione clinica indipendente aperta; studi citati da IDSA non riesaminati.",
-    "News già controllate nel ciclo precedente:13 preservate, nessun articolo ricontato."
+    "FII-B39 resta parziale per la tabella posologica.",
+    "Cinque nuove pagine lette non equivalgono a cinque nuove sezioni: tre ridondanti non integrate.",
+    "Nessuna nuova identità, dose o breakpoint; disponibilità italiana non verificata.",
+    "Comunicato FDA letto, trial e prescrizione completa non riesaminati.",
+    "Revisione clinica indipendente aperta."
   ],
   "nextInterval": {
     "source": "DAB",
     "pages": [
-      96,
-      100
+      101,
+      105
     ],
     "status": "not_started"
   },
-  "updatedAt": "2026-11-30T21:10:32.512222+00:00",
-  "outputDirectory": "../../outputs/ELIX-antibiotic-pathway-2026-11-30",
+  "updatedAt": "2026-11-30T21:54:09.077729+00:00",
+  "outputDirectory": "/Users/eliseopeirano/.codex/.chatgpt-projects/g-p-6ad7cacc404c819192a95c0aea344d60/outputs/ELIX-cephalosporin-use-context-2026-11-30",
   "verification": {
-    "dataValidators": 60,
+    "dataValidators": 61,
     "independentClinicalReview": false,
     "browserMatrix": 8,
+    "newsMatrix": 8,
     "chapterMatrix": 8,
     "brandingMatrix": 16,
     "regressionLabs": [
-      "PBP",
-      "penicilline",
-      "inibitori",
-      "confronto cefalosporine"
+      "due ingressi e sei condizioni",
+      "confronti cefalosporine precedenti"
     ],
     "offline": true,
-    "realUpgrade": "0.142.0 → 0.143.0",
+    "realUpgrade": "0.143.0 → 0.144.0",
     "savedDataPreserved": true,
     "previousContentPreserved": true,
-    "continuousAnimation": true,
+    "playPauseAndCleanup": true,
     "slowCatalogPreservesInteraction": true
   }
 }
