@@ -3,8 +3,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 (async()=>{
  const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
  const {ELI_CLINICAL_BATCH:batch}=await import('../eli-clinical-batch.js');
- const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out='/tmp/elix-audit';fs.mkdirSync(out,{recursive:true});
- const browser=await chromium.launch({headless:true});const errors=[],matrix=[];
+ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.ELIX_RELEASE_OUTPUT||'/tmp/elix-audit';fs.mkdirSync(out,{recursive:true});
+ const browser=await chromium.launch({headless:true,...(process.env.ELIX_BROWSER_CHANNEL?{channel:process.env.ELIX_BROWSER_CHANNEL}:{})});const errors=[],matrix=[];
  try{
   const context=await browser.newContext({serviceWorkers:'block',reducedMotion:'reduce'}),page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',route=>route.request().url().startsWith(base)?route.continue():route.abort());
@@ -37,7 +37,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
    if(target==='ADRB2')await page.screenshot({path:out+'/eli-cinema-desktop.png',fullPage:true});
    await page.locator('[data-elix="cinema-mode"][data-mode="3d"]').click();assert.match(await page.locator('.ex-cinema-atom-viewer').getAttribute('src'),/^https:\/\/molstar.org\/viewer\//);
   }
-  await page.goto(base+'#/news');await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),13);
+  await page.goto(base+'#/news');await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),14);
   await page.goto(base+'#/home');await page.waitForSelector('.eli-news-preview article');await page.locator('.eli-news-preview h3 a').first().click();await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),1,'A story link must show that story');
   await page.setViewportSize({width:390,height:1000});await page.goto(base+'#/cinema/ADRA2A');await page.waitForSelector('.ex-cell-canvas');await noOverflow('mobile cinema');await page.screenshot({path:out+'/eli-cinema-mobile.png',fullPage:true});
   await context.close();
