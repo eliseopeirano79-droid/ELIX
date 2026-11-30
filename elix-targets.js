@@ -1,5 +1,22 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"PBP_BACTERIAL":{
+  "id": "PBP_BACTERIAL",
+  "name": "PBP · costruzione della parete batterica",
+  "kind": "Enzimi batterici · transpeptidasi",
+  "tissue": "Involucro batterico · peptidoglicano",
+  "signal": [
+    "Substrati peptidici",
+    "PBP transpeptidasi",
+    "Legami tra catene",
+    "Rete del peptidoglicano"
+  ],
+  "mechanism": "Le penicillin-binding proteins sono una famiglia di enzimi con funzioni diverse nella costruzione della parete. Il modello segue la transpeptidazione: un β-lattamico può acilare il sito catalitico di una PBP sensibile e impedire nuovi collegamenti fra peptidi. Non è un recettore umano e non attiva una cascata di secondi messaggeri.",
+  "insight": "Una β-lattamasi può idrolizzare il farmaco; una PBP modificata può riconoscerlo meno efficacemente. Permeabilità ed efflusso aggiungono altri livelli. La sensibilità non si deduce dalla sola appartenenza alla classe.",
+  "chapter": "antibiotici-beta-lattamici",
+  "source": "./data/beta-lactams-integrated-reading.json",
+  "reference": "Fonti e limiti · sintesi didattica selettiva del 30 novembre 2026"
+},
 "ADRB3":{
   "id": "ADRB3",
   "name": "β₃ · riempimento della vescica",

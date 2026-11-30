@@ -1,0 +1,62 @@
+{
+  "batch": "integrated-beta-lactams-news",
+  "release": "0.138.0",
+  "checkedAt": "2026-11-30",
+  "reviewStatus": "Revisione editoriale selettiva; non revisione clinica indipendente",
+  "newBookPagesRead": 0,
+  "newBookFiguresInspected": 0,
+  "reuse": {
+    "chapter": "antibiotici-beta-lattamici",
+    "manifest": "data/cell-wall-reading.json",
+    "release": "0.137.0",
+    "scope": "Meccanismo, PBP, parete e resistenza già documentati. Nessuna lettura di corso o libro conteggiata di nuovo."
+  },
+  "officialSources": [
+    {
+      "url": "https://www.medicines.org.uk/emc/product/12892/smpc",
+      "product": "Ampicillin 500 mg Chemidex, iniettabile UK",
+      "sourceVersion": "Testo agosto 2024; emc 04/02/2025",
+      "read": "Sezioni 4.1, 4.3–4.5, 4.8, 5.1",
+      "excluded": "Gonorrea storica e affermazione generica sui contraccettivi orali non trasferite come raccomandazioni correnti."
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/102464/smpc",
+      "product": "Cefazolin 2 g ACS Dobfar/Bowmed, parenterale UK",
+      "sourceVersion": "Testo 22/04/2026; emc 23/07/2026",
+      "read": "Sezioni 4.1, 4.3–4.5, 5.1",
+      "excluded": "Nessuna dose o valore PK trasferito; unità insolita nel testo di 5.2 non validata."
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/9834/smpc",
+      "product": "Meronem IV 1 g Pfizer, UK",
+      "sourceVersion": "Testo marzo 2026",
+      "read": "Sezioni 4.1, 4.3–4.5, 5.1",
+      "excluded": "Nessuna dose, percentuale di riduzione del valproato o soglia preclinica T>MIC trasformata in obiettivo clinico."
+    }
+  ],
+  "newsSources": [
+    {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baxfendy",
+      "read": "Sintesi EMA del parere letta; nessun trial integrale riesaminato",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus",
+      "read": "Comunicazione EMA letta; data collegata al resoconto CHMP del 13 novembre",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
+      "read": "Passaggio DHPC del resoconto CHMP letto; non revisione clinica indipendente",
+      "reviewed": "2026-11-30"
+    }
+  ],
+  "deduplication": "Tre identità già presenti; tre nuove sintesi. Quattro notizie pregresse conservate senza nuova data di revisione. Tre nuovi ID di news univoci.",
+  "visuals": "Un modello animato originale, quattro scenari qualitativi; nessun PDF, trascrizione o figura di fonte ripubblicato.",
+  "limitations": [
+    "SmPC UK con prodotto e formulazione espliciti: non verifica integrale degli RCP italiani né delle linee guida per tutte le infezioni. Nessun nuovo schema di trattamento o posologia.",
+    "DAB76–80 resta non iniziato. Riconciliazione complessiva dei libri e corsi aperta.",
+    "Tre comunicazioni EMA selezionate: non revisione integrale dei trial né copertura esaustiva del periodo.",
+    "Candidato notizie del 27 ottobre non pubblicato automaticamente: richiede ancora riconciliazione dal singolo integratore."
+  ]
+}

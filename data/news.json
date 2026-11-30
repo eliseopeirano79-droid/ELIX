@@ -1,37 +1,80 @@
 {
-  "lastReviewed": "2026-10-20",
-  "windowStart": "2026-10-13",
-  "windowEnd": "2026-10-20",
+  "lastReviewed": "2026-11-30",
+  "windowStart": "2026-10-21",
+  "windowEnd": "2026-11-30",
   "schedule": {
-    "status": "active",
-    "description": "Ogni lunedì alle 09:00 · Europe/Rome · richiede Mac e app desktop attivi",
-    "automationId": "pharma-novit-farmacologiche-settimanali",
-    "configured": "2026-10-20"
+    "status": "integrated",
+    "description": "Rassegna gestita insieme agli aggiornamenti verificati dell’app; le date indicano controlli effettivi.",
+    "automationId": "segui-lo-sviluppo-di-pharma",
+    "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva di fonti primarie, con sintesi originali, risultati e limiti separati. Non è una revisione sistematica. Un trial non modifica automaticamente una linea guida o un’autorizzazione.",
+  "method": "Rassegna selettiva: tre comunicazioni EMA di novembre, lette il 30 novembre. Non copre tutte le pubblicazioni del periodo e non è una revisione sistematica dei trial. Le quattro notizie precedenti restano nell’archivio con la loro data di verifica; non sono dichiarate nuovamente revisionate.",
   "screened": [
     {
-      "name": "JAMA",
-      "url": "https://jamanetwork.com/journals/jama/issue/336/14",
-      "outcome": "Due studi farmacologici del 14 ottobre inclusi; letti abstract, risultati e limiti accessibili."
+      "name": "EMA · Baxfendy",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baxfendy",
+      "outcome": "Sintesi del parere favorevole letta; stato regolatorio distinto dalla disponibilità."
     },
     {
-      "name": "EMA",
-      "url": "https://www.ema.europa.eu/en/news",
-      "outcome": "Incluse due raccomandazioni CHMP di ottobre; stato distinto dalla decisione della Commissione europea."
+      "name": "EMA · Gazyvaro e lupus",
+      "url": "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus",
+      "outcome": "Comunicazione letta, endpoint e limiti separati; trial integrale non riesaminato."
     },
     {
-      "name": "AIFA",
-      "url": "https://www.aifa.gov.it/",
-      "outcome": "Consultati portale e dati aperti; nessuna notizia clinica inserita senza verifica del documento primario."
-    },
-    {
-      "name": "FDA",
-      "url": "https://www.fda.gov/drugs/development-approval-process-drugs/drug-approvals-and-databases",
-      "outcome": "Ricerca delle novità e importazione del registro; nessuna novità inserita sulla sola base di fonti secondarie."
+      "name": "EMA · CHMP 9–12 novembre",
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
+      "outcome": "Letto il passaggio di sicurezza su tirzepatide; nessuna attestazione della successiva diffusione nazionale."
     }
   ],
   "items": [
+    {
+      "id": "ema-2026-11-baxdrostat",
+      "date": "2026-11-13",
+      "kind": "Parere regolatorio",
+      "publisher": "EMA · CHMP",
+      "title": "Baxdrostat: un nuovo bersaglio per la pressione non controllata",
+      "molecules": [
+        "BAXDROSTAT"
+      ],
+      "summary": "Il CHMP ha espresso parere favorevole per Baxfendy, inibitore selettivo dell’aldosterone sintasi umana, nell’ipertensione adulta non sufficientemente controllata nonostante almeno due antipertensivi.",
+      "result": "Gli studi randomizzati contro placebo riportati da EMA mostrano una riduzione della pressione. L’iperkaliemia è l’effetto indesiderato più comune indicato nella sintesi.",
+      "limitations": "Parere CHMP del 12 novembre: nella pagina consultata la decisione della Commissione europea è ancora successiva. Non equivale a disponibilità o rimborsabilità italiana. Non è una revisione indipendente dei trial né dimostra qui un beneficio sugli eventi cardiovascolari.",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baxfendy",
+      "access": "Sintesi EMA del parere letta; nessun trial integrale riesaminato",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "id": "ema-2026-11-obinutuzumab-lupus",
+      "date": "2026-11-13",
+      "kind": "Parere regolatorio",
+      "publisher": "EMA · CHMP",
+      "title": "Obinutuzumab: proposta di estensione al lupus eritematoso sistemico",
+      "molecules": [
+        "OBINUTUZUMAB"
+      ],
+      "summary": "EMA raccomanda Gazyvaro, anticorpo anti-CD20, come aggiunta alla terapia standard negli adulti con lupus attivo moderato-grave e autoanticorpi, nonostante il trattamento standard.",
+      "result": "Nel trial con 303 adulti riassunto da EMA, la risposta SRI-4 a 52 settimane è stata 76,7% con obinutuzumab e 53,5% con placebo, entrambi aggiunti alla terapia standard.",
+      "limitations": "SRI-4 è un esito di risposta di malattia, non di mortalità. EMA segnala infezioni respiratorie superiori e urinarie fra gli effetti comuni. Raccomandazione del comitato: decisione europea e condizioni italiane non confermate qui. Il trial integrale non è stato riesaminato.",
+      "url": "https://www.ema.europa.eu/en/news/ema-recommends-extending-gazyvaros-use-systemic-lupus-erythematosus",
+      "access": "Comunicazione EMA letta; data collegata al resoconto CHMP del 13 novembre",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "id": "ema-2026-11-tirzepatide-contraception",
+      "date": "2026-11-13",
+      "kind": "Sicurezza",
+      "publisher": "EMA · CHMP",
+      "title": "Tirzepatide e contraccettivi orali: comunicazione di sicurezza adottata",
+      "molecules": [
+        "TIRZEPATIDE"
+      ],
+      "summary": "Il resoconto CHMP di novembre segnala l’adozione di una comunicazione per gli operatori sanitari sul potenziale effetto di Mounjaro sull’efficacia dei contraccettivi orali.",
+      "result": "Il testo raccomanda un metodo di barriera per quattro settimane dopo l’inizio e dopo ogni aumento della dose, oppure un metodo contraccettivo non orale.",
+      "limitations": "EMA richiama informazioni farmacocinetiche limitate nella popolazione con obesità, sovrappeso o diabete di tipo 2. Il resoconto colloca la distribuzione della comunicazione dopo la decisione europea: non si attesta qui la sua diffusione italiana o un RCP nazionale aggiornato.",
+      "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026",
+      "access": "Passaggio DHPC del resoconto CHMP letto; non revisione clinica indipendente",
+      "reviewed": "2026-11-30"
+    },
     {
       "id": "jama-2026-21322",
       "date": "2026-10-14",
