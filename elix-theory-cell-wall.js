@@ -323,6 +323,27 @@ export const THEORY_CELL_WALL = {
         "path-idsa-crab"
       ],
       "text": "I Gram-negativi hanno una membrana esterna che separa l’ambiente dal periplasma. Per un β-lattamico non basta possedere una struttura capace di interagire con una PBP: deve raggiungerla mantenendo attività. Cefiderocol associa alla struttura cefalosporinica una componente siderofora capace di legare ferro extracellulare e sfruttare i sistemi batterici di captazione. Il trasporto sideroforo si aggiunge alla diffusione attraverso porine; non trasforma il farmaco in un nutriente innocuo né dimostra che ogni batterio lo trasporti allo stesso modo.\n\nIl laboratorio scompone il percorso in quattro posizioni: legame al ferro, membrana esterna, periplasma e PBP. Introduci poi un ostacolo alla volta. Se cambia la captazione, può diminuire l’accesso. Se un enzima riesce a idrolizzare il farmaco, arrivare nel periplasma non basta a mantenerlo attivo. Se cambia la PBP, ingresso e stabilità possono essere conservati mentre il riconoscimento del bersaglio diventa sfavorevole. Nei batteri reali più meccanismi possono coesistere.\n\nLa stabilità verso molte β-lattamasi, comprese numerose metallo-β-lattamasi, è una proprietà rilevante ma non assoluta. Il documento europeo elenca possibili resistenze che coinvolgono trasporto, regolazione del ferro, enzimi e PBP. Per questo una matrice didattica colorata non deve diventare un antibiogramma universale. Anche il termine «quinta generazione avanzata» aggiunge meno informazione di «cefalosporina siderofora» quando la domanda riguarda il modo di ingresso.\n\nL’interpretazione clinica richiede un ulteriore passaggio. Fetcroja ha un’indicazione europea nell’adulto con infezioni da Gram-negativi aerobi e opzioni limitate; l’attività non si estende indiscriminatamente a Gram-positivi e anaerobi. Il RCP segnala maggiore mortalità in uno studio su infezioni da Gram-negativi resistenti ai carbapenemi, senza averne stabilito la causa. La domanda 5.3 della guida IDSA 2026 considera cefiderocol un’alternativa in associazione per specifiche infezioni invasive da Acinetobacter resistente ai carbapenemi, con limiti espliciti. Questi elementi impediscono di trasformare l’eleganza del meccanismo in una promessa di superiorità clinica. La sintesi non riesamina gli studi originali né sostituisce una revisione clinica indipendente."
+    },
+    {
+      "id": "cefalosporine-sede-prova",
+      "title": "Dalla sede di infezione alla prova clinica",
+      "refs": [
+        "context-cefotaxime-uk",
+        "ceph-idsa-2026",
+        "CEPH-KATZ",
+        "DAB-CONTEXT"
+      ],
+      "text": "Le tabelle per generazione comprimono molte informazioni in poche righe. Sono utili per orientarsi, ma la frase «raggiunge il sistema nervoso centrale» non risponde ancora alla domanda «quale trattamento è documentato per questa meningite?». Il percorso da ricostruire comprende identità del composto, formulazione, accesso al compartimento, sensibilità del microrganismo e prova nel contesto clinico. Saltare un passaggio produce una conclusione più ampia delle premesse.\n\nCefotaxima illustra il problema: il prodotto parenterale consultato include la meningite batterica e descrive una penetrazione nel liquor diversa in presenza di infiammazione meningea. La proprietà non si trasferisce a tutte le cefalosporine di terza generazione, né rende una formulazione orale intercambiabile con quella parenterale. Katzung, nell’intervallo già letto, distingue vie e distribuzione dei singoli composti: riutilizziamo quel ragionamento, senza importare dosaggi o indicazioni storiche.\n\nAnche il nome del batterio va letto con il suo meccanismo di resistenza. La domanda 2.2 IDSA distingue induzione di AmpC e vulnerabilità all’idrolisi: cefotaxima è un induttore relativamente debole ma può essere idrolizzata. Il rischio non è uniforme fra tutte le specie di Enterobacterales. Il capitolo precedente sul confronto enzimatico resta il riferimento per approfondire questa distinzione.\n\nPer studiare una tabella, prova quindi a riscrivere ogni riga come una frase completa: «questo prodotto, in questa popolazione, per questa infezione, con questi limiti». Se un elemento manca, annota la lacuna. Non completarla per analogia con la generazione vicina. Questo esercizio serve a leggere criticamente le fonti, non a scegliere un trattamento per un paziente."
+    },
+    {
+      "id": "cefalosporine-indicazioni-paese",
+      "title": "Ceftobiprole: perché paese e indicazione restano insieme",
+      "refs": [
+        "context-zevtera-uk",
+        "context-zevtera-us",
+        "DAB-CONTEXT"
+      ],
+      "text": "Ceftobiprole permette di distinguere il bersaglio molecolare dalla formulazione e dal documento regolatorio. Medocaril è il profarmaco; il prodotto contiene il suo sale sodico. La componente attiva liberata riconosce le PBP. Quando leggiamo una misura farmacocinetica dobbiamo nominare la sostanza misurata: non attribuire automaticamente al profarmaco i dati della componente attiva.\n\nIl confronto UK/USA aggiunge un secondo livello. Il documento britannico comprende la polmonite ospedaliera escludendo quella associata a ventilazione, VAP. La prescrizione statunitense include la batteriemia da S. aureus, anche con endocardite destra. Nel documento USA, MRSA compare nella batteriemia e nelle infezioni acute di cute e tessuti; la riga della polmonite comunitaria limita S. aureus a MSSA. Un’unica etichetta «attivo su MRSA» nasconderebbe queste differenze.\n\nNel laboratorio segui due percorsi paralleli. La prima posizione identifica la stessa componente attiva; la seconda precisa la sede o sindrome; la terza espone il limite del documento. La sequenza rappresenta il ragionamento, non la diffusione del farmaco nel corpo. Il movimento non calcola una probabilità di successo e non confronta l’efficacia dei due prodotti.\n\nLe fonti di paesi diversi non vanno fuse in una lista cumulativa di indicazioni. Un’autorizzazione USA non prova disponibilità o rimborsabilità italiana. Allo stesso modo, una differenza fra documenti non dimostra da sola una differenza biologica fra le molecole. La sintesi didattica mantiene visibili queste distinzioni e rimanda alle fonti selezionate; non costituisce una revisione clinica indipendente."
     }
   ],
   "drugs": [],
@@ -448,6 +469,14 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Perché la captazione siderofora non garantisce il successo clinico?",
       "answer": "Possono cambiare ingresso, enzimi e PBP; inoltre il risultato microbiologico non sostituisce gli esiti clinici, che hanno limiti e segnali di sicurezza propri."
+    },
+    {
+      "question": "Una buona distribuzione nel SNC rende equivalenti tutte le cefalosporine?",
+      "answer": "No: contano composto, formulazione, infiammazione delle meningi, patogeno e prove nel contesto."
+    },
+    {
+      "question": "Perché non basta annotare ceftobiprole = anti-MRSA?",
+      "answer": "Perché le indicazioni riportano sindrome, popolazione e microrganismi specifici. Nella prescrizione USA la polmonite comunitaria comprende S. aureus MSSA, mentre MRSA compare in altre indicazioni."
     }
   ],
   "references": [
@@ -765,13 +794,36 @@ export const THEORY_CELL_WALL = {
       "title": "IDSA · AMR Guidance 2026",
       "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
       "detail": "Domanda 5.3: cefiderocol nelle infezioni invasive da A. baumannii resistente ai carbapenemi; Aggiornamento 30/07/2026; domanda 5.3 letta il 30/11/2026. Studi sottostanti non riesaminati."
+    },
+    {
+      "id": "DAB-CONTEXT",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "detail": "PDF96–100 letti e ispezionati; pagina100 contiene testo in immagine. PDF96 e99 integrati;97,98,100 confrontati con materiale già consegnato, senza duplicarne i contenuti."
+    },
+    {
+      "id": "context-cefotaxime-uk",
+      "title": "Cefotaxime 1 g · Reig Jofre · iniezione/infusione UK",
+      "url": "https://www.medicines.org.uk/emc/product/100184/smpc",
+      "detail": "SmPC §§2, 4.1, 4.4–4.5, 5.1 (esclusi breakpoint storici), 5.2 (distribuzione); Testo 20/10/2025; emc 17/12/2025; consultato 30/11/2026."
+    },
+    {
+      "id": "context-zevtera-uk",
+      "title": "Zevtera · ceftobiprole medocaril sodico · UK",
+      "url": "https://www.medicines.org.uk/emc/product/9164/smpc",
+      "detail": "SmPC §§4.1, 4.4 (VAP), 5.1 (bersaglio e livelli di prova), 5.2; Testo 03/02/2025; emc 23/09/2025; sezioni selezionate consultate 30/11/2026."
+    },
+    {
+      "id": "context-zevtera-us",
+      "title": "ZEVTERA · ceftobiprole medocaril sodium · FDA",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218275s001lbl.pdf",
+      "detail": "Prescribing Information §§1.1–1.4 e avvertenze iniziali; nessuna posologia trasferita; Revisione 06/2026; PDF pagine 1–2 lette nelle sezioni indicate il 30/11/2026."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-11-30",
-  "readingManifest": "./data/ceph-pathways-reading.json",
-  "coverage": "Registri precedenti conservati. Cinque nuove pagine di diapositive lette e ispezionate, compresa una pagina grafica letta visivamente; una pagina di appunti letta solo nel testo narrativo, con tabelle non controllate integralmente. Riutilizzate tre pagine già lette di Katzung e Rang senza nuova copertura. Fonti ufficiali: sezioni di prodotti UK/UE e domanda5.3 IDSA2026. Nessun libro o corso intero letto; nessuna revisione clinica indipendente.",
+  "readingManifest": "./data/ceph-context-reading.json",
+  "coverage": "Registro corrente: cinque pagine di diapositive lette e controllate visivamente, due integrate e tre ridondanti rispetto ai contenuti precedenti. Una pagina di Katzung già letta è riutilizzata. FII-B39 resta parziale per la tabella posologica. Documenti ufficiali consultati per sezioni; nessun libro, corso o guida interamente letto e nessuna revisione clinica indipendente.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -848,6 +900,14 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL3989974",
       "label": "CEFIDEROCOL"
+    },
+    {
+      "id": "CHEMBL1730",
+      "label": "CEFOTAXIME"
+    },
+    {
+      "id": "CHEMBL1652606",
+      "label": "CEFTOBIPROLE MEDOCARIL FREE ACID"
     }
   ],
   "relatedExistingChapterIds": [
@@ -856,5 +916,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 7335
+  "wordCount": 7807
 };

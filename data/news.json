@@ -8,7 +8,7 @@
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati.",
   "screened": [
     {
       "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
@@ -43,7 +43,12 @@
     {
       "name": "FDA · indice delle approvazioni oncologiche",
       "url": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
-      "outcome": "Indice consultato per date e inventario selettivo. Le altre voci di novembre, compreso bezuclastinib, non sono integrate in questo lotto."
+      "outcome": "Indice consultato; bezuclastinib successivamente verificato sul comunicato completo e integrato. Le altre voci non sono dichiarate controllate."
+    },
+    {
+      "name": "FDA · Bezuclastinib più sunitinib nel GIST",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+      "outcome": "Comunicato completo letto; una nuova notizia, non una nuova identità di catalogo."
     }
   ],
   "items": [
@@ -284,6 +289,26 @@
       "reviewed": "2026-11-30",
       "addedAt": "2026-11-30",
       "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-24-bezuclastinib-gist",
+      "date": "2026-11-24",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Bezuclastinib più sunitinib: autorizzazione USA dopo imatinib nel GIST",
+      "molecules": [
+        "BEZUCLASTINIB",
+        "SUNITINIB",
+        "IMATINIB"
+      ],
+      "summary": "FDA ha approvato la combinazione negli adulti con tumore stromale gastrointestinale avanzato già trattato con imatinib. Non è un’autorizzazione della monoterapia.",
+      "result": "Nel trial PEAK, 413 pazienti randomizzati: PFS mediana 16,5 mesi con la combinazione contro 9,2 con sunitinib; HR 0,50 (IC95% 0,39–0,65). La sopravvivenza globale era ancora immatura.",
+      "limitations": "Studio aperto con valutazione centrale cieca e possibilità di passaggio alla combinazione dopo progressione. Il comunicato segnala avvertenza riquadrata per epatotossicità e rischio embriofetale. PFS non equivale a sopravvivenza globale. Disponibilità italiana non verificata.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+      "access": "Comunicato FDA letto integralmente; trial, protocollo e prescrizione completa non riesaminati.",
+      "reviewed": "2026-11-30",
+      "addedAt": "2026-11-30",
+      "theoryId": "fonti-regolazione-evidenza"
     }
   ],
   "currentReview": {
@@ -295,9 +320,10 @@
       "jama-2026-18380",
       "ema-ama-2026-10-23-ebola-bdbv",
       "lancet-2026-01480-7",
-      "aifa-2026-11-26-daraxonrasib-accesso"
+      "aifa-2026-11-26-daraxonrasib-accesso",
+      "fda-2026-11-24-bezuclastinib-gist"
     ],
-    "note": "Cinque documenti di ottobre recuperati e un aggiornamento AIFA di novembre. Le date originali restano visibili."
+    "note": "Sette notizie aggiunte nella rassegna del30novembre: sei già pubblicate e una nuova comunicazione FDA su bezuclastinib. Le date dei documenti restano distinte."
   },
   "relations": [
     {
