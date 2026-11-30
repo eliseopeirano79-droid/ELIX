@@ -1,96 +1,92 @@
 {
   "schemaVersion": 1,
-  "batch": "beta-lactam-inhibitors",
-  "status": "correction_locally_verified_awaiting_ci_and_publication",
-  "baseCommit": "6f4a9c58a79c263d6a9df7c8b61364e5050f7606",
-  "candidateRelease": "0.141.1",
+  "batch": "cephalosporin-comparison",
+  "status": "locally_verified_awaiting_ci_and_publication",
+  "baseCommit": "151a8805febd9efbb252ecff0d9882ea835a721b",
+  "candidateRelease": "0.142.0",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "lastVerifiedRelease": "0.140.0",
-  "branch": "fix/inhibitor-loading-state",
+  "lastVerifiedRelease": "0.141.1",
   "scope": [
-    "Tre sintesi su identità esistenti: piperacillina, tazobactam e acido clavulanico.",
-    "Laboratorio animato: inibitore presente/assente e quattro ostacoli distinti.",
-    "Ampliamento del capitolo sulla parete e collegamenti bidirezionali."
+    "Tre nuove sintesi su identità già presenti: ceftazidime, cefepime, ceftarolina fosamil.",
+    "Ampliamento della sintesi ceftriaxone già presente; nessuna duplicazione del suo profilo PK.",
+    "Confronto interattivo con tre domande su spettro, enzimi e PBP2a; ampliamento del capitolo della parete."
   ],
   "plannedChanges": {
     "newIdentities": 0,
     "newDrugSummaries": 3,
+    "expandedDrugSummaries": 1,
     "newProductPKContexts": 0,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveLabs": 1,
+    "newInteractiveComparisons": 1,
     "newNews": 0
   },
   "reading": {
-    "newFullPages": 6,
-    "partialPageRevisited": [
-      38
-    ],
-    "newlyIntegratedPages": [
-      "DAB83",
-      "DAB84",
-      "KATZ914"
-    ]
+    "newReadPdfPages": 11,
+    "previousPartialPagesCompleted": 1,
+    "newVisualInspections": 12,
+    "reusedPreviouslyReadPages": 1,
+    "newlyIntegratedPdfPages": 10,
+    "fullCorpusRead": false,
+    "clinicalValidation": false
   },
   "remaining": [
-    "CI della correzione",
-    "Deploy corretto e verifica online"
+    "Commit e CI",
+    "Deploy e funzionamento online"
   ],
   "limits": [
-    "FII-B38 resta parziale; nuove letture complete non equivalgono a integrazione.",
-    "Nessun protocollo di valutazione delle allergie o dosaggio trasferito.",
-    "Sezioni selezionate di due prodotti UK e domanda1.4 IDSA2026; nessuna verifica della disponibilità italiana."
+    "Nessuna nuova indicazione di disponibilità italiana, dose, breakpoint o protocollo allergologico.",
+    "NICE NG240: pagina e PDF non accessibili (403); solo reperimento, nessuna lettura completa o algoritmo di meningite dichiarato.",
+    "Katzung e Rang storici: esclusi regimi, percentuali di allergia e liste indiscriminate di spettro.",
+    "Ceftarolina fosamil distinta da ceftarolina attiva; attività PBP2a non equivale a prova clinica per ogni infezione MRSA."
   ],
-  "nextInterval": {
-    "source": "DAB",
-    "pages": [
-      86,
-      90
-    ],
-    "status": "not_started"
-  },
-  "outputDirectory": "../../outputs/ELIX-beta-lactam-inhibitors-2026-11-30",
-  "updatedAt": "2026-11-30T19:25:34.679686+00:00",
   "counts": {
     "identities": 4226,
-    "editorial": 109,
+    "editorial": 112,
     "productPKContexts": 72,
     "pkFields": 432,
     "targetProfiles": 37,
     "chapters": 67,
     "extendedChapters": 27,
     "briefChapters": 40,
-    "news": 13
+    "news": 13,
+    "importedLabelsWithoutEditorial": 91
   },
+  "nextInterval": {
+    "source": "DAB",
+    "pages": [
+      91,
+      95
+    ],
+    "status": "not_started"
+  },
+  "updatedAt": "2026-11-30T20:16:35.656657+00:00",
+  "branch": "feat/cephalosporin-comparison",
   "changes": {
     "newIdentities": 0,
     "newDrugSummaries": 3,
+    "expandedDrugSummaries": 1,
     "newProductPKContexts": 0,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveLabs": 1,
+    "newInteractiveComparisons": 1,
     "newNews": 0
   },
+  "outputDirectory": "../../outputs/ELIX-cephalosporins-2026-11-30",
   "verification": {
-    "dataValidators": 58,
+    "dataValidators": 59,
     "browserMatrix": 8,
+    "chapterMatrix": 8,
     "brandingMatrix": 16,
     "offline": true,
-    "realUpgrade": "0.140.0 → 0.141.1",
+    "realUpgrade": "0.141.1 → 0.142.0",
     "savedDataPreserved": true,
     "previousContentPreserved": true,
-    "clinicalValidation": false,
-    "slowCatalogPreservesInteraction": true,
-    "openSearchUpdatesAfterCatalog": true
-  },
-  "onlineIssue": {
-    "reproduced": true,
-    "issue": "Catalog completion reset interactive receptor scenes",
-    "fix": "Skip background catalog redraw on independent receptor pages; retain open search updates",
-    "verified": true
+    "independentClinicalReview": false,
+    "slowCatalogPreservesInteraction": true
   }
 }

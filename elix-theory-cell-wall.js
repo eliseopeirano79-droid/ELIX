@@ -3,7 +3,7 @@ export const THEORY_CELL_WALL = {
   "id": "antibiotici-beta-lattamici",
   "volume": 12,
   "title": "Antibatterici β-lattamici e parete cellulare",
-  "lead": "Come si costruisce il peptidoglicano e dove si interrompe la sequenza: precursori citoplasmatici, trasporto di membrana, PBP e reticolazione. Il confronto fra β-lattamici, glicopeptidi, fosfomicina e cicloserina collega bersagli, accesso ed esposizione. Strutture, farmacocinetica delle penicilline e ipersensibilità distinguono proprietà di famiglia e singolo medicinale. Distribuzione, misure nei compartimenti e limiti degli impieghi di classe completano il raccordo con le patologie.",
+  "lead": "Come si costruisce il peptidoglicano e dove si interrompe la sequenza: precursori citoplasmatici, trasporto di membrana, PBP e reticolazione. Il confronto fra β-lattamici, glicopeptidi, fosfomicina e cicloserina collega bersagli, accesso ed esposizione. Strutture, farmacocinetica delle penicilline e ipersensibilità distinguono proprietà di famiglia e singolo medicinale. Distribuzione, misure nei compartimenti e limiti degli impieghi di classe completano il raccordo con le patologie. Le cefalosporine permettono di separare generazione, spettro, enzimi e riconoscimento di PBP2a.",
   "sections": [
     {
       "id": "peptidoglicano",
@@ -240,6 +240,55 @@ export const THEORY_CELL_WALL = {
         "DAB-PEN-ASS"
       ],
       "text": "Una spiegazione biochimica plausibile non è da sola una dimostrazione di beneficio clinico. Fra l’esperimento e l’infezione intervengono sede, esposizione, carica batterica, caratteristiche dell’ospite e qualità della misura di sensibilità. Un risultato ottenuto in un contesto non si trasferisce senza verifica a tutti gli altri.\n\nLa guida IDSA del 30 luglio 2026, domanda 1.4, considera piperacillina/tazobactam un’alternativa nelle infezioni urinarie complicate da Enterobacterales produttori di ESBL in pazienti non critici e senza batteriemia concomitante; non la suggerisce per infezioni da ESBL fuori dal tratto urinario, anche con sensibilità in vitro. È un esempio circoscritto di come sede e gravità cambino l’interpretazione della stessa associazione. La guida 2026 sostituisce quella 2024: conservare soltanto la vecchia sintesi perderebbe questa distinzione.\n\nAnche la sicurezza appartiene al medicinale completo e al suo contesto. L’inibitore non cancella i possibili effetti indesiderati dell’antibiotico e non trasforma un rischio allergico in un problema di resistenza batterica. Nell’app le fonti delle schede restano accessibili, con prodotto e giurisdizione dichiarati. Questo approfondimento non propone dosi o un algoritmo terapeutico e non rappresenta una revisione clinica indipendente."
+    },
+    {
+      "id": "cefalosporine-generazioni",
+      "title": "Cefalosporine: una generazione non è una scala di potenza",
+      "refs": [
+        "CEPH-KATZ",
+        "CEPH-RANG",
+        "CEPH-DAB",
+        "CEPH-APP",
+        "ceph-ceftriaxone-uk",
+        "ceph-ceftaz-uk"
+      ],
+      "text": "Le generazioni aiutano a organizzare una famiglia numerosa, ma comprimono molte proprietà in una sola etichetta. Le cefalosporine condividono un nucleo β-lattamico; le modifiche delle catene laterali possono influenzare riconoscimento delle PBP, accesso al batterio, sensibilità agli enzimi e comportamento nell’organismo. Una modifica favorevole per un passaggio non garantisce un vantaggio in tutti gli altri. «Più recente» non significa quindi «migliore per qualsiasi infezione».\n\nLa prima generazione comprende cefazolina e cefadroxil. Nella seconda convivono molecole differenti: alcune cefamicine, come cefoxitina e cefotetan, hanno caratteristiche che non vanno assegnate automaticamente a cefuroxima. Separare le molecole è essenziale anche quando si usa una tabella riassuntiva. Una colonna con un gruppo di microrganismi descrive al massimo un orientamento didattico, non certifica la sensibilità di un isolato né la disponibilità attuale di ogni nome elencato.\n\nCeftriaxone e ceftazidime rendono concreto il limite della classificazione. Entrambi appartengono alla terza generazione, ma Pseudomonas aeruginosa compare fra le specie resistenti a ceftriaxone; ceftazidime può essere attiva, con resistenza acquisita da considerare. Non si può quindi assegnare «attività antipseudomonas» all’intera generazione. Neppure lo spettro di ceftazidime deve essere letto come copertura universale dei Gram-negativi o come superiorità verso i Gram-positivi.\n\nLa classificazione diventa utile se accompagna un percorso di domande: quale composto, quale batterio, quale meccanismo di resistenza, quale sede e quale prodotto? Nel confronto interattivo mantieni inizialmente uguale la generazione e cambia molecola. Poi mantieni il problema biologico e confronta molecole di generazioni diverse. In questo modo il numero serve a orientarsi, mentre la spiegazione resta ancorata alle proprietà."
+    },
+    {
+      "id": "cefalosporine-ampc",
+      "title": "AmpC: distinguere induzione, idrolisi e coesistenza di resistenze",
+      "refs": [
+        "CEPH-KATZ",
+        "CEPH-RANG",
+        "CEPH-DAB",
+        "ceph-idsa-2026"
+      ],
+      "text": "La resistenza enzimatica contiene almeno due domande. La prima riguarda quanta β-lattamasi viene prodotta, e se la sua espressione può aumentare. La seconda riguarda quanto efficacemente quell’enzima inattiva la molecola considerata. Un farmaco che induce poco la produzione dell’enzima può comunque essere un buon substrato per l’idrolisi. Al contrario, una maggiore stabilità all’idrolisi non implica che l’enzima sia assente.\n\nAmpC è una cefalosporinasi; in alcuni batteri la sua produzione può essere inducibile oppure diventare stabilmente elevata. Il risultato dipende dalla coppia batterio–farmaco e dai meccanismi che coesistono. L’esposizione antibiotica può inoltre favorire popolazioni resistenti già presenti: non occorre immaginare che ogni singola cellula acquisisca nello stesso momento la medesima proprietà.\n\nCefepime permette di separare i due aspetti: combina una bassa propensione all’induzione di ampC con relativa stabilità all’idrolisi da AmpC. La guida IDSA 2026 ne circoscrive l’impiego a organismi e risultati di sensibilità pertinenti. Richiama inoltre il problema delle ESBL concomitanti: il vantaggio rispetto ad AmpC non equivale a protezione da ESBL. Le prove cliniche discusse sono prevalentemente osservazionali, con limiti di confronto; qui non sono stati riletti gli studi sottostanti.\n\nPerciò un disegno con una sola β-lattamasi isola un rapporto causale, ma semplifica il batterio reale. Porine, efflusso, PBP e più enzimi possono modificare insieme il risultato. Anche quando una proprietà spiega un vantaggio microbiologico, non ne segue una garanzia di esito clinico. L’esercizio serve a riconoscere quale domanda manca, senza trasformare la stabilità enzimatica in una raccomandazione di trattamento."
+    },
+    {
+      "id": "cefalosporine-pbp2a",
+      "title": "Ceftarolina: cambiare il riconoscimento del bersaglio",
+      "refs": [
+        "CEPH-KATZ",
+        "CEPH-DAB",
+        "CEPH-APP",
+        "ceph-zinforo-eu"
+      ],
+      "text": "La resistenza può dipendere dal bersaglio anche quando l’antibiotico non viene distrutto. Negli stafilococchi meticillino-resistenti, PBP2a permette di mantenere la costruzione della parete in presenza di molti β-lattamici che la riconoscono poco efficacemente. Aggiungere un inibitore di β-lattamasi affronta un problema diverso: proteggere il farmaco dall’idrolisi non modifica automaticamente la sua interazione con PBP2a.\n\nCeftarolina mostra un’altra possibilità: una cefalosporina capace di interagire con questo bersaglio. Ceftarolina fosamil è il profarmaco somministrato; ceftarolina è la componente attiva. Le due denominazioni descrivono tappe dello stesso percorso farmacologico, non due trattamenti da sommare. Il laboratorio rappresenta questa distinzione con una sequenza originale, senza riprodurre una struttura cristallografica né attribuire al movimento una velocità sperimentale.\n\nIl riconoscimento di PBP2a spiega un’attività microbiologica, ma non dimostra efficacia per ogni sede di infezione da MRSA. Per esempio, il documento europeo di Zinforo distingue le indicazioni autorizzate dalle popolazioni senza esperienza clinica, fra cui la polmonite comunitaria da MRSA. Il dettaglio impedisce di concatenare automaticamente «bersaglio riconosciuto», «patogeno sensibile» e «indicazione clinica dimostrata».\n\nLa quinta generazione è spesso utilizzata come etichetta didattica per molecole con attività verso MRSA. Non va interpretata come un insieme che comprende ogni proprietà delle generazioni precedenti. Nel confronto, passa dalla domanda sul bersaglio a quella sull’accesso e sugli enzimi: un miglior riconoscimento di una PBP non elimina gli altri ostacoli."
+    },
+    {
+      "id": "cefalosporine-sicurezza",
+      "title": "Sede, funzione renale e allergia: il contesto modifica il significato",
+      "refs": [
+        "CEPH-KATZ",
+        "CEPH-RANG",
+        "CEPH-DAB",
+        "CEPH-APP",
+        "ceph-cdc-allergy",
+        "ceph-cefepime-uk",
+        "ceph-ceftriaxone-uk"
+      ],
+      "text": "La stessa classificazione non stabilisce come un antibiotico si distribuisca e venga eliminato. La presenza nel liquor, per esempio, dipende dal composto e dalle condizioni della barriera. Non equivale a un’indicazione universale per la meningite. Le tabelle storiche descrivono un contesto didattico; per l’impiego occorrono prodotto, patogeno, popolazione e raccomandazioni pertinenti. Questo percorso non propone un algoritmo di trattamento della meningite.\n\nPer cefepime, la funzione renale collega eliminazione e sicurezza: una ridotta eliminazione può prolungare l’esposizione e contribuire alla neurotossicità. Nel prodotto consultato sono descritti encefalopatia e convulsioni. La lezione non consiste nell’attribuire una dose a una classe di pazienti, ma nel riconoscere che bersaglio batterico e rischio nell’ospite sono livelli differenti. Il numero della generazione non riassume entrambi.\n\nAnche «allergia alla penicillina» richiede una descrizione dell’evento. I CDC distinguono intolleranza, reazioni immediate e forme ritardate gravi; queste ultime richiedono valutazione specialistica e non un comune percorso di provocazione. Le fonti di prodotto conservano le proprie controindicazioni. Non è corretto dedurre dal solo anello β-lattamico né un divieto indistinto di tutte le cefalosporine per qualsiasi sintomo, né la sicurezza del cambio di farmaco.\n\nCeftriaxone aggiunge cautele specifiche per neonati, bilirubina e calcio endovenoso. Sono proprietà del prodotto e della popolazione, non effetti ricavabili dal meccanismo sulle PBP. Per studiare una scheda, separa quindi quattro livelli: interazione molecolare, attività microbiologica, esposizione nella sede e condizioni di sicurezza. La scheda è più utile quando rende visibili i passaggi ancora da verificare."
     }
   ],
   "drugs": [],
@@ -333,6 +382,22 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Una PBP modificata e una β-lattamasi sono lo stesso ostacolo?",
       "answer": "No: la prima cambia il bersaglio dell’antibiotico; la seconda può inattivare il farmaco. L’inibitore non ripara automaticamente la PBP."
+    },
+    {
+      "question": "Ceftriaxone e ceftazidime sono intercambiabili perché entrambi di terza generazione?",
+      "answer": "No. Il confronto con Pseudomonas aeruginosa evidenzia un limite diverso di spettro; servono molecola, isolato e contesto."
+    },
+    {
+      "question": "Indurre poco ampC equivale a resistere alla sua idrolisi?",
+      "answer": "No. Produzione dell’enzima e capacità di idrolizzare il farmaco sono proprietà distinte."
+    },
+    {
+      "question": "L’interazione con PBP2a dimostra efficacia clinica per ogni infezione da MRSA?",
+      "answer": "No. Bersaglio, sensibilità, sede ed evidenza clinica sono livelli distinti; ceftarolina fosamil è inoltre il profarmaco della componente attiva."
+    },
+    {
+      "question": "La generazione stabilisce da sola il rischio allergico o neurologico?",
+      "answer": "No. Contano il medicinale, la storia della reazione, la funzione d’organo e le condizioni del paziente."
     }
   ],
   "references": [
@@ -560,13 +625,69 @@ export const THEORY_CELL_WALL = {
       "title": "IDSA AMR Guidance2026",
       "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
       "detail": "Pubblicata30/07/2026; letta domanda1.4 completa. Non intera guida o studi sottostanti. Contesto statunitense."
+    },
+    {
+      "id": "CEPH-KATZ",
+      "title": "Katzung · cefalosporine",
+      "detail": "IX italiana 2014 / XII originale 2012. Lettura completa PDF 915–920, stampa 895–900; integrazione selettiva 915–916 e 918–919. Esclusi dosi, breakpoint, percentuali allergiche e disponibilità storica."
+    },
+    {
+      "id": "CEPH-RANG",
+      "title": "Rang & Dale · cefalosporine",
+      "detail": "VIII italiana 2016 / originale 2015. PDF 958 già letto e ispezionato nel lotto penicilline; riutilizzato senza nuova copertura. Esclusa stima storica di allergia crociata."
+    },
+    {
+      "id": "CEPH-DAB",
+      "title": "FarmacologiaII · diapositive AA 2026–27",
+      "detail": "PDF 86–90 letti e ispezionati; integrazione selettiva 87–90. Tabelle generazionali riconciliate con libro e fonti di prodotto: nessuno spettro assegnato indiscriminatamente a una generazione."
+    },
+    {
+      "id": "CEPH-APP",
+      "title": "FarmacologiaII · appunti AA 2024–25",
+      "detail": "Lezione 3 del 14/10/2024, PDF 38/stampa 37. Completata pagina precedentemente parziale; diagramma duplicato della diapositiva 88, non contato due volte. Contrasti su Pseudomonas e allergia mantenuti nel registro."
+    },
+    {
+      "id": "ceph-ceftaz-uk",
+      "title": "Ceftazidime 1 g · hameln pharma · iniettabile",
+      "url": "https://www.medicines.org.uk/emc/product/101952/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.4, 5.1; nessuna posologia trasferita; Testo 13/06/2025; emc 10/03/2026; consultato 30/11/2026."
+    },
+    {
+      "id": "ceph-cefepime-uk",
+      "title": "Renapime 2 g · Renascience · iniettabile",
+      "url": "https://www.medicines.org.uk/emc/product/9672/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.4, 5.1 (meccanismo e resistenza); Testo 02/09/2025; emc 11/11/2025; consultato 30/11/2026."
+    },
+    {
+      "id": "ceph-zinforo-eu",
+      "title": "Zinforo · ceftarolina fosamil · infusione",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/zinforo-epar-product-information_en.pdf",
+      "detail": "RCP §§4.1, 4.3–4.4, 5.1 (meccanismo, resistenza e limiti di spettro); Informazioni di prodotto EMA aggiornate 09/09/2025; consultate 30/11/2026."
+    },
+    {
+      "id": "ceph-ceftriaxone-uk",
+      "title": "Ceftriaxone 1 g · AS Kalceks · iniettabile",
+      "url": "https://www.medicines.org.uk/emc/product/15100/smpc",
+      "detail": "SmPC §§4.3, 4.4 (ipersensibilità e calcio), 5.1 (meccanismo, resistenza e specie resistenti); Testo 13/07/2026; emc 03/08/2026; consultato 30/11/2026."
+    },
+    {
+      "id": "ceph-idsa-2026",
+      "title": "IDSA · AMR Guidance 2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "detail": "Domande 2.2–2.3: induzione e idrolisi AmpC, cefepime, limite ESBL; Aggiornamento 30/07/2026; sezioni selezionate consultate 30/11/2026."
+    },
+    {
+      "id": "ceph-cdc-allergy",
+      "title": "CDC · Penicillin Allergy",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/penicillin-allergy.htm",
+      "detail": "Cross-Reactivity with Cephalosporins; Recommendations; nessun protocollo trasferito; STI Guidelines 2021; pagina rivista 21/09/2022, consultata 30/11/2026."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-11-30",
-  "readingManifest": "./data/inhibitors-reading.json",
-  "coverage": "Registri precedenti conservati. In questo lotto:6 nuove pagine complete (5diapositive e1pagina di libro),7ispezioni visive inclusa una pagina già parziale che resta tale;3 nuove pagine con passaggi integrati. Fonti cliniche: sezioni selezionate di prodotti UK e domanda1.4 della guida IDSA2026. Nessun corso o libro dichiarato interamente letto; revisione clinica indipendente aperta.",
+  "readingManifest": "./data/cephalosporins-reading.json",
+  "coverage": "Registri precedenti conservati. In questo lotto: 11 nuove pagine lette integralmente e una pagina prima parziale completata, tutte controllate visivamente; una pagina di Rang già letta riutilizzata senza ricontarla. Dieci posizioni di fonte integrate selettivamente. Il diagramma inferiore degli appunti duplica una diapositiva. Fonti ufficiali: sezioni selezionate di prodotti UK/UE, domande 2.2–2.3 IDSA 2026 e pagina CDC sulle allergie. Nessun libro o corso dichiarato interamente letto; revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -615,6 +736,22 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL777",
       "label": "CLAVULANIC ACID"
+    },
+    {
+      "id": "CHEMBL161",
+      "label": "CEFTRIAXONE"
+    },
+    {
+      "id": "CHEMBL44354",
+      "label": "CEFTAZIDIME"
+    },
+    {
+      "id": "CHEMBL186",
+      "label": "CEFEPIME"
+    },
+    {
+      "id": "CHEMBL501122",
+      "label": "CEFTAROLINE FOSAMIL"
     }
   ],
   "relatedExistingChapterIds": [
@@ -623,5 +760,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 5606
+  "wordCount": 6557
 };

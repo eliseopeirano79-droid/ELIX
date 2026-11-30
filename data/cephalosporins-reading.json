@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "batch": "cephalosporin-comparison",
+  "checkedAt": "2026-11-30",
+  "previousReadingManifest": "data/inhibitors-reading.json",
+  "newReadPdfPages": 11,
+  "previousPartialPagesCompleted": 1,
+  "fullTextCompletionsThisBatch": 12,
+  "newVisualInspections": 12,
+  "newlyIntegratedPdfPages": 10,
+  "reusedPreviouslyReadPages": 1,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "allContentsRead": false,
+      "partialPages": [],
+      "editorialReviewCompleted": true,
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive AA 2026–27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "extractedPages": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "fullTextReadPages": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "visuallyCheckedPages": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "integratedPages": [
+        87,
+        88,
+        89,
+        90
+      ],
+      "readNotIntegratedPages": [
+        86
+      ],
+      "printedPages": [],
+      "newlyReadTextPages": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "previousPartialPagesCompleted": [],
+      "reusedPreviouslyReadPages": [],
+      "newlyVisuallyCheckedPages": [
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "allContentsRead": false,
+      "partialPages": [],
+      "editorialReviewCompleted": true,
+      "id": "KATZ",
+      "title": "Katzung IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "extractedPages": [
+        915,
+        916,
+        917,
+        918,
+        919,
+        920
+      ],
+      "fullTextReadPages": [
+        915,
+        916,
+        917,
+        918,
+        919,
+        920
+      ],
+      "visuallyCheckedPages": [
+        915,
+        916,
+        917,
+        918,
+        919,
+        920
+      ],
+      "integratedPages": [
+        915,
+        916,
+        918,
+        919
+      ],
+      "readNotIntegratedPages": [
+        917,
+        920
+      ],
+      "printedPages": [
+        895,
+        896,
+        897,
+        898,
+        899,
+        900
+      ],
+      "newlyReadTextPages": [
+        915,
+        916,
+        917,
+        918,
+        919,
+        920
+      ],
+      "previousPartialPagesCompleted": [],
+      "reusedPreviouslyReadPages": [],
+      "newlyVisuallyCheckedPages": [
+        915,
+        916,
+        917,
+        918,
+        919,
+        920
+      ]
+    },
+    {
+      "allContentsRead": false,
+      "partialPages": [],
+      "editorialReviewCompleted": true,
+      "id": "FII-B",
+      "title": "Farmacologia II · appunti AA 2024–25, lezione 3 del 14/10/2024",
+      "sha256": "507f96d4b65f15159c912ed9d9d666fcc60e560c42f205f8e48cf82963ce4f39",
+      "extractedPages": [
+        38
+      ],
+      "fullTextReadPages": [
+        38
+      ],
+      "visuallyCheckedPages": [
+        38
+      ],
+      "integratedPages": [
+        38
+      ],
+      "readNotIntegratedPages": [],
+      "printedPages": [
+        37
+      ],
+      "newlyReadTextPages": [],
+      "previousPartialPagesCompleted": [
+        38
+      ],
+      "reusedPreviouslyReadPages": [],
+      "newlyVisuallyCheckedPages": [
+        38
+      ]
+    },
+    {
+      "allContentsRead": false,
+      "partialPages": [],
+      "editorialReviewCompleted": true,
+      "id": "RANG",
+      "title": "Rang & Dale VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "extractedPages": [
+        958
+      ],
+      "fullTextReadPages": [
+        958
+      ],
+      "visuallyCheckedPages": [
+        958
+      ],
+      "integratedPages": [
+        958
+      ],
+      "readNotIntegratedPages": [],
+      "printedPages": [],
+      "newlyReadTextPages": [],
+      "previousPartialPagesCompleted": [],
+      "reusedPreviouslyReadPages": [
+        958
+      ],
+      "newlyVisuallyCheckedPages": []
+    }
+  ],
+  "duplicateFigure": {
+    "positions": [
+      "DAB:88",
+      "FII-B:38 lower diagram"
+    ],
+    "countedAsTwoOriginalFigures": false
+  },
+  "officialSources": [
+    {
+      "id": "ceph-ceftaz-uk",
+      "product": "Ceftazidime 1 g · hameln pharma · iniettabile",
+      "url": "https://www.medicines.org.uk/emc/product/101952/smpc",
+      "section": "SmPC §§4.1, 4.3–4.4, 5.1; nessuna posologia trasferita",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 13/06/2025; emc 10/03/2026; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "ceph-cefepime-uk",
+      "product": "Renapime 2 g · Renascience · iniettabile",
+      "url": "https://www.medicines.org.uk/emc/product/9672/smpc",
+      "section": "SmPC §§4.1, 4.3–4.4, 5.1 (meccanismo e resistenza)",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 02/09/2025; emc 11/11/2025; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "ceph-zinforo-eu",
+      "product": "Zinforo · ceftarolina fosamil · infusione",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/zinforo-epar-product-information_en.pdf",
+      "section": "RCP §§4.1, 4.3–4.4, 5.1 (meccanismo, resistenza e limiti di spettro)",
+      "jurisdiction": "Unione europea",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Informazioni di prodotto EMA aggiornate 09/09/2025; consultate 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "ceph-ceftriaxone-uk",
+      "product": "Ceftriaxone 1 g · AS Kalceks · iniettabile",
+      "url": "https://www.medicines.org.uk/emc/product/15100/smpc",
+      "section": "SmPC §§4.3, 4.4 (ipersensibilità e calcio), 5.1 (meccanismo, resistenza e specie resistenti)",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 13/07/2026; emc 03/08/2026; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "ceph-idsa-2026",
+      "product": "IDSA · AMR Guidance 2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "section": "Domande 2.2–2.3: induzione e idrolisi AmpC, cefepime, limite ESBL",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Aggiornamento 30/07/2026; sezioni selezionate consultate 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "ceph-cdc-allergy",
+      "product": "CDC · Penicillin Allergy",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/penicillin-allergy.htm",
+      "section": "Cross-Reactivity with Cephalosporins; Recommendations; nessun protocollo trasferito",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "STI Guidelines 2021; pagina rivista 21/09/2022, consultata 30/11/2026.",
+      "fullDocumentRead": false
+    }
+  ],
+  "conflicts": [
+    {
+      "issue": "Cefadroxil classificato in II nella diapositiva 87, in I nel diagramma 88.",
+      "resolution": "Confrontato Katzung 915–916: nessuna classificazione erronea trasferita; non aggiunta una scheda cefadroxil."
+    },
+    {
+      "issue": "Spettro assegnato alla generazione; appunti discordanti su Pseudomonas nella quinta.",
+      "resolution": "Proprietà riferite alla singola molecola. Ceftarolina distinta da ceftobiprolo, che non è stato riesaminato; nessun antibiotico veterinario importato dal diagramma."
+    },
+    {
+      "issue": "Esclusione di tutte le cefalosporine per qualsiasi allergia alle penicilline e percentuali storiche nei libri.",
+      "resolution": "Nessuna percentuale o divieto indistinto trasferiti. Distinti storia della reazione, controindicazioni di prodotto e valutazione specialistica secondo CDC; nessun protocollo di provocazione."
+    },
+    {
+      "issue": "Tutte le cefalosporine di III presentate come terapia per meningite.",
+      "resolution": "Separati distribuzione nel liquor, indicazione di prodotto e patogeno; nessun algoritmo clinico. NICE NG240 non accessibile integralmente (403), quindi non usato per raccomandazioni."
+    },
+    {
+      "issue": "Stabilità AmpC interpretata come copertura di ogni beta-lattamasi.",
+      "resolution": "Domande IDSA 2.2–2.3: distinti induzione, idrolisi e coesistenza di ESBL; nessuna posologia o breakpoint trasferito."
+    },
+    {
+      "issue": "Riconoscimento PBP2a interpretato come efficacia in ogni infezione MRSA.",
+      "resolution": "RCP Zinforo distingue indicazioni e assenza di esperienza nella polmonite comunitaria da MRSA."
+    }
+  ],
+  "limits": [
+    "Nessuna revisione clinica indipendente né lettura degli studi sottostanti alla guida IDSA.",
+    "Nessuna nuova posologia, disponibilità italiana o profilo PK verificati.",
+    "DAB 86, Katzung 917 e 920 letti per contesto ma non integrati.",
+    "FII-B 38 completata; figura duplicata non aggiunge una seconda figura originale."
+  ],
+  "nextInterval": {
+    "source": "DAB",
+    "pages": [
+      91,
+      95
+    ],
+    "status": "not_started"
+  }
+}
