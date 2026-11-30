@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "batch": "cephalosporin-pathways",
+  "checkedAt": "2026-11-30",
+  "previousReadingManifest": "data/cephalosporins-reading.json",
+  "newReadPdfPages": 5,
+  "newPartialPages": 1,
+  "newVisualInspections": 6,
+  "reusedPreviouslyReadPages": 3,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "fullTextReadPages": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "visuallyCheckedPages": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "imageOnlyPages": [
+        92
+      ],
+      "imageOnlyTextReadPages": [
+        92
+      ],
+      "integratedPages": [
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "partialPages": [],
+      "allContentsRead": false
+    },
+    {
+      "id": "FII-B",
+      "title": "Farmacologia II · appunti AA2024–25, lezione3 del14/10/2024",
+      "sha256": "507f96d4b65f15159c912ed9d9d666fcc60e560c42f205f8e48cf82963ce4f39",
+      "fullTextReadPages": [],
+      "partialPages": [
+        39
+      ],
+      "narrativeTextReadPages": [
+        39
+      ],
+      "visuallyCheckedPages": [
+        39
+      ],
+      "printedPages": [
+        38
+      ],
+      "integratedPages": [],
+      "integratedExcerpts": [
+        {
+          "page": 39,
+          "part": "Paragrafo cefiderocol: contrasto con spettro universale e classificazione di quinta generazione."
+        }
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "KATZ",
+      "title": "Katzung IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "reusedPreviouslyReadPages": [
+        915,
+        916
+      ],
+      "printedPages": [
+        895,
+        896
+      ],
+      "newlyReadTextPages": [],
+      "originalHashRecheckedThisBatch": false,
+      "allContentsRead": false
+    },
+    {
+      "id": "RANG",
+      "title": "Rang & Dale VIII italiana2016 / originale2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "reusedPreviouslyReadPages": [
+        958
+      ],
+      "newlyReadTextPages": [],
+      "originalHashRecheckedThisBatch": false,
+      "allContentsRead": false
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "path-cefalexin-uk",
+      "product": "Keflex / Cefalexin 500 mg · Flynn Pharma · capsule",
+      "url": "https://www.medicines.org.uk/emc/product/9141/smpc",
+      "section": "SmPC §§2, 4.1, 4.3–4.5, 5.1–5.2; nessuna posologia trasferita",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 02/06/2025; emc 05/06/2025; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "path-cefuroxime-uk",
+      "product": "Cefuroxime 250 mg · Sandoz · compresse di cefuroxima axetil",
+      "url": "https://www.medicines.org.uk/emc/product/426/smpc",
+      "section": "SmPC §§4.1, 4.3–4.5, 5.1 (resistenze), 5.2; nessuna conversione fra formulazioni",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Testo 25/03/2025; emc 28/10/2025; consultato 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "path-fetcroja-eu",
+      "product": "Fetcroja · cefiderocol · infusione",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/fetcroja-epar-product-information_en.pdf",
+      "section": "RCP §§4.1, 4.3–4.4, 5.1 (meccanismo e resistenza), 5.2 (distribuzione, biotrasformazione, eliminazione)",
+      "jurisdiction": "Unione europea",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Informazioni di prodotto EMA aggiornate 21/07/2026; sezioni selezionate consultate 30/11/2026.",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "path-idsa-crab",
+      "product": "IDSA · AMR Guidance 2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "section": "Domanda 5.3: cefiderocol nelle infezioni invasive da A. baumannii resistente ai carbapenemi",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-11-30",
+      "sourceVersion": "Aggiornamento 30/07/2026; domanda 5.3 letta il 30/11/2026. Studi sottostanti non riesaminati.",
+      "fullDocumentRead": false
+    }
+  ],
+  "conflicts": [
+    {
+      "issue": "Cefiderocol descritto come efficace su tutto e come quinta generazione.",
+      "resolution": "Meccanismo sideroforo, spettro Gram-negativo e possibili resistenze separati; indicazione e limiti UE/IDSA espliciti."
+    },
+    {
+      "issue": "Matrice a semaforo interpretata come sensibilità invariabile.",
+      "resolution": "Non riprodotta: il laboratorio mostra ostacoli qualitativi, senza MIC, probabilità o previsione terapeutica."
+    },
+    {
+      "issue": "Intervalli PK generali applicati all’intera classe.",
+      "resolution": "Due profili legati a prodotto, via, sostanza misurata e popolazione; niente percentuale di biodisponibilità dedotta."
+    },
+    {
+      "issue": "Pagina95 attribuisce genericamente anaerobi alla seconda generazione e definisce aerobi Peptostreptococcus/Clostridium.",
+      "resolution": "Non trasferita la generalizzazione. Katzung916 distingue cefamicine; lo SmPC cefuroxima identifica B.fragilis come resistente."
+    },
+    {
+      "issue": "Cefalexin Sandoz UK3998 include Listeria in un elenco generico.",
+      "resolution": "Documento individuato ma non adottato per la sintesi. La scheda usa Flynn9141 e non pubblica un elenco indiscriminato di sensibilità."
+    }
+  ],
+  "duplicateFigure": {
+    "positions": [
+      "DAB:92",
+      "FII-B:39 matrice inferiore"
+    ],
+    "countedAsTwoOriginalFigures": false
+  },
+  "limits": [
+    "FII-B39 resta parziale per la tabella posologica: non dichiarata lettura integrale.",
+    "Nessun PDF, figura o trascrizione riprodotti.",
+    "Nessuna nuova dose, breakpoint, algoritmo clinico o disponibilità italiana verificati.",
+    "Revisione clinica indipendente aperta; studi citati da IDSA non riesaminati.",
+    "News già controllate nel ciclo precedente:13 preservate, nessun articolo ricontato."
+  ],
+  "nextInterval": {
+    "source": "DAB",
+    "pages": [
+      96,
+      100
+    ],
+    "status": "not_started"
+  },
+  "reviewScope": "Confronto editoriale mirato di testi, denominatori PK, identità e limiti delle fonti; singolo integratore, nessuna revisione clinica indipendente."
+}

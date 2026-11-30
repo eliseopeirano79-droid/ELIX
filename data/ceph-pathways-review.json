@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-30",
+  "independentClinicalReview": false,
+  "editorialReviewCompleted": true,
+  "moduleSha256": "2e11e9ec5383dc3e3706109f5e020ab50a4bf3967c7a60da0a051d507e0ed0b1",
+  "newSections": [
+    "cefalosporine-due-ingressi",
+    "cefalosporine-pk-contesto",
+    "cefalosporine-sideroforo"
+  ],
+  "previousSectionsPreserved": 24,
+  "previousChecksPreserved": 26,
+  "reviewScope": "Confronto editoriale mirato di testi, denominatori PK, identità e limiti delle fonti; singolo integratore, nessuna revisione clinica indipendente."
+}

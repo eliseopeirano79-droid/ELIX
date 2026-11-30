@@ -1,35 +1,48 @@
 {
   "schemaVersion": 1,
-  "batch": "cephalosporin-comparison",
+  "batch": "cephalosporin-pathways",
   "status": "locally_verified_awaiting_ci_and_publication",
-  "baseCommit": "151a8805febd9efbb252ecff0d9882ea835a721b",
-  "candidateRelease": "0.142.0",
+  "baseCommit": "d7053c80c52f7982e7f000ee1213dc080db04d7a",
+  "candidateRelease": "0.143.0",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "lastVerifiedRelease": "0.141.1",
+  "lastVerifiedRelease": "0.142.0",
+  "branch": "feat/cephalosporin-pathways",
   "scope": [
-    "Tre nuove sintesi su identità già presenti: ceftazidime, cefepime, ceftarolina fosamil.",
-    "Ampliamento della sintesi ceftriaxone già presente; nessuna duplicazione del suo profilo PK.",
-    "Confronto interattivo con tre domande su spettro, enzimi e PBP2a; ampliamento del capitolo della parete."
+    "Tre nuove sintesi su identità già presenti: cefalexina, cefuroxima axetil, cefiderocol.",
+    "Due profili PK legati a prodotto, via, sostanza e popolazione;12 campi.",
+    "Laboratorio animato: assorbimento e attivazione del profarmaco, ingresso sideroforo e tre ostacoli batterici;3 sezioni aggiunte al capitolo."
   ],
-  "plannedChanges": {
+  "changes": {
     "newIdentities": 0,
     "newDrugSummaries": 3,
-    "expandedDrugSummaries": 1,
-    "newProductPKContexts": 0,
+    "expandedDrugSummaries": 0,
+    "newProductPKContexts": 2,
+    "newPKFields": 12,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
-    "newInteractiveComparisons": 1,
+    "newInteractiveLabs": 1,
     "newNews": 0
   },
+  "counts": {
+    "identities": 4226,
+    "editorial": 115,
+    "productPKContexts": 74,
+    "pkFields": 444,
+    "targetProfiles": 37,
+    "chapters": 67,
+    "extendedChapters": 27,
+    "briefChapters": 40,
+    "news": 13,
+    "importedLabelsWithoutEditorial": 91
+  },
   "reading": {
-    "newReadPdfPages": 11,
-    "previousPartialPagesCompleted": 1,
-    "newVisualInspections": 12,
-    "reusedPreviouslyReadPages": 1,
-    "newlyIntegratedPdfPages": 10,
+    "newReadPdfPages": 5,
+    "newPartialPages": 1,
+    "newVisualInspections": 6,
+    "reusedPreviouslyReadPages": 3,
     "fullCorpusRead": false,
     "clinicalValidation": false
   },
@@ -38,55 +51,39 @@
     "Deploy e funzionamento online"
   ],
   "limits": [
-    "Nessuna nuova indicazione di disponibilità italiana, dose, breakpoint o protocollo allergologico.",
-    "NICE NG240: pagina e PDF non accessibili (403); solo reperimento, nessuna lettura completa o algoritmo di meningite dichiarato.",
-    "Katzung e Rang storici: esclusi regimi, percentuali di allergia e liste indiscriminate di spettro.",
-    "Ceftarolina fosamil distinta da ceftarolina attiva; attività PBP2a non equivale a prova clinica per ogni infezione MRSA."
+    "FII-B39 resta parziale per la tabella posologica: non dichiarata lettura integrale.",
+    "Nessun PDF, figura o trascrizione riprodotti.",
+    "Nessuna nuova dose, breakpoint, algoritmo clinico o disponibilità italiana verificati.",
+    "Revisione clinica indipendente aperta; studi citati da IDSA non riesaminati.",
+    "News già controllate nel ciclo precedente:13 preservate, nessun articolo ricontato."
   ],
-  "counts": {
-    "identities": 4226,
-    "editorial": 112,
-    "productPKContexts": 72,
-    "pkFields": 432,
-    "targetProfiles": 37,
-    "chapters": 67,
-    "extendedChapters": 27,
-    "briefChapters": 40,
-    "news": 13,
-    "importedLabelsWithoutEditorial": 91
-  },
   "nextInterval": {
     "source": "DAB",
     "pages": [
-      91,
-      95
+      96,
+      100
     ],
     "status": "not_started"
   },
-  "updatedAt": "2026-11-30T20:16:35.656657+00:00",
-  "branch": "feat/cephalosporin-comparison",
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 3,
-    "expandedDrugSummaries": 1,
-    "newProductPKContexts": 0,
-    "newTargetProfiles": 0,
-    "newChapters": 0,
-    "expandedChapters": 1,
-    "newInteractiveComparisons": 1,
-    "newNews": 0
-  },
-  "outputDirectory": "../../outputs/ELIX-cephalosporins-2026-11-30",
+  "updatedAt": "2026-11-30T21:10:32.512222+00:00",
+  "outputDirectory": "../../outputs/ELIX-antibiotic-pathway-2026-11-30",
   "verification": {
-    "dataValidators": 59,
+    "dataValidators": 60,
+    "independentClinicalReview": false,
     "browserMatrix": 8,
     "chapterMatrix": 8,
     "brandingMatrix": 16,
+    "regressionLabs": [
+      "PBP",
+      "penicilline",
+      "inibitori",
+      "confronto cefalosporine"
+    ],
     "offline": true,
-    "realUpgrade": "0.141.1 → 0.142.0",
+    "realUpgrade": "0.142.0 → 0.143.0",
     "savedDataPreserved": true,
     "previousContentPreserved": true,
-    "independentClinicalReview": false,
+    "continuousAnimation": true,
     "slowCatalogPreservesInteraction": true
   }
 }
