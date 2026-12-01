@@ -376,6 +376,48 @@ export const THEORY_CELL_WALL = {
         "safety-ceftriaxone-uk"
       ],
       "text": "Due avvertenze possono riguardare lo stesso medicinale senza descrivere lo stesso processo. Nel caso della ceftriaxone, il confronto fra calcio e bilirubina permette di riconoscere una differenza essenziale: formazione di un precipitato e competizione per un legame proteico. Non sono sinonimi di allergia e non derivano dal semplice numero della generazione.\n\nIl prodotto UK consultato controindica ceftriaxone nei neonati fino a 28 giorni che richiedono, o potrebbero richiedere, calcio endovenoso, per il rischio di precipitazione. Un altro gruppo di controindicazioni riguarda i prematuri fino a età postmestruale di 41 settimane e i neonati a termine fino a 28 giorni con condizioni che compromettono il legame della bilirubina, fra cui iperbilirubinemia, ittero, ipoalbuminemia o acidosi. La fonte distingue questi contesti; il disegno non li riduce a una generica interazione con qualsiasi alimento contenente calcio.\n\nNella prima scena due sostanze possono formare un sale poco solubile. Nella seconda la ceftriaxone può spiazzare bilirubina dai siti di legame all’albumina: la sostanza liberata è la bilirubina. La frazione libera di un composto e quella di un altro devono restare distinte. Le posizioni e le distanze disegnate sono simboliche e non rappresentano affinità misurate.\n\nQuesto esempio collega farmacocinetica e sicurezza senza costruire una regola terapeutica. Una buona spiegazione identifica la sostanza, il processo e la popolazione; una decisione sulla somministrazione richiede inoltre tutte le condizioni del prodotto e la valutazione clinica. Le istruzioni per miscelazione, linee infusionali e somministrazione sequenziale non sono ricostruite a partire dall’animazione."
+    },
+    {
+      "id": "carbapenemi-tre-enzimi",
+      "title": "Imipenem, cilastatina e relebactam: distinguere tre enzimi",
+      "refs": [
+        "KATZ-PARETE",
+        "DAB-CARB",
+        "carb-recarbrio-uk"
+      ],
+      "text": "Per comprendere una combinazione occorre identificare, per ogni componente, la proteina con cui interagisce e la sede della reazione. Imipenem è l’antibiotico: raggiunge PBP batteriche e ostacola la costruzione del peptidoglicano. Il suo substrato concorrente appartiene alla via della parete; la conseguenza riguarda il batterio in crescita.\n\nLa cilastatina agisce invece sulla deidropeptidasi renale DHP-I dell’ospite. L’enzima può aprire l’anello di imipenem e inattivarlo durante il passaggio renale. Ridurre questa trasformazione protegge l’antibiotico dal metabolismo: non aggiunge una seconda azione sulla parete e non neutralizza una carbapenemasi batterica. La distinzione fra ospite e microrganismo evita di chiamare ogni componente della combinazione un antibiotico.\n\nRelebactam affronta un terzo problema: alcune β-lattamasi batteriche possono inattivare imipenem. Il suo spettro comprende enzimi di classe A, inclusa KPC, e C, inclusa AmpC. La protezione non si estende alle metallo-β-lattamasi di classe B, come NDM, né alle carbapenemasi di classe D. Un enzima inibito non garantisce comunque il risultato microbiologico: accesso, altri enzimi e sensibilità del bersaglio contribuiscono all’esito.\n\nNel laboratorio cambia una sola relazione per volta: imipenem–PBP, cilastatina–DHP-I, relebactam–KPC e relebactam–NDM. Il prodotto triplo contiene tutti e tre i componenti; scrivere soltanto imipenem/relebactam può essere utile per una prova microbiologica, ma omette cilastatina quando si descrive il medicinale. Il modello non riproduce geometrie molecolari sperimentali e non assegna sensibilità a un isolato."
+    },
+    {
+      "id": "carbapenemi-spettro-pk",
+      "title": "Ertapenem e meropenem: separare spettro, legame ed esposizione",
+      "refs": [
+        "KATZ-PARETE",
+        "DAB-CARB",
+        "carb-invanz-uk",
+        "carb-meronem-uk",
+        "carb-idsa-2026"
+      ],
+      "text": "La famiglia dei carbapenemi non rappresenta una copertura identica. La lacuna di ertapenem verso Pseudomonas aeruginosa è un esempio istruttivo: non può essere colmata deducendo attività dal nome della classe. Meropenem può avere attività verso questo microrganismo, ma la resistenza acquisita resta possibile. La conoscenza della specie e quella della sensibilità dell’isolato sono livelli diversi. Anche MRSA non diventa un bersaglio coperto semplicemente scegliendo un carbapeneme ad ampio spettro.\n\nIl confronto farmacocinetico richiede un’altra domanda. Nei contesti adulti selezionati, meropenem presenta legame proteico basso ed emivita di circa un’ora; ertapenem ha legame elevato, dipendente dalla concentrazione, ed emivita di circa quattro ore. Questi valori non sono una graduatoria di efficacia e non definiscono da soli una frequenza di somministrazione. Le schede PK mantengono formulazione, popolazione e sostanza misurata accanto al dato.\n\nUn legame più elevato non significa necessariamente esposizione libera più robusta nel paziente critico. IDSA 2026, nella domanda sulle infezioni ESBL extraurinarie, preferisce meropenem o imipenem nei pazienti critici o con ipoalbuminemia, discutendo la variabilità farmacocinetica di ertapenem e limiti delle prove cliniche. Il richiamo appartiene a quel contesto: non è una prescrizione universale per qualunque infezione.\n\nAnche il recupero urinario richiede precisione. Il totale di farmaco e derivati non equivale alla quota di antibiotico immodificato. Inoltre la descrizione storica di ertapenem come non degradato dalla DHP-I è troppo assoluta: lo SmPC identifica proprio un derivato ad anello aperto formato attraverso questo enzima. Non richiedere cilastatina e non subire alcuna trasformazione sono affermazioni differenti."
+    },
+    {
+      "id": "carbapenemi-valproato",
+      "title": "Carbapenemi e valproato: un’interazione di esposizione",
+      "refs": [
+        "DAB-CARB",
+        "carb-recarbrio-uk",
+        "carb-meronem-uk",
+        "carb-invanz-uk"
+      ],
+      "text": "Un’interazione farmacologica può compromettere una terapia agendo sulla disponibilità del farmaco, senza antagonizzarne direttamente il bersaglio. La riduzione delle concentrazioni di valproato durante co-somministrazione con un carbapeneme appartiene a questo problema: può favorire la perdita del controllo delle crisi. Va distinta dal rischio neurologico proprio dell’antibiotico, che può essere influenzato anche dalla funzione renale.\n\nIl percorso schematico parte dalla coniugazione del valproato a glucuronide. Una quota del derivato può essere riconvertita al composto iniziale. Il documento del prodotto triplo richiama studi sperimentali secondo cui i carbapenemi possono ridurre questo ritorno; descrive tuttavia il meccanismo dell’interazione come non completamente chiarito. Perciò il laboratorio mostra un’ipotesi di riciclo ridotto, senza trasformarla in una spiegazione umana unica e definitivamente provata.\n\nLa diminuzione dell’esposizione può essere rapida e ampia. Una curva disegnata in una lezione aiuta a riconoscere la direzione del cambiamento, ma non stabilisce il tempo di recupero o la concentrazione di una persona. Quantità simboliche, durata dei fotogrammi e frecce dell’app non sono misure biologiche.\n\nI prodotti consultati sconsigliano la co-somministrazione. Da questo modello non segue un algoritmo per aumentare il valproato, scegliere un altro anticonvulsivante o gestire una crisi. Il punto didattico è riconoscere perché una protezione antibatterica desiderata e il mantenimento dell’esposizione a un altro farmaco siano obiettivi diversi, da valutare nel contesto clinico completo."
+    },
+    {
+      "id": "carbapenemi-stabilita",
+      "title": "Emivita nel paziente e stabilità nella soluzione",
+      "refs": [
+        "DAB-CARB",
+        "carb-meronem-uk"
+      ],
+      "text": "Prima di raggiungere il paziente, un antibiotico ricostituito si trova in una soluzione. Dopo la somministrazione, si distribuisce e viene eliminato dall’organismo. La stabilità della preparazione e l’emivita plasmatica descrivono dunque processi differenti: una soluzione chimicamente degradata non diventa adeguata perché si prolunga l’infusione, e un’emivita breve non dimostra che la soluzione sia instabile.\n\nPer un β-lattamico il tempo durante il quale l’esposizione supera la MIC aiuta a ragionare sulla farmacodinamica. Prolungare l’ingresso può modificare il profilo temporale, ma l’esito dipende anche da concentrazione effettivamente disponibile, clearance, microrganismo e sito. Non è corretto trasferire una percentuale preclinica come obiettivo universale per tutti i pazienti: lo SmPC di Meronem distingue espressamente il risultato dei modelli dalla sua validazione clinica.\n\nLa stabilità dopo ricostituzione dipende da prodotto, diluente, concentrazione, temperatura e tempo. Lo stesso documento separa bolo e infusione, e distingue soluzione salina da glucosata. Anche la stabilità chimico-fisica non dimostra di per sé sicurezza microbiologica della preparazione. Una curva sperimentale di degradazione, senza le condizioni dello studio, non autorizza una durata generica della sacca o dell’elastomero.\n\nIl laboratorio resta quindi qualitativo e le schede non propongono procedure di preparazione. Il confronto utile è concettuale: conservare il composto attivo prima della somministrazione, ottenere un’esposizione adeguata dopo la somministrazione e verificare la sensibilità batterica sono tre requisiti collegati, ma nessuno sostituisce gli altri."
     }
   ],
   "drugs": [],
@@ -521,6 +563,22 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Nella scena ceftriaxone–albumina quale sostanza viene liberata?",
       "answer": "La bilirubina. È un processo diverso dalla precipitazione di ceftriaxone con calcio endovenoso."
+    },
+    {
+      "question": "Perché cilastatina non sostituisce relebactam?",
+      "answer": "Agisce sulla DHP-I renale dell’ospite; relebactam inibisce alcune β-lattamasi batteriche."
+    },
+    {
+      "question": "Perché ertapenem non equivale a meropenem contro Pseudomonas?",
+      "answer": "La copertura varia fra composti. Ertapenem ha una lacuna di spettro; per meropenem resta necessaria la sensibilità dell’isolato."
+    },
+    {
+      "question": "Che cosa rappresenta la freccia di ritorno nel modello del valproato?",
+      "answer": "La possibile riconversione del glucuronide a valproato. La sua riduzione è un meccanismo sperimentale proposto, non una previsione individuale."
+    },
+    {
+      "question": "L’emivita plasmatica definisce la durata di conservazione della sacca?",
+      "answer": "No. Eliminazione nell’organismo e stabilità della soluzione sono processi e contesti differenti."
     }
   ],
   "references": [
@@ -907,13 +965,42 @@ export const THEORY_CELL_WALL = {
       "title": "AAAAI/ACAAI · Drug Allergy Practice Parameter",
       "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-PP-9-2022.pdf",
       "detail": "Sezioni cefalosporine/monobattami e tabella XII; nessun protocollo di provocazione trasferito; Versione pre-publicazione 07/09/2022; ancora elencata nel catalogo ufficiale consultato 30/11/2026. Lettura selettiva."
+    },
+    {
+      "id": "DAB-CARB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "detail": "PDF108–112; lettura e controllo visivo completi. Sintesi originale; conflitti nel registro carbapenemi."
+    },
+    {
+      "id": "carb-recarbrio-uk",
+      "title": "Recarbrio · imipenem/cilastatina/relebactam · UK",
+      "url": "https://www.medicines.org.uk/emc/product/11675/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.5, 5.1; nessuna posologia trasferita; Testo 28/04/2026; consultato 01/12/2026."
+    },
+    {
+      "id": "carb-invanz-uk",
+      "title": "Invanz · ertapenem · infusione UK",
+      "url": "https://www.medicines.org.uk/emc/product/1713/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.5, 5.1–5.2; PK limitata all’adulto; Testo 25/09/2025; consultato 01/12/2026."
+    },
+    {
+      "id": "carb-meronem-uk",
+      "title": "Meronem IV · meropenem · UK",
+      "url": "https://www.medicines.org.uk/emc/product/9834/smpc",
+      "detail": "SmPC §§4.1, 4.4–4.5, 5.1–5.2, 6.3; PK limitata all’adulto; Testo 03/2026; consultato 01/12/2026."
+    },
+    {
+      "id": "carb-idsa-2026",
+      "title": "IDSA · AMR Guidance 2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "detail": "Domanda 1.3, infezioni ESBL fuori dalle vie urinarie; non intera guida; Aggiornamento 30/07/2026; consultato 01/12/2026."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
-  "reviewedAt": "2026-11-30",
-  "readingManifest": "./data/ceph-safety-reading.json",
-  "coverage": "Cinque nuove pagine di diapositive lette e ispezionate, tre integrate. Due pagine già lette di Katzung riutilizzate per il confronto storico. Fonti ufficiali e linee guida consultate per sezioni; nessun libro o corso interamente letto. FII-B39 resta parziale. Revisione clinica indipendente aperta.",
+  "reviewedAt": "2026-12-01",
+  "readingManifest": "./data/carbapenem-reading.json",
+  "coverage": "Dieci nuove pagine di diapositive lette e ispezionate, cinque integrate. Due pagine già lette di Katzung riutilizzate per il confronto storico. Fonti ufficiali e linee guida consultate per sezioni; nessun libro o corso interamente letto. FII-B39 resta parziale. Revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -1006,6 +1093,18 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL158",
       "label": "AZTREONAM"
+    },
+    {
+      "id": "CHEMBL148",
+      "label": "IMIPENEM ANHYDROUS"
+    },
+    {
+      "id": "CHEMBL3112741",
+      "label": "RELEBACTAM ANHYDROUS"
+    },
+    {
+      "id": "CHEMBL1359",
+      "label": "ERTAPENEM"
     }
   ],
   "relatedExistingChapterIds": [
@@ -1014,5 +1113,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 8538
+  "wordCount": 9436
 };

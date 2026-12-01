@@ -10,23 +10,23 @@ L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia
 
 ## Lotto corrente
 
-`cephalosporin-safety-contexts`, candidato 0.145.0: nuove sintesi di cefadroxil e aztreonam su identità esistenti; ampliati i rischi di cefepime e ceftriaxone. Un nuovo contesto PK di cefepime adulto aggiunge sei campi. Il nuovo laboratorio distingue riconoscimento immune, esposizione renale e due interazioni neonatali, con sette confronti e 21 stati. Il capitolo della parete aggiunge tre sezioni e tre domande: 32 sezioni, 35 domande, 8.538 parole. La home collega direttamente queste novità.
+`carbapenem-enzyme-roles`, candidato 0.146.0: quattro nuove sintesi su identità già presenti (imipenem, cilastatina, relebactam, ertapenem) e ampliamento delle interazioni di meropenem. Due contesti PK adulti UK di meropenem ed ertapenem aggiungono dodici campi. Un nuovo laboratorio distingue tre ruoli enzimatici, limiti di spettro e interazione con valproato: otto percorsi, 24 stati, controlli di animazione e domande con spiegazione. Il capitolo della parete aggiunge quattro sezioni e quattro domande: 36 sezioni, 39 domande, 9.436 parole. La home collega direttamente queste novità.
 
-Totali candidati: 4.226 identità, 119 sintesi, 76 contesti PK e 456 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 14 news. Nessuna nuova identità, bersaglio, capitolo o notizia. Le 14 news sono preservate.
+Totali candidati: 4.226 identità, 123 sintesi, 78 contesti PK e 468 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 14 news. Nessuna nuova identità, bersaglio, capitolo o notizia. Le 14 news sono preservate.
 
-Ultima pubblicazione verificata: 0.144.0, commit `c076c2dbe035187af820976761e655a0e64b2496`, PR139. Ricevuta 30 novembre 22:39 UTC, CI e deploy conclusi, asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul precedente checkpoint preparatorio.
+Ultima pubblicazione verificata: 0.145.0, commit `4f6a6931e1b9875ec07a901037291ab4b90b24c3`, PR140. Ricevuta 30 novembre 23:49 UTC, CI e deploy conclusi, asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul precedente checkpoint preparatorio.
 
 ## Letture e limiti
 
-Registro `data/ceph-safety-reading.json`: DAB101–105 lette integralmente e controllate visivamente; 101 contiene testo in immagine. Integrate 103–105, le prime due confrontate senza duplicare contenuti. Katzung PDF919–920/stampa899–900 riutilizzate senza nuova copertura. FII-B39 resta parziale per la tabella posologica. Nessun libro o corso dichiarato interamente letto.
+Registro `data/carbapenem-reading.json`: DAB106–115 lette integralmente e controllate visivamente; 106–107 sono tabelle fotografiche. Integrate 108–112. Le altre cinque pagine restano confrontate senza nuova integrazione: le pagine 113–115 su aztreonam richiedono riconciliazione specifica prima di ampliare il contenuto. Katzung PDF920–921/stampa900–901 riutilizzate senza nuova copertura. FII-B39 resta parziale per la tabella posologica. Nessun libro o corso dichiarato interamente letto.
 
-Sezioni selezionate dei prodotti UK cefadroxil, aztreonam, cefepime e ceftriaxone; avvertenza neurotossicità FDA aprile2026 e parametro allergologico AAAAI/ACAAI2022. Conflitti registrati: percentuali generiche di cross-allergia, rischio anche dopo adeguamento, due meccanismi neonatali distinti, tossicità di aztreonam aggiornata rispetto al libro storico. Nessun protocollo di provocazione, dose, breakpoint o soglia di concentrazione. Dati pediatrici IM esclusi dal profilo adulto. Revisione clinica indipendente aperta.
+Sezioni selezionate dei prodotti UK Recarbrio, Invanz, Meronem e domanda 1.3 della guida IDSA2026. PDF EMA non acquisiti per risposta429: nessuna loro lettura completa dichiarata. Conflitti registrati: componente cilastatina omesso nella denominazione della combinazione; metabolismo di ertapenem; meccanismo dell’interazione con valproato ancora non completamente chiarito; stabilità della soluzione distinta dall’emivita e dagli obiettivi preclinici. Nessuna dose, ricetta infusionale, probabilità individuale o algoritmo terapeutico. Revisione clinica indipendente aperta.
 
 ## Verifiche e continuità
 
-Superati 62 controlli di dati, otto configurazioni del nuovo laboratorio e del capitolo, 16 per marchio e navigazione. Offline e aggiornamento reale 0.144→0.145 verificati con dati salvati conservati. Preservate 115 sintesi integralmente e due per ampliamento, 75 profili, 14 news, 29 sezioni/32 domande precedenti e 66 altri capitoli. Superate anche le regressioni PBP, confronti, vie di accesso e home/PK/cinema. Commit, CI, deploy e funzionamento online da verificare. Ricevuta mantenuta alla 0.144.0 fino a deploy e funzionamento online verificati. Prove private in `../../outputs/ELIX-antibacterial-continuation-2026-11-30/`.
+Superati 63 controlli di dati, otto configurazioni del nuovo laboratorio e del capitolo, 16 per marchio e navigazione, offline e aggiornamento reale 0.145→0.146. Superate le regressioni PBP e del laboratorio di sicurezza; controllo generale home/PK/cinema registrato nel rapporto del lotto. Preservate 118 sintesi integralmente e una per ampliamento, 76 profili, 14 news, 32 sezioni/35 domande precedenti e 66 altri capitoli. La ricevuta resta alla 0.145.0 fino a commit, CI, deploy e funzionamento online verificati. Prove private in `../../outputs/ELIX-carbapenem-choices-2026-12-01/`.
 
-Completare questo lotto prima di iniziare DAB106–110. Collegare ogni intervallo a una consegna coerente: non imporre una versione o una notizia per intervallo. L’inventario non equivale a verifica.
+Completare questo lotto prima di iniziare DAB116–120. Riconciliare le lacune di 113–115 già lette senza ricontarle. Collegare ogni intervallo a una consegna coerente: non imporre una versione o una notizia per intervallo. L’inventario non equivale a verifica.
 
 ## Regole
 

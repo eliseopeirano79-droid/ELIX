@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-01",
+  "independentClinicalReview": false,
+  "editorialReviewCompleted": true,
+  "moduleSha256": "42a324e66ae5a0644f32ce5c89e3e798b1af745055704ef1c31d153aaf2f9d95",
+  "newSections": [
+    "carbapenemi-tre-enzimi",
+    "carbapenemi-spettro-pk",
+    "carbapenemi-valproato",
+    "carbapenemi-stabilita"
+  ],
+  "previousSectionsPreserved": 32,
+  "previousChecksPreserved": 35,
+  "reviewScope": "Ruoli enzimatici, componenti e prodotti, contesti PK adulti, lacune di spettro, meccanismo proposto per valproato, stabilità distinta dall’emivita. Revisione del singolo integratore."
+}

@@ -5,7 +5,7 @@ import {CEPH_CASES,cephCards} from '../elix-cephalosporins-visuals.js';
 import {appendAllContentBatches} from '../elix-batch-registry.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(text(f));
 const ed=json('data/editorial.json'),pk=json('data/pk-reviewed.json'),cat=json('data/catalog.json');appendAllContentBatches(ed,pk);
-assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4226,119,76]);
+assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4226,123,78]);
 assert.deepEqual(b.drugs.map(d=>d.chembl),['CHEMBL1730','CHEMBL1652606']);
 for(const d of b.drugs){assert.ok(cat.molecules.some(x=>x.id===d.chembl));assert.equal(ed.drugs.filter(x=>x.chembl===d.chembl).length,1);for(const r of d.references)assert.ok(b.sources.some(s=>s.id===r.id));}
 const p=b.profiles[0];assert.deepEqual(p.applicableMoleculeIds,['CHEMBL1652606']);assert.equal(Object.keys(p.metrics).length,6);for(const m of Object.values(p.metrics)){assert.match(m.substance,/liberato/);assert.ok(m.context&&m.measurementType);assert.deepEqual(m.sourceIds,['context-zevtera-uk']);}

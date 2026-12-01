@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "batch": "carbapenem-enzyme-roles",
+  "checkedAt": "2026-12-01",
+  "previousReadingManifest": "data/ceph-safety-reading.json",
+  "newReadPdfPages": 10,
+  "newVisualInspections": 10,
+  "newIntegratedPages": 5,
+  "newPartialPages": 0,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "extractedPages": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "renderedPages": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "fullTextReadPages": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "visuallyCheckedPages": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "imageOnlyTextReadPages": [
+        106,
+        107
+      ],
+      "integratedPages": [
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "readNotIntegratedPages": [
+        106,
+        107,
+        113,
+        114,
+        115
+      ],
+      "partialPages": [],
+      "allContentsRead": false,
+      "note": "106–107 sono tabelle fotografiche attribuite a Rossi/Cuomo/Riccardi IIIed: letto il contenuto della slide, non il libro originale. Non aggiungono dati PK a questo lotto."
+    },
+    {
+      "id": "KATZ",
+      "title": "Katzung IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "reusedPreviouslyReadPages": [
+        920,
+        921
+      ],
+      "printedPages": [
+        900,
+        901
+      ],
+      "newlyReadTextPages": [],
+      "visuallyRecheckedPages": [
+        921
+      ],
+      "originalHashRecheckedThisBatch": true,
+      "allContentsRead": false
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "recarbrio",
+      "url": "https://www.medicines.org.uk/emc/product/11675/smpc",
+      "sha256": "496499cd73099d321f78ffe8807cec86f76aaaaeea7ada5b725ffa710783b231",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "invanz",
+      "url": "https://www.medicines.org.uk/emc/product/1713/smpc",
+      "sha256": "67d8dacc38ea2ee84c4f02d0c2c1914eda4d6f904e435595120627fba94f1060",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "meronem",
+      "url": "https://www.medicines.org.uk/emc/product/9834/smpc",
+      "sha256": "81f02b938779b0e40e7aed5dd3119fb17ac2862531dac4a39282dbb0d817b52d",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "idsa",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "sha256": "fe03de3ad1b87da54c7d0f07cd3ce4e24206e54eb7e3bbd881da8f549e321520",
+      "fullDocumentRead": false
+    }
+  ],
+  "officialReadingDetail": {
+    "recarbrio": "SmPCUK §§4.1,4.3–4.5,5.1 meccanismo/resistenza; §10versione. Nessuna PK del prodotto triplo trasferita.",
+    "invanz": "SmPCUK §§4.1,4.3–4.5,5.1,5.2; profilo limitato a dati adulti distinti; §10versione.",
+    "meronem": "SmPCUK §§4.1,4.4–4.5,5.1–5.2,6.3; §10versione.",
+    "idsa": "Guida2026, domanda1.3 completa; parte iniziale1.4 letta senza nuovi contenuti. Studi sottostanti non riesaminati.",
+    "ema": "EPAR inventariati; PDF non acquisiti per risposta429, nessuna lettura completa dichiarata."
+  },
+  "conflicts": [
+    {
+      "source": "DAB108,114",
+      "issue": "Alternativa sicura e assenza di cross-reattività formulate in modo assoluto.",
+      "resolution": "Nessuna nuova regola di tolleranza; rimando al laboratorio R1 già consegnato. Cefiderocol non aggiunto a un algoritmo allergologico.",
+      "status": "not_integrated"
+    },
+    {
+      "source": "DAB110",
+      "issue": "Imipenem/relebactam omette cilastatina; MRSA definito meno suscettibile; distribuzione SNC generalizzata.",
+      "resolution": "Prodotto triplo nominato per esteso; nessuna copertura MRSA o indicazione meningea di classe.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "Katzung PDF921/stampa901",
+      "issue": "Ertapenem non degradato dalle deidropeptidasi renali.",
+      "resolution": "SmPC Invanz identifica derivato ad anello aperto da DHP-I. Non richiedere cilastatina non equivale ad assenza di metabolismo.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "DAB111",
+      "issue": "Meccanismo APEH e tempi di recupero presentati come universali.",
+      "resolution": "Schema qualitativo del ritorno dal glucuronide come ipotesi sperimentale; meccanismo clinico non completamente chiarito nello SmPC. Nessuna curva quantitativa, sostituzione o dose.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "DAB112",
+      "issue": "Durate delle soluzioni e obiettivi PK/PD estrapolati.",
+      "resolution": "Distinte emivita plasmatica e stabilità del prodotto; nessuna ricetta per infusione o durata generale dell’elastomero; il40%preclinico non è un obiettivo clinico universale.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "DAB113–115",
+      "issue": "Assenza di danno alla flora protettiva, classificazioni enzimatiche e rapporti PK formulati in modo ampio.",
+      "resolution": "Pagine lette e viste, non integrate. Aztreonam già dotato di sintesi. La nuova combinazione richiede un lotto dedicato con fonti specifiche.",
+      "status": "deferred"
+    }
+  ],
+  "deduplication": {
+    "existingIdentities": [
+      "CHEMBL148",
+      "CHEMBL766",
+      "CHEMBL3112741",
+      "CHEMBL1359"
+    ],
+    "newIdentities": 0,
+    "newSummaries": 4,
+    "expandedSummaries": 1,
+    "newProductPKContexts": 2,
+    "priorNewsPreserved": 14,
+    "pageOverlapWithPreviousDAB": []
+  },
+  "limits": [
+    "FII-B39 ancora parziale per la tabella posologica.",
+    "Nessuna nuova lettura completa di altri libri o corsi; intervalli già letti non ricontati.",
+    "Nessuna disponibilità italiana verificata o revisione clinica indipendente.",
+    "Nessuna nuova notizia; le14 precedenti sono preservate.",
+    "Studi citati nelle slide non riesaminati."
+  ]
+}
