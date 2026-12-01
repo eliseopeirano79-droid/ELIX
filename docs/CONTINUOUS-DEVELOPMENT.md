@@ -8,27 +8,33 @@ L’utente richiede aggiornamenti sensati dell’app nel suo insieme. La precede
 
 L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia attività settimanale delle news resta sospesa: nessun secondo pubblicatore e nessuna nuova automazione. Il checkpoint delle news è `../../outputs/ELIX-weekly-news-current.json`.
 
-## Lotto corrente
+## Ultima consegna verificata
 
-`joint-target-exposure`, candidato 0.149.0. Laboratorio originale con accesso diretto dalla home: tre scenari di esposizione normalizzata e due distribuzioni di dieci profili inventati distinguono sovrapposizione temporale e probabilità congiunta. Animazione controllabile, tastiera, domanda spiegata e collegamenti alle schede.
+0.149.0, lotto `joint-target-exposure`, commit `13ffd57ea308a5950bb0e04c529c774c3466818c`, PR144. Ricevuta post-deploy del 1 dicembre alle 04:15:23 UTC: CI, deploy, 325 asset, funzionamento online, aggiornamento148→149 e percorsi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sul vecchio checkpoint preparatorio149 ed è rimasta invariata in questo ciclo.
 
-Una nuova sintesi del ceftolozane su identità già presente, distinta dal solfato. Ampliate ceftazidime, avibactam e tazobactam. Quattro contesti PK per i due componenti di Zerbaxa e Zavicefta: 24 campi, 22 documentati e due lacune esplicite. Conservato il contesto Emblaveo di avibactam. Tre sezioni e tre domande ampliano il capitolo della parete a 45 sezioni e 48 domande. Totali candidati: 4.226 identità, 129 sintesi, 87 contesti PK, 522 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 15 notizie. Nessuna nuova identità, bersaglio, capitolo o notizia.
+Totali pubblicati: 4.226 identità, 129 sintesi, 87 contesti PK, 522 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 15 notizie. Non conteggiare le bozze seguenti come pubblicazione.
 
-Ultima pubblicazione verificata: 0.148.0, commit `202faa73a4ffeb39c475c690caf883099f3290ab`, PR143. Ricevuta del 1 dicembre alle 03:09:45 UTC: CI, deploy, 318 asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul checkpoint preparatorio per batch/versione coincidenti.
+## Lotto in corso: inhibitor-lifecycle
+
+Branch `codex/inhibitor-lifecycle`, base della0.149. Nessuna versione nuova assegnata. Preparato un laboratorio originale su legame covalente e reversibilità: due percorsi di cinque passaggi, animazione controllabile, domanda spiegata e confronto fra quantità di due componenti. Il percorso del clavulanato mostra una via selezionata e dichiara quelle omesse; non simula cinetiche o efficacia clinica.
+
+Preparati tre ampliamenti delle sintesi esistenti (amoxicillina, clavulanato, avibactam) e due contesti PK della combinazione500/125mgUK:12campi,11documentati e1lacuna esplicita. Nessuna nuova identità o sintesi. Preparati tre testi e tre domande: uno nel capitolo delle formulazioni e due in quello della parete. Nessun capitolo o bersaglio nuovo. Non sono ancora integrati nell’app.
+
+File: `elix-inhibitor-lifecycle.js`, CSS omonimo, `elix-inhibitor-lifecycle-batch.js`, `data/inhibitor-lifecycle-draft.json`, `data/inhibitor-lifecycle-reading.json`. Il registro dei lotti, le route, la home e la cache non sono ancora modificati.
 
 ## Letture e limiti
 
-Registro `data/joint-exposure-reading.json`: DAB126–133, otto nuove letture complete del testo e otto controlli delle figure dopo deduplicazione. Nessuna nuova lettura di Katzung; FII-B39 resta parziale. Le pagine134–145 sono solo inventariate per titolo. Nessun libro o corso dichiarato completato.
+DAB134–140: testo completo e figure controllati. La139 ripete esattamente il testo della30:7pagine esaminate,6nuove pagine testuali uniche e1riesame. Deduplicazione prima del conteggio. Le137–140 sono contesto letto, non nuova integrazione PK/PD. Nessuna nuova lettura Katzung; FII-B39 resta parziale. Nessun libro o corso completato.
 
-Confrontate sezioni degli SmPC UK Zerbaxa (testo 14/08/2023) e Zavicefta (08/2025). Letti abstract, introduzione iniziale e paragrafi selezionati della discussione di O’Jeanson et al., DOI10.1093/jac/dkae375, online2024/volume2025; non intero articolo o supplementi. Gli altri articoli riprodotti nelle slide non sono dichiarati letti integralmente. Conflitti registrati: AUC e tempo non intercambiabili, didascalia/pannello128, rapporti di dose e concentrazione, probabilità marginali e congiunta, rischio di trasformare una simulazione in aumento automatico delle dosi.
+Confrontati SmPC UK Augmentin375 e625, testo24/02/2026, nelle sezioni dichiarate nel registro; copie private controllate. SmPC della sospensione400/57: tabella riferita a compresse875/125 riconosciuta e non attribuita alla sospensione. Articolo Ehmann2012 letto in risultati e discussione selezionati; figure originali e supplementi non controllati. La fonte FDA2026 emersa nella ricerca ha restituito404 al download diretto e non è stata usata nel candidato. Nessuna notizia derivata da quel risultato.
 
-Modelli senza calibrazione clinica, nessuna dose individuale o previsione di guarigione. Revisione clinica indipendente e disponibilità italiana non verificate. Le15 news conservano fonti e date della propria revisione; nessuna notizia storica riproposta come nuova.
+Registrati i conflitti su rischio epatico storico, raccomandazioni assolute sulla quantità di clavulanato, irreversibilità universale, indici PK/PD per classe, MIC90 e significato degli intervalli. Nessuna posologia trasferita. Revisione clinica indipendente e disponibilità italiana non verificate.
 
-## Verifiche e continuità
+## Verifiche svolte e prossima azione
 
-Prove private in `../../outputs/ELIX-wall-next-2026-12-01/`. Il confronto con la0.148 preserva tutti i contenuti precedenti:125 sintesi immutate e3ampliate conservandone il testo,83profiliPK,15news,42sezioni e45domande,66altri capitoli. Superati66controlli di dati,8configurazioni del laboratorio e del capitolo,16configurazioni di marchio/navigazione e aggiornamento locale0.148→0.149. Controllate le immagini desktop/mobile e il caricamento lento. Completare CI, deploy e verifica online. La ricevuta resta alla0.148 fino al completamento reale.
+Prove private in `../../outputs/ELIX-dab-134-140-preparation-2026-12-01/`. Passati controlli del modello e dei due profili candidati, conservazione dei profili precedenti e idempotenza dei tre ampliamenti. Anteprima separata:8configurazioni desktop/mobile e temi,10stati per configurazione, tastiera, confronto quantità, play/pausa, arresto finale, cambio pannello e pulizia dei timer. Tre immagini effettivamente ispezionate. Nessuna verifica offline, aggiornamento o navigazione reale dell’app attribuita a questa anteprima.
 
-Riprendere questo lotto prima di qualsiasi altra espansione. Prossimo intervallo DAB134–140: solo inventario dei titoli, non lettura. I capitoli già consegnati non vanno riassegnati.
+Riprendere questo lotto prima di altro lavoro: integrare laboratorio/home/route, dati, tre sezioni e domande; completare revisione e verifiche dell’app; assegnare una versione alla consegna coerente; poi commit, CI, deploy e prove online. Solo dopo aggiornare la ricevuta. Intervallo successivo DAB141–145 ancora solo inventario dei titoli, da rinviare fino al completamento del lotto corrente.
 
 ## Regole
 

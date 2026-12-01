@@ -1,18 +1,26 @@
 {
   "schemaVersion": 1,
-  "batch": "joint-target-exposure",
-  "status": "ready_for_ci",
-  "baseCommit": "202faa73a4ffeb39c475c690caf883099f3290ab",
-  "lastVerifiedRelease": "0.148.0",
-  "candidateRelease": "0.149.0",
+  "batch": "inhibitor-lifecycle",
+  "status": "local_prototype_verified_not_integrated",
+  "baseCommit": "13ffd57ea308a5950bb0e04c529c774c3466818c",
+  "lastVerifiedRelease": "0.149.0",
+  "candidateRelease": null,
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "branch": "codex/joint-target-exposure",
+  "branch": "codex/inhibitor-lifecycle",
+  "updatedAt": "2026-12-01T04:34:11.504766+00:00",
+  "lastVerifiedPublication": {
+    "version": "0.149.0",
+    "commit": "13ffd57ea308a5950bb0e04c529c774c3466818c",
+    "verifiedAt": "2026-12-01T04:15:23.021187+00:00",
+    "receipt": "../../outputs/ELIX-latest-verification.json",
+    "precedence": "Ricevuta post-deploy prevale sul vecchio stato preparatorio0.149."
+  },
   "scope": [
-    "Laboratorio originale su due esposizioni e probabilità congiunta",
-    "Una nuova sintesi, tre ampliate, quattro contesti PK",
-    "Tre sezioni e domande nel capitolo della parete"
+    "Un laboratorio originale con due percorsi animati di cinque passaggi e confronto aritmetico dei componenti.",
+    "Ampliare tre sintesi esistenti e aggiungere due contesti PK per amoxicillina/acido clavulanico500/125mgUK.",
+    "Integrare tre sezioni e domande in due capitoli esistenti, collegandoli al laboratorio."
   ],
   "counts": {
     "identities": 4226,
@@ -26,76 +34,119 @@
     "news": 15,
     "importedLabelsWithoutEditorial": 91
   },
-  "changes": {
+  "plannedChanges": {
     "newIdentities": 0,
-    "newDrugSummaries": 1,
+    "newDrugSummaries": 0,
     "expandedDrugSummaries": 3,
-    "newProductPKContexts": 4,
-    "newPKFields": 24,
-    "newDocumentedPKFields": 22,
-    "newExplicitPKGaps": 2,
+    "newProductPKContexts": 2,
+    "newPKFields": 12,
+    "newDocumentedPKFields": 11,
+    "newExplicitPKGaps": 1,
     "newTargetProfiles": 0,
     "newChapters": 0,
-    "expandedChapters": 1,
+    "expandedChapters": 2,
     "newInteractiveLabs": 1,
     "newNews": 0
   },
+  "prepared": {
+    "labFiles": [
+      "elix-inhibitor-lifecycle.js",
+      "elix-inhibitor-lifecycle.css"
+    ],
+    "contentFile": "elix-inhibitor-lifecycle-batch.js",
+    "theoryDraft": "data/inhibitor-lifecycle-draft.json",
+    "readingManifest": "data/inhibitor-lifecycle-reading.json",
+    "registeredInApp": false,
+    "newRouteRegistered": false,
+    "versionIncremented": false
+  },
   "reading": {
-    "newReadPages": [
-      126,
-      127,
-      128,
-      129,
-      130,
-      131,
-      132,
-      133
+    "fullTextReadPages": [
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
     ],
-    "newVisualPages": [
-      126,
-      127,
-      128,
-      129,
-      130,
-      131,
-      132,
-      133
+    "visualInspectedPages": [
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
     ],
+    "newUniqueTextPages": [
+      134,
+      135,
+      136,
+      137,
+      138,
+      140
+    ],
+    "duplicateTextPages": [
+      {
+        "page": 139,
+        "duplicateOf": 30
+      }
+    ],
+    "integratedPages": [],
     "wholeCorpusRead": false,
     "independentClinicalReview": false
   },
+  "localVerification": {
+    "draftModelAndDataChecks": true,
+    "draftBrowserConfigurations": 8,
+    "reactionStatesPerConfiguration": 10,
+    "quantityComparison": true,
+    "keyboard": true,
+    "playPauseAndAutoStop": true,
+    "cleanup": true,
+    "visualInspection": "three specified images of standalone prototype",
+    "appNavigation": false,
+    "offline": false,
+    "update": false,
+    "online": false
+  },
   "remaining": [
-    "Commit, CI, deploy e funzionamento online"
+    "Integrare modulo e CSS nella route, home e archivio delle consegne; conservare funzioni esistenti.",
+    "Registrare il lotto PK e ampliamenti, integrare sezioni, domande, fonti e collegamenti nei due capitoli.",
+    "Completare revisione editoriale dei contenuti e della comunicazione del modello.",
+    "Aggiornare manifest/cache e assegnare versione soltanto alla consegna coerente.",
+    "Eseguire controlli completi di dati, navigazione, marchio, desktop/mobile, offline, aggiornamento e conservazione dati; poi commit finale, CI, deploy e prove online."
   ],
+  "nextAction": "Riprendere lo stesso lotto, partendo dall’integrazione. Non avviare un nuovo intervallo o una nuova consegna.",
   "nextInterval": {
     "source": "DAB",
     "pages": [
-      134,
-      140
+      141,
+      145
     ],
-    "status": "heading_inventory_only_not_read"
+    "status": "heading_inventory_only_not_read",
+    "deferredUntilCurrentBatchComplete": true
   },
   "limits": [
-    "FII-B39 resta parziale; nessun libro o corso completato.",
-    "Articoli delle pagine126–132 non letti integralmente.",
-    "Studio dkae375 letto solo nelle parti dichiarate; supplementi non riesaminati.",
-    "Modelli originali senza calibrazione clinica; disponibilità italiana non verificata."
+    "Nessuna nuova consegna pubblicata in questo ciclo: l’app resta0.149.0.",
+    "I dati candidati non sono ancora nel registro eseguito dall’app.",
+    "FII-B39 resta parziale; nessuna nuova lettura Katzung o corso completato.",
+    "Articolo Ehmann letto per sezioni; figure e supplementi non riesaminati.",
+    "La fonte FDA2026 restituita dal motore di ricerca non è stata scaricabile direttamente(HTTP404); non usata nel candidato. Esempi e PK basati su SmPC UK acquisiti e controllati.",
+    "Sintesi didattica selettiva; disponibilità italiana e revisione clinica indipendente non verificate."
   ],
-  "outputDirectory": "../../outputs/ELIX-wall-next-2026-12-01/",
-  "updatedAt": "2026-12-01T03:26:45.369066+00:00",
-  "localVerification": {
-    "validators": 66,
-    "newLabConfigurations": 8,
-    "chapterConfigurations": 8,
-    "brandingConfigurations": 16,
-    "realUpgrade": "0.148.0 → 0.149.0",
-    "offline": true,
-    "visualInspection": true,
-    "preservation": true,
-    "slowCatalogPreservesInteraction": true
+  "resolvedToolIssues": [
+    "Browser Chromium gestito non installato; usato Chrome già disponibile e verifiche superate.",
+    "Il download diretto della fonte FDA ha restituito404; adottate fonti UK accessibili, senza trasferire dati USA al candidato."
+  ],
+  "outputDirectory": "/Users/eliseopeirano/.codex/.chatgpt-projects/g-p-6ad7cacc404c819192a95c0aea344d60/outputs/ELIX-dab-134-140-preparation-2026-12-01",
+  "sourceIntegrity": {
+    "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+    "unchanged": true
   },
-  "resolvedFailures": [
-    "Test iniziale richiedeva erroneamente che l’applicazione doppia di tutti i lotti fosse idempotente; corretto per verificare solo l’ampliamento nuovo.",
-    "Test PK iniziale selezionava il prodotto prima che la sezione fosse caricata; aggiunta attesa del contenuto effettivo, ripetizione superata."
-  ]
+  "receiptUnchanged": {
+    "version": "0.149.0",
+    "sha256": "3c0f514940a53f7b3cc4f238483418b254a67fa02eed7837fa715a58dfebf601"
+  }
 }
