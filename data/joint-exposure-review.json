@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-01",
+  "editorialReviewCompleted": true,
+  "independentClinicalReview": false,
+  "moduleSha256": "ce8ead6a6f56bdc586946b97b110d6a8fffd08eee18fffd9c99c9e4842287a58",
+  "newSections": [
+    "associazioni-due-traiettorie",
+    "associazioni-probabilita-congiunta",
+    "associazioni-misura-e-inferenza"
+  ],
+  "previousSectionsPreserved": 42,
+  "previousChecksPreserved": 45,
+  "reviewScope": "Rilette le tre sezioni e domande, le sintesi, i quattro contesti PK e le viste del laboratorio. Controllati normalizzazione, intersezione, ipotesi di indipendenza, prodotto e denominatore dei dati. Revisione editoriale interna; non revisione clinica indipendente."
+}

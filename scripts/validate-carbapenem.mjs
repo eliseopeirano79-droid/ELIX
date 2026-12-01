@@ -7,7 +7,7 @@ import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 import {appendAllContentBatches} from '../elix-batch-registry.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(text(f));
 const ed=json('data/editorial.json'),pk=json('data/pk-reviewed.json'),cat=json('data/catalog.json');appendAllContentBatches(ed,pk);
-assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4226,128,83]);
+assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4226,129,87]);
 assert.deepEqual(b.drugs.map(d=>d.chembl),['CHEMBL148','CHEMBL766','CHEMBL3112741','CHEMBL1359']);
 for(const d of b.drugs){assert.ok(cat.molecules.some(x=>x.id===d.chembl));assert.equal(ed.drugs.filter(x=>x.chembl===d.chembl).length,1);for(const r of d.references)assert.ok(b.sources.some(s=>s.id===r.id));}
 assert.deepEqual(b.drugs.filter(d=>['cilastatina','relebactam'].includes(d.id)).map(d=>d.targets),[[],[]]);
@@ -18,6 +18,6 @@ assert.equal(cases.roles.variants.kpc.blocked,true);assert.equal(cases.roles.var
 let n=0;for(const [key,c] of Object.entries(cases))for(const [id,v] of Object.entries(c.variants)){n++;for(const chembl of v.ids)assert.ok(ed.drugs.some(d=>d.chembl===chembl));for(let step=0;step<3;step++){const svg=carbDiagram(key,id,step);assert.match(svg,/role="img"/);assert.doesNotMatch(svg,/undefined|NaN/);}for(const id of c.sources)assert.ok(b.sources.some(s=>s.id===id));}assert.equal(n,8);
 assert.match(carbDiagram('roles','ndm',2),/Nessuna inibizione/);assert.doesNotMatch(carbDiagram('roles','kpc',2),/Nessuna inibizione/);assert.match(carbDiagram('valproate','combined',2),/carb-limited/);assert.doesNotMatch(carbDiagram('valproate','baseline',2),/carb-limited/);assert.throws(()=>carbDiagram('roles','pbp',3));
 const l=json('data/carbapenem-reading.json');assert.deepEqual(l.sources[0].fullTextReadPages,[106,107,108,109,110,111,112,113,114,115]);assert.deepEqual(l.sources[0].integratedPages,[108,109,110,111,112]);assert.equal(l.clinicalValidation,false);assert.equal(l.newReadPdfPages,10);assert.equal(json('data/news.json').items.length,15);
-assert.deepEqual([c.sections.length,c.checks.length],[42,45]);assert.equal(json('data/inhibitor-roles-review.json').moduleSha256,createHash('sha256').update(text('elix-theory-cell-wall.js')).digest('hex'));
+assert.deepEqual([c.sections.length,c.checks.length],[45,48]);assert.equal(json('data/joint-exposure-review.json').moduleSha256,createHash('sha256').update(text('elix-theory-cell-wall.js')).digest('hex'));
 for(const f of ['elix-carbapenem-batch.js','elix-carbapenem.js','elix-carbapenem.css','data/carbapenem-reading.json','data/carbapenem-review.json']){assert.ok(text('sw.js').includes('./'+f));assert.doesNotMatch(text(f),/\/Users\/|D['’]Avolio|Serpe|Collino|sbobin/i);}
 console.log('CARBAPENEM_PASS: 4 new summaries, 1 expanded, 2 scoped PK profiles, 8 qualitative paths, 4 chapter sections. No new identity or news.');

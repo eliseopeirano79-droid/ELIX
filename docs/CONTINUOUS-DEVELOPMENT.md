@@ -10,29 +10,25 @@ L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia
 
 ## Lotto corrente
 
-`inhibitor-roles-exposure`, candidato 0.148.0. Tre nuove sintesi su identità già presenti: sulbactam, durlobactam ed enmetazobactam. Ampliata la sintesi di cefepime, distinguendo il prodotto associato. Tre nuovi contesti PK aggiungono 18 campi: 15 documentati e tre lacune esplicite sui metaboliti, senza dati inventati.
+`joint-target-exposure`, candidato 0.149.0. Laboratorio originale con accesso diretto dalla home: tre scenari di esposizione normalizzata e due distribuzioni di dieci profili inventati distinguono sovrapposizione temporale e probabilità congiunta. Animazione controllabile, tastiera, domanda spiegata e collegamenti alle schede.
 
-Il nuovo laboratorio distingue il componente diretto alla PBP da quello che contrasta la β-lattamasi. Due associazioni, tre scelte dei componenti e tre ostacoli producono 18 confronti e 54 stati; animazione controllabile, tastiera e domanda spiegata. Tre sezioni e tre domande ampliano il capitolo della parete: 42 sezioni, 45 domande, 10.853 parole. La home collega direttamente le novità.
+Una nuova sintesi del ceftolozane su identità già presente, distinta dal solfato. Ampliate ceftazidime, avibactam e tazobactam. Quattro contesti PK per i due componenti di Zerbaxa e Zavicefta: 24 campi, 22 documentati e due lacune esplicite. Conservato il contesto Emblaveo di avibactam. Tre sezioni e tre domande ampliano il capitolo della parete a 45 sezioni e 48 domande. Totali candidati: 4.226 identità, 129 sintesi, 87 contesti PK, 522 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 15 notizie. Nessuna nuova identità, bersaglio, capitolo o notizia.
 
-Aggiunta una notizia FDA sulla formulazione locale di doxiciclina in chirurgia colorettale, distinguendo formulazione e nuova identità, indicazione statunitense e disponibilità italiana, esito composito e infezioni. Totali candidati: 4.226 identità, 128 sintesi, 83 contesti PK e 498 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 15 news. Nessuna nuova identità, bersaglio o capitolo.
-
-Ultima pubblicazione verificata: 0.147.0, commit `23e6f126dd9fbbc49c09b04034e7115d81f5e55f`, PR142. Ricevuta del 1 dicembre alle 02:04:57 UTC, CI e deploy conclusi, asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul checkpoint preparatorio per batch/versione coincidenti.
+Ultima pubblicazione verificata: 0.148.0, commit `202faa73a4ffeb39c475c690caf883099f3290ab`, PR143. Ricevuta del 1 dicembre alle 03:09:45 UTC: CI, deploy, 318 asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul checkpoint preparatorio per batch/versione coincidenti.
 
 ## Letture e limiti
 
-Registro `data/inhibitor-roles-reading.json`: DAB121–125, cinque nuove letture complete del testo, cinque controlli delle figure e cinque pagine integrate dopo deduplicazione. Nessuna nuova lettura di Katzung o degli articoli riprodotti nelle slide. FII-B39 resta parziale; nessun libro o corso dichiarato completato.
+Registro `data/joint-exposure-reading.json`: DAB126–133, otto nuove letture complete del testo e otto controlli delle figure dopo deduplicazione. Nessuna nuova lettura di Katzung; FII-B39 resta parziale. Le pagine134–145 sono solo inventariate per titolo. Nessun libro o corso dichiarato completato.
 
-Confrontate sezioni delle informazioni USA di Xacduro, SmPC UK Exblifep e IDSA2026 domanda5.1 con apertura5.2. Conflitti registrati: ruolo diretto di sulbactam in Acinetobacter, meccanismi diversi degli inibitori, protezione nel batterio distinta dal potenziamento della PK nell’ospite, curva veterinaria non trasferita all’uomo, indici tempo/soglia e AUC/MIC non intercambiabili, indicazione regolatoria e suggerimento della guida distinti. Media ± deviazione standard non presentata come intervallo minimo–massimo.
+Confrontate sezioni degli SmPC UK Zerbaxa (testo 14/08/2023) e Zavicefta (08/2025). Letti abstract, introduzione iniziale e paragrafi selezionati della discussione di O’Jeanson et al., DOI10.1093/jac/dkae375, online2024/volume2025; non intero articolo o supplementi. Gli altri articoli riprodotti nelle slide non sono dichiarati letti integralmente. Conflitti registrati: AUC e tempo non intercambiabili, didascalia/pannello128, rapporti di dose e concentrazione, probabilità marginali e congiunta, rischio di trasformare una simulazione in aumento automatico delle dosi.
 
-Letto integralmente il breve comunicato FDA sulla doxiciclina locale; l’indice ufficiale riporta 24 novembre 2026. Non riesaminati il trial o il documento prescrittivo integrali. Le precedenti 14 news conservano date e fonti della propria revisione. Disponibilità italiana e revisione clinica indipendente restano non verificate.
+Modelli senza calibrazione clinica, nessuna dose individuale o previsione di guarigione. Revisione clinica indipendente e disponibilità italiana non verificate. Le15 news conservano fonti e date della propria revisione; nessuna notizia storica riproposta come nuova.
 
 ## Verifiche e continuità
 
-Superati 65 controlli di dati, otto configurazioni del nuovo laboratorio, delle news e del capitolo, 16 configurazioni di marchio/navigazione, offline e aggiornamento reale 0.147→0.148. Ispezionate le immagini del laboratorio desktop/mobile, home mobile e campi PK. Preservate 124 sintesi integralmente e una per ampliamento, tutti gli 80 profili precedenti, 14 news, 39 sezioni/42 domande precedenti e 66 altri capitoli. Due tentativi iniziali dei controlli si sono fermati per il vecchio totale news in una verifica storica; corretto, suite completa superata.
+Prove private in `../../outputs/ELIX-wall-next-2026-12-01/`. Il confronto con la0.148 preserva tutti i contenuti precedenti:125 sintesi immutate e3ampliate conservandone il testo,83profiliPK,15news,42sezioni e45domande,66altri capitoli. Superati66controlli di dati,8configurazioni del laboratorio e del capitolo,16configurazioni di marchio/navigazione e aggiornamento locale0.148→0.149. Controllate le immagini desktop/mobile e il caricamento lento. Completare CI, deploy e verifica online. La ricevuta resta alla0.148 fino al completamento reale.
 
-Superate anche otto configurazioni del laboratorio precedente, otto home, le schede PK già presenti e cinque scenari cinema. Completare commit, CI, deploy e funzionamento online. La ricevuta di pubblicazione resta alla 0.147 fino alla verifica conclusiva. Prove private in `../../outputs/ELIX-wall-alternatives-2026-12-01/`; il nome della cartella precede la scelta definitiva del lotto.
-
-Riprendere questo lotto prima di qualsiasi altra espansione. Il prossimo intervallo DAB126–130 non è iniziato e non ha una versione assegnata. I capitoli già consegnati non vanno riassegnati.
+Riprendere questo lotto prima di qualsiasi altra espansione. Prossimo intervallo DAB134–140: solo inventario dei titoli, non lettura. I capitoli già consegnati non vanno riassegnati.
 
 ## Regole
 

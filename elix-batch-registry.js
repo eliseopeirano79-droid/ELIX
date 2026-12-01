@@ -1,3 +1,4 @@
+import {JOINT_BATCH,expandJointContexts} from './elix-joint-exposure-batch.js';
 import {ROLE_BATCH,expandRolesCefepime} from './elix-inhibitor-roles-batch.js';
 import {MONO_BATCH,expandMonoAztreonam} from './elix-monobactam-batch.js';
 import {CARB_BATCH,expandCarbMeropenem} from './elix-carbapenem-batch.js';
@@ -27,7 +28,7 @@ import {ESSENTIAL_BATCH} from './elix-essential-batch.js';
 import {ALPHABET_A_BATCH} from './elix-alphabet-a.js';
 import {ABC_CONTINUATION_BATCH} from './elix-abc-continuation.js';
 import {RESPIRATORY_BATCH} from './elix-respiratory-batch.js';
-export const ADDITIONAL_CONTENT_BATCHES=[ESSENTIAL_BATCH,ALPHABET_A_BATCH,ABC_CONTINUATION_BATCH,ELI_CLINICAL_BATCH,RESPIRATORY_BATCH,NEURO_DRUG_BATCH,NMJ_BATCH,ACHE_BATCH,LEMS_BATCH,AXON_BATCH,S1P_BATCH,SIPONIMOD_BATCH,OZANIMOD_BATCH,PONESIMOD_BATCH,MIRABEGRON_BATCH,VIBEGRON_BATCH,SOLIFENACIN_BATCH,BETA_LACTAM_BATCH,PENICILLINS_BATCH,INHIBITORS_BATCH,CEPHALOSPORINS_BATCH,CEPH_PATHWAYS_BATCH,CEPH_CONTEXT_BATCH,CEPH_SAFETY_BATCH,CARB_BATCH,MONO_BATCH,ROLE_BATCH];
+export const ADDITIONAL_CONTENT_BATCHES=[ESSENTIAL_BATCH,ALPHABET_A_BATCH,ABC_CONTINUATION_BATCH,ELI_CLINICAL_BATCH,RESPIRATORY_BATCH,NEURO_DRUG_BATCH,NMJ_BATCH,ACHE_BATCH,LEMS_BATCH,AXON_BATCH,S1P_BATCH,SIPONIMOD_BATCH,OZANIMOD_BATCH,PONESIMOD_BATCH,MIRABEGRON_BATCH,VIBEGRON_BATCH,SOLIFENACIN_BATCH,BETA_LACTAM_BATCH,PENICILLINS_BATCH,INHIBITORS_BATCH,CEPHALOSPORINS_BATCH,CEPH_PATHWAYS_BATCH,CEPH_CONTEXT_BATCH,CEPH_SAFETY_BATCH,CARB_BATCH,MONO_BATCH,ROLE_BATCH,JOINT_BATCH];
 export function appendAllContentBatches(editorial,pk){
  appendContentBatches(editorial,pk);
  for(const batch of ADDITIONAL_CONTENT_BATCHES)appendContentBatches(editorial,pk,batch);
@@ -36,4 +37,5 @@ export function appendAllContentBatches(editorial,pk){
  expandCarbMeropenem(editorial);
  expandMonoAztreonam(editorial);
  expandRolesCefepime(editorial);
+ expandJointContexts(editorial);
 }

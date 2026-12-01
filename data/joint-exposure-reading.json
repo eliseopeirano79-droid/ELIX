@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "batch": "joint-target-exposure",
+  "checkedAt": "2026-12-01",
+  "previousReadingManifest": "data/inhibitor-roles-reading.json",
+  "newReadPdfPages": 8,
+  "newVisualInspections": 8,
+  "newIntegratedPages": 8,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "extractedPages": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "fullTextReadPages": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "visuallyCheckedPages": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "integratedPages": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133
+      ],
+      "allContentsRead": false,
+      "sourceUnchanged": true,
+      "deduplication": "Hash e pagine confrontati con i registri precedenti; nessuna sovrapposizione di lettura né duplicato testuale esatto. Figure e temi possono riprendere contenuti precedenti."
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "joint-zerbaxa-uk",
+      "product": "Zerbaxa · UK",
+      "url": "https://www.medicines.org.uk/emc/product/5009/smpc",
+      "section": "SmPC §§4.1, 4.3–4.4, 5.1–5.2, 10; sezioni selezionate",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-12-01",
+      "sourceVersion": "Testo 14/08/2023; pagina aggiornata 11/12/2023."
+    },
+    {
+      "id": "joint-zavicefta-uk",
+      "product": "Zavicefta · UK",
+      "url": "https://www.medicines.org.uk/emc/product/2465/smpc",
+      "section": "SmPC §§4.1, 5.1–5.2, 10; sezioni selezionate",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-12-01",
+      "sourceVersion": "Testo 08/2025; pagina aggiornata 26/08/2025."
+    }
+  ],
+  "articleCoverage": [
+    {
+      "id": "joint-simulation",
+      "title": "O’Jeanson, Nielsen, Friberg · simulazione farmacometrica",
+      "url": "https://doi.org/10.1093/jac/dkae375",
+      "detail": "JAC 80(1), 2025, 79–86; online 22/10/2024. Letti abstract, introduzione iniziale e paragrafi selezionati della discussione; non intero articolo o supplementi."
+    }
+  ],
+  "conflicts": [
+    {
+      "pages": [
+        126,
+        128
+      ],
+      "issue": "Indici AUC/MIC e partner differenti; didascalia della pagina128 menziona anche un pannello non visibile.",
+      "resolution": "Nessuna soglia universale, nessuna attribuzione del grafico di vaborbactam a ceftolozane/tazobactam."
+    },
+    {
+      "pages": [
+        127
+      ],
+      "issue": "Soppressione della resistenza espressa in modo generale.",
+      "resolution": "Nessuna garanzia clinica di prevenzione dedotta dai modelli."
+    },
+    {
+      "pages": [
+        129,
+        130,
+        131,
+        132
+      ],
+      "issue": "Rapporto della formulazione, concentrazioni e tabelle PTA.",
+      "resolution": "Separati rapporto di dose, rapporto plasmatico e probabilità congiunta. Tabelle di dose non trasferite."
+    },
+    {
+      "pages": [
+        133
+      ],
+      "issue": "Invito generale a un approccio più aggressivo sulla base di simulazioni.",
+      "resolution": "Nessuna escalation automatica; lettura selettiva dello studio e limiti espliciti."
+    }
+  ],
+  "limits": [
+    "FII-B39 resta parziale; nessun libro o corso completato.",
+    "Articoli delle pagine126–132 non letti integralmente.",
+    "Studio dkae375 letto solo nelle parti dichiarate; supplementi non riesaminati.",
+    "Modelli originali senza calibrazione clinica; disponibilità italiana non verificata."
+  ],
+  "nextInterval": {
+    "source": "DAB",
+    "pages": [
+      134,
+      140
+    ],
+    "status": "heading_inventory_only_not_read"
+  }
+}
