@@ -16,11 +16,11 @@ Totali pubblicati: 4.226 identità, 129 sintesi, 87 contesti PK, 522 campi, 37 b
 
 ## Lotto in corso: inhibitor-lifecycle
 
-Branch `codex/inhibitor-lifecycle`, base della0.149. Nessuna versione nuova assegnata. Preparato un laboratorio originale su legame covalente e reversibilità: due percorsi di cinque passaggi, animazione controllabile, domanda spiegata e confronto fra quantità di due componenti. Il percorso del clavulanato mostra una via selezionata e dichiara quelle omesse; non simula cinetiche o efficacia clinica.
+Candidata0.150.0 sul branch `codex/inhibitor-lifecycle`, base della0.149. Integrato laboratorio originale `#/lab/inhibitor-lifecycle`: due percorsi animati di cinque passaggi, pausa e avanzamento manuale, domanda spiegata e confronto fra quantità di due componenti. Il percorso del clavulanato mostra una via selezionata e dichiara quelle omesse; non simula cinetiche o efficacia clinica.
 
-Preparati tre ampliamenti delle sintesi esistenti (amoxicillina, clavulanato, avibactam) e due contesti PK della combinazione500/125mgUK:12campi,11documentati e1lacuna esplicita. Nessuna nuova identità o sintesi. Preparati tre testi e tre domande: uno nel capitolo delle formulazioni e due in quello della parete. Nessun capitolo o bersaglio nuovo. Non sono ancora integrati nell’app.
+Tre sintesi esistenti ampliate (amoxicillina, clavulanato, avibactam), due nuovi contesti PK della combinazione500/125mgUK:12campi,11documentati e1lacuna esplicita. Nessuna nuova identità o sintesi. Tre sezioni e tre domande in due capitoli esistenti: parete cellulare e formulazioni. Nessun capitolo, bersaglio o notizia nuovo. Totali candidati:129sintesi,89profiliPK,534campi,15notizie; distinti dai totali pubblicati sopra.
 
-File: `elix-inhibitor-lifecycle.js`, CSS omonimo, `elix-inhibitor-lifecycle-batch.js`, `data/inhibitor-lifecycle-draft.json`, `data/inhibitor-lifecycle-reading.json`. Il registro dei lotti, le route, la home e la cache non sono ancora modificati.
+Accessi dalla home, dalle tre schede, dai due capitoli e dal laboratorio della parete. La home mantiene raggiungibile il laboratorio precedente in un archivio espandibile. Registro dei lotti, route, cache e CSS integrati. Lettura e revisione: `data/inhibitor-lifecycle-reading.json` e `data/inhibitor-lifecycle-review.json`.
 
 ## Letture e limiti
 
@@ -32,9 +32,13 @@ Registrati i conflitti su rischio epatico storico, raccomandazioni assolute sull
 
 ## Verifiche svolte e prossima azione
 
-Prove private in `../../outputs/ELIX-dab-134-140-preparation-2026-12-01/`. Passati controlli del modello e dei due profili candidati, conservazione dei profili precedenti e idempotenza dei tre ampliamenti. Anteprima separata:8configurazioni desktop/mobile e temi,10stati per configurazione, tastiera, confronto quantità, play/pausa, arresto finale, cambio pannello e pulizia dei timer. Tre immagini effettivamente ispezionate. Nessuna verifica offline, aggiornamento o navigazione reale dell’app attribuita a questa anteprima.
+Prove in `../../outputs/ELIX-dab-134-140-preparation-2026-12-01/`. Controlli dati67/67; laboratorio su8configurazioni desktop/mobile e temi con10stati per configurazione, tastiera, confronto quantità, play/pausa, arresto e pulizia dei timer. Controllati due profili nell’app, collegamenti da home e capitoli, interazione durante caricamento lento e uso offline. Passati16controlli di marchio e le regressioni di bioequivalenza e laboratorio delle esposizioni. Quattro immagini dell’app effettivamente ispezionate.
 
-Riprendere questo lotto prima di altro lavoro: integrare laboratorio/home/route, dati, tre sezioni e domande; completare revisione e verifiche dell’app; assegnare una versione alla consegna coerente; poi commit, CI, deploy e prove online. Solo dopo aggiornare la ricevuta. Intervallo successivo DAB141–145 ancora solo inventario dei titoli, da rinviare fino al completamento del lotto corrente.
+Confronto con0.149:4.226identità,87profiliPK e15notizie immutati;126sintesi intatte e tre ampliate senza rimuovere testo precedente;65capitoli intatti,69sezioni e58domande dei due capitoli modificati conservate. Aggiornamento reale149→150 su fixture di file della release precedente: cache, preferiti, progressi, tema e funzionamento offline verificati. La fixture non è un checkout attivo.
+
+Resta il passaggio finale: controlli sui collegamenti dalle schede, commit, CI, deploy e prove online. La ricevuta resta0.149 finché il deploy non è verificato; non dichiarare pubblicata la candidata sulla base di questo checkpoint.
+
+Dopo il lotto: dare precedenza a una nuova animazione del cinema recettoriale con farmaci collegati, verificando copertura e fonti prima di scegliere il meccanismo. La rassegna continua da documenti ufficiali realmente letti. DAB141–145 resta solo inventario dei titoli, senza avviare un nuovo piccolo lotto della stessa famiglia automaticamente.
 
 ## Regole
 

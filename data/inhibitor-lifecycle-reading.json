@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "batch": "inhibitor-lifecycle",
-  "status": "reading_completed_draft_not_integrated",
+  "status": "integrated_editorially_reviewed",
   "checkedAt": "2026-12-01",
   "previousReadingManifest": "data/joint-exposure-reading.json",
   "newReadPdfPages": 6,
   "readPageInstancesIncludingDuplicate": 7,
   "newVisualInspections": 7,
-  "newIntegratedPages": 0,
+  "newIntegratedPages": 3,
   "fullCorpusRead": false,
   "clinicalValidation": false,
-  "editorialReviewCompleted": false,
+  "editorialReviewCompleted": true,
   "sources": [
     {
       "id": "DAB",
@@ -57,11 +57,12 @@
           "duplicateOf": 30
         }
       ],
-      "integratedPages": [],
-      "readNotIntegratedPages": [
+      "integratedPages": [
         134,
         135,
-        136,
+        136
+      ],
+      "readNotIntegratedPages": [
         137,
         138,
         139,
@@ -204,7 +205,7 @@
     "Le fonti USA emerse nella ricerca non sostituiscono i prodotti UK scelti.",
     "Documenti del prodotto non equivalenti a RCP italiani o verifica di disponibilità commerciale."
   ],
-  "nextAction": "Completare questo lotto: integrare laboratorio, tre sintesi ampliate, due profili PK e tre sezioni in due capitoli; poi verifiche complete prima di assegnare e pubblicare una versione.",
+  "nextAction": "Letture integrate nel lotto; verifica completa dell’app e pubblicazione ancora da completare.",
   "nextReadingInterval": {
     "source": "DAB",
     "pages": [

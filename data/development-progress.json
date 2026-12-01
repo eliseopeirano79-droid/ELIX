@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "batch": "inhibitor-lifecycle",
-  "status": "local_prototype_verified_not_integrated",
+  "status": "integrated_local_verified_pending_ci",
   "baseCommit": "13ffd57ea308a5950bb0e04c529c774c3466818c",
   "lastVerifiedRelease": "0.149.0",
-  "candidateRelease": null,
+  "candidateRelease": "0.150.0",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
   "branch": "codex/inhibitor-lifecycle",
-  "updatedAt": "2026-12-01T04:34:11.504766+00:00",
+  "updatedAt": "2026-12-01T04:56:38.428736+00:00",
   "lastVerifiedPublication": {
     "version": "0.149.0",
     "commit": "13ffd57ea308a5950bb0e04c529c774c3466818c",
@@ -25,28 +25,14 @@
   "counts": {
     "identities": 4226,
     "editorial": 129,
-    "productPKContexts": 87,
-    "pkFields": 522,
+    "productPKContexts": 89,
+    "pkFields": 534,
     "targetProfiles": 37,
     "chapters": 67,
     "extendedChapters": 27,
     "briefChapters": 40,
     "news": 15,
     "importedLabelsWithoutEditorial": 91
-  },
-  "plannedChanges": {
-    "newIdentities": 0,
-    "newDrugSummaries": 0,
-    "expandedDrugSummaries": 3,
-    "newProductPKContexts": 2,
-    "newPKFields": 12,
-    "newDocumentedPKFields": 11,
-    "newExplicitPKGaps": 1,
-    "newTargetProfiles": 0,
-    "newChapters": 0,
-    "expandedChapters": 2,
-    "newInteractiveLabs": 1,
-    "newNews": 0
   },
   "prepared": {
     "labFiles": [
@@ -56,9 +42,9 @@
     "contentFile": "elix-inhibitor-lifecycle-batch.js",
     "theoryDraft": "data/inhibitor-lifecycle-draft.json",
     "readingManifest": "data/inhibitor-lifecycle-reading.json",
-    "registeredInApp": false,
-    "newRouteRegistered": false,
-    "versionIncremented": false
+    "registeredInApp": true,
+    "newRouteRegistered": true,
+    "versionIncremented": true
   },
   "reading": {
     "fullTextReadPages": [
@@ -93,32 +79,38 @@
         "duplicateOf": 30
       }
     ],
-    "integratedPages": [],
+    "integratedPages": [
+      134,
+      135,
+      136
+    ],
     "wholeCorpusRead": false,
     "independentClinicalReview": false
   },
   "localVerification": {
-    "draftModelAndDataChecks": true,
-    "draftBrowserConfigurations": 8,
+    "validators": 67,
+    "newLabConfigurations": 8,
     "reactionStatesPerConfiguration": 10,
-    "quantityComparison": true,
+    "composition": true,
     "keyboard": true,
     "playPauseAndAutoStop": true,
     "cleanup": true,
-    "visualInspection": "three specified images of standalone prototype",
-    "appNavigation": false,
-    "offline": false,
-    "update": false,
+    "appNavigation": true,
+    "offline": true,
+    "update": "0.149.0 → 0.150.0",
+    "savedDataPreserved": true,
+    "previousSummariesPreserved": 129,
+    "previousPKProfilesPreserved": 87,
+    "previousChaptersPreserved": 65,
+    "brandingConfigurations": 16,
+    "visualInspection": true,
     "online": false
   },
   "remaining": [
-    "Integrare modulo e CSS nella route, home e archivio delle consegne; conservare funzioni esistenti.",
-    "Registrare il lotto PK e ampliamenti, integrare sezioni, domande, fonti e collegamenti nei due capitoli.",
-    "Completare revisione editoriale dei contenuti e della comunicazione del modello.",
-    "Aggiornare manifest/cache e assegnare versione soltanto alla consegna coerente.",
-    "Eseguire controlli completi di dati, navigazione, marchio, desktop/mobile, offline, aggiornamento e conservazione dati; poi commit finale, CI, deploy e prove online."
+    "Controllo finale dei collegamenti dalle schede; commit e CI sul contenuto finale.",
+    "Deploy concluso e verifiche online di asset, laboratorio, aggiornamento e percorsi storici."
   ],
-  "nextAction": "Riprendere lo stesso lotto, partendo dall’integrazione. Non avviare un nuovo intervallo o una nuova consegna.",
+  "nextAction": "Concludere il lotto corrente con CI, pubblicazione e riscontro online prima di aggiornare la ricevuta.",
   "nextInterval": {
     "source": "DAB",
     "pages": [
@@ -129,8 +121,7 @@
     "deferredUntilCurrentBatchComplete": true
   },
   "limits": [
-    "Nessuna nuova consegna pubblicata in questo ciclo: l’app resta0.149.0.",
-    "I dati candidati non sono ancora nel registro eseguito dall’app.",
+    "Versione candidata0.150.0: ultima pubblicazione verificata0.149.0.",
     "FII-B39 resta parziale; nessuna nuova lettura Katzung o corso completato.",
     "Articolo Ehmann letto per sezioni; figure e supplementi non riesaminati.",
     "La fonte FDA2026 restituita dal motore di ricerca non è stata scaricabile direttamente(HTTP404); non usata nel candidato. Esempi e PK basati su SmPC UK acquisiti e controllati.",
@@ -148,5 +139,20 @@
   "receiptUnchanged": {
     "version": "0.149.0",
     "sha256": "3c0f514940a53f7b3cc4f238483418b254a67fa02eed7837fa715a58dfebf601"
-  }
+  },
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 0,
+    "expandedDrugSummaries": 3,
+    "newProductPKContexts": 2,
+    "newPKFields": 12,
+    "newDocumentedPKFields": 11,
+    "newExplicitPKGaps": 1,
+    "newTargetProfiles": 0,
+    "newChapters": 0,
+    "expandedChapters": 2,
+    "newInteractiveLabs": 1,
+    "newNews": 0
+  },
+  "nextDeliveryPriority": "Ampliare il cinema recettoriale e le schede collegate: scegliere un meccanismo ancora assente, controllando prima le fonti e la copertura. Rassegna news da documenti ufficiali; non serializzare altri piccoli lotti della stessa famiglia."
 }

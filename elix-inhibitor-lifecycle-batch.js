@@ -1,4 +1,4 @@
-// Prepared on the working branch. Not registered in the app until the coherent batch is ready.
+// Original additions to existing summaries; product contexts remain separate.
 const checkedAt='2026-12-01';
 export const LIFECYCLE_SOURCES=[
  {id:'lifecycle-amoxclav625-uk',product:'Augmentin 625 mg · UK',url:'https://www.medicines.org.uk/emc/product/281/smpc',section:'SmPC §§2, 4.2–4.4, 5.2, 10; sezioni selezionate',jurisdiction:'Regno Unito',language:'en',checkedAt,sourceVersion:'Testo 24/02/2026; pagina aggiornata 11/03/2026.'},

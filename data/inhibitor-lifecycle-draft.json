@@ -1,6 +1,6 @@
 {
   "batch": "inhibitor-lifecycle",
-  "status": "draft_not_integrated",
+  "status": "integrated_editorially_reviewed_pending_release_checks",
   "checkedAt": "2026-12-01",
   "independentClinicalReview": false,
   "sections": [
@@ -58,7 +58,6 @@
     }
   ],
   "remaining": [
-    "Integrare riferimenti, collegamenti al laboratorio e domande conservando tutte le sezioni precedenti.",
-    "Completare revisione editoriale e verifiche nell’app reale."
+    "Verifiche complete dell’app e pubblicazione."
   ]
 }
