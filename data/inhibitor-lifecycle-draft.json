@@ -1,0 +1,63 @@
+{
+  "batch": "inhibitor-lifecycle",
+  "status": "integrated_editorially_reviewed_pending_release_checks",
+  "checkedAt": "2026-12-01",
+  "independentClinicalReview": false,
+  "sections": [
+    {
+      "chapterId": "formulazioni-sali-bioequivalenza",
+      "id": "associazione-due-quantita",
+      "title": "Una combinazione si legge componente per componente",
+      "refs": [
+        "DAB135",
+        "lifecycle-amoxclav375-uk",
+        "lifecycle-amoxclav625-uk"
+      ],
+      "text": "In una formulazione con due principi attivi, la quantità del primo non descrive quella del secondo. Il confronto deve mantenere l’ordine dei nomi e l’unità di riferimento: quantità per compressa, per volume di sospensione o per flaconcino. Anche il sale utilizzato per preparare il medicinale va distinto dalla specie alla quale è riferita la quantità dichiarata.\n\nL’esempio interattivo confronta le composizioni UK 250/125 mg e 500/125 mg di amoxicillina/acido clavulanico. Due compresse del primo tipo contengono la stessa quantità di amoxicillina di una del secondo, ma il doppio dell’acido clavulanico. È una verifica aritmetica della composizione, non una proposta di sostituzione.\n\nIl confronto non termina comunque sulla confezione. Modalità di rilascio, via, condizioni di impiego ed evidenze del prodotto delimitano ciò che è trasferibile. Il rapporto fra masse contenute non è un rapporto fra concentrazioni plasmatiche: assorbimento, distribuzione ed eliminazione continuano a riguardare separatamente i due componenti."
+    },
+    {
+      "chapterId": "antibiotici-beta-lattamici",
+      "id": "inibitori-covalente-reversibile",
+      "title": "Covalente e irreversibile non sono sinonimi",
+      "refs": [
+        "DAB136",
+        "lifecycle-ehmann-2012"
+      ],
+      "text": "Covalente descrive la natura del legame; reversibile descrive la possibilità di percorrere una reazione inversa. Confondere i due termini impedisce di comprendere perché un inibitore possa formare un complesso covalente e successivamente tornare disponibile.\n\nNel modello biochimico di avibactam studiato con TEM-1, l’interazione con la serina catalitica porta a un intermedio covalente. La richiusura dell’anello può rigenerare l’inibitore integro. Il laboratorio segue questa sequenza e la confronta con una via semplificata di inattivazione da clavulanato, nella quale l’inibitore subisce trasformazioni e non ritorna integro. I simboli non rappresentano strutture atomiche né velocità di reazione.\n\nLa distinzione resta meccanicistica. La possibilità di rigenerazione non rende avibactam attivo contro qualsiasi β-lattamasi e non elimina la sua distribuzione ed escrezione. La via mostrata per il clavulanato non esaurisce tutte le reazioni concorrenti. Per passare dall’enzima isolato al batterio e poi al medicinale occorrono altri livelli di evidenza."
+    },
+    {
+      "chapterId": "antibiotici-beta-lattamici",
+      "id": "inibitori-destini-e-sicurezza",
+      "title": "Il destino dei componenti non riassume la sicurezza del prodotto",
+      "refs": [
+        "DAB134",
+        "DAB135",
+        "lifecycle-amoxclav625-uk"
+      ],
+      "text": "Amoxicillina e clavulanato condividono la somministrazione ma non tutte le vie di eliminazione. Nel documento del prodotto UK, l’amoxicillina ha una componente renale predominante; il clavulanato segue anche vie non renali. La scheda PK mantiene separati i dati e specifica quando un valore proviene da una dose singola anziché dallo studio usato per l’emivita.\n\nAnche efficacia e sicurezza pongono domande diverse. Ridurre una quantità non dimostra automaticamente di aver rimosso ogni evento avverso. Le avvertenze del prodotto descrivono eventi epatici che possono diventare evidenti dopo la fine del trattamento, e una precedente compromissione epatica attribuita all’associazione costituisce una controindicazione. Non si può ricavare una probabilità individuale dal rapporto stampato sulla compressa.\n\nNel ripasso è quindi utile tenere affiancati tre livelli: quale enzima viene inibito, come cambiano le esposizioni dei componenti e quali rischi sono documentati per il medicinale. Un’informazione favorevole in uno di questi livelli non sostituisce le verifiche negli altri."
+    }
+  ],
+  "checks": [
+    {
+      "chapterId": "formulazioni-sali-bioequivalenza",
+      "id": "associazione-due-quantita-check",
+      "question": "Due compresse con 250/125 mg ricostruiscono la composizione di una compressa con 500/125 mg?",
+      "answer": "No. L’amoxicillina totale è uguale, ma l’acido clavulanico è 250 mg anziché 125 mg. Il confronto aritmetico non autorizza sostituzioni."
+    },
+    {
+      "chapterId": "antibiotici-beta-lattamici",
+      "id": "inibitori-covalente-reversibile-check",
+      "question": "Un legame covalente esclude sempre il rilascio di un inibitore integro?",
+      "answer": "No. Il modello studiato per avibactam comprende una reazione inversa di richiusura e rigenerazione; non è una regola per ogni inibitore o enzima."
+    },
+    {
+      "chapterId": "antibiotici-beta-lattamici",
+      "id": "inibitori-destini-e-sicurezza-check",
+      "question": "Conoscere il rapporto dei componenti nella compressa basta a prevedere esposizione e sicurezza?",
+      "answer": "No. Il rapporto della formulazione non sostituisce farmacocinetica dei due componenti, contesto del prodotto e valutazione dei rischi documentati."
+    }
+  ],
+  "remaining": [
+    "Verifiche complete dell’app e pubblicazione."
+  ]
+}

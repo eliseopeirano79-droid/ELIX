@@ -509,6 +509,27 @@ export const THEORY_CELL_WALL = {
         "joint-simulation"
       ],
       "text": "Misurare la concentrazione di un componente non significa avere misurato quella dell’altro. Inoltre una concentrazione isolata è legata a un istante: senza conoscere il tempo del prelievo non descrive in modo univoco l’intera esposizione. Ricostruire una curva o un’area da campioni è un passaggio di inferenza, con ipotesi e incertezza proprie.\n\nLo studio farmacometrico di O’Jeanson e colleghi, pubblicato online nel 2024 e nel volume del 2025, simula cinque combinazioni utilizzando modelli di popolazione. La discussione richiama limiti dei target degli inibitori, dei rapporti tessuto/plasma assunti costanti e della trasferibilità delle popolazioni. I risultati aiutano a formulare domande sul monitoraggio di entrambi i componenti; non dimostrano un beneficio clinico generale né autorizzano un aumento automatico delle dosi.\n\nNel leggere una tabella di raggiungimento del target bisogna quindi chiedersi: il valore riguarda il componente o la coppia? Il criterio è temporale oppure basato sull’area? La concentrazione è misurata o predetta, libera o totale, plasmatica o tissutale? La percentuale si riferisce a profili simulati o a esiti osservati? Esplicitare queste differenze impedisce di trasformare una simulazione utile in una raccomandazione che lo studio non ha dimostrato.\n\nGli articoli mostrati nelle diapositive non sono tutti stati riesaminati integralmente. Per questo la presente sintesi non riproduce le loro tabelle di dosaggio e non attribuisce una validazione clinica indipendente agli obiettivi rappresentati."
+    },
+    {
+      "id": "inibitori-covalente-reversibile",
+      "title": "Covalente e irreversibile non sono sinonimi",
+      "refs": [
+        "DAB136",
+        "lifecycle-ehmann-2012"
+      ],
+      "text": "Covalente descrive la natura del legame; reversibile descrive la possibilità di percorrere una reazione inversa. Confondere i due termini impedisce di comprendere perché un inibitore possa formare un complesso covalente e successivamente tornare disponibile.\n\nNel modello biochimico di avibactam studiato con TEM-1, l’interazione con la serina catalitica porta a un intermedio covalente. La richiusura dell’anello può rigenerare l’inibitore integro. Il laboratorio segue questa sequenza e la confronta con una via semplificata di inattivazione da clavulanato, nella quale l’inibitore subisce trasformazioni e non ritorna integro. I simboli non rappresentano strutture atomiche né velocità di reazione.\n\nLa distinzione resta meccanicistica. La possibilità di rigenerazione non rende avibactam attivo contro qualsiasi β-lattamasi e non elimina la sua distribuzione ed escrezione. La via mostrata per il clavulanato non esaurisce tutte le reazioni concorrenti. Per passare dall’enzima isolato al batterio e poi al medicinale occorrono altri livelli di evidenza.",
+      "lifecycleLab": true
+    },
+    {
+      "id": "inibitori-destini-e-sicurezza",
+      "title": "Il destino dei componenti non riassume la sicurezza del prodotto",
+      "refs": [
+        "DAB134",
+        "DAB135",
+        "lifecycle-amoxclav625-uk"
+      ],
+      "text": "Amoxicillina e clavulanato condividono la somministrazione ma non tutte le vie di eliminazione. Nel documento del prodotto UK, l’amoxicillina ha una componente renale predominante; il clavulanato segue anche vie non renali. La scheda PK mantiene separati i dati e specifica quando un valore proviene da una dose singola anziché dallo studio usato per l’emivita.\n\nAnche efficacia e sicurezza pongono domande diverse. Ridurre una quantità non dimostra automaticamente di aver rimosso ogni evento avverso. Le avvertenze del prodotto descrivono eventi epatici che possono diventare evidenti dopo la fine del trattamento, e una precedente compromissione epatica attribuita all’associazione costituisce una controindicazione. Non si può ricavare una probabilità individuale dal rapporto stampato sulla compressa.\n\nNel ripasso è quindi utile tenere affiancati tre livelli: quale enzima viene inibito, come cambiano le esposizioni dei componenti e quali rischi sono documentati per il medicinale. Un’informazione favorevole in uno di questi livelli non sostituisce le verifiche negli altri.",
+      "lifecycleLab": true
     }
   ],
   "drugs": [],
@@ -706,6 +727,16 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Una simulazione favorevole al monitoraggio di entrambi dimostra un beneficio clinico universale?",
       "answer": "No. Restano da verificare ipotesi, target, popolazioni, fattibilità e relazione con gli esiti clinici."
+    },
+    {
+      "id": "inibitori-covalente-reversibile-check",
+      "question": "Un legame covalente esclude sempre il rilascio di un inibitore integro?",
+      "answer": "No. Il modello studiato per avibactam comprende una reazione inversa di richiusura e rigenerazione; non è una regola per ogni inibitore o enzima."
+    },
+    {
+      "id": "inibitori-destini-e-sicurezza-check",
+      "question": "Conoscere il rapporto dei componenti nella compressa basta a prevedere esposizione e sicurezza?",
+      "answer": "No. Il rapporto della formulazione non sostituisce farmacocinetica dei due componenti, contesto del prodotto e valutazione dei rischi documentati."
     }
   ],
   "references": [
@@ -1196,13 +1227,40 @@ export const THEORY_CELL_WALL = {
       "title": "O’Jeanson, Nielsen, Friberg · simulazione farmacometrica",
       "url": "https://doi.org/10.1093/jac/dkae375",
       "detail": "JAC 80(1), 2025, 79–86; online 22/10/2024. Letti abstract, introduzione iniziale e paragrafi selezionati della discussione; non intero articolo o supplementi."
+    },
+    {
+      "id": "lifecycle-amoxclav625-uk",
+      "title": "Augmentin 625 mg · UK",
+      "url": "https://www.medicines.org.uk/emc/product/281/smpc",
+      "detail": "SmPC §§2, 4.2–4.4, 5.2, 10; sezioni selezionate; Testo 24/02/2026; pagina aggiornata 11/03/2026. Consultazione selettiva 01/12/2026."
+    },
+    {
+      "id": "lifecycle-ehmann-2012",
+      "title": "Ehmann et al. · avibactam e β-lattamasi",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3406822/",
+      "detail": "Risultati: Lack of Hydrolysis or Rearrangement; Equilibration; discussione selezionata. Non intero articolo o supplementi.; PNAS 109(29), 2012, 11663–11668; DOI 10.1073/pnas.1205073109. Consultazione selettiva 01/12/2026."
+    },
+    {
+      "id": "DAB134",
+      "title": "Diapositive del corso di Farmacologia II · antibatterici",
+      "detail": "AA 2026–27, PDF 134. Testo e figure controllati; sintesi riconciliata con le fonti specificate. Non lettura dell’intero corso."
+    },
+    {
+      "id": "DAB135",
+      "title": "Diapositive del corso di Farmacologia II · antibatterici",
+      "detail": "AA 2026–27, PDF 135. Testo e figure controllati; sintesi riconciliata con le fonti specificate. Non lettura dell’intero corso."
+    },
+    {
+      "id": "DAB136",
+      "title": "Diapositive del corso di Farmacologia II · antibatterici",
+      "detail": "AA 2026–27, PDF 136. Testo e figure controllati; sintesi riconciliata con le fonti specificate. Non lettura dell’intero corso."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-12-01",
-  "readingManifest": "./data/joint-exposure-reading.json",
-  "coverage": "Otto nuove pagine di diapositive lette e viste; confronto selettivo con informazioni di prodotto e discussione di uno studio farmacometrico. Articoli e supplementi non riesaminati integralmente. Nessun libro o corso completato; revisione clinica indipendente aperta.",
+  "readingManifest": "./data/inhibitor-lifecycle-reading.json",
+  "coverage": "Otto nuove pagine di diapositive lette e viste; confronto selettivo con informazioni di prodotto e discussione di uno studio farmacometrico. Articoli e supplementi non riesaminati integralmente. Nessun libro o corso completato; revisione clinica indipendente aperta. Ampliamento del 01/12/2026: intervallo PDF134–140 esaminato (sei nuove pagine testuali uniche, una duplicata); integrate qui solo le pagine 134–136. SmPC UK e studio biochimico letti nelle sezioni dichiarate; nessuna revisione clinica indipendente.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -1339,5 +1397,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 11545
+  "wordCount": 11840
 };

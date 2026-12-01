@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 (async()=>{
  const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.ELIX_BE_OUTPUT||'/tmp/elix-audit/bioequivalence';fs.mkdirSync(out,{recursive:true});
- const browser=await chromium.launch(),errors=[],matrix=[];
+ const browser=await chromium.launch(process.env.ELIX_BROWSER_CHANNEL?{channel:process.env.ELIX_BROWSER_CHANNEL}:{}),errors=[],matrix=[];
  try{
   const ctx=await browser.newContext({serviceWorkers:'block',reducedMotion:'reduce'}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));
   let releaseCatalog;const gate=new Promise(r=>releaseCatalog=r);
@@ -14,7 +14,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
    await p.setViewportSize({width,height:1000});await p.goto(base+'#/textbook/formulazioni-sali-bioequivalenza');await p.waitForSelector('elix-bioequivalence-explorer button');
    if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act="theme"]').click();
-   assert.equal(await p.locator('.ex-reading > section[data-section]').count(),24);assert.equal(await p.locator('.ex-selfcheck details').count(),10);
+   assert.equal(await p.locator('.ex-reading > section[data-section]').count(),25);assert.equal(await p.locator('.ex-selfcheck details').count(),11);
    assert.ok((await p.locator('.ex-reading-meta').textContent()).includes('revisione clinica non completata'));
    for(const state of ['contained','imprecise','peak','lower','upper']){
     const selector='[data-be-button="'+state+'"]';await p.locator(selector).focus();await p.keyboard.press('Enter');assert.equal(await p.locator(selector).getAttribute('aria-pressed'),'true');
@@ -29,7 +29,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    }
    await p.locator('[data-act="theme"]').click();assert.equal(await p.locator('[data-be-button="upper"]').getAttribute('aria-pressed'),'true');await p.locator('[data-act="theme"]').click();
    if([1440,390].includes(width)){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:out+'/chapter-'+width+'-'+theme+'.png'});}
-   if(!await p.locator('[data-elix="chapter-jump"]').last().isVisible())await p.locator('.ex-toc summary').click();await p.locator('[data-elix="chapter-jump"]').last().click();assert.equal(await p.evaluate(()=>document.activeElement.parentElement.id),'part-23');
+   if(!await p.locator('[data-elix="chapter-jump"]').last().isVisible())await p.locator('.ex-toc summary').click();await p.locator('[data-elix="chapter-jump"]').nth(23).click();assert.equal(await p.evaluate(()=>document.activeElement.parentElement.id),'part-23');
    await p.locator('#part-23 [data-theory-source="SFI"]').click();assert.equal(await p.evaluate(()=>document.activeElement.id),'source-SFI');
    for(let i=0;i<10;i++){const q=p.locator('.ex-selfcheck details').nth(i);await q.locator('summary').focus();if(await q.getAttribute('open')!==null)await p.keyboard.press('Enter');await p.keyboard.press('Enter');assert.notEqual(await q.getAttribute('open'),null);}
   }

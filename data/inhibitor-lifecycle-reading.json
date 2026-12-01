@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batch": "inhibitor-lifecycle",
+  "status": "integrated_editorially_reviewed",
+  "checkedAt": "2026-12-01",
+  "previousReadingManifest": "data/joint-exposure-reading.json",
+  "newReadPdfPages": 6,
+  "readPageInstancesIncludingDuplicate": 7,
+  "newVisualInspections": 7,
+  "newIntegratedPages": 3,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "extractedPages": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "fullTextReadPages": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "visuallyCheckedPages": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "newUniqueTextPages": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        140
+      ],
+      "duplicateTextPages": [
+        {
+          "page": 139,
+          "duplicateOf": 30
+        }
+      ],
+      "integratedPages": [
+        134,
+        135,
+        136
+      ],
+      "readNotIntegratedPages": [
+        137,
+        138,
+        139,
+        140
+      ],
+      "allContentsRead": false,
+      "sourceUnchanged": true
+    }
+  ],
+  "reusedReading": [
+    {
+      "id": "KATZ",
+      "title": "Katzung IX italiana2014 / XII originale2012",
+      "pdfPages": [
+        914
+      ],
+      "printedPages": [
+        894
+      ],
+      "status": "precedentemente letto; non ricontato né riletto in questo ciclo"
+    },
+    {
+      "id": "FII-B",
+      "status": "pagina39 resta parziale; nessuna nuova lettura completa"
+    }
+  ],
+  "officialSources": [
+    {
+      "url": "https://www.medicines.org.uk/emc/product/281/smpc",
+      "sourceVersion": "24/02/2026; aggiornamento pagina11/03/2026",
+      "sections": [
+        "2",
+        "4.2 selected formulation paragraphs",
+        "4.3",
+        "4.4",
+        "5.2",
+        "10"
+      ],
+      "fullDocumentRead": false,
+      "directCopyChecked": true
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/280/smpc",
+      "sourceVersion": "24/02/2026; aggiornamento pagina11/03/2026",
+      "sections": [
+        "2",
+        "3",
+        "10"
+      ],
+      "fullDocumentRead": false,
+      "directCopyChecked": true
+    },
+    {
+      "url": "https://www.medicines.org.uk/emc/product/10038/smpc",
+      "sourceVersion": "08/10/2026",
+      "sections": [
+        "5.2",
+        "10"
+      ],
+      "fullDocumentRead": false,
+      "integrated": false,
+      "note": "Tabella nello SmPC della sospensione descrive studio di compresse875/125: non attribuita alla sospensione."
+    },
+    {
+      "url": "https://www.idsociety.org/practice-guideline/vancomycin/",
+      "sourceVersion": "Guida2020; pagina consultata01/12/2026",
+      "sections": [
+        "abstract e sintesi iniziale AUC/MIC"
+      ],
+      "fullDocumentRead": false,
+      "integrated": false
+    }
+  ],
+  "articleCoverage": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3406822/",
+      "doi": "10.1073/pnas.1205073109",
+      "year": 2012,
+      "pages": "11663–11668",
+      "sections": [
+        "Risultati: Lack of Hydrolysis or Rearrangement",
+        "Equilibration of Acyl-Enzyme with Free Enzyme and Free Inhibitor",
+        "Discussion: paragrafi sulla reversibilità e limiti di generalizzazione"
+      ],
+      "fullArticleRead": false,
+      "supplementsRead": false,
+      "figuresChecked": false,
+      "note": "Lette didascalie restituite insieme al testo, non immagini originali dell’articolo."
+    }
+  ],
+  "conflicts": [
+    {
+      "pages": [
+        134
+      ],
+      "issue": "Rischio relativo storico e attribuzione univoca al clavulanato; rassicurazione su amoxicillina dopo DILI.",
+      "resolution": "Conservata solo distinzione meccanismo/esposizione/sicurezza; avvertenza epatica e controindicazione verificate sul prodotto. Nessun rischio numerico individuale o rechallenge suggerito."
+    },
+    {
+      "pages": [
+        135
+      ],
+      "issue": "Più clavulanato non serve e fabbisogno indipendente dalla dose espressi in termini assoluti.",
+      "resolution": "Non trasferiti. Confronto di composizioni documentate, senza posologia o equivalenza automatica. Biodisponibilità UK circa70%, non il60% generico della slide."
+    },
+    {
+      "pages": [
+        136
+      ],
+      "issue": "Inattivazione permanente generalizzata e resensibilizzazione a meropenem da D179Y.",
+      "resolution": "Mostrata una via selezionata, con vie concorrenti e limiti espliciti. Nessuna raccomandazione clinica sulle varianti; primary study letto nelle sezioni dichiarate."
+    },
+    {
+      "pages": [
+        137,
+        138,
+        139
+      ],
+      "issue": "Classi riassunte come T>MIC, soglie universali, tollerabilità generalizzata.",
+      "resolution": "Non trasferite. Pagina IDSA della guida vancomicina2020 conferma rilevanza di AUC/MIC nel contesto MRSA grave; non intera guida o aggiornamento clinico indipendente."
+    },
+    {
+      "pages": [
+        138
+      ],
+      "issue": "MIC90 e MIC individuale, concentrazioni totali/libere, percentuali di classe.",
+      "resolution": "Nessuna nuova curva clinica costruita; materiale letto e conservato come contesto non integrato."
+    },
+    {
+      "pages": [
+        140
+      ],
+      "issue": "Accorciare tempi può essere interpretato come ridurre durata di infusione.",
+      "resolution": "Il grafico rappresenta frazionamento dell’intervallo. Nessuna indicazione di infusione o dose trasferita."
+    }
+  ],
+  "limits": [
+    "Riconciliazione didattica selettiva; nessuna revisione clinica indipendente.",
+    "Nessun libro o corso completato; nessuna nuova lettura Katzung o FII-B.",
+    "Le fonti USA emerse nella ricerca non sostituiscono i prodotti UK scelti.",
+    "Documenti del prodotto non equivalenti a RCP italiani o verifica di disponibilità commerciale."
+  ],
+  "nextAction": "Letture integrate nel lotto; verifica completa dell’app e pubblicazione ancora da completare.",
+  "nextReadingInterval": {
+    "source": "DAB",
+    "pages": [
+      141,
+      145
+    ],
+    "status": "heading_inventory_only_not_read",
+    "deferredUntilCurrentBatchComplete": true
+  }
+}

@@ -6,8 +6,8 @@ export const THEORY_BIOEQUIVALENCE = Object.freeze({
   "lead": "Dalla struttura chimica alla curva plasmatica: capire che cosa cambia fra preparazioni, come si dimostra una prestazione comparabile e perché media, intervallo e contesto non possono essere separati.",
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
-  "reviewedAt": "2026-10-27",
-  "readingManifest": "./data/formulazioni-sali-bioequivalenza-reading.json",
+  "reviewedAt": "2026-12-01",
+  "readingManifest": "./data/inhibitor-lifecycle-reading.json",
   "sections": [
     {
       "id": "tre-identita",
@@ -225,6 +225,17 @@ export const THEORY_BIOEQUIVALENCE = Object.freeze({
         "SFI"
       ],
       "text": "Questo capitolo collega chimica, formulazione e valutazione dell’esposizione attraverso una sintesi originale. I passaggi selezionati dei libri e del corso sono stati confrontati con documenti EMA, ICH e AIFA: corretti il significato dei limiti numerici, le semplificazioni sul biowaiver e le vecchie indicazioni sul cambio fra biologici.\n\nSono state lette 48 pagine di testo estraibile, comprese tre riletture; sette pagine sono state controllate anche visivamente. Quattro pagine nuove degli appunti riguardano invece l’inizio della lezione sugli antidepressivi e restano fuori da questo capitolo. Non viene dichiarata la lettura integrale di Katzung, degli altri libri o di Farmaco I e II.\n\nI collegamenti ai farmaci aprono identità e schede già presenti; non costituiscono nuovi profili clinici o nuove autorizzazioni di equivalenza. La verifica editoriale e il modello matematico servono allo studio. Una revisione clinica indipendente non è stata effettuata, e gli esempi sintetici non sostituiscono una valutazione regolatoria."
+    },
+    {
+      "id": "associazione-due-quantita",
+      "title": "Una combinazione si legge componente per componente",
+      "refs": [
+        "DAB135",
+        "lifecycle-amoxclav375-uk",
+        "lifecycle-amoxclav625-uk"
+      ],
+      "text": "In una formulazione con due principi attivi, la quantità del primo non descrive quella del secondo. Il confronto deve mantenere l’ordine dei nomi e l’unità di riferimento: quantità per compressa, per volume di sospensione o per flaconcino. Anche il sale utilizzato per preparare il medicinale va distinto dalla specie alla quale è riferita la quantità dichiarata.\n\nL’esempio interattivo confronta le composizioni UK 250/125 mg e 500/125 mg di amoxicillina/acido clavulanico. Due compresse del primo tipo contengono la stessa quantità di amoxicillina di una del secondo, ma il doppio dell’acido clavulanico. È una verifica aritmetica della composizione, non una proposta di sostituzione.\n\nIl confronto non termina comunque sulla confezione. Modalità di rilascio, via, condizioni di impiego ed evidenze del prodotto delimitano ciò che è trasferibile. Il rapporto fra masse contenute non è un rapporto fra concentrazioni plasmatiche: assorbimento, distribuzione ed eliminazione continuano a riguardare separatamente i due componenti.",
+      "lifecycleLab": true
     }
   ],
   "checks": [
@@ -267,6 +278,11 @@ export const THEORY_BIOEQUIVALENCE = Object.freeze({
     {
       "question": "La posizione AIFA 2026 esclude tutti i pazienti già in terapia dal cambio di biosimilare?",
       "answer": "No. Include anche i pazienti già trattati e distingue l’intercambiabilità dalla procedura di switch informato con assenso del prescrittore, tracciabilità e informazione."
+    },
+    {
+      "id": "associazione-due-quantita-check",
+      "question": "Due compresse con 250/125 mg ricostruiscono la composizione di una compressa con 500/125 mg?",
+      "answer": "No. L’amoxicillina totale è uguale, ma l’acido clavulanico è 250 mg anziché 125 mg. Il confronto aritmetico non autorizza sostituzioni."
     }
   ],
   "references": [
@@ -335,6 +351,23 @@ export const THEORY_BIOEQUIVALENCE = Object.freeze({
       "id": "MATH",
       "title": "ELIX · Esempi matematici originali",
       "detail": "Rapporti reciproci, medie geometriche, precisione e cinque intervalli sintetici. Nessun dato sperimentale o prodotto commerciale rappresentato; ambito limitato al criterio ordinario spiegato nel testo."
+    },
+    {
+      "id": "lifecycle-amoxclav625-uk",
+      "title": "Augmentin 625 mg · UK",
+      "url": "https://www.medicines.org.uk/emc/product/281/smpc",
+      "detail": "SmPC §§2, 4.2–4.4, 5.2, 10; sezioni selezionate; Testo 24/02/2026; pagina aggiornata 11/03/2026. Consultazione selettiva 01/12/2026."
+    },
+    {
+      "id": "lifecycle-amoxclav375-uk",
+      "title": "Augmentin 375 mg · UK",
+      "url": "https://www.medicines.org.uk/emc/product/280/smpc",
+      "detail": "SmPC §§2–3, 10; composizione e identità del prodotto; Testo 24/02/2026; pagina aggiornata 11/03/2026. Consultazione selettiva 01/12/2026."
+    },
+    {
+      "id": "DAB135",
+      "title": "Diapositive del corso di Farmacologia II · antibatterici",
+      "detail": "AA 2026–27, PDF 135. Testo e figure controllati; sintesi riconciliata con le fonti specificate. Non lettura dell’intero corso."
     }
   ],
   "drugs": [
@@ -347,10 +380,11 @@ export const THEORY_BIOEQUIVALENCE = Object.freeze({
     "modelli-pk",
     "metabolismo-trasportatori",
     "anticorpi-biologici",
-    "recettori-e-legame"
+    "recettori-e-legame",
+    "antibiotici-beta-lattamici"
   ],
-  "coverage": "Letture mirate: 48 pagine di testo estraibile, 45 nuove e tre riletture; sette controlli visivi. Quattro pagine sugli antidepressivi lette ma non integrate in questo capitolo. Nessun libro o corso interamente letto, nessuna revisione clinica indipendente.",
-  "wordCount": 3413,
+  "coverage": "Letture mirate: 48 pagine di testo estraibile, 45 nuove e tre riletture; sette controlli visivi. Quattro pagine sugli antidepressivi lette ma non integrate in questo capitolo. Nessun libro o corso interamente letto, nessuna revisione clinica indipendente. Ampliamento del 01/12/2026: intervallo PDF134–140 esaminato (sei nuove pagine testuali uniche, una duplicata); integrate qui solo le pagine 135. SmPC UK e studio biochimico letti nelle sezioni dichiarate; nessuna revisione clinica indipendente.",
+  "wordCount": 3560,
   "moleculeLinks": [
     {
       "id": "CHEMBL13",
@@ -371,6 +405,14 @@ export const THEORY_BIOEQUIVALENCE = Object.freeze({
     {
       "id": "CHEMBL1751",
       "label": "DIGOXIN"
+    },
+    {
+      "id": "CHEMBL1082",
+      "label": "AMOXICILLIN"
+    },
+    {
+      "id": "CHEMBL777",
+      "label": "CLAVULANIC ACID"
     }
   ]
 });

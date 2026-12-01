@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-01",
+  "outcome": "pass",
+  "editorialReviewCompleted": true,
+  "independentClinicalReview": false,
+  "moduleSha256": "9afecc25365266e24d0926d16b982dc5b4cacb573b90e987369823e4407c0c99",
+  "moduleHashes": {
+    "elix-theory-cell-wall.js": "9afecc25365266e24d0926d16b982dc5b4cacb573b90e987369823e4407c0c99",
+    "elix-theory-bioequivalence.js": "4eeb687576ad322fd8b0a0260b46dd3169af00acd2e666451cd745489e8e61d8"
+  },
+  "newSections": [
+    "associazione-due-quantita",
+    "inibitori-covalente-reversibile",
+    "inibitori-destini-e-sicurezza"
+  ],
+  "previousContentPreserved": {
+    "elix-theory-cell-wall.js": {
+      "sections": 45,
+      "checks": 48
+    },
+    "elix-theory-bioequivalence.js": {
+      "sections": 24,
+      "checks": 10
+    }
+  },
+  "reviewScope": "Riletti tre testi e domande, ampliamenti di sintesi, dodici campi PK e stati del laboratorio. Controllati covalenza/reversibilità, via selezionata, composizioni e denominatori. Revisione editoriale interna selettiva; non verifica clinica indipendente."
+}
