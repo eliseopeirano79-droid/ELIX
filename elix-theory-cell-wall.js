@@ -479,6 +479,36 @@ export const THEORY_CELL_WALL = {
         "roles-exblifep-uk"
       ],
       "text": "Una curva concentrazione–tempo può essere descritta in modi diversi. L’area sotto la curva riassume l’esposizione lungo un intervallo; il tempo sopra una soglia misura per quanto a lungo una condizione è soddisfatta. Due profili possono avere un’area simile e restare sopra la stessa soglia per durate differenti. Nessuna delle due misure è automaticamente la più informativa per ogni molecola.\n\nLa soglia va inoltre nominata. La MIC è il risultato di una prova microbiologica in condizioni definite. Una concentrazione soglia dell’inibitore, indicata come C_T, è un parametro distinto. Scrivere soltanto “tempo sopra soglia” perde l’informazione necessaria per capire quale componente e quale processo si stiano studiando. Anche la quota libera, indicata con f, deve rimanere distinta dalla concentrazione totale.\n\nLe fonti di prodotto forniscono esempi concreti. Per sulbactam il documento USA collega l’attività nei modelli al tempo della concentrazione libera sopra la MIC; per durlobactam descrive invece il rapporto tra area libera nelle 24 ore e MIC dell’associazione. Lo SmPC UK di Exblifep distingue il tempo sopra MIC per cefepime dal tempo sopra C_T per enmetazobactam. Il fatto che i componenti siano somministrati insieme non rende identici gli indici che li descrivono.\n\nNelle slide una figura presenta pannelli con assi diversi, alcuni basati sul tempo e altri sul rapporto AUC/MIC. La didascalia generale non deve cancellare tale differenza. L’articolo raffigurato non è stato riesaminato integralmente: la figura consultata resta una lettura delle slide. In questa sintesi non vengono importati obiettivi numerici o regimi di dose. Passare da un indice sperimentale alla scelta clinica richiede popolazione, sede d’infezione, sensibilità, variabilità dell’esposizione e prove pertinenti."
+    },
+    {
+      "id": "associazioni-due-traiettorie",
+      "title": "Due esposizioni: seguire separatamente i componenti",
+      "refs": [
+        "DAB-PARETE",
+        "joint-zavicefta-uk",
+        "joint-zerbaxa-uk"
+      ],
+      "text": "Una formulazione può contenere due quantità fissate, ma dopo la somministrazione ogni componente segue la propria distribuzione ed eliminazione. Per descrivere l’associazione servono quindi due traiettorie. Il rapporto fra le quantità introdotte non determina da solo il rapporto fra le concentrazioni misurate in ogni istante. Anche emivite simili non bastano a rendere equivalenti due profili: intervengono concentrazione iniziale, legame alle proteine e compartimento osservato.\n\nNel laboratorio di ELIX le curve A e B sono divise ciascuna per la propria soglia. Il valore 1 significa che quel componente si trova alla sua soglia, non che A e B abbiano la stessa concentrazione assoluta. Se B scende più rapidamente, la finestra nella quale entrambi restano sopra soglia si accorcia, anche lasciando invariata A. Invertendo le velocità cambia quale componente interrompe per primo la sovrapposizione. È una proprietà del modello, non una previsione terapeutica.\n\nLa zona colorata descrive una coincidenza temporale. Non va ribattezzata automaticamente target clinico dell’associazione: gli indici validati possono essere differenti per i due componenti e dipendere dal sistema sperimentale. In particolare, un indice basato sull’area non si riduce alla durata di una sovrapposizione. Il modello non include accumulo tissutale, ritardi di distribuzione o dinamica dell’enzima e non simula un medicinale reale.\n\nNelle schede, invece, i dati appartengono a prodotti riconoscibili. Ceftolozane e tazobactam sono consultabili nel contesto Zerbaxa; ceftazidime e avibactam nel contesto Zavicefta. Per avibactam resta disponibile anche il precedente contesto Emblaveo. Scegliere il profilo corretto precede ogni confronto numerico.",
+      "formula": "Rapporto delle quantità nel prodotto ≠ rapporto delle concentrazioni in ogni istante."
+    },
+    {
+      "id": "associazioni-probabilita-congiunta",
+      "title": "Dal singolo profilo al gruppo: l’intersezione degli obiettivi",
+      "refs": [
+        "DAB-PARETE",
+        "joint-simulation"
+      ],
+      "text": "Il tempo sopra soglia descrive una curva; la probabilità di raggiungere un obiettivo descrive una distribuzione di profili. Sono due livelli diversi. Prima si definisce il criterio per A e quello per B, poi si valuta quali individui simulati soddisfano ciascun criterio. Per il risultato congiunto occorre che lo stesso individuo soddisfi entrambi.\n\nConsidera dieci profili inventati. Nove raggiungono il criterio A e nove il criterio B. Se l’unico profilo che non raggiunge A è anche quello che non raggiunge B, nove raggiungono entrambi. Se invece i due insuccessi riguardano profili diversi, quelli che raggiungono entrambi sono otto. Le percentuali separate sono identiche nei due esempi, ma l’intersezione cambia dal 90% all’80%.\n\nPer questo non basta riportare due probabilità marginali elevate per attribuire alla combinazione la stessa probabilità. Non è neppure sempre corretto moltiplicarle: il prodotto presuppone indipendenza degli eventi, un’ipotesi da giustificare. Fattori condivisi possono rendere correlate le esposizioni; la direzione e l’entità della relazione non si deducono dal nome della coppia.\n\nIn generale l’intersezione non può superare la minore delle due probabilità, mentre il suo limite inferiore è il maggiore fra zero e la somma delle probabilità meno uno. Con 0,9 e 0,9 i limiti sono dunque 0,8 e 0,9. Questo calcolo è matematico: non è una stima della probabilità di guarigione. Una PTA dipende dai criteri, dal modello e dalla popolazione simulata; un esito clinico richiede osservazioni e definizioni ulteriori.",
+      "formula": "max(0, P(A) + P(B) − 1) ≤ P(A ∩ B) ≤ min(P(A), P(B))."
+    },
+    {
+      "id": "associazioni-misura-e-inferenza",
+      "title": "Monitoraggio: distinguere misura, ricostruzione e beneficio",
+      "refs": [
+        "DAB-PARETE",
+        "joint-simulation"
+      ],
+      "text": "Misurare la concentrazione di un componente non significa avere misurato quella dell’altro. Inoltre una concentrazione isolata è legata a un istante: senza conoscere il tempo del prelievo non descrive in modo univoco l’intera esposizione. Ricostruire una curva o un’area da campioni è un passaggio di inferenza, con ipotesi e incertezza proprie.\n\nLo studio farmacometrico di O’Jeanson e colleghi, pubblicato online nel 2024 e nel volume del 2025, simula cinque combinazioni utilizzando modelli di popolazione. La discussione richiama limiti dei target degli inibitori, dei rapporti tessuto/plasma assunti costanti e della trasferibilità delle popolazioni. I risultati aiutano a formulare domande sul monitoraggio di entrambi i componenti; non dimostrano un beneficio clinico generale né autorizzano un aumento automatico delle dosi.\n\nNel leggere una tabella di raggiungimento del target bisogna quindi chiedersi: il valore riguarda il componente o la coppia? Il criterio è temporale oppure basato sull’area? La concentrazione è misurata o predetta, libera o totale, plasmatica o tissutale? La percentuale si riferisce a profili simulati o a esiti osservati? Esplicitare queste differenze impedisce di trasformare una simulazione utile in una raccomandazione che lo studio non ha dimostrato.\n\nGli articoli mostrati nelle diapositive non sono tutti stati riesaminati integralmente. Per questo la presente sintesi non riproduce le loro tabelle di dosaggio e non attribuisce una validazione clinica indipendente agli obiettivi rappresentati."
     }
   ],
   "drugs": [],
@@ -664,6 +694,18 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Tempo sopra MIC, tempo sopra C_T e AUC/MIC sono lo stesso indice?",
       "answer": "No. Differiscono la misura di esposizione e il riferimento. L’indice va associato al componente e al modello studiato; non si ricava un regime di dose dal solo nome."
+    },
+    {
+      "question": "L’area di sovrapposizione nel laboratorio è una PTA clinica?",
+      "answer": "No. È una proprietà temporale di due curve inventate; la PTA riguarda il raggiungimento di criteri in una popolazione definita."
+    },
+    {
+      "question": "Se A e B raggiungono ciascuno il 90%, entrambi raggiungono necessariamente il 90%?",
+      "answer": "No. L’intersezione può essere fra 80% e 90%. Per moltiplicare le probabilità occorre giustificare l’indipendenza."
+    },
+    {
+      "question": "Una simulazione favorevole al monitoraggio di entrambi dimostra un beneficio clinico universale?",
+      "answer": "No. Restano da verificare ipotesi, target, popolazioni, fattibilità e relazione con gli esiti clinici."
     }
   ],
   "references": [
@@ -1136,13 +1178,31 @@ export const THEORY_CELL_WALL = {
       "title": "IDSA · AMR Guidance 2026 · CRAB",
       "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
       "detail": "Domanda 5.1 e razionale; apertura della domanda 5.2. Non intera guida né studi originali.; Pubblicata 30/07/2026; consultata 01/12/2026."
+    },
+    {
+      "id": "joint-zerbaxa-uk",
+      "title": "Zerbaxa · UK",
+      "url": "https://www.medicines.org.uk/emc/product/5009/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.4, 5.1–5.2, 10; sezioni selezionate; Testo 14/08/2023; pagina aggiornata 11/12/2023."
+    },
+    {
+      "id": "joint-zavicefta-uk",
+      "title": "Zavicefta · UK",
+      "url": "https://www.medicines.org.uk/emc/product/2465/smpc",
+      "detail": "SmPC §§4.1, 5.1–5.2, 10; sezioni selezionate; Testo 08/2025; pagina aggiornata 26/08/2025."
+    },
+    {
+      "id": "joint-simulation",
+      "title": "O’Jeanson, Nielsen, Friberg · simulazione farmacometrica",
+      "url": "https://doi.org/10.1093/jac/dkae375",
+      "detail": "JAC 80(1), 2025, 79–86; online 22/10/2024. Letti abstract, introduzione iniziale e paragrafi selezionati della discussione; non intero articolo o supplementi."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-12-01",
-  "readingManifest": "./data/inhibitor-roles-reading.json",
-  "coverage": "Cinque nuove pagine di slide lette e viste; conflitti riconciliati con sezioni dei documenti ufficiali. Articolo raffigurato non letto integralmente. Nessun libro o corso completato; revisione clinica indipendente aperta.",
+  "readingManifest": "./data/joint-exposure-reading.json",
+  "coverage": "Otto nuove pagine di diapositive lette e viste; confronto selettivo con informazioni di prodotto e discussione di uno studio farmacometrico. Articoli e supplementi non riesaminati integralmente. Nessun libro o corso completato; revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -1267,6 +1327,10 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL4458276",
       "label": "ENMETAZOBACTAM"
+    },
+    {
+      "id": "CHEMBL2103872",
+      "label": "CEFTOLOZANE"
     }
   ],
   "relatedExistingChapterIds": [
@@ -1275,5 +1339,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 10853
+  "wordCount": 11545
 };

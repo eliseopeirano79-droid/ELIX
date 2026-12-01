@@ -1,25 +1,24 @@
 {
   "schemaVersion": 1,
-  "batch": "inhibitor-roles-exposure",
+  "batch": "joint-target-exposure",
   "status": "ready_for_ci",
-  "baseCommit": "23e6f126dd9fbbc49c09b04034e7115d81f5e55f",
-  "lastVerifiedRelease": "0.147.0",
-  "candidateRelease": "0.148.0",
+  "baseCommit": "202faa73a4ffeb39c475c690caf883099f3290ab",
+  "lastVerifiedRelease": "0.148.0",
+  "candidateRelease": "0.149.0",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "branch": "codex/inhibitor-roles-exposure",
+  "branch": "codex/joint-target-exposure",
   "scope": [
-    "Tre nuove sintesi su identità già presenti; ampliamento cefepime.",
-    "Tre contesti PK,15 campi documentati e3 lacune esplicite.",
-    "Laboratorio18confronti/54stati, tre sezioni e tre domande.",
-    "Una notizia FDA su formulazione locale di doxiciclina."
+    "Laboratorio originale su due esposizioni e probabilità congiunta",
+    "Una nuova sintesi, tre ampliate, quattro contesti PK",
+    "Tre sezioni e domande nel capitolo della parete"
   ],
   "counts": {
     "identities": 4226,
-    "editorial": 128,
-    "productPKContexts": 83,
-    "pkFields": 498,
+    "editorial": 129,
+    "productPKContexts": 87,
+    "pkFields": 522,
     "targetProfiles": 37,
     "chapters": 67,
     "extendedChapters": 27,
@@ -29,32 +28,38 @@
   },
   "changes": {
     "newIdentities": 0,
-    "newDrugSummaries": 3,
-    "expandedDrugSummaries": 1,
-    "newProductPKContexts": 3,
-    "newPKFields": 18,
-    "newDocumentedPKFields": 15,
-    "newExplicitPKGaps": 3,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 3,
+    "newProductPKContexts": 4,
+    "newPKFields": 24,
+    "newDocumentedPKFields": 22,
+    "newExplicitPKGaps": 2,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
     "newInteractiveLabs": 1,
-    "newNews": 1
+    "newNews": 0
   },
   "reading": {
     "newReadPages": [
-      121,
-      122,
-      123,
-      124,
-      125
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
     ],
     "newVisualPages": [
-      121,
-      122,
-      123,
-      124,
-      125
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133
     ],
     "wholeCorpusRead": false,
     "independentClinicalReview": false
@@ -65,37 +70,32 @@
   "nextInterval": {
     "source": "DAB",
     "pages": [
-      126,
-      130
+      134,
+      140
     ],
-    "status": "not_started_after_current_delivery"
+    "status": "heading_inventory_only_not_read"
   },
   "limits": [
-    "FII-B39 ancora parziale; nessun altro libro o corso completato.",
-    "Articolo raffigurato nella pagina125 non letto integralmente.",
-    "Documenti ufficiali letti per sezioni; nessuna revisione indipendente dei trial.",
-    "Disponibilità e rimborsabilità italiane non verificate."
+    "FII-B39 resta parziale; nessun libro o corso completato.",
+    "Articoli delle pagine126–132 non letti integralmente.",
+    "Studio dkae375 letto solo nelle parti dichiarate; supplementi non riesaminati.",
+    "Modelli originali senza calibrazione clinica; disponibilità italiana non verificata."
   ],
-  "outputDirectory": "../../outputs/ELIX-wall-alternatives-2026-12-01/",
-  "updatedAt": "2026-12-01T02:30:45.379580+00:00",
+  "outputDirectory": "../../outputs/ELIX-wall-next-2026-12-01/",
+  "updatedAt": "2026-12-01T03:26:45.369066+00:00",
   "localVerification": {
-    "validators": 65,
+    "validators": 66,
     "newLabConfigurations": 8,
-    "newLabComparisonsPerConfiguration": 18,
-    "newsConfigurations": 8,
     "chapterConfigurations": 8,
     "brandingConfigurations": 16,
-    "realUpgrade": "0.147.0 → 0.148.0",
+    "realUpgrade": "0.148.0 → 0.149.0",
     "offline": true,
     "visualInspection": true,
     "preservation": true,
-    "previousLabConfigurations": 8,
-    "homeConfigurations": 8,
-    "existingCinemaScenarios": 5,
-    "wallLabConfigurations": 8
+    "slowCatalogPreservesInteraction": true
   },
   "resolvedFailures": [
-    "Due esecuzioni iniziali fermate dal vecchio totale di 14 news nel controllo cefalosporine; corretto a 15, intera suite successiva superata.",
-    "Individuati prima della conclusione CI i vecchi conteggi della rassegna nel browser della parete; corrette asserzioni e metadati a 15 totali, 1 nuova e 14 archiviate."
+    "Test iniziale richiedeva erroneamente che l’applicazione doppia di tutti i lotti fosse idempotente; corretto per verificare solo l’ampliamento nuovo.",
+    "Test PK iniziale selezionava il prodotto prima che la sezione fosse caricata; aggiunta attesa del contenuto effettivo, ripetizione superata."
   ]
 }
