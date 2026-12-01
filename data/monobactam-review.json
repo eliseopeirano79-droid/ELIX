@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-01",
+  "editorialReviewCompleted": true,
+  "independentClinicalReview": false,
+  "moduleSha256": "92e43c37366c2b1aceab83d4babf05d2da048f8efd23404f284919e39b92aeb6",
+  "newSections": [
+    "monobattami-coespressione",
+    "monobattami-limiti-modello",
+    "monobattami-prodotto-esposizione"
+  ],
+  "previousSectionsPreserved": 36,
+  "previousChecksPreserved": 39,
+  "reviewScope": "Relazioni substrato/inibitore/enzimi coesistenti; contesti del prodotto e PK distinti; revisione del singolo integratore."
+}

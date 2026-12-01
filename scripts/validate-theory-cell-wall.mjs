@@ -4,13 +4,13 @@ import {createHash} from 'node:crypto';
 import {ELIX_CHAPTERS} from '../elix-content.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8');
-const l=JSON.parse(read('data/cell-wall-reading.json')),r=JSON.parse(read('data/carbapenem-review.json'));
+const l=JSON.parse(read('data/cell-wall-reading.json')),r=JSON.parse(read('data/monobactam-review.json'));
 assert.deepEqual(ELIX_CHAPTERS.find(x=>x.id===c.id),c);
 assert.equal(new Set(ELIX_CHAPTERS.map(x=>x.id)).size,67);
 assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,27);
 assert.equal(c.wordCount,c.sections.map(x=>x.text).join(' ').split(/\s+/).length);
-assert.ok(c.wordCount>=2000);assert.equal(c.sections.length,36);
-assert.equal(new Set(c.sections.map(x=>x.id  )).size,36);assert.equal(c.checks.length,39);
+assert.ok(c.wordCount>=2000);assert.equal(c.sections.length,39);
+assert.equal(new Set(c.sections.map(x=>x.id  )).size,39);assert.equal(c.checks.length,42);
 for(const s of c.sections){assert.ok(s.text&&s.refs.length);for(const id of s.refs)assert.ok(c.references.some(r=>r.id===id));}
 for(const ref of c.references){assert.ok(c.sections.some(s=>s.refs.includes(ref.id)));if(ref.url)assert.equal(new URL(ref.url).protocol,'https:');}
 const catalog=JSON.parse(read('data/catalog.json')).molecules;
