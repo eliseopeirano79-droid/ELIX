@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "batch": "inhibitor-roles-exposure",
+  "checkedAt": "2026-12-01",
+  "previousReadingManifest": "data/monobactam-reading.json",
+  "newReadPdfPages": 5,
+  "newVisualInspections": 5,
+  "newIntegratedPages": 5,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "extractedPages": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "renderedPages": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "fullTextReadPages": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "visuallyCheckedPages": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "imageOnlyTextReadPages": [
+        122,
+        123,
+        125
+      ],
+      "integratedPages": [
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "allContentsRead": false,
+      "sourceUnchanged": true,
+      "deduplication": "Hash del file e pagine confrontati con i registri precedenti; nessuna sovrapposizione di lettura né duplicato testuale esatto negli intervalli già presenti."
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "roles-xacduro-us",
+      "product": "Xacduro · sulbactam/durlobactam · USA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0167aec-a89d-4e96-afe5-2ccf3e89fe72",
+      "section": "Informazioni di prodotto §§1.1, 4–5.2, 7.1, 12.2–12.4; lettura selettiva",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-12-01",
+      "sourceVersion": "Pagina DailyMed aggiornata il 26/11/2025; consultata il 01/12/2026."
+    },
+    {
+      "id": "roles-exblifep-uk",
+      "product": "Exblifep · cefepime/enmetazobactam · UK",
+      "url": "https://www.medicines.org.uk/emc/product/15727/smpc",
+      "section": "SmPC §§4.1, 4.3–4.4, 5.1–5.2 e data del testo; lettura selettiva",
+      "jurisdiction": "Regno Unito",
+      "language": "en",
+      "checkedAt": "2026-12-01",
+      "sourceVersion": "Testo 04/04/2024, consultato il 01/12/2026. Non una nuova autorizzazione."
+    },
+    {
+      "id": "roles-idsa-2026",
+      "product": "IDSA · AMR Guidance 2026 · CRAB",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "section": "Domanda 5.1 e razionale; apertura della domanda 5.2. Non intera guida né studi originali.",
+      "jurisdiction": "Stati Uniti",
+      "language": "en",
+      "checkedAt": "2026-12-01",
+      "sourceVersion": "Pubblicata 30/07/2026; consultata 01/12/2026."
+    }
+  ],
+  "conflicts": [
+    {
+      "pages": [
+        121,
+        123,
+        124
+      ],
+      "issue": "Il modello suicida/irreversibile e la scarsa attività intrinseca non descrivono tutti gli inibitori.",
+      "resolution": "Ruoli distinti di sulbactam, durlobactam ed enmetazobactam; nessun meccanismo uniforme dedotto dal suffisso."
+    },
+    {
+      "pages": [
+        122
+      ],
+      "issue": "Titolo sul boosting, strutture di altri potenziatori e grafico veterinario Clavubactin nel gatto.",
+      "resolution": "Distinta protezione enzimatica batterica da esposizione nell’ospite. Nessun valore veterinario trasferito alla PK umana."
+    },
+    {
+      "pages": [
+        123,
+        124
+      ],
+      "issue": "Grafico schematico di crescita, refuso Durobactam e autorizzazioni definite recenti.",
+      "resolution": "Nessuna efficacia clinica calcolata dalla figura; identità deduplicata durlobactam. Autorizzazioni storiche non pubblicate come news attuali."
+    },
+    {
+      "pages": [
+        125
+      ],
+      "issue": "Didascalia generalizzante sul tempo; pannelli con indici tempo/soglia e AUC/MIC diversi.",
+      "resolution": "Indici distinti e riscontro nei documenti attuali. Articolo riprodotto nella slide non dichiarato letto integralmente."
+    },
+    {
+      "pages": [],
+      "issue": "Indicazione del prodotto e suggerimento IDSA hanno ampiezza differente.",
+      "resolution": "Giurisdizioni e contesti separati; laboratorio meccanicistico senza algoritmo terapeutico."
+    }
+  ],
+  "limits": [
+    "FII-B39 ancora parziale; nessun altro libro o corso completato.",
+    "Articolo raffigurato nella pagina125 non letto integralmente.",
+    "Documenti ufficiali letti per sezioni; nessuna revisione indipendente dei trial.",
+    "Disponibilità e rimborsabilità italiane non verificate."
+  ],
+  "nextInterval": {
+    "source": "DAB",
+    "pages": [
+      126,
+      130
+    ],
+    "status": "not_started_after_current_delivery"
+  }
+}

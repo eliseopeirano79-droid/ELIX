@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-12-01",
+  "editorialReviewCompleted": true,
+  "independentClinicalReview": false,
+  "moduleSha256": "51a99907b000897aaa7bc901e2543843e89d9a614f72221e80e2caa9f4fde4f7",
+  "newSections": [
+    "inibitori-ruoli-variabili",
+    "inibitori-protezione-non-boosting",
+    "inibitori-indici-esposizione"
+  ],
+  "previousSectionsPreserved": 39,
+  "previousChecksPreserved": 42,
+  "reviewScope": "Rilette le tre nuove sezioni e domande, le tre sintesi, il contesto aggiunto a cefepime, i tre profili PK e gli stati del laboratorio. Controllati ruoli, giurisdizioni, indici PK/PD, media e deviazione standard, recupero urinario e lacune. Revisione editoriale interna; nessuna revisione clinica indipendente."
+}

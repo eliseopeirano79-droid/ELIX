@@ -1,14 +1,14 @@
 {
-  "lastReviewed": "2026-11-30",
+  "lastReviewed": "2026-12-01",
   "windowStart": "2026-10-21",
-  "windowEnd": "2026-11-30",
+  "windowEnd": "2026-12-01",
   "schedule": {
     "status": "integrated",
     "description": "Rassegna gestita insieme agli aggiornamenti verificati dell’app; le date indicano controlli effettivi.",
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati.",
   "screened": [
     {
       "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
@@ -309,21 +309,33 @@
       "reviewed": "2026-11-30",
       "addedAt": "2026-11-30",
       "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-24-bacfenssi-colorectal",
+      "date": "2026-11-24",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Doxiciclina locale: una formulazione specifica per la chirurgia colorettale",
+      "molecules": [
+        "DOXYCYCLINE"
+      ],
+      "summary": "Bacfenssi è una pasta a rilascio prolungato, aggiuntiva alle cure perioperatorie standard: pazienti di almeno 45 kg con incisione maggiore di 20 cm. Non una nuova indicazione generica della doxiciclina orale.",
+      "result": "Nel trial descritto da FDA, 798 partecipanti: fallimento composito a 30 giorni 11% contro 18%; infezioni del sito chirurgico 4% contro 10%. Il composito includeva infezione, morte o reintervento e non coincide con la sola infezione.",
+      "limitations": "Efficacia non stabilita sotto 20 cm; il limite esatto dell’indicazione resta >20 cm. Rischi locali e di classe persistono nonostante l’esposizione sistemica più bassa. Nessuna riduzione della mortalità dedotta dal composito. Accesso italiano non verificato.",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-locally-applied-treatment-reduce-surgical-site-infections-after-colorectal",
+      "access": "Comunicato FDA letto integralmente; trial e prescrizione completa non riesaminati. Il 24 novembre è la data riportata nell’indice FDA.",
+      "reviewed": "2026-12-01",
+      "addedAt": "2026-12-01",
+      "theoryId": "fonti-regolazione-evidenza"
     }
   ],
   "currentReview": {
-    "id": "news-evidence-recovery-2026-11-30",
-    "addedAt": "2026-11-30",
+    "id": "inhibitor-roles-exposure-2026-12-01",
+    "addedAt": "2026-12-01",
     "itemIds": [
-      "fda-2026-10-26-talazoparib-mapmns",
-      "fda-2026-10-22-pembrolizumab-tmb13",
-      "jama-2026-18380",
-      "ema-ama-2026-10-23-ebola-bdbv",
-      "lancet-2026-01480-7",
-      "aifa-2026-11-26-daraxonrasib-accesso",
-      "fda-2026-11-24-bezuclastinib-gist"
+      "fda-2026-11-24-bacfenssi-colorectal"
     ],
-    "note": "Sette notizie aggiunte nella rassegna del30novembre: sei già pubblicate e una nuova comunicazione FDA su bezuclastinib. Le date dei documenti restano distinte."
+    "note": "Una nuova notizia verificata il 1 dicembre; le 14 precedenti conservano fonti e date della rispettiva revisione."
   },
   "relations": [
     {

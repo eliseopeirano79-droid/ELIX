@@ -8,7 +8,7 @@ import {reviewedProfiles} from '../elix-pk-reviewed.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const read=f=>JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url)));
 const catalog=read('data/catalog.json'),ed=read('data/editorial.json'),pk=read('data/pk-reviewed.json');appendAllContentBatches(ed,pk);
-assert.equal(catalog.molecules.length,4226);assert.equal(ed.drugs.length,125);assert.equal(pk.profiles.length,80);
+assert.equal(catalog.molecules.length,4226);assert.equal(ed.drugs.length,128);assert.equal(pk.profiles.length,83);
 const flu=catalog.molecules.find(m=>m.id==='CHEMBL222645');
 assert.equal(flu.inchiKey,'UIOFUWFRIANQPC-JKIFEVAISA-N');assert.equal(flu.parent,flu.id);assert.equal(flu.formula,'C19H17ClFN3O5S');assert.equal(flu.provenance.curatedAddition,true);assert.equal(flu.provenance.maxPhaseReported,'3.0');
 assert.equal(catalog.molecules.filter(m=>m.inchiKey===flu.inchiKey).length,1);
@@ -27,8 +27,8 @@ assert.match(batch.drugs.find(d=>d.id==='flucloxacillina').mechanism,/non copre.
 const ledger=read('data/penicillins-reading.json');let full=0,partial=0,visual=0,integrated=0;
 for(const s of ledger.sources){full+=s.fullTextReadPages.length;partial+=s.partialPages.length;visual+=s.visuallyCheckedPages.length;integrated+=s.integratedPages.length;assert.equal(s.allContentsRead,false);assert.ok(s.fullTextReadPages.every(p=>!s.partialPages.includes(p)));assert.ok(s.integratedPages.every(p=>s.fullTextReadPages.includes(p)));}
 assert.deepEqual([full,partial,visual,integrated],[7,1,8,5]);assert.equal(ledger.fullCorpusRead,false);assert.equal(ledger.clinicalValidation,false);
-assert.equal(c.sections.length,39);assert.equal(c.checks.length,42);assert.equal(c.readingManifest,'./data/monobactam-reading.json');
-assert.equal(read('data/monobactam-review.json').moduleSha256,createHash('sha256').update(fs.readFileSync(new URL('../elix-theory-cell-wall.js',import.meta.url))).digest('hex'));
+assert.equal(c.sections.length,42);assert.equal(c.checks.length,45);assert.equal(c.readingManifest,'./data/inhibitor-roles-reading.json');
+assert.equal(read('data/inhibitor-roles-review.json').moduleSha256,createHash('sha256').update(fs.readFileSync(new URL('../elix-theory-cell-wall.js',import.meta.url))).digest('hex'));
 for(const file of ['elix-penicillins-batch.js','elix-penicillins-visuals.js','elix-penicillins.css','data/penicillins-reading.json','data/penicillins-review.json'])assert.ok(fs.readFileSync(new URL('../sw.js',import.meta.url),'utf8').includes('./'+file));
 console.log('PENICILLINS_PASS',JSON.stringify({identities:1,summaries:3,profiles:2,fields:12,unquantifiedAbsoluteBioavailability:2,comparisons:1,expandedChapters:1,newFullPages:7,newPartialPages:1}));
 
