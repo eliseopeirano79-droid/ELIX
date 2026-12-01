@@ -1,107 +1,99 @@
 {
   "schemaVersion": 1,
+  "batch": "inhibitor-roles-exposure",
+  "status": "ready_for_ci",
+  "baseCommit": "23e6f126dd9fbbc49c09b04034e7115d81f5e55f",
+  "lastVerifiedRelease": "0.147.0",
+  "candidateRelease": "0.148.0",
+  "published": false,
+  "deliveryVerified": false,
+  "batchComplete": false,
+  "branch": "codex/inhibitor-roles-exposure",
+  "scope": [
+    "Tre nuove sintesi su identità già presenti; ampliamento cefepime.",
+    "Tre contesti PK,15 campi documentati e3 lacune esplicite.",
+    "Laboratorio18confronti/54stati, tre sezioni e tre domande.",
+    "Una notizia FDA su formulazione locale di doxiciclina."
+  ],
   "counts": {
     "identities": 4226,
-    "editorial": 125,
-    "productPKContexts": 80,
-    "pkFields": 480,
+    "editorial": 128,
+    "productPKContexts": 83,
+    "pkFields": 498,
     "targetProfiles": 37,
     "chapters": 67,
     "extendedChapters": 27,
     "briefChapters": 40,
-    "news": 14,
+    "news": 15,
     "importedLabelsWithoutEditorial": 91
-  },
-  "batch": "monobactam-coexpression",
-  "status": "locally_verified_awaiting_publication",
-  "baseCommit": "f536e9a85f63828ddd22bd5460917ab29917fced",
-  "lastVerifiedRelease": "0.146.0",
-  "candidateRelease": "0.147.0",
-  "published": false,
-  "deliveryVerified": false,
-  "batchComplete": false,
-  "branch": "codex/monobactam-coexpression",
-  "scope": [
-    "Due nuove sintesi avibactam/vaborbactam e ampliamento aztreonam.",
-    "Due contesti PK del prodotto Emblaveo,12campi.",
-    "Laboratorio16confronti/48stati e tre sezioni con tre domande nel capitolo della parete."
-  ],
-  "remaining": [
-    "Commit, CI e deploy",
-    "Verifiche online e ricevuta"
-  ],
-  "reading": {
-    "newReadPages": [
-      116,
-      117,
-      118,
-      119,
-      120
-    ],
-    "newVisualPages": [
-      116,
-      117,
-      118,
-      119,
-      120
-    ],
-    "reusedDABPages": [
-      113,
-      114,
-      115
-    ],
-    "reusedKatzPages": [
-      920
-    ],
-    "wholeCorpusRead": false,
-    "independentClinicalReview": false
   },
   "changes": {
     "newIdentities": 0,
-    "newDrugSummaries": 2,
+    "newDrugSummaries": 3,
     "expandedDrugSummaries": 1,
-    "newProductPKContexts": 2,
-    "newPKFields": 12,
+    "newProductPKContexts": 3,
+    "newPKFields": 18,
+    "newDocumentedPKFields": 15,
+    "newExplicitPKGaps": 3,
     "newTargetProfiles": 0,
     "newChapters": 0,
     "expandedChapters": 1,
     "newInteractiveLabs": 1,
-    "newNews": 0
+    "newNews": 1
   },
+  "reading": {
+    "newReadPages": [
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "newVisualPages": [
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "wholeCorpusRead": false,
+    "independentClinicalReview": false
+  },
+  "remaining": [
+    "Commit, CI, deploy e funzionamento online"
+  ],
   "nextInterval": {
     "source": "DAB",
     "pages": [
-      121,
-      125
+      126,
+      130
     ],
     "status": "not_started_after_current_delivery"
   },
-  "updatedAt": "2026-12-01T01:01:17.482148+00:00",
   "limits": [
-    "EMAEPAR apertura429: non dichiarata lettura integrale PDF.",
-    "FII-B39 ancora parziale; nessun libro/corso completato.",
-    "Revisione clinica indipendente aperta.",
-    "Disponibilità e rimborsabilità italiane non verificate.",
-    "News riesaminate nel lotto precedente:14 preservate, nessuna aggiunta artificiale."
+    "FII-B39 ancora parziale; nessun altro libro o corso completato.",
+    "Articolo raffigurato nella pagina125 non letto integralmente.",
+    "Documenti ufficiali letti per sezioni; nessuna revisione indipendente dei trial.",
+    "Disponibilità e rimborsabilità italiane non verificate."
   ],
-  "outputDirectory": "../../outputs/ELIX-monobactam-resistance-2026-12-01/",
-  "verification": {
-    "dataValidators": 64,
-    "browserMatrix": 8,
-    "chapterMatrix": 8,
-    "brandingMatrix": 16,
+  "outputDirectory": "../../outputs/ELIX-wall-alternatives-2026-12-01/",
+  "updatedAt": "2026-12-01T02:30:45.379580+00:00",
+  "localVerification": {
+    "validators": 65,
+    "newLabConfigurations": 8,
+    "newLabComparisonsPerConfiguration": 18,
+    "newsConfigurations": 8,
+    "chapterConfigurations": 8,
+    "brandingConfigurations": 16,
+    "realUpgrade": "0.147.0 → 0.148.0",
     "offline": true,
-    "realUpgrade": "0.146.0 → 0.147.0",
-    "savedDataPreserved": true,
-    "previousContentPreserved": true,
-    "playPauseAndCleanup": true,
-    "slowCatalogPreservesInteraction": true,
-    "independentClinicalReview": false
+    "visualInspection": true,
+    "preservation": true,
+    "previousLabConfigurations": 8,
+    "homeConfigurations": 8,
+    "existingCinemaScenarios": 5
   },
-  "localTestCorrections": [
-    {
-      "issue": "Controlli globali dei precedenti lotti ancorati a123sintesi/78profili e al capitolo36/39.",
-      "resolution": "Aggiornati alle quantità reali125/80 e39/42; aggiunto controllo di preservazione rispetto alla versione146."
-    }
+  "resolvedFailures": [
+    "Due esecuzioni iniziali fermate dal vecchio totale di 14 news nel controllo cefalosporine; corretto a 15, intera suite successiva superata."
   ]
 }

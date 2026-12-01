@@ -449,6 +449,36 @@ export const THEORY_CELL_WALL = {
         "MONO-KATZ"
       ],
       "text": "La descrizione storica dei monobattami e dei primi inibitori conserva valore per riconoscere le famiglie, ma va datata. L’autorizzazione europea di Emblaveo risale al 22 aprile 2024: presentare oggi aztreonam/avibactam soltanto come un’associazione fissa ancora sperimentale sarebbe inesatto. L’autorizzazione europea non dimostra però disponibilità, rimborsabilità o accesso in Italia; questi sono accertamenti separati.\n\nLa quantità dei componenti nel flaconcino è una proprietà della formulazione. Il loro rapporto nel plasma dipende invece da distribuzione ed eliminazione, e la quota libera dipende anche dal legame proteico. Emivite simili non dimostrano che tutte le concentrazioni mantengano un rapporto costante. Nelle schede PK i due componenti hanno perciò profili distinti, pur rimandando al medesimo prodotto.\n\nPer leggere un dato di escrezione occorre nominare la sostanza recuperata. Farmaco immodificato, metabolita inattivo e radioattività totale non sono misure intercambiabili. Anche l’intervallo di raccolta va mantenuto accanto alla percentuale: un dato a otto ore non va confuso con un recupero complessivo allo stato stazionario. Il confronto nell’app conserva queste differenze e non ricava una dose dai valori.\n\nInfine, il razionale enzimatico e l’esistenza dell’autorizzazione non equivalgono a una revisione indipendente di tutti gli studi. Sono state consultate sezioni specifiche dei documenti di prodotto e della guida IDSA. Restano distinti i limiti delle prove cliniche, le indicazioni della giurisdizione consultata e il significato didattico dell’animazione."
+    },
+    {
+      "id": "inibitori-ruoli-variabili",
+      "title": "Sulbactam: il ruolo dipende dal contesto",
+      "refs": [
+        "ROLES-DAB",
+        "roles-xacduro-us",
+        "roles-exblifep-uk",
+        "roles-idsa-2026"
+      ],
+      "text": "La parola inibitore descrive un’interazione, non tutta l’identità farmacologica della molecola. Sulbactam offre un esempio utile: può inibire alcune β-lattamasi, ma nel complesso Acinetobacter baumannii-calcoaceticus riconosce anche le PBP coinvolte nella costruzione della parete. In questo contesto svolge dunque un ruolo antibatterico diretto. Durlobactam protegge sulbactam dall’idrolisi di alcuni enzimi; non prende il suo posto sulla parete.\n\nPer ricostruire il meccanismo, disegna due collegamenti distinti: antibiotico verso PBP e inibitore verso β-lattamasi. Rimuovi poi un componente. Se manca l’antibiotico, il blocco della β-lattamasi non basta a produrre l’interazione con la parete mostrata dal modello. Se manca la protezione, l’antibiotico può essere inattivato prima di raggiungere il bersaglio. Il nome storico di sulbactam non consente di saltare questa analisi.\n\nIl confronto con cefepime/enmetazobactam serve a riconoscere una diversa distribuzione dei compiti. L’attività di enmetazobactam su alcune ESBL A va distinta dalla relativa stabilità propria di cefepime verso AmpC: attribuire questa stabilità all’inibizione di AmpC darebbe una spiegazione sbagliata. Non sono due trattamenti intercambiabili per lo stesso scenario, ma due esempi di come separare proprietà del substrato e del componente protettivo.\n\nInfine, la stessa molecola può comparire in prodotti con indicazioni e prove diverse. L’indicazione USA di Xacduro riguarda specifiche polmoniti da Acinetobacter sensibile nell’adulto. La guida IDSA discute un contesto più ampio di infezioni invasive da CRAB e comprende un carbapeneme associato. Informazione di prodotto, suggerimento della guida e modello del laboratorio non hanno lo stesso scopo; la loro lettura non equivale a una revisione indipendente dei trial."
+    },
+    {
+      "id": "inibitori-protezione-non-boosting",
+      "title": "Protezione nel batterio ed esposizione nell’organismo",
+      "refs": [
+        "ROLES-DAB",
+        "roles-xacduro-us"
+      ],
+      "text": "Quando una β-lattamasi idrolizza l’antibiotico nel batterio, sottrae substrato attivo alla PBP. Contrastare questa reazione può conservare localmente la capacità di interagire con il bersaglio. Non segue però che aumentino automaticamente l’assorbimento, l’emivita plasmatica o l’area sotto la curva nell’organismo umano. Il luogo della reazione è parte della spiegazione farmacologica.\n\nIl termine potenziamento può nascondere processi diversi. Una maggiore attività microbiologica dell’associazione non dimostra da sola un cambiamento del metabolismo dell’ospite. Per sostenere una modifica della farmacocinetica servono misure di concentrazione e un confronto appropriato, con formulazione, via, popolazione e intervallo temporale dichiarati. Un disegno in cui il batterio cresce meno risponde a una domanda diversa da una curva plasmatica.\n\nAnche due curve vicine richiedono attenzione: le concentrazioni possono riguardare farmaci diversi, avere quote libere diverse e derivare da misure in specie differenti. Una curva veterinaria non fornisce un’emivita umana. Nei materiali di partenza è presente un esempio riferito al gatto; quei valori non sono trasferiti alle schede dell’app. Analogamente, le immagini di altri farmaci usati come potenziatori non dimostrano che gli inibitori delle β-lattamasi agiscano sui medesimi enzimi dell’ospite.\n\nL’associazione non esclude comunque interazioni farmacocinetiche. Il documento USA di Xacduro segnala l’interazione con gli inibitori del trasportatore OAT1, come probenecid, per l’esposizione a sulbactam. È un’informazione distinta dalla protezione contro la β-lattamasi: si identifica il trasportatore dell’ospite, il componente interessato e il tipo di evidenza. La regola utile è chiedere sempre quale sostanza viene modificata, da quale processo e in quale compartimento."
+    },
+    {
+      "id": "inibitori-indici-esposizione",
+      "title": "Tempo, soglia e area: non un solo indice per ogni inibitore",
+      "refs": [
+        "ROLES-DAB",
+        "roles-xacduro-us",
+        "roles-exblifep-uk"
+      ],
+      "text": "Una curva concentrazione–tempo può essere descritta in modi diversi. L’area sotto la curva riassume l’esposizione lungo un intervallo; il tempo sopra una soglia misura per quanto a lungo una condizione è soddisfatta. Due profili possono avere un’area simile e restare sopra la stessa soglia per durate differenti. Nessuna delle due misure è automaticamente la più informativa per ogni molecola.\n\nLa soglia va inoltre nominata. La MIC è il risultato di una prova microbiologica in condizioni definite. Una concentrazione soglia dell’inibitore, indicata come C_T, è un parametro distinto. Scrivere soltanto “tempo sopra soglia” perde l’informazione necessaria per capire quale componente e quale processo si stiano studiando. Anche la quota libera, indicata con f, deve rimanere distinta dalla concentrazione totale.\n\nLe fonti di prodotto forniscono esempi concreti. Per sulbactam il documento USA collega l’attività nei modelli al tempo della concentrazione libera sopra la MIC; per durlobactam descrive invece il rapporto tra area libera nelle 24 ore e MIC dell’associazione. Lo SmPC UK di Exblifep distingue il tempo sopra MIC per cefepime dal tempo sopra C_T per enmetazobactam. Il fatto che i componenti siano somministrati insieme non rende identici gli indici che li descrivono.\n\nNelle slide una figura presenta pannelli con assi diversi, alcuni basati sul tempo e altri sul rapporto AUC/MIC. La didascalia generale non deve cancellare tale differenza. L’articolo raffigurato non è stato riesaminato integralmente: la figura consultata resta una lettura delle slide. In questa sintesi non vengono importati obiettivi numerici o regimi di dose. Passare da un indice sperimentale alla scelta clinica richiede popolazione, sede d’infezione, sensibilità, variabilità dell’esposizione e prove pertinenti."
     }
   ],
   "drugs": [],
@@ -622,6 +652,18 @@ export const THEORY_CELL_WALL = {
     {
       "question": "Un rapporto fisso nel flaconcino garantisce lo stesso rapporto delle concentrazioni libere?",
       "answer": "No. Distribuzione, eliminazione e legame proteico vanno considerati per ciascun componente."
+    },
+    {
+      "question": "Perché sulbactam non è soltanto un protettore di un altro antibiotico?",
+      "answer": "Nel complesso Acinetobacter può interagire direttamente con PBP1 e PBP3. In Xacduro è sulbactam a svolgere questo ruolo, mentre durlobactam contrasta alcune β-lattamasi."
+    },
+    {
+      "question": "Una migliore attività dell’associazione dimostra un aumento dell’emivita plasmatica?",
+      "answer": "No. Protezione dall’idrolisi nel batterio e farmacocinetica dell’ospite sono processi distinti. Per affermare una variazione di emivita occorrono dati farmacocinetici nel contesto corretto."
+    },
+    {
+      "question": "Tempo sopra MIC, tempo sopra C_T e AUC/MIC sono lo stesso indice?",
+      "answer": "No. Differiscono la misura di esposizione e il riferimento. L’indice va associato al componente e al modello studiato; non si ricava un regime di dose dal solo nome."
     }
   ],
   "references": [
@@ -1071,13 +1113,36 @@ export const THEORY_CELL_WALL = {
       "title": "Commissione europea · autorizzazione Emblaveo",
       "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/antimicrobial-resistance-commission-authorizes-new-antibiotic-2024-04-22_en",
       "detail": "Comunicato di autorizzazione; non disponibilità commerciale italiana; 22/04/2024; documento storico ricontrollato, non nuova notizia."
+    },
+    {
+      "id": "ROLES-DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "detail": "Pagine PDF121–125: testo e figure consultati; articolo raffigurato non letto integralmente. Valori veterinari non trasferiti alla PK umana."
+    },
+    {
+      "id": "roles-xacduro-us",
+      "title": "Xacduro · sulbactam/durlobactam · USA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0167aec-a89d-4e96-afe5-2ccf3e89fe72",
+      "detail": "Informazioni di prodotto §§1.1, 4–5.2, 7.1, 12.2–12.4; lettura selettiva; Pagina DailyMed aggiornata il 26/11/2025; consultata il 01/12/2026."
+    },
+    {
+      "id": "roles-exblifep-uk",
+      "title": "Exblifep · cefepime/enmetazobactam · UK",
+      "url": "https://www.medicines.org.uk/emc/product/15727/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.4, 5.1–5.2 e data del testo; lettura selettiva; Testo 04/04/2024, consultato il 01/12/2026. Non una nuova autorizzazione."
+    },
+    {
+      "id": "roles-idsa-2026",
+      "title": "IDSA · AMR Guidance 2026 · CRAB",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "detail": "Domanda 5.1 e razionale; apertura della domanda 5.2. Non intera guida né studi originali.; Pubblicata 30/07/2026; consultata 01/12/2026."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-12-01",
-  "readingManifest": "./data/monobactam-reading.json",
-  "coverage": "Cinque nuove pagine di slide lette e viste; tre pagine precedenti riconciliate e una pagina di Katzung riutilizzata senza ricontare lettura. Nessun libro o corso interamente letto. Fonti ufficiali consultate per sezioni; revisione clinica indipendente aperta.",
+  "readingManifest": "./data/inhibitor-roles-reading.json",
+  "coverage": "Cinque nuove pagine di slide lette e viste; conflitti riconciliati con sezioni dei documenti ufficiali. Articolo raffigurato non letto integralmente. Nessun libro o corso completato; revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -1190,6 +1255,18 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL3317857",
       "label": "VABORBACTAM"
+    },
+    {
+      "id": "CHEMBL403",
+      "label": "SULBACTAM"
+    },
+    {
+      "id": "CHEMBL4298137",
+      "label": "DURLOBACTAM"
+    },
+    {
+      "id": "CHEMBL4458276",
+      "label": "ENMETAZOBACTAM"
     }
   ],
   "relatedExistingChapterIds": [
@@ -1198,5 +1275,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 10101
+  "wordCount": 10853
 };

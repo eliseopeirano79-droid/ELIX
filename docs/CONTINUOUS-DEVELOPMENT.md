@@ -10,23 +10,29 @@ L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia
 
 ## Lotto corrente
 
-`monobactam-coexpression`, candidato 0.147.0: due nuove sintesi su identità già presenti (avibactam e vaborbactam), ampliamento di aztreonam con contesto separato dell’associazione. Due profili PK adulti del contesto Emblaveo aggiungono dodici campi. Un nuovo laboratorio confronta aztreonam e meropenem con o senza il rispettivo inibitore, KPC, NDM e i due enzimi insieme: sedici confronti, 48 stati, tastiera, animazione controllabile e domanda con spiegazione.
+`inhibitor-roles-exposure`, candidato 0.148.0. Tre nuove sintesi su identità già presenti: sulbactam, durlobactam ed enmetazobactam. Ampliata la sintesi di cefepime, distinguendo il prodotto associato. Tre nuovi contesti PK aggiungono 18 campi: 15 documentati e tre lacune esplicite sui metaboliti, senza dati inventati.
 
-Tre sezioni e tre domande nel capitolo della parete: 39 sezioni, 42 domande, 10.101 parole. La home collega direttamente laboratorio, schede, PK e teoria. Totali candidati: 4.226 identità, 125 sintesi, 80 contesti PK e 480 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 14 news. Nessuna nuova identità, bersaglio, capitolo o notizia. Non presentare l’autorizzazione storica di Emblaveo del2024 come nuova notizia.
+Il nuovo laboratorio distingue il componente diretto alla PBP da quello che contrasta la β-lattamasi. Due associazioni, tre scelte dei componenti e tre ostacoli producono 18 confronti e 54 stati; animazione controllabile, tastiera e domanda spiegata. Tre sezioni e tre domande ampliano il capitolo della parete: 42 sezioni, 45 domande, 10.853 parole. La home collega direttamente le novità.
 
-Ultima pubblicazione verificata: 0.146.0, commit `f536e9a85f63828ddd22bd5460917ab29917fced`, PR141. Ricevuta 1dicembre00:44UTC, CI e deploy conclusi, asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul checkpoint preparatorio per batch/versione coincidenti.
+Aggiunta una notizia FDA sulla formulazione locale di doxiciclina in chirurgia colorettale, distinguendo formulazione e nuova identità, indicazione statunitense e disponibilità italiana, esito composito e infezioni. Totali candidati: 4.226 identità, 128 sintesi, 83 contesti PK e 498 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 15 news. Nessuna nuova identità, bersaglio o capitolo.
+
+Ultima pubblicazione verificata: 0.147.0, commit `23e6f126dd9fbbc49c09b04034e7115d81f5e55f`, PR142. Ricevuta del 1 dicembre alle 02:04:57 UTC, CI e deploy conclusi, asset e funzionamento online verificati. La ricevuta successiva al deploy prevale sul checkpoint preparatorio per batch/versione coincidenti.
 
 ## Letture e limiti
 
-Registro `data/monobactam-reading.json`: DAB116–120 nuove letture complete e controlli visivi; 116,117,120 integrate. 118–119 sono figure e didascalie consultate nelle slide, già coperte dai precedenti percorsi: non nuove letture del Goodman & Gilman citato. DAB113–115 riconciliate senza ricontare lettura. Katzung PDF920/stampa900 riutilizzata per confronto storico. FII-B39 resta parziale. Nessun libro o corso dichiarato interamente letto.
+Registro `data/inhibitor-roles-reading.json`: DAB121–125, cinque nuove letture complete del testo, cinque controlli delle figure e cinque pagine integrate dopo deduplicazione. Nessuna nuova lettura di Katzung o degli articoli riprodotti nelle slide. FII-B39 resta parziale; nessun libro o corso dichiarato completato.
 
-Consultate sezioni degli SmPC UK Emblaveo e Vaborem, razionale iniziale IDSA2026 domanda3.5 e comunicato europeo22aprile2024. Apertura EPAREMA fallita429: nessuna lettura integrale PDF dichiarata. Conflitti registrati: associazione fissa già autorizzata, rapporto di formulazione distinto dalle concentrazioni, sicurezza non dedotta da spettro ristretto o struttura, classificazione storica non estesa ai nuovi inibitori. Nessuna dose, graduatoria terapeutica, probabilità individuale o algoritmo di allergia. Disponibilità italiana e revisione clinica indipendente non verificate.
+Confrontate sezioni delle informazioni USA di Xacduro, SmPC UK Exblifep e IDSA2026 domanda5.1 con apertura5.2. Conflitti registrati: ruolo diretto di sulbactam in Acinetobacter, meccanismi diversi degli inibitori, protezione nel batterio distinta dal potenziamento della PK nell’ospite, curva veterinaria non trasferita all’uomo, indici tempo/soglia e AUC/MIC non intercambiabili, indicazione regolatoria e suggerimento della guida distinti. Media ± deviazione standard non presentata come intervallo minimo–massimo.
+
+Letto integralmente il breve comunicato FDA sulla doxiciclina locale; l’indice ufficiale riporta 24 novembre 2026. Non riesaminati il trial o il documento prescrittivo integrali. Le precedenti 14 news conservano date e fonti della propria revisione. Disponibilità italiana e revisione clinica indipendente restano non verificate.
 
 ## Verifiche e continuità
 
-Superati 64 controlli di dati, otto configurazioni del nuovo laboratorio e del capitolo,16configurazioni di marchio/navigazione, offline e aggiornamento reale0.146→0.147. Superate le regressioni del laboratorio carbapenemi e di home/PK/cinema. Preservate122sintesi integralmente e una per ampliamento,78profili,14news,36sezioni/39domande precedenti e66altri capitoli. La ricevuta resta alla0.146 fino a commit, CI, deploy e funzionamento online verificati. Prove private in `../../outputs/ELIX-monobactam-resistance-2026-12-01/`.
+Superati 65 controlli di dati, otto configurazioni del nuovo laboratorio, delle news e del capitolo, 16 configurazioni di marchio/navigazione, offline e aggiornamento reale 0.147→0.148. Ispezionate le immagini del laboratorio desktop/mobile, home mobile e campi PK. Preservate 124 sintesi integralmente e una per ampliamento, tutti gli 80 profili precedenti, 14 news, 39 sezioni/42 domande precedenti e 66 altri capitoli. Due tentativi iniziali dei controlli si sono fermati per il vecchio totale news in una verifica storica; corretto, suite completa superata.
 
-Completare questo lotto prima di iniziare DAB121–125. Il prossimo intervallo resta da inventariare e deduplicare; non assegnargli in anticipo una nuova versione. News:14elementi pubblicati, ultima aggiunta nel lotto0.144; altri candidati FDA solo inventariati. Riprendere la selezione di una notizia verificabile nella prossima consegna coerente senza duplicare le voci precedenti.
+Superate anche otto configurazioni del laboratorio precedente, otto home, le schede PK già presenti e cinque scenari cinema. Completare commit, CI, deploy e funzionamento online. La ricevuta di pubblicazione resta alla 0.147 fino alla verifica conclusiva. Prove private in `../../outputs/ELIX-wall-alternatives-2026-12-01/`; il nome della cartella precede la scelta definitiva del lotto.
+
+Riprendere questo lotto prima di qualsiasi altra espansione. Il prossimo intervallo DAB126–130 non è iniziato e non ha una versione assegnata. I capitoli già consegnati non vanno riassegnati.
 
 ## Regole
 
