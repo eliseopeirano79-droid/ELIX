@@ -91,9 +91,11 @@
     "preservation": true,
     "previousLabConfigurations": 8,
     "homeConfigurations": 8,
-    "existingCinemaScenarios": 5
+    "existingCinemaScenarios": 5,
+    "wallLabConfigurations": 8
   },
   "resolvedFailures": [
-    "Due esecuzioni iniziali fermate dal vecchio totale di 14 news nel controllo cefalosporine; corretto a 15, intera suite successiva superata."
+    "Due esecuzioni iniziali fermate dal vecchio totale di 14 news nel controllo cefalosporine; corretto a 15, intera suite successiva superata.",
+    "Individuati prima della conclusione CI i vecchi conteggi della rassegna nel browser della parete; corrette asserzioni e metadati a 15 totali, 1 nuova e 14 archiviate."
   ]
 }
