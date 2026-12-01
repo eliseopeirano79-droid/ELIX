@@ -7,7 +7,7 @@ import {appendAllContentBatches} from '../elix-batch-registry.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(read(f));
 const ed=json('data/editorial.json'),pk=json('data/pk-reviewed.json'),catalog=json('data/catalog.json');appendAllContentBatches(ed,pk);
-assert.deepEqual([catalog.molecules.length,ed.drugs.length,pk.profiles.length],[4226,119,76]);
+assert.deepEqual([catalog.molecules.length,ed.drugs.length,pk.profiles.length],[4226,123,78]);
 assert.deepEqual(batch.drugs.map(d=>d.chembl),['CHEMBL702','CHEMBL404','CHEMBL777']);assert.equal(batch.profiles.length,0);
 for(const d of batch.drugs){assert.equal(ed.drugs.filter(x=>x.chembl===d.chembl).length,1);assert.ok(catalog.molecules.some(x=>x.id===d.chembl));for(const ref of d.references)assert.ok(batch.sources.some(s=>s.id===ref.id));assert.ok(d.learningLinks.some(x=>x.target==='PBP_BACTERIAL'));}
 for(const d of batch.drugs.slice(1))assert.deepEqual(d.targets,[],'Inhibitors must not be presented as PBP ligands');
@@ -20,13 +20,13 @@ for(const obstacle of Object.keys(INHIBITOR_OBSTACLES))for(const enabled of [fal
  assert.equal(last.hydrolyzed,obstacle==='insensitive'||(obstacle==='susceptible'&&!enabled));
  if(obstacle==='target'||obstacle==='access')assert.equal(last.hydrolyzed,false,'Failed access or target recognition must not be drawn as hydrolysis');
 }
-assert.equal(c.sections.length,32);assert.equal(c.checks.length,35);assert.equal(c.wordCount,c.sections.map(s=>s.text).join(' ').split(/\s+/).length);
+assert.equal(c.sections.length,36);assert.equal(c.checks.length,39);assert.equal(c.wordCount,c.sections.map(s=>s.text).join(' ').split(/\s+/).length);
 for(const section of c.sections)for(const id of section.refs)assert.ok(c.references.some(r=>r.id===id));
 const ledger=json('data/inhibitors-reading.json');let full=0,visual=0,integrated=0;
 for(const s of ledger.sources){full+=s.fullTextReadPages.length;visual+=s.visuallyCheckedPages.length;integrated+=s.integratedPages.length;assert.equal(s.allContentsRead,false);assert.ok(s.integratedPages.every(p=>s.fullTextReadPages.includes(p)));assert.ok(s.fullTextReadPages.every(p=>!s.partialPages.includes(p)));}
 assert.deepEqual([full,visual,integrated],[6,7,3]);assert.equal(ledger.fullCorpusRead,false);assert.equal(ledger.clinicalValidation,false);
 assert.deepEqual(ledger.sources.find(s=>s.id==='FII-B').partialPages,[38]);
-assert.equal(json('data/ceph-safety-review.json').moduleSha256,createHash('sha256').update(read('elix-theory-cell-wall.js')).digest('hex'));
+assert.equal(json('data/carbapenem-review.json').moduleSha256,createHash('sha256').update(read('elix-theory-cell-wall.js')).digest('hex'));
 assert.equal(json('data/news.json').items.length,14);
 for(const f of ['elix-inhibitors-batch.js','elix-inhibitors-visuals.js','elix-inhibitors.css','data/inhibitors-reading.json','data/inhibitors-review.json'])assert.ok(read('sw.js').includes('./'+f));
 console.log('INHIBITORS_PASS: 3 summaries on existing identities; 8 causal comparisons; no inhibitor classified as a PBP ligand; limited source coverage.');
