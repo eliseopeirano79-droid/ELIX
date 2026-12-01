@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "batch": "monobactam-coexpression",
+  "checkedAt": "2026-12-01",
+  "previousReadingManifest": "data/carbapenem-reading.json",
+  "newReadPdfPages": 5,
+  "newVisualInspections": 5,
+  "newIntegratedPages": 3,
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "editorialReviewCompleted": true,
+  "sources": [
+    {
+      "id": "DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
+      "extractedPages": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "renderedPages": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "fullTextReadPages": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "visuallyCheckedPages": [
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "imageOnlyTextReadPages": [
+        116,
+        120
+      ],
+      "integratedPages": [
+        116,
+        117,
+        120
+      ],
+      "reusedPreviouslyReadPages": [
+        113,
+        114,
+        115
+      ],
+      "previouslyReadPagesReconciled": [
+        113,
+        114,
+        115
+      ],
+      "readNotNewlyIntegratedPages": [
+        118,
+        119
+      ],
+      "allContentsRead": false,
+      "note": "118–119: figure e didascalie attribuite a Goodman & Gilman13e2017, consultate solo nelle slide. Efflusso e apertura dell’anello già trattati; non contati come nuova integrazione. Tabella120 storica, non prova dell’attività dei nuovi inibitori."
+    },
+    {
+      "id": "KATZ",
+      "title": "Katzung IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "reusedPreviouslyReadPages": [
+        920
+      ],
+      "printedPages": [
+        900
+      ],
+      "newlyReadTextPages": [],
+      "allContentsRead": false,
+      "note": "Riuso testuale del confronto storico; nessuna nuova ispezione di figure dichiarata."
+    }
+  ],
+  "officialSources": [
+    {
+      "name": "emblaveo",
+      "url": "https://www.medicines.org.uk/emc/product/15895/smpc",
+      "sha256": "8c166264bb9c8910183cc6cbf218d438c3d453dd9e6f22872922c84d0ad6e3df",
+      "fetchedAt": "2026-12-01T00:50:13.375966+00:00",
+      "fullDocumentRead": false,
+      "readSections": "4.1,4.3–4.5,5.1–5.2,10; dati PK trasferiti solo da Emblaveo"
+    },
+    {
+      "name": "vaborem",
+      "url": "https://www.medicines.org.uk/emc/product/10813/smpc",
+      "sha256": "235d8747dc0513a9168627bb69505581f24ea6ea058c2724d7dbfd0ff0514131",
+      "fetchedAt": "2026-12-01T00:50:13.710275+00:00",
+      "fullDocumentRead": false,
+      "readSections": "4.1,4.3–4.5,5.1–5.2,10; dati PK trasferiti solo da Emblaveo"
+    }
+  ],
+  "additionalOfficialReading": [
+    {
+      "id": "mono-idsa-2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "scope": "Domanda3.5: approccio e razionale iniziale sulla coesistenza degli enzimi; non letta tutta la guida né riesaminati gli studi."
+    },
+    {
+      "id": "mono-ec-2024",
+      "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/antimicrobial-resistance-commission-authorizes-new-antibiotic-2024-04-22_en",
+      "scope": "Comunicato completo del22aprile2024; verifica della data di autorizzazione, non nuova notizia."
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "DAB113",
+      "issue": "Assenza di danno alla flora protettiva e preferenza generica in anziani/insufficienza renale.",
+      "resolution": "Nessuna garanzia di innocuità o algoritmo clinico; colite, funzione renale e contesto del prodotto espliciti.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "DAB114",
+      "issue": "Assenza assoluta di cross-reattività e regola clinica generalizzata.",
+      "resolution": "Preservata precedente sintesi del prodotto singolo; nuova associazione distinta, controindicazione SmPC alla storia di grave ipersensibilità ad altri β-lattamici. Nessuna nuova equivalenza per cefiderocol.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "DAB115",
+      "issue": "Coespressione quasi universale, classi raggruppate e rapporto plasmatico costante.",
+      "resolution": "Nessuna frequenza inventata: due enzimi selezionati nel modello; rapporto di formulazione distinto dall’esposizione. Nessuna estensione a tutte le varianti OXA o NDM.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "DAB116",
+      "issue": "Associazione fissa presentata come non ancora autorizzata.",
+      "resolution": "Autorizzazione UE22aprile2024 verificata; accesso e rimborsabilità italiani non verificati.",
+      "status": "resolved_for_scope"
+    },
+    {
+      "source": "DAB120",
+      "issue": "Tabella storica di classificazione e inibizione con clavulanato/tazobactam/EDTA.",
+      "resolution": "Non estrapolata ad avibactam/vaborbactam; EDTA non presentato come componente terapeutico.",
+      "status": "resolved_for_scope"
+    }
+  ],
+  "deduplication": {
+    "newIdentities": 0,
+    "newSummaries": 2,
+    "expandedSummaries": 1,
+    "newProductPKContexts": 2,
+    "pageOverlapWithPreviousDAB": [],
+    "previousReadPagesNotRecounted": [
+      113,
+      114,
+      115
+    ],
+    "existingLabsPreserved": true,
+    "priorNewsPreserved": 14
+  },
+  "limits": [
+    "EMAEPAR apertura429: non dichiarata lettura integrale PDF.",
+    "FII-B39 ancora parziale; nessun libro/corso completato.",
+    "Revisione clinica indipendente aperta.",
+    "Disponibilità e rimborsabilità italiane non verificate.",
+    "News riesaminate nel lotto precedente:14 preservate, nessuna aggiunta artificiale."
+  ]
+}

@@ -418,6 +418,37 @@ export const THEORY_CELL_WALL = {
         "carb-meronem-uk"
       ],
       "text": "Prima di raggiungere il paziente, un antibiotico ricostituito si trova in una soluzione. Dopo la somministrazione, si distribuisce e viene eliminato dall’organismo. La stabilità della preparazione e l’emivita plasmatica descrivono dunque processi differenti: una soluzione chimicamente degradata non diventa adeguata perché si prolunga l’infusione, e un’emivita breve non dimostra che la soluzione sia instabile.\n\nPer un β-lattamico il tempo durante il quale l’esposizione supera la MIC aiuta a ragionare sulla farmacodinamica. Prolungare l’ingresso può modificare il profilo temporale, ma l’esito dipende anche da concentrazione effettivamente disponibile, clearance, microrganismo e sito. Non è corretto trasferire una percentuale preclinica come obiettivo universale per tutti i pazienti: lo SmPC di Meronem distingue espressamente il risultato dei modelli dalla sua validazione clinica.\n\nLa stabilità dopo ricostituzione dipende da prodotto, diluente, concentrazione, temperatura e tempo. Lo stesso documento separa bolo e infusione, e distingue soluzione salina da glucosata. Anche la stabilità chimico-fisica non dimostra di per sé sicurezza microbiologica della preparazione. Una curva sperimentale di degradazione, senza le condizioni dello studio, non autorizza una durata generica della sacca o dell’elastomero.\n\nIl laboratorio resta quindi qualitativo e le schede non propongono procedure di preparazione. Il confronto utile è concettuale: conservare il composto attivo prima della somministrazione, ottenere un’esposizione adeguata dopo la somministrazione e verificare la sensibilità batterica sono tre requisiti collegati, ma nessuno sostituisce gli altri."
+    },
+    {
+      "id": "monobattami-coespressione",
+      "title": "Due enzimi nello stesso batterio: perché il partner conta",
+      "refs": [
+        "mono-idsa-2026",
+        "mono-emblaveo-uk",
+        "mono-vaborem-uk",
+        "MONO-DAB"
+      ],
+      "text": "Quando un batterio produce più enzimi di resistenza, il risultato non si ricava sommando due etichette come «resistente» o «sensibile». Occorre seguire ogni relazione: quale antibiotico viene idrolizzato, quale enzima viene inibito e quale via rimane aperta. Questo ragionamento permette di comprendere l’associazione senza attribuire all’inibitore un’attività universale.\n\nIl laboratorio propone KPC, una serina-β-lattamasi di classe A, e NDM, una metallo-β-lattamasi di classe B. Aztreonam è generalmente stabile all’idrolisi da NDM, ma questa proprietà non lo protegge da KPC o da altri enzimi coesistenti capaci di inattivarlo. Avibactam non spegne NDM: può proteggere aztreonam inibendo un diverso enzima. Il bersaglio dell’antibiotico rimane la PBP; il bersaglio del protettore è una β-lattamasi.\n\nConfronta ora meropenem e vaborbactam nelle medesime condizioni. Vaborbactam può inibire KPC, ma non NDM; meropenem rimane vulnerabile alla metallo-β-lattamasi. Nel caso con entrambi gli enzimi, eliminare una via di inattivazione non elimina l’altra. Due inibitori che condividono una lacuna possono quindi dare risultati diversi quando cambia il substrato che devono proteggere.\n\nProcedi per confronti controllati. Prima seleziona nessuno dei due enzimi, poi KPC sola, NDM sola e infine entrambi. Aggiungi e rimuovi il componente associato mantenendo fermo il resto. Il modello tratta soltanto queste relazioni: non misura varianti enzimatiche, intensità di espressione o concentrazioni locali. Una via di idrolisi assente nel disegno non equivale a un antibiogramma favorevole."
+    },
+    {
+      "id": "monobattami-limiti-modello",
+      "title": "Dalla protezione enzimatica all’isolato reale",
+      "refs": [
+        "MONO-DAB",
+        "mono-emblaveo-uk",
+        "mono-vaborem-uk"
+      ],
+      "text": "La resistenza può coinvolgere passaggi differenti dello stesso percorso. L’ingresso attraverso la membrana esterna influenza quanto antibiotico arriva nel periplasma; l’efflusso può ridurne la permanenza; una β-lattamasi può inattivarlo; una PBP modificata può rendere meno favorevole il riconoscimento del bersaglio. Un inibitore delle β-lattamasi interviene su uno di questi problemi e non corregge automaticamente gli altri.\n\nLe classificazioni enzimatiche rispondono inoltre a domande diverse. La classificazione molecolare di Ambler distingue famiglie strutturali; le classificazioni funzionali descrivono substrati e comportamento verso inibitori studiati. Una vecchia tabella che riporta clavulanato, tazobactam o EDTA non permette di assegnare per analogia l’attività di avibactam o vaborbactam. L’EDTA in una prova di laboratorio non diventa un componente terapeutico della combinazione.\n\nAnche «spettro ristretto» va interpretato con precisione. Indica una selezione dei microrganismi interessati, senza garantire assenza di alterazioni dell’ecosistema microbico o di colite associata agli antibiotici. Analogamente, una differenza strutturale rispetto alle penicilline non autorizza a ignorare le controindicazioni del medicinale associato. Per Emblaveo il documento UK considera la storia di ipersensibilità grave ad altri β-lattamici una controindicazione: questo contesto va tenuto distinto dalla scheda del prodotto singolo.\n\nLa progressione corretta collega quindi meccanismo, laboratorio microbiologico, evidenza clinica e prodotto autorizzato. Ogni livello aggiunge informazioni; nessuno può essere sostituito dal colore di una casella. Le due associazioni del laboratorio servono a spiegare una relazione causale, non a scegliere una terapia per un paziente."
+    },
+    {
+      "id": "monobattami-prodotto-esposizione",
+      "title": "Associazione fissa, esposizioni distinte",
+      "refs": [
+        "mono-emblaveo-uk",
+        "mono-ec-2024",
+        "MONO-KATZ"
+      ],
+      "text": "La descrizione storica dei monobattami e dei primi inibitori conserva valore per riconoscere le famiglie, ma va datata. L’autorizzazione europea di Emblaveo risale al 22 aprile 2024: presentare oggi aztreonam/avibactam soltanto come un’associazione fissa ancora sperimentale sarebbe inesatto. L’autorizzazione europea non dimostra però disponibilità, rimborsabilità o accesso in Italia; questi sono accertamenti separati.\n\nLa quantità dei componenti nel flaconcino è una proprietà della formulazione. Il loro rapporto nel plasma dipende invece da distribuzione ed eliminazione, e la quota libera dipende anche dal legame proteico. Emivite simili non dimostrano che tutte le concentrazioni mantengano un rapporto costante. Nelle schede PK i due componenti hanno perciò profili distinti, pur rimandando al medesimo prodotto.\n\nPer leggere un dato di escrezione occorre nominare la sostanza recuperata. Farmaco immodificato, metabolita inattivo e radioattività totale non sono misure intercambiabili. Anche l’intervallo di raccolta va mantenuto accanto alla percentuale: un dato a otto ore non va confuso con un recupero complessivo allo stato stazionario. Il confronto nell’app conserva queste differenze e non ricava una dose dai valori.\n\nInfine, il razionale enzimatico e l’esistenza dell’autorizzazione non equivalgono a una revisione indipendente di tutti gli studi. Sono state consultate sezioni specifiche dei documenti di prodotto e della guida IDSA. Restano distinti i limiti delle prove cliniche, le indicazioni della giurisdizione consultata e il significato didattico dell’animazione."
     }
   ],
   "drugs": [],
@@ -579,6 +610,18 @@ export const THEORY_CELL_WALL = {
     {
       "question": "L’emivita plasmatica definisce la durata di conservazione della sacca?",
       "answer": "No. Eliminazione nell’organismo e stabilità della soluzione sono processi e contesti differenti."
+    },
+    {
+      "question": "Avibactam protegge aztreonam perché inibisce NDM?",
+      "answer": "No. Aztreonam è generalmente stabile a NDM; avibactam può inibire altri enzimi coesistenti che idrolizzerebbero aztreonam."
+    },
+    {
+      "question": "Perché vaborbactam può non bastare quando KPC e NDM coesistono?",
+      "answer": "L’inibizione di KPC lascia attiva NDM, che può idrolizzare meropenem. Anche altre vie di resistenza restano possibili."
+    },
+    {
+      "question": "Un rapporto fisso nel flaconcino garantisce lo stesso rapporto delle concentrazioni libere?",
+      "answer": "No. Distribuzione, eliminazione e legame proteico vanno considerati per ciascun componente."
     }
   ],
   "references": [
@@ -994,13 +1037,47 @@ export const THEORY_CELL_WALL = {
       "title": "IDSA · AMR Guidance 2026",
       "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
       "detail": "Domanda 1.3, infezioni ESBL fuori dalle vie urinarie; non intera guida; Aggiornamento 30/07/2026; consultato 01/12/2026."
+    },
+    {
+      "id": "MONO-DAB",
+      "title": "Farmacologia II · diapositive AA2026–27",
+      "detail": "PDF113–120: 113–115 già lette e ora riconciliate; 116–120 nuove letture complete e controlli visivi. Figure118–119 solo nelle slide, non lettura del libro citato."
+    },
+    {
+      "id": "MONO-KATZ",
+      "title": "Katzung · IX edizione italiana2014 / XII originale2012",
+      "detail": "PDF920/stampa900, già letta: riuso del confronto storico sui monobattami e gli inibitori; nessuna nuova copertura."
+    },
+    {
+      "id": "mono-emblaveo-uk",
+      "title": "Emblaveo · aztreonam/avibactam · UK",
+      "url": "https://www.medicines.org.uk/emc/product/15895/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.5, 5.1–5.2; dati adulti selezionati; Testo 05/2026; consultato 01/12/2026."
+    },
+    {
+      "id": "mono-vaborem-uk",
+      "title": "Vaborem · meropenem/vaborbactam · UK",
+      "url": "https://www.medicines.org.uk/emc/product/10813/smpc",
+      "detail": "SmPC §§4.1, 4.3–4.5, 5.1; nessuna posologia trasferita; Testo 27/04/2026; consultato 01/12/2026."
+    },
+    {
+      "id": "mono-idsa-2026",
+      "title": "IDSA · AMR Guidance 2026",
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+      "detail": "Domanda 3.5: razionale enzimatico iniziale; non intera guida; Guida 2026, consultata 01/12/2026; studi originali non riesaminati."
+    },
+    {
+      "id": "mono-ec-2024",
+      "title": "Commissione europea · autorizzazione Emblaveo",
+      "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/antimicrobial-resistance-commission-authorizes-new-antibiotic-2024-04-22_en",
+      "detail": "Comunicato di autorizzazione; non disponibilità commerciale italiana; 22/04/2024; documento storico ricontrollato, non nuova notizia."
     }
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-12-01",
-  "readingManifest": "./data/carbapenem-reading.json",
-  "coverage": "Dieci nuove pagine di diapositive lette e ispezionate, cinque integrate. Due pagine già lette di Katzung riutilizzate per il confronto storico. Fonti ufficiali e linee guida consultate per sezioni; nessun libro o corso interamente letto. FII-B39 resta parziale. Revisione clinica indipendente aperta.",
+  "readingManifest": "./data/monobactam-reading.json",
+  "coverage": "Cinque nuove pagine di slide lette e viste; tre pagine precedenti riconciliate e una pagina di Katzung riutilizzata senza ricontare lettura. Nessun libro o corso interamente letto. Fonti ufficiali consultate per sezioni; revisione clinica indipendente aperta.",
   "moleculeLinks": [
     {
       "id": "CHEMBL1082",
@@ -1105,6 +1182,14 @@ export const THEORY_CELL_WALL = {
     {
       "id": "CHEMBL1359",
       "label": "ERTAPENEM"
+    },
+    {
+      "id": "CHEMBL1689063",
+      "label": "AVIBACTAM"
+    },
+    {
+      "id": "CHEMBL3317857",
+      "label": "VABORBACTAM"
     }
   ],
   "relatedExistingChapterIds": [
@@ -1113,5 +1198,5 @@ export const THEORY_CELL_WALL = {
     "clearance-biliare-renale",
     "modelli-pk"
   ],
-  "wordCount": 9436
+  "wordCount": 10101
 };
