@@ -24,5 +24,5 @@ for(const bad of ['__proto__','missing'])assert.throws(()=>inhibitorLifecycle(ba
 for(const bad of [-1,.5,5,NaN])assert.throws(()=>inhibitorLifecycle('avibactam',bad),RangeError);
 assert.deepEqual(compareComponents('equalAmoxicillin'),{left:{amoxicillin:500,clavulanate:250},right:{amoxicillin:500,clavulanate:125},sameAmoxicillin:true,sameClavulanate:false});
 assert.equal(compareComponents('unit').sameClavulanate,true);assert.equal(compareComponents('unit').sameAmoxicillin,false);
-assert.ok(fs.readFileSync(new URL('../app.js',import.meta.url),'utf8').includes('ALPHA 0.150.0'));
+assert.ok(fs.readFileSync(new URL('../app.js',import.meta.url),'utf8').includes('ALPHA '+json('release.json').version));
 console.log(JSON.stringify({passed:true,scope:'integrated data and model; not publication verification',reactionStates:10,compositionCases:2,profiles:2,fields:12,documentedFields:11,explicitGaps:1,expandedSummaries:3,previousProfilesPreserved:'separate baseline audit'}));

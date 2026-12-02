@@ -21,7 +21,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    matrix.push({drug:drug.id,width,theme,fields:6});
   }
   for(const [query,id] of [['Rocuronio','CHEMBL1201244'],['Rocuronium','CHEMBL1201244'],['Sugammadex','CHEMBL2111107']]){
-   await page.goto(base+'#/home');await page.waitForSelector('.eli-coverage dd');await page.locator('[data-act="search-open"]').click();await page.locator('#global-search').fill(query);await page.waitForSelector(`a[href="#/molecule/${id}"]`);await page.locator(`a[href="#/molecule/${id}"]`).first().click();await page.waitForSelector(`[data-ev-section="${id}:mechanism"]`);
+   await page.goto(base+'#/home');await page.waitForSelector('.eli-coverage dd');await page.locator('[data-act="search-open"]').click();await page.locator('#global-search').fill(query);await page.waitForSelector(`#search-overlay a[href="#/molecule/${id}"]`);await page.locator(`#search-overlay a[href="#/molecule/${id}"]`).first().click();await page.waitForSelector(`[data-ev-section="${id}:mechanism"]`);
   }
   assert.deepEqual(errors,[]);const report={passed:true,base,matrix,bilingualSearch:true,sourceLinks:true,errors};fs.writeFileSync(out+'/report.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));
  }finally{await browser.close();}

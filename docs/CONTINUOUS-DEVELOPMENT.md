@@ -1,50 +1,37 @@
 # Sviluppo continuativo ELIX
 
-Un solo lotto e un solo integratore alla volta. Questa chat integra e pubblica; nessun incarico ad altre chat né riattivazione di vecchi checkout.
+Un solo lotto e un solo integratore: questa chat. Nessun incarico ad altre chat, vecchio checkout riattivato o secondo pubblicatore.
 
-## Priorità aggiornata il 30 novembre 2026
+## Priorità dell’utente
 
-L’utente richiede aggiornamenti sensati dell’app nel suo insieme. La precedenza esclusiva alla teoria e il rinvio indefinito di farmaci, news e laboratori sono superati. Lavorare per consegne coerenti che colleghino teoria, sintesi dei farmaci e strumenti interattivi; aggiornare le news quando ci sono documenti verificati. Non creare una versione per ogni piccolo intervallo di lettura. Mostrare in home ciò che cambia e distinguere nuove identità, sintesi, profili e capitoli.
+Dal30novembre2026 l’utente chiede aggiornamenti sostanziali nell’app intera: farmaci, news, animazioni e teoria. Collegare i contenuti in consegne utilizzabili; non creare versioni per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, sintesi, profili PK, capitoli e strumenti. L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
 
-L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`. La vecchia attività settimanale delle news resta sospesa: nessun secondo pubblicatore e nessuna nuova automazione. Il checkpoint delle news è `../../outputs/ELIX-weekly-news-current.json`.
+## Ultima pubblicazione verificata
 
-## Ultima consegna verificata
+0.150.0, lotto `inhibitor-lifecycle`, commit209202fdbedfbd93dfb20d3881842b0374fdc0a9, PR145. Ricevuta post-deploy01/12/2026 05:50UTC: controlli, deploy,334file pubblicati, prove online, aggiornamento reale149→150 e percorsi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori della stessa versione e dello stesso lotto.
 
-0.149.0, lotto `joint-target-exposure`, commit `13ffd57ea308a5950bb0e04c529c774c3466818c`, PR144. Ricevuta post-deploy del 1 dicembre alle 04:15:23 UTC: CI, deploy, 325 asset, funzionamento online, aggiornamento148→149 e percorsi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sul vecchio checkpoint preparatorio149 ed è rimasta invariata in questo ciclo.
+Totali pubblicati:4.226identità,129sintesi,89contestiPK,534campi,37bersagli,67capitoli (27estesi/40brevi),15notizie,5scenari del cinema. La0.150 ha aggiunto un laboratorio con due percorsi animati, ampliato tre sintesi esistenti, aggiunto due contesti PK e tre sezioni in due capitoli; nessuna nuova identità o notizia.
 
-Totali pubblicati: 4.226 identità, 129 sintesi, 87 contesti PK, 522 campi, 37 bersagli, 67 capitoli (27 estesi, 40 brevi), 15 notizie. Non conteggiare le bozze seguenti come pubblicazione.
+## Lotto in corso: nicotinic-cinema
 
-## Lotto in corso: inhibitor-lifecycle
+Candidata0.151.0, branch `codex/nicotinic-cinema`, base0.150. Nuovo sesto scenario del cinema `#/cinema/NACHR_MUSCLE`: acetilcolina e rocuronio, due percorsi di sei passaggi, disegno originale del canale, movimento, pausa, velocità, selezione diretta, tastiera e domanda spiegata. Collegamenti da home, rocuronio, bersaglio e teoria colinergica. I cinque scenari GPCR e le relative strutture3D restano disponibili. Il nuovo scenario non ha un modello atomico associato.
 
-Candidata0.150.0 sul branch `codex/inhibitor-lifecycle`, base della0.149. Integrato laboratorio originale `#/lab/inhibitor-lifecycle`: due percorsi animati di cinque passaggi, pausa e avanzamento manuale, domanda spiegata e confronto fra quantità di due componenti. Il percorso del clavulanato mostra una via selezionata e dichiara quelle omesse; non simula cinetiche o efficacia clinica.
+Nessuna nuova identità, sintesi, contestoPK, notizia, monografia del bersaglio o sezione teorica. Le modifiche ai collegamenti non sono conteggiate come ampliamento scientifico. Un nuovo scenario di cinema, non una nuova copia del laboratorio neuromuscolare precedente.
 
-Tre sintesi esistenti ampliate (amoxicillina, clavulanato, avibactam), due nuovi contesti PK della combinazione500/125mgUK:12campi,11documentati e1lacuna esplicita. Nessuna nuova identità o sintesi. Tre sezioni e tre domande in due capitoli esistenti: parete cellulare e formulazioni. Nessun capitolo, bersaglio o notizia nuovo. Totali candidati:129sintesi,89profiliPK,534campi,15notizie; distinti dai totali pubblicati sopra.
+## Letture, deduplicazione e limiti
 
-Accessi dalla home, dalle tre schede, dai due capitoli e dal laboratorio della parete. La home mantiene raggiungibile il laboratorio precedente in un archivio espandibile. Registro dei lotti, route, cache e CSS integrati. Lettura e revisione: `data/inhibitor-lifecycle-reading.json` e `data/inhibitor-lifecycle-review.json`.
+Registro `data/nicotinic-cinema-reading.json`, revisione `data/nicotinic-cinema-review.json`. Rang&Dale8ªitaliana2016, cap.13, PDF253–254: testo riesaminato e due pagine controllate visivamente; stesso hash e pagine già nel registro neuromuscolare del24ottobre. Zero nuove pagine testuali uniche, due riletture.268–271 riusate dal registro precedente, non ricontate. Marginalia e figure originali non pubblicati. Nessuna nuova lettura completa Katzung, slide o corso.
 
-## Letture e limiti
+SmPC UK rocuronio Kalceks, testo02/04/2026: ricontrollo selettivo del meccanismo e del rischio di paralisi respiratoria. Jha/Auerbach2010: abstract PubMed letto; testo PMC non letto per controllo del browser. Risolto il conflitto con l’enunciato assoluto del testo storico sui due siti: il legame favorisce l’apertura, che è probabilistica. Nessun parametro sperimentale murino trasferito al paziente. IUPHAR richiede accesso: pagina completa non letta. Nessuna nuova raccomandazione clinica, dose, TOF, durata o previsione di recupero. Non è revisione clinica indipendente.
 
-DAB134–140: testo completo e figure controllati. La139 ripete esattamente il testo della30:7pagine esaminate,6nuove pagine testuali uniche e1riesame. Deduplicazione prima del conteggio. Le137–140 sono contesto letto, non nuova integrazione PK/PD. Nessuna nuova lettura Katzung; FII-B39 resta parziale. Nessun libro o corso completato.
+## Verifiche e ripresa
 
-Confrontati SmPC UK Augmentin375 e625, testo24/02/2026, nelle sezioni dichiarate nel registro; copie private controllate. SmPC della sospensione400/57: tabella riferita a compresse875/125 riconosciuta e non attribuita alla sospensione. Articolo Ehmann2012 letto in risultati e discussione selezionati; figure originali e supplementi non controllati. La fonte FDA2026 emersa nella ricerca ha restituito404 al download diretto e non è stata usata nel candidato. Nessuna notizia derivata da quel risultato.
+Prove private in `../../outputs/ELIX-nicotinic-cinema-2026-12-01/`. Controlli dati68/68 e primo controllo cinema su8configurazioni (1440/768/390/320, chiaro/scuro),12stati ciascuna, tastiera, pausa, arresto, pulizia dei timer, caricamento lento e offline passati. Quattro immagini definitive effettivamente controllate. Passati i controlli sui cinque GPCR,80combinazioni di schede/viewport/tema, laboratorio0.150, marchio16configurazioni, conservazione integrale dei contenuti e aggiornamento reale150→151. Verificare il checkpoint per lo stato più recente.
 
-Registrati i conflitti su rischio epatico storico, raccomandazioni assolute sulla quantità di clavulanato, irreversibilità universale, indici PK/PD per classe, MIC90 e significato degli intervalli. Nessuna posologia trasferita. Revisione clinica indipendente e disponibilità italiana non verificate.
+Prima di pubblicare: verificare commit, CI, deploy, contenuti e aggiornamento online. La ricevuta resta0.150 finché tutto è verificato. Non dichiarare pubblicata la candidata sulla base di questo file.
 
-## Verifiche svolte e prossima azione
+Dopo il lotto: rivalutare una lacuna di farmacologia fuori dalla famiglia antibiotica e controllare la rassegna ufficiale nel flusso principale. `../../outputs/ELIX-weekly-news-current.json` registra15notizie già integrate; i cinque candidati27ottobre sono già nella0.140. Nessuna notizia nuova inventata o ricontata. DAB141–145 resta inventario dei titoli non letto, non intervallo da ripetere automaticamente. Non avviare un terzo lotto nello stesso ciclo.
 
-Prove in `../../outputs/ELIX-dab-134-140-preparation-2026-12-01/`. Controlli dati67/67; laboratorio su8configurazioni desktop/mobile e temi con10stati per configurazione, tastiera, confronto quantità, play/pausa, arresto e pulizia dei timer. Controllati due profili nell’app, collegamenti da home e capitoli, interazione durante caricamento lento e uso offline. Passati16controlli di marchio e le regressioni di bioequivalenza e laboratorio delle esposizioni. Quattro immagini dell’app effettivamente ispezionate.
+## Vincoli
 
-Confronto con0.149:4.226identità,87profiliPK e15notizie immutati;126sintesi intatte e tre ampliate senza rimuovere testo precedente;65capitoli intatti,69sezioni e58domande dei due capitoli modificati conservate. Aggiornamento reale149→150 su fixture di file della release precedente: cache, preferiti, progressi, tema e funzionamento offline verificati. La fixture non è un checkout attivo.
-
-Resta il passaggio finale: controlli sui collegamenti dalle schede, commit, CI, deploy e prove online. La ricevuta resta0.149 finché il deploy non è verificato; non dichiarare pubblicata la candidata sulla base di questo checkpoint.
-
-Dopo il lotto: dare precedenza a una nuova animazione del cinema recettoriale con farmaci collegati, verificando copertura e fonti prima di scegliere il meccanismo. La rassegna continua da documenti ufficiali realmente letti. DAB141–145 resta solo inventario dei titoli, senza avviare un nuovo piccolo lotto della stessa famiglia automaticamente.
-
-## Regole
-
-- Conservare ELIX, stile Isoelettrica, testata, logo trasparente, firma, dati locali e accessi /PHARMA/ e /eli/. Non modificare ISOELETTRICA, fonti originali o sincronizzate.
-- Distinguere inventario, estrazione, lettura completa del testo, controllo delle figure e revisione; deduplicare prima di contare copertura.
-- Nei registri pubblici usare appunti e diapositive del corso con anno, lezione, data e pagine; docenti e denominazioni informali restano nei registri privati.
-- Nessun PDF, trascrizione o figura della fonte pubblicati.
-- Verificare dati, navigazione, desktop/mobile, temi, tastiera, offline e aggiornamento; poi CI, commit, deploy e contenuti online. Ricevuta soltanto dopo verifica online.
-- Pubblicare consegne coerenti, senza confondere incremento di versione con nuove funzionalità.
+Conservare ELIX, stile Isoelettrica, testata centrata, logo trasparente, firma, dati locali e accessi /PHARMA/ e /eli/. Non modificare ISOELETTRICA, sources/, originali o sincronizzati. Deduplicare e separare inventario, estrazione, lettura, figure e revisione. Pubblicare solo sintesi e visualizzazioni originali. Fonti ufficiali aggiornate per affermazioni cliniche; lacune e conflitti espliciti. Ricevuta soltanto dopo deploy verificato.

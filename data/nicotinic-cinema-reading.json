@@ -1,0 +1,88 @@
+{
+  "batch": "nicotinic-cinema",
+  "checkedAt": "2026-12-01",
+  "books": [
+    {
+      "title": "Rang & Dale, Farmacologia",
+      "edition": "8ª edizione italiana, 2016",
+      "chapter": 13,
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pageNumbering": "One-based PDF indices, not printed pages",
+      "pdfPagesReread": [
+        253,
+        254
+      ],
+      "fullTextReread": true,
+      "visualInspectedPages": [
+        253,
+        254
+      ],
+      "visualScope": "Figure13.1 (historical cat experiment, not used in new drawing); placement and adult muscle portion of Table13.1. No source artwork reproduced. Marginal handwriting excluded.",
+      "deduplication": "Same hash and pages in data/nmj-reading.json: zero new unique text pages; two rereads.",
+      "newUniqueTextPages": 0,
+      "reusedEarlierReading": [
+        268,
+        269,
+        270,
+        271
+      ],
+      "fullBookRead": false
+    }
+  ],
+  "officialSources": [
+    {
+      "url": "https://www.medicines.org.uk/emc/product/13173/smpc",
+      "title": "Rocuronium bromide Kalceks 10 mg/ml SmPC",
+      "jurisdiction": "UK",
+      "textRevision": "2026-04-02",
+      "sectionsReadThisBatch": [
+        "5.1 mechanism",
+        "4.4 respiratory paralysis passage",
+        "10 revision"
+      ],
+      "scope": "Qualitative competitive non-depolarizing blockade. No new dose, time or monitoring recommendation imported."
+    }
+  ],
+  "research": [
+    {
+      "title": "Acetylcholine receptor channels activated by a single agonist molecule",
+      "authors": "Jha and Auerbach",
+      "year": 2010,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20441747/",
+      "doi": "10.1016/j.bpj.2010.01.025",
+      "readScope": "PubMed abstract in full; full PMC article returned browser challenge, not read. No full figure inspection or numerical parameter reused.",
+      "model": "Adult mouse muscle receptors, single-channel experiments; not patient outcomes."
+    },
+    {
+      "title": "Functional differences between neurotransmitter binding sites of muscle acetylcholine receptors",
+      "year": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25422413/",
+      "readScope": "Indexed abstract excerpt identifying alpha-delta and alpha-epsilon adult sites; direct page did not return full abstract. No full text claimed."
+    }
+  ],
+  "gaps": [
+    "IUPHAR family76 direct pages redirected to sign-in; not read in full.",
+    "No new Katzung, course-slide or transcript interval read.",
+    "No experimental atomic model associated with this scene.",
+    "No independent clinical review or full current guideline review."
+  ],
+  "conflicts": [
+    {
+      "source": "Rang PDF254",
+      "issue": "Absolute requirement that both agonist sites be occupied for every opening.",
+      "resolution": "Use probabilistic wording: ACh favors opening. Jha/Auerbach2010 abstract documents mono-liganded and unliganded gating in experimental receptors. No kinetics extrapolated to patients."
+    }
+  ],
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 0,
+    "newProductPKContexts": 0,
+    "newNews": 0,
+    "newTargetProfiles": 0,
+    "newChapters": 0,
+    "expandedChapters": 0,
+    "newCinemaScenarios": 1,
+    "newCinemaPaths": 2,
+    "statesPerPath": 6
+  }
+}

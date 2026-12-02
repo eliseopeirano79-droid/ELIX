@@ -1,3 +1,4 @@
+import {renderNicotinicCinema} from './elix-nicotinic-cinema.js';
 import {renderTheorySection,renderTheoryExtras,renderTheoryRelated,theoryReviewLabel} from "./elix-theory-reader.js";
 import { ELIX_VOLUMES, ELIX_CHAPTERS, ELIX_QUESTIONS } from "./elix-content.js";
 import {GUIDELINES_09} from "./elix-09-content.js";
@@ -36,6 +37,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "NACHR_MUSCLE": {name:"Nicotinico muscolare · acetilcolina / rocuronio",kind:"channel"},
   "ADRB2": {
     "name": "Recettore β₂-adrenergico",
     "ligand": "Formoterolo (PDB 7BZ2)",
@@ -228,6 +230,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='channel')return renderNicotinicCinema(cinemaModels);
     const stage=stages[step];
     const helix=Array.from({length:7},(_,i)=>"<i class='ex-helix h"+(i+1)+"'></i>").join("");
     const chain=[model.protein,model.messenger,model.result];

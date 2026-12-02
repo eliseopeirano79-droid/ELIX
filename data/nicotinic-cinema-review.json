@@ -1,0 +1,20 @@
+{
+  "batch": "nicotinic-cinema",
+  "checkedAt": "2026-12-01",
+  "reviewType": "Selective educational and model consistency review; not independent clinical review",
+  "checked": [
+    "Adult muscle composition, distinct ligand sites and ion pore",
+    "ACh favors opening, no absolute two-ligand gating law",
+    "Na inward/K outward at resting muscle potential; no flow magnitudes",
+    "Local endplate depolarization distinct from voltage-gated sodium channels",
+    "Rocuronium outside pore; blocked state does not calculate whole-fiber block",
+    "AChE does not remove rocuronium; no automatic recovery at final step",
+    "Existing five GPCR scenes preserved; no sugammadex receptor target introduced"
+  ],
+  "limits": [
+    "IUPHAR family76 direct pages redirected to sign-in; not read in full.",
+    "No new Katzung, course-slide or transcript interval read.",
+    "No experimental atomic model associated with this scene.",
+    "No independent clinical review or full current guideline review."
+  ]
+}
