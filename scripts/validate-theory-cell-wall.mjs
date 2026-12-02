@@ -7,7 +7,7 @@ const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8');
 const l=JSON.parse(read('data/cell-wall-reading.json')),r=JSON.parse(read('data/inhibitor-lifecycle-review.json'));
 assert.deepEqual(ELIX_CHAPTERS.find(x=>x.id===c.id),c);
 assert.equal(new Set(ELIX_CHAPTERS.map(x=>x.id)).size,67);
-assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,27);
+assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,28);
 assert.equal(c.wordCount,c.sections.map(x=>x.text).join(' ').split(/\s+/).length);
 assert.ok(c.wordCount>=2000);assert.equal(c.sections.length,47);
 assert.equal(new Set(c.sections.map(x=>x.id  )).size,47);assert.equal(c.checks.length,50);
@@ -34,6 +34,6 @@ assert.equal(l.fullCorpusRead,false);assert.equal(l.clinicalValidation,false);as
 assert.equal(r.moduleSha256,createHash('sha256').update(read('elix-theory-cell-wall.js')).digest('hex'));
 for(const f of ['elix-theory-cell-wall.js','data/cell-wall-reading.json','data/cell-wall-review.json']){assert.ok(read('sw.js').includes('./'+f));assert.doesNotMatch(read(f),/\/Users\/|Collino|D['’]Avolio|Serpe|sbobin/i);}
 const p=JSON.parse(read('data/development-progress.json'));
-assert.equal(p.counts.extendedChapters,27);assert.equal(p.counts.briefChapters,40);
+assert.equal(p.counts.extendedChapters,28);assert.equal(p.counts.briefChapters,39);
 if(p.batch===l.batch){assert.equal(p.changes.newChapters,0);assert.equal(p.changes.expandedChapters,1);}
 console.log('Cell wall PASS: existing chapter expanded; 34 full source positions, 7 new full readings and visual checks, 33 integrated, no independent clinical review claimed.');

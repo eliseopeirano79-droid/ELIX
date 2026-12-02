@@ -1,38 +1,130 @@
 {
   "schemaVersion": 1,
-  "batch": "insulin-signaling",
+  "batch": "incretin-secretion",
   "status": "integrated_local_verified_pending_ci",
-  "baseCommit": "de9660be00c6eed16fb987ac777297428bba8644",
-  "lastVerifiedRelease": "0.153.0",
+  "baseCommit": "b3909aa78768e08b9a335b543f3e170ca18398c2",
+  "lastVerifiedRelease": "0.154.0",
   "lastVerifiedPublication": {
-    "version": "0.153.0",
-    "commit": "de9660be00c6eed16fb987ac777297428bba8644",
-    "verifiedAt": "2026-12-02T21:07:21.613919+00:00",
+    "version": "0.154.0",
+    "commit": "b3909aa78768e08b9a335b543f3e170ca18398c2",
+    "verifiedAt": "2026-12-02T22:10:31.980997+00:00",
     "receipt": "../../outputs/ELIX-latest-verification.json",
     "precedence": "Post-deploy receipt supersedes same-version preparatory documents."
   },
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "startedAt": "2026-12-02T21:12:40.337920+00:00",
-  "scope": "One absent insulin receptor RTK cinema mechanism linked to three existing insulin identities and the RTK theory chapter. Scope subject to source verification.",
+  "branch": "codex/incretin-secretion",
+  "startedAt": "2026-12-02T22:15:31.291350+00:00",
+  "scope": "GLP-1R beta-cell secretion: glucose-dependent interactive mechanism, missing dulaglutide summary, links and bounded updates to existing semaglutide/tirzepatide, expansion of metabolism chapter. Liraglutide candidate requires separate supply-context decision.",
   "plannedChanges": {
     "newIdentities": 0,
-    "newDrugSummaries": 3,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 2,
     "newTargetProfiles": 1,
     "newCinemaScenarios": 1,
-    "expandedChapters": 1,
-    "newPKContexts": 0
+    "expandedExistingChapters": 1,
+    "newPKContexts": 0,
+    "newNews": 0
   },
-  "deduplication": {
-    "existingIds": [
-      "CHEMBL1201631",
-      "CHEMBL1201538",
-      "CHEMBL1201497"
-    ],
-    "editorialAndPKAbsent": true,
-    "INSRAbsent": true,
-    "insulinCinemaAbsent": true
+  "reading": {
+    "fullBookOrCourseRead": false,
+    "sources": [
+      {
+        "id": "K-INC",
+        "title": "Katzung, IX Italian2014 / XII original2012",
+        "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+        "allContentsRead": false,
+        "sourceUnchanged": true,
+        "inventory": "Automatic full-text extraction used for locating only; selected pages listed separately.",
+        "fullExtractedTextRead": [
+          854,
+          855,
+          856,
+          875,
+          876
+        ],
+        "figuresReviewed": [
+          856
+        ],
+        "reusedTextPages": [
+          856
+        ],
+        "metadataOnlyPages": [],
+        "printedPages": "834–836 and855–856"
+      },
+      {
+        "id": "R-INC",
+        "title": "Rang & Dale VIII Italian2016 / original2015",
+        "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+        "allContentsRead": false,
+        "sourceUnchanged": true,
+        "inventory": "Automatic full-text extraction used for locating only; selected pages listed separately.",
+        "fullExtractedTextRead": [
+          596,
+          597,
+          598,
+          602,
+          603,
+          611,
+          612
+        ],
+        "figuresReviewed": [
+          597
+        ],
+        "reusedTextPages": [],
+        "metadataOnlyPages": [],
+        "printedPages": "Not independently mapped; one-based PDF indices"
+      },
+      {
+        "id": "C-INC",
+        "title": "Massimo Collino, Farmacologia II2026–2027; definitive lecture compilation, IV year channel D",
+        "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+        "allContentsRead": false,
+        "sourceUnchanged": true,
+        "inventory": "Automatic full-text extraction used for locating only; selected pages listed separately.",
+        "fullExtractedTextRead": [
+          426,
+          469,
+          470,
+          471,
+          488,
+          489,
+          490
+        ],
+        "figuresReviewed": [
+          426,
+          469,
+          470,
+          471,
+          488,
+          489,
+          490
+        ],
+        "reusedTextPages": [],
+        "metadataOnlyPages": [
+          1
+        ],
+        "printedPages": "Global course pagination426,469–471,488–490"
+      }
+    ]
+  },
+  "nextAction": "Commit candidate, PR CI, merge/deploy, online and public154→155upgrade. Receipt154 prevails until new publication is verified.",
+  "readingManifest": "data/incretin-secretion-reading.json",
+  "updatedAt": "2026-12-02T22:36:40.397701+00:00",
+  "candidateVersion": "0.155.0",
+  "counts": {
+    "identities": 4226,
+    "editorial": 138,
+    "productPKContexts": 92,
+    "pkFields": 552,
+    "targetProfiles": 41,
+    "chapters": 67,
+    "extendedChapters": 28,
+    "briefChapters": 39,
+    "news": 15,
+    "cinemaScenarios": 8,
+    "importedLabelsWithoutEditorial": 86
   },
   "news": {
     "preserved": 15,
@@ -40,75 +132,44 @@
     "nextWeeklyReview": "2026-12-08",
     "newNews": 0
   },
-  "reading": {
-    "fullBookOrCourseRead": false,
-    "DAB141To145": "automatic extracted text inspected;141 image-only, figures unchecked; not integrated in this insulin batch",
-    "fullExtractedTextRead": [
-      856,
-      857,
-      858,
-      859,
-      860,
-      861,
-      862
-    ],
-    "figuresReviewed": [
-      857,
-      858
-    ],
-    "newUniqueLocalPages": 7
-  },
-  "nextAction": "Commit candidate, PR CI, merge/deploy, online and public153→154upgrade; receipt remains153 until all checks pass.",
-  "branch": "codex/insulin-signaling",
-  "candidateVersion": "0.154.0",
-  "readingManifest": "data/insulin-signaling-reading.json",
-  "reviewManifest": "data/insulin-signaling-review.json",
-  "updatedAt": "2026-12-02T21:31:15.361521+00:00",
-  "counts": {
-    "identities": 4226,
-    "editorial": 137,
-    "productPKContexts": 92,
-    "pkFields": 552,
-    "targetProfiles": 40,
-    "chapters": 67,
-    "extendedChapters": 27,
-    "briefChapters": 40,
-    "news": 15,
-    "cinemaScenarios": 7,
-    "importedLabelsWithoutEditorial": 87
-  },
-  "deliveryCounts": {
-    "newIdentities": 0,
-    "newDrugSummaries": 3,
-    "newPKContexts": 0,
-    "newTargetProfiles": 1,
-    "newCinemaScenarios": 1,
-    "expandedExistingChapters": 1,
-    "newSections": 3,
-    "newSelfChecks": 3,
-    "newChapters": 0,
-    "newNews": 0
-  },
+  "reviewManifest": "data/incretin-secretion-review.json",
   "validation": {
-    "dataScripts": 71,
+    "dataScripts": 72,
     "browserConfigurations": 8,
-    "browserStates": 48,
+    "browserStates": 192,
     "drugConfigurations": 24,
-    "previousRTKConfigurations": 40,
-    "previousNicotinicStates": 96,
+    "previousInsulinStates": 48,
     "brandingConfigurations": 16,
     "offline": true,
-    "upgrade153To154": true,
+    "upgrade154To155": true,
     "clinicalValidation": false
   },
   "contentPreservation": {
     "passed": true,
-    "previousSummaries": 134,
+    "previousSummaries": 137,
+    "expandedOnly": [
+      "semaglutide",
+      "tirzepatide"
+    ],
     "previousPK": 92,
-    "previousTargets": 39,
-    "previousRTKSections": 18,
-    "previousRTKChecks": 8,
+    "previousTargets": 40,
+    "previousChapters": 67,
+    "expandedOnlyChapter": "metabolismo-diabetico",
+    "fourPreviousSectionsPreserved": true,
     "catalogUnchanged": true,
     "newsUnchanged": true
+  },
+  "deliveryCounts": {
+    "newIdentities": 0,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 2,
+    "newPKContexts": 0,
+    "newTargetProfiles": 1,
+    "newCinemaScenarios": 1,
+    "expandedExistingChapters": 1,
+    "newSections": 8,
+    "newSelfChecks": 6,
+    "newChapters": 0,
+    "newNews": 0
   }
 }
