@@ -1,3 +1,4 @@
+import {THYROID_REPLACEMENT_BATCH} from './elix-thyroid-replacement-batch.js';
 import {BETA_LACTAM_BATCH} from './elix-beta-lactam-batch.js';
 import {betaGallery,renderBetaLab} from './elix-beta-lactam-visuals.js';
 import {SOLIFENACIN_BATCH} from './elix-solifenacin-batch.js';
@@ -142,7 +143,7 @@ const RECEPTORS=[
   }
 ];
 export function createReceptorAtlas({drugs,refresh}){
-  drugs=[...drugs,...[...BETA_LACTAM_BATCH.drugs,...SOLIFENACIN_BATCH.drugs,...VIBEGRON_BATCH.drugs,...MIRABEGRON_BATCH.drugs,...PONESIMOD_BATCH.drugs,...OZANIMOD_BATCH.drugs,...SIPONIMOD_BATCH.drugs,...S1P_BATCH.drugs,...AXON_BATCH.drugs,...LEMS_BATCH.drugs,...ACHE_BATCH.drugs,...NMJ_BATCH.drugs,...NEURO_DRUG_BATCH.drugs,...RESPIRATORY_BATCH.drugs,...ELI_CLINICAL_BATCH.drugs.filter(d=>d.targets.length)].filter(d=>!drugs.some(old=>old.id===d.id))];
+  drugs=[...drugs,...[...THYROID_REPLACEMENT_BATCH.drugs,...BETA_LACTAM_BATCH.drugs,...SOLIFENACIN_BATCH.drugs,...VIBEGRON_BATCH.drugs,...MIRABEGRON_BATCH.drugs,...PONESIMOD_BATCH.drugs,...OZANIMOD_BATCH.drugs,...SIPONIMOD_BATCH.drugs,...S1P_BATCH.drugs,...AXON_BATCH.drugs,...LEMS_BATCH.drugs,...ACHE_BATCH.drugs,...NMJ_BATCH.drugs,...NEURO_DRUG_BATCH.drugs,...RESPIRATORY_BATCH.drugs,...ELI_CLINICAL_BATCH.drugs.filter(d=>d.targets.length)].filter(d=>!drugs.some(old=>old.id===d.id))];
   const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const state={query:"",viewer:null};
   const searchNorm=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/β/g,'beta').replace(/α/g,'alfa').replace(/[-_\s]/g,'');

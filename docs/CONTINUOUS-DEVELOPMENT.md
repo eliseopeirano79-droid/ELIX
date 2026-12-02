@@ -8,29 +8,21 @@ Dal30novembre2026 l’utente chiede aggiornamenti sostanziali nell’app intera:
 
 ## Ultima pubblicazione verificata
 
-0.150.0, lotto `inhibitor-lifecycle`, commit209202fdbedfbd93dfb20d3881842b0374fdc0a9, PR145. Ricevuta post-deploy01/12/2026 05:50UTC: controlli, deploy,334file pubblicati, prove online, aggiornamento reale149→150 e percorsi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori della stessa versione e dello stesso lotto.
+0.151.0, lotto `nicotinic-cinema`, commit c85e0c1fe0e32b0f9a7be4b653d99b931abced0f, PR146. Ricevuta post-deploy 02/12/2026 18:42UTC: CI e deploy completati,341file online, desktop/mobile, sei scenari del cinema, aggiornamento reale150→151, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
 
-Totali pubblicati:4.226identità,129sintesi,89contestiPK,534campi,37bersagli,67capitoli (27estesi/40brevi),15notizie,5scenari del cinema. La0.150 ha aggiunto un laboratorio con due percorsi animati, ampliato tre sintesi esistenti, aggiunto due contesti PK e tre sezioni in due capitoli; nessuna nuova identità o notizia.
+Totali pubblicati:4.226identità,129sintesi,89contestiPK,534campi,37bersagli,67capitoli (27estesi/40brevi),15notizie,6scenari. La0.151 ha aggiunto un cinema nicotinico con due percorsi; nessuna nuova sintesi o identità.
 
-## Lotto in corso: nicotinic-cinema
+## Lotto in corso: thyroid-replacement
 
-Candidata0.151.0, branch `codex/nicotinic-cinema`, base0.150. Nuovo sesto scenario del cinema `#/cinema/NACHR_MUSCLE`: acetilcolina e rocuronio, due percorsi di sei passaggi, disegno originale del canale, movimento, pausa, velocità, selezione diretta, tastiera e domanda spiegata. Collegamenti da home, rocuronio, bersaglio e teoria colinergica. I cinque scenari GPCR e le relative strutture3D restano disponibili. Il nuovo scenario non ha un modello atomico associato.
+Candidata0.152.0, branch `codex/thyroid-replacement`, base0.151. Due sintesi mancanti: levotiroxina e liotironina, identità già presenti. Due profili PK di prodotto, dodici campi; un profilo della famiglia dei recettori nucleari TR, una sezione nel capitolo tiroideo esistente. Collegamenti home→farmaci→bersaglio→teoria. Nessuna nuova identità, notizia, animazione o capitolo. Totali candidati:131sintesi,91contestiPK,546campi,38bersagli; il resto conservato.
 
-Nessuna nuova identità, sintesi, contestoPK, notizia, monografia del bersaglio o sezione teorica. Le modifiche ai collegamenti non sono conteggiate come ampliamento scientifico. Un nuovo scenario di cinema, non una nuova copia del laboratorio neuromuscolare precedente.
-
-## Letture, deduplicazione e limiti
-
-Registro `data/nicotinic-cinema-reading.json`, revisione `data/nicotinic-cinema-review.json`. Rang&Dale8ªitaliana2016, cap.13, PDF253–254: testo riesaminato e due pagine controllate visivamente; stesso hash e pagine già nel registro neuromuscolare del24ottobre. Zero nuove pagine testuali uniche, due riletture.268–271 riusate dal registro precedente, non ricontate. Marginalia e figure originali non pubblicati. Nessuna nuova lettura completa Katzung, slide o corso.
-
-SmPC UK rocuronio Kalceks, testo02/04/2026: ricontrollo selettivo del meccanismo e del rischio di paralisi respiratoria. Jha/Auerbach2010: abstract PubMed letto; testo PMC non letto per controllo del browser. Risolto il conflitto con l’enunciato assoluto del testo storico sui due siti: il legame favorisce l’apertura, che è probabilistica. Nessun parametro sperimentale murino trasferito al paziente. IUPHAR richiede accesso: pagina completa non letta. Nessuna nuova raccomandazione clinica, dose, TOF, durata o previsione di recupero. Non è revisione clinica indipendente.
+Registri `data/thyroid-replacement-reading.json` e `data/thyroid-replacement-review.json`. KatzungIXitaliana2014 (originaleXII2012): PDF791/795 testo riletto,791 controllata visivamente. CorsoFarmacoI2025–26: PDF847 riletta e vista,846 solo parzialmente riletta in questo lotto; materiale incorporato da un Primer2022, non conferma indipendente. Zero nuove pagine uniche. Dati di prodotto UK/USA e NICE confrontati selettivamente. Distinti assorbimento e F assoluta, emivita biologica e circolante, autorizzazione e raccomandazione. Nessuna media fra dati eterogenei, equivalenza di dose o disponibilità italiana inferita.
 
 ## Verifiche e ripresa
 
-Prove private in `../../outputs/ELIX-nicotinic-cinema-2026-12-01/`. Controlli dati68/68 e primo controllo cinema su8configurazioni (1440/768/390/320, chiaro/scuro),12stati ciascuna, tastiera, pausa, arresto, pulizia dei timer, caricamento lento e offline passati. Quattro immagini definitive effettivamente controllate. Passati i controlli sui cinque GPCR,80combinazioni di schede/viewport/tema, laboratorio0.150, marchio16configurazioni, conservazione integrale dei contenuti e aggiornamento reale150→151. Verificare il checkpoint per lo stato più recente.
+Prove private in `../../outputs/ELIX-thyroid-replacement-2026-12-02/`. Controlli locali passati:69script dati,16combinazioni per le schede,8per il capitolo,16per il marchio; cinema precedente, collegamenti da tastiera, ricerca bilingue, sali senza PK ereditata, offline e aggiornamento reale151→152. Contenuti precedenti preservati. Consultare il checkpoint per i risultati successivi. Prima di pubblicare: dati, percorsi, ricerca, grafica desktop/mobile, accessibilità, offline, aggiornamento151→152, commit, CI, deploy e funzionamento online. La ricevuta resta0.151 finché la nuova consegna non è verificata.
 
-Prima di pubblicare: verificare commit, CI, deploy, contenuti e aggiornamento online. La ricevuta resta0.150 finché tutto è verificato. Non dichiarare pubblicata la candidata sulla base di questo file.
-
-Dopo il lotto: rivalutare una lacuna di farmacologia fuori dalla famiglia antibiotica e controllare la rassegna ufficiale nel flusso principale. `../../outputs/ELIX-weekly-news-current.json` registra15notizie già integrate; i cinque candidati27ottobre sono già nella0.140. Nessuna notizia nuova inventata o ricontata. DAB141–145 resta inventario dei titoli non letto, non intervallo da ripetere automaticamente. Non avviare un terzo lotto nello stesso ciclo.
+Notizie:15 conservate; ultimo controllo01/12/2026, prossima rassegna settimanale08/12/2026 nel flusso unico. Non ricontare i vecchi candidati. Dopo questo lotto scegliere un solo tema utile; DAB141–145 resta inventario dei titoli non letto, non intervallo automatico. Non aprire un secondo lotto in questo ciclo.
 
 ## Vincoli
 

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "batch": "thyroid-replacement",
+  "checkedAt": "2026-12-02",
+  "localSources": [
+    {
+      "id": "KATZ",
+      "edition": "IX italiana 2014, originale XII 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPagesFullyReread": [
+        791,
+        795
+      ],
+      "visuallyCheckedPdfPages": [
+        791
+      ],
+      "partiallyReadThisBatch": [],
+      "newUniqueReadPages": 0,
+      "fullBookOrCourseRead": false,
+      "deduplicatedAgainst": "data/terapia-tiroidea-reading.json",
+      "note": "PDF791 printed771 and PDF795 printed775. Qualitative rationale reused; historical dose and potency rules excluded."
+    },
+    {
+      "id": "CFI",
+      "edition": "Farmaco I, AA2025–26",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPagesFullyReread": [
+        847
+      ],
+      "visuallyCheckedPdfPages": [
+        847
+      ],
+      "partiallyReadThisBatch": [
+        846
+      ],
+      "newUniqueReadPages": 0,
+      "fullBookOrCourseRead": false,
+      "deduplicatedAgainst": "data/terapia-tiroidea-reading.json",
+      "note": "Embedded Nature Reviews Disease Primers 2022, p11 / printed845di934; not independent lecture corroboration."
+    }
+  ],
+  "newUniqueTextPages": 0,
+  "fullBooksOrCoursesRead": false,
+  "textRereads": 3,
+  "visualRereads": 2,
+  "officialSources": [
+    {
+      "id": "thyroid-lt4-uk",
+      "url": "https://www.medicines.org.uk/emc/product/5682/smpc",
+      "jurisdiction": "UK",
+      "textRevision": "2026-10-16",
+      "pageUpdated": "2026-10-28",
+      "readScope": [
+        "2",
+        "4.1",
+        "4.3–4.5",
+        "5.1–5.2",
+        "10"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "id": "thyroid-lt3-us",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3",
+      "jurisdiction": "USA",
+      "labelRevision": "2025-04",
+      "pageUpdated": "2026-05-18",
+      "readScope": [
+        "boxed warning",
+        "1",
+        "4–5",
+        "7.1",
+        "7.3",
+        "11",
+        "12.1–12.3"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "id": "thyroid-nice",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+      "jurisdiction": "UK guideline",
+      "readScope": [
+        "Indexed official text of1.3.3–1.3.4"
+      ],
+      "directPageAccessible": false,
+      "fullDocumentRead": false
+    }
+  ],
+  "gaps": [
+    "NHS England direct page challenged; indexed excerpt only, no additional claim imported.",
+    "No current Italian availability assessment.",
+    "No new Rang, D’Avolio or Serpe interval read.",
+    "No independent clinical review.",
+    "CFI846 only partially reread in this batch; old reading record not overwritten."
+  ],
+  "deduplication": {
+    "existingIdentities": [
+      "CHEMBL1624",
+      "CHEMBL1544"
+    ],
+    "existingSaltsNotGivenInheritedPK": [
+      "CHEMBL2103741",
+      "CHEMBL1201119"
+    ],
+    "newIdentities": 0,
+    "existingChapter": "terapia-tiroidea"
+  },
+  "changes": {
+    "newDrugSummaries": 2,
+    "newProductPKContexts": 2,
+    "newPKFields": 12,
+    "newTargetFamilyProfiles": 1,
+    "expandedExistingChapters": 1,
+    "newSections": 1,
+    "newChapters": 0,
+    "newNews": 0,
+    "newCinemaScenarios": 0
+  },
+  "sourceFiguresPublished": false
+}

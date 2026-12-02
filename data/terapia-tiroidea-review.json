@@ -7,7 +7,7 @@
   "reviewType": "bounded_editorial_review_by_integrator",
   "independentClinicalReview": false,
   "clinicalValidation": false,
-  "moduleSha256": "093b88d9c7e3b75d94c057cead065e8b7297be754042c1857e0ffb43eb78b918",
+  "moduleSha256": "845e5e91577597d58666a1bc28a2fece1ed72c5b1263f711889e9d5e717f848a",
   "checks": [
     "Una sezione originale nuova e481 parole;24 sezioni precedenti conservate.",
     "Distinti esposizione, risposta del controllo, sintomi e qualità della vita.",
@@ -368,5 +368,12 @@
     "Confronto circoscritto NICE NG145 e sorveglianza2025 nei passaggi ufficiali indicizzati (apertura diretta403); BTA/SfE2023 nei soli passaggi HTML indicati. Figure e supplementi BTA non esaminati; nessuna lettura integrale o ricerca sistematica della letteratura.",
     "Dosi, target numerici, calendari, urgenze e gestione della gravidanza esclusi. Differenti ambiti NICE e BTA preservati; nessuna istruzione autonoma di avvio o sospensione. Prospettive di trial del2022 non presentate come stato corrente.",
     "Contributi dei corsiII e riferimenti precedenti conservati con anni e limiti, senza nuova lettura. Nessun libro o corso interamente letto; protocolli locali non verificati."
-  ]
+  ],
+  "originalModuleSha256": "093b88d9c7e3b75d94c057cead065e8b7297be754042c1857e0ffb43eb78b918",
+  "addendum": {
+    "date": "2026-12-02",
+    "scope": "One new product-context section; historical review above applies to the previous25sections.",
+    "readingManifest": "data/thyroid-replacement-reading.json",
+    "reviewManifest": "data/thyroid-replacement-review.json"
+  }
 }
