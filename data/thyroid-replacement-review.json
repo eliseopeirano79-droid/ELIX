@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "449ac4ed10569978aaf0a8fc10f8ecb4bfaa612b8ed739cfedc33e53ad409927",
+    "elix-targets.js": "849b34665b285946a7493adc3271fdd8445fd4d6c5306edcbaed2da0f4c26336",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "a62755d8c0009dcc7f608c8f9a2bb3cc7c39e231ad1541ef5dd1051a7da36047"
+    "receptors.js": "54dcd369f2e88bb1e6e60526f73b2aeb9880876cd26cde04880f8a196e4b33ab"
   },
   "validation": {
     "dataScripts": 69,
@@ -73,6 +73,20 @@
       "receptors.js": {
         "previous": "dc6c107f626da6ea7c92543430b5c3699cbb08239d9822e14e0c8489e78b77cd",
         "current": "a62755d8c0009dcc7f608c8f9a2bb3cc7c39e231ad1541ef5dd1051a7da36047"
+      }
+    }
+  },
+  "incretinIntegration": {
+    "date": "2026-12-02",
+    "scope": "Added GLP1R and links; all previous target objects and thyroid content verified unchanged. No new thyroid scientific review.",
+    "hashChanges": {
+      "elix-targets.js": {
+        "previous": "449ac4ed10569978aaf0a8fc10f8ecb4bfaa612b8ed739cfedc33e53ad409927",
+        "current": "849b34665b285946a7493adc3271fdd8445fd4d6c5306edcbaed2da0f4c26336"
+      },
+      "receptors.js": {
+        "previous": "a62755d8c0009dcc7f608c8f9a2bb3cc7c39e231ad1541ef5dd1051a7da36047",
+        "current": "54dcd369f2e88bb1e6e60526f73b2aeb9880876cd26cde04880f8a196e4b33ab"
       }
     }
   }

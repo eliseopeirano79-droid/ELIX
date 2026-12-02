@@ -1,5 +1,6 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"GLP1R":{id:"GLP1R",name:"GLP-1R · recettore delle incretine",kind:"Recettore accoppiato a proteine G",tissue:"β-cellula pancreatica nel percorso illustrato; distribuzione ed effetti anche extrapancreatici",signal:["GLP-1 / agonista","GLP-1R · Gs","Adenilato ciclasi · cAMP","PKA / Epac","Amplificazione della secrezione stimolata dal glucosio"],mechanism:"Il segnale incretinico interagisce con quello del glucosio e con l’apparato secretorio. Il calcio e la preparazione dei granuli contribuiscono all’esocitosi. Non è il recettore dell’insulina e non è un trasportatore del glucosio.",insight:"Il modello mostra il ramo GLP-1R nella β-cellula. Non descrive GIPR, appetito, svuotamento gastrico o tutti gli effetti sistemici. La dipendenza dal glucosio non annulla il rischio di ipoglicemia nelle associazioni con insulina o sulfoniluree.",reference:"Katzung, Rang & Dale, Collino II, Reactome umano e sezioni EMA: registro delimitato",source:"./data/incretin-secretion-reading.json",chapter:"metabolismo-diabetico"},
 "INSR":{
   "id": "INSR",
   "name": "INSR · recettore insulinico",

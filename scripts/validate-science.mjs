@@ -16,7 +16,7 @@ assert.equal(ELIX_CHAPTERS.length,67);
 assert.equal(ELIX_QUESTIONS.length,131);
 assert.equal(Object.keys(DEEP_DRUGS).length,37);
 assert.equal(VERIFIED_TRIALS.length,7);
-assert.equal(Object.keys(ADDITIONAL_TARGETS).length,35);
+assert.equal(Object.keys(ADDITIONAL_TARGETS).length,36);
 assert.equal(EXTRA_CASES.length,7);
 const ids=arr=>new Set(arr).size===arr.length;
 assert.ok(ids(ELIX_CHAPTERS.map(x=>x.id)),"Duplicated chapter ID");
@@ -81,7 +81,7 @@ const receptors=createReceptorAtlas({drugs:[{id:"ramipril",name:"Ramipril",subgr
 const index=receptors.route("receptors");
 assert.match(index,/PDB 7BZ2/);
 assert.match(index,/CaV1.2/);
-assert.equal(receptors.all.length,40);
+assert.equal(receptors.all.length,41);
 const ace=receptors.route("receptors","ACE");
 assert.match(ace,/angiotensina/);
 assert.match(ace,/#\/drug\/ramipril/);
