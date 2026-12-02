@@ -1,32 +1,36 @@
 # Sviluppo continuativo ELIX
 
-Un solo lotto e un solo integratore: questa chat. Nessun incarico ad altre chat, vecchio checkout riattivato o secondo pubblicatore.
+Un solo integratore e pubblicatore: questa chat. Nessun incarico ad altre chat, vecchio checkout riattivato o nuova automazione.
 
 ## Priorità dell’utente
 
-Dal 30 novembre 2026 l’utente chiede aggiornamenti sostanziali nell’app intera: farmaci, news, animazioni e teoria. Collegare i contenuti in consegne utilizzabili; non creare versioni per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, sintesi, profili PK, capitoli e strumenti. L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
+Dal 30 novembre 2026: aggiornamenti sostanziali nell’app intera, collegando farmaci, animazioni, teoria e news in consegne utilizzabili. Nessuna versione per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, sintesi, profili PK, capitoli e strumenti. L’unico flusso continuativo è `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
 
 ## Ultima pubblicazione verificata
 
-0.152.0, lotto `thyroid-replacement`, commit 8778edccafb590a4d380e1c1951bc71fc9665302, PR147. Ricevuta post-deploy 02/12/2026 20:07UTC: CI e deploy completati, 346 file online, desktop/mobile, aggiornamento reale151→152, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
+0.153.0, lotto `thyroid-synthesis`, commit de9660be00c6eed16fb987ac777297428bba8644, PR148. Ricevuta post-deploy 02/12/2026 21:07UTC: CI e deploy completati, 353 file online verificati, desktop/mobile, aggiornamento pubblico 152→153, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
 
-Totali pubblicati: 4.226 identità, 131 sintesi, 91 contesti PK, 546 campi, 38 bersagli, 67 capitoli (27 estesi/40 brevi), 15 notizie, 6 scenari cinema. La0.152 ha aggiunto due sintesi e due profili di prodotto per T4/T3, un profilo TR e una sezione tiroidea; nessuna nuova identità o animazione.
+Totali pubblicati: 4.226 identità, 134 sintesi, 92 contesti PK, 552 campi, 39 bersagli, 67 capitoli (27 estesi/40 brevi), 15 notizie, 6 scenari cinema. La 0.153 ha aggiunto tre sintesi, un profilo PTU, TPO e un laboratorio tiroideo; nessuna nuova identità o notizia.
 
-## Lotto in corso: thyroid-synthesis
+## Lotto in corso: insulin-signaling
 
-Candidata0.153.0, branch `codex/thyroid-synthesis`, base0.152. Tre sintesi mancanti: metimazolo/tiamazolo (una sola identità), carbimazolo e propiltiouracile. Un profilo PK Wockhardt UK di PTU con sei campi; un profilo dell’enzima TPO; un laboratorio originale su profarmaco, sintesi, riserva e conversione. Quattro scelte di farmaco, due cause dell’eccesso, quattro passaggi. Controlli di avanzamento, animazione, pausa e tastiera; riduzione del movimento e arresto quando la pagina è nascosta o si cambia percorso.
+Candidata 0.154.0, branch `codex/insulin-signaling`, base 0.153. Tre identità già presenti acquistano sintesi: insulina umana, lispro e glargine. Un nuovo profilo INSR; cinema originale in sei passaggi, dal legame al traffico di GLUT4 e al trasporto del glucosio. Comandi di avvio, pausa, velocità e selezione diretta; tastiera, riduzione del movimento e arresto su pagina nascosta o cambio percorso.
 
-Una sezione e due autoverifiche aggiunte al capitolo tiroideo; le precedenti26sezioni e31domande sono conservate. Home→laboratorio→farmaco→bersaglio→teoria, con accessi alle consegne precedenti. Nessuna nuova identità, notizia, capitolo o scenario del cinema. Totali candidati: 134 sintesi, 92 contesti PK, 552 campi, 39 bersagli; il resto conservato.
+Tre sezioni e tre autoverifiche aggiunte al capitolo RTK, conservando 18 sezioni e 8 domande precedenti. Collegamenti home→cinema→farmaci→bersaglio→teoria e archivio delle consegne. Nessuna nuova identità, profilo PK, notizia o capitolo. Totali candidati: 137 sintesi, 40 bersagli, 7 scenari; 92 contesti PK e 552 campi conservati.
 
-## Lettura, prove e limiti
+## Fonti e limiti
 
-Registri `data/thyroid-synthesis-reading.json` e `data/thyroid-synthesis-review.json`. Katzung IX italiana2014 (originale XII2012): PDF792–794 testi riletti,793–794 anche viste. FarmacoI2025–26: PDF815 riletta e vista, figura incorporata dal Katzung2009: non fonte indipendente. Zero nuove pagine locali uniche. Dati UK/USA, NICE e informazione ATA confrontati selettivamente. NICE accessibile solo nei passaggi ufficiali indicizzati; nessuna lettura integrale. Nessuna nuova lettura di altri libri o corsi.
+Registri `data/insulin-signaling-reading.json` e `data/insulin-signaling-review.json`. Katzung IX italiana 2014, originale XII 2012: PDF 856–862, stampate 836–842, testo dell’intervallo letto; figure controllate a 857–858. Sette pagine locali uniche dopo deduplicazione dei registri; nessun libro/corso dichiarato letto integralmente. Altri libri e lezioni restano nel precedente registro RTK, senza nuova lettura attribuita. DAB141–145: testo automatico esaminato,141 solo immagine; figure non controllate e nessuna integrazione in questo lotto.
 
-PK di PTU distinta dai numeri storici. Nessun profilo numerico inventato per metimazolo o carbimazolo; l’attribuzione ambigua di un parametro nel documento del carbimazolo resta una lacuna. TPO distinta da TR e dalla conversione periferica. Il laboratorio non svuota istantaneamente le riserve e non presenta PTU come terapia della tiroidite distruttiva. Nessuna dose, efficacia quantitativa, previsione clinica o disponibilità italiana inferita; nessuna revisione clinica indipendente.
+EMA: primi SmPC Actrapid, Humalog 100 unità/ml soluzione e Lantus 100 unità/ml; sezioni/passaggi selezionati. Date di revisione non confermate, consultazione 02/12/2026. Reactome: descrizione del percorso umano INSR. Non disponibilità italiana, conversione di dose o revisione clinica indipendente. IRS distinto da una chinasi; PI3K è una chinasi lipidica, GLUT4 è un trasportatore diverso dal recettore. Il cinema è limitato a muscolo/adipocita, non simula fegato, insulino-resistenza o glicemia. Glargine e metabolita M1 distinti. Nessun parametro PK numerico inferito dalla durata d’azione.
 
-Prove private in `../../outputs/ELIX-thyroid-synthesis-2026-12-02/`. Controlli locali: 70 script dati; 32 stati del modello; 64 combinazioni browser e256stati;24configurazioni delle nuove schede;16delle precedenti schede tiroidee;8del capitolo;16del marchio. Offline, ricerca, percorsi, preferiti, progressi, temi e aggiornamento reale152→153 controllati. Prima di dichiarare la pubblicazione: commit, CI sul commit esatto, deploy concluso, file e comportamento online e aggiornamento pubblico. Consultare il checkpoint per gli esiti successivi; la ricevuta resta0.152 fino a verifica completa.
+## Verifica e prosecuzione
 
-Notizie:15 conservate; ultimo controllo01/12/2026, prossima rassegna settimanale08/12/2026 nel flusso unico. DAB141–145 resta inventario dei titoli non letto, non intervallo automatico. Se incompleto riprendere questo lotto; dopo la sua consegna non aprire un secondo lotto nello stesso ciclo.
+Prove private in `../../outputs/ELIX-insulin-signaling-2026-12-02/`. Controlli locali: 71 script dati, 48 stati del cinema su 8 configurazioni desktop/mobile e 24 configurazioni delle schede, 40 combinazioni del precedente laboratorio RTK, 96 stati del cinema nicotinico, 16 configurazioni del marchio. Offline e aggiornamento reale dei file 153→154 controllati; preferiti, progressi e tema conservati. 134 sintesi, 92 profili PK, 39 bersagli, catalogo, news e parte precedente del capitolo preservati.
+
+Prima di dichiarare la pubblicazione: commit, CI sul commit esatto, deploy concluso, file e comportamento online e aggiornamento pubblico 153→154. La ricevuta resta 0.153 fino a verifica completa. Se incompleto riprendere questo lotto; nessun secondo lotto nel ciclo.
+
+News: 15 conservate, ultima rassegna 01/12/2026, prossima 08/12/2026. Non spacciare una nuova versione dell’app per una nuova rassegna. Dopo la consegna scegliere una lacuna sostanziale verificata, senza assegnare nuovi numeri a inventari o piccole letture.
 
 ## Vincoli
 

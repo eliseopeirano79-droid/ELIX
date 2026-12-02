@@ -6,7 +6,7 @@ export const THEORY_RTK = Object.freeze({
   "lead": "Struttura, reclutamento, RAS–MAPK e PI3K–AKT; biomarcatori, resistenza e limiti dei modelli.",
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
-  "reviewedAt": "2026-10-25",
+  "reviewedAt": "2026-12-02",
   "readingManifest": "./data/tirosinchinasi-reading.json",
   "sections": [
     {
@@ -186,6 +186,39 @@ export const THEORY_RTK = Object.freeze({
         "EMA-TAGRISSO"
       ],
       "text": "Un diagramma suggerisce dove un intervento potrebbe funzionare. Un esperimento biochimico può misurare l'inibizione di una proteina. Un modello cellulare può mostrare una variazione della crescita. Nessuno di questi livelli, da solo, dimostra il beneficio clinico: ciascuno risponde a una domanda diversa e introduce condizioni che possono non coincidere con la malattia nell'organismo.\n\nNegli studi clinici bisogna distinguere anche gli esiti. Una risposta radiologica, un periodo senza progressione e la sopravvivenza complessiva non sono misure equivalenti. Nel resoconto FDA dell'associazione sotorasib–panitumumab, ad esempio, il confronto sulla sopravvivenza senza progressione e quello sulla sopravvivenza complessiva non hanno lo stesso risultato statistico. Non è corretto sostituirli con un generico «tasso di successo».\n\nPer ripercorrere il capitolo, scegli una coppia bersaglio-farmaco e ricostruisci cinque passaggi: struttura del bersaglio, modalità di attivazione, ramo intercettato, alterazione rilevante nella patologia e tipo di prova disponibile. Se manca un passaggio, dichiaralo. Questo metodo permette di integrare libri, lezioni e documenti aggiornati senza trattarli come fonti intercambiabili. Il capitolo sviluppa un intervallo tematico verificato; non equivale alla lettura completa dei corsi né a una revisione clinica indipendente dell'oncologia molecolare."
+    },
+    {
+      "id": "rtk-insulin-01",
+      "title": "Insulina: riconoscere il segnale e trasportare il glucosio",
+      "refs": [
+        "K-INSULIN",
+        "REACTOME-INSULIN"
+      ],
+      "insulinCinema": true,
+      "targetLinks": [
+        {
+          "id": "INSR",
+          "label": "Recettore insulinico"
+        }
+      ],
+      "text": "Il recettore insulinico aiuta a correggere due immagini troppo semplici: un recettore che nasce solo quando arriva il ligando e un ormone che apre direttamente un foro per il glucosio. INSR è già un complesso α₂β₂, con subunità collegate da ponti disolfuro. Il riconoscimento extracellulare dell’insulina modifica l’organizzazione e l’attività delle regioni tirosin-chinasiche intracellulari. Non richiede che l’ormone attraversi la membrana.\n\nLa fosforilazione del recettore e di substrati come IRS crea possibilità di reclutamento. IRS è una piattaforma proteica, non una chinasi indipendente; PI3K, a sua volta, modifica lipidi di membrana e genera PIP3. Il reclutamento e l’attivazione della via AKT richiedono ulteriori componenti. Una freccia PI3K–AKT è quindi un riassunto della via, non la dimostrazione che PI3K fosforili direttamente AKT. Questa distinzione permette di leggere una cascata senza attribuire a ogni elemento la stessa funzione.\n\nNel muscolo e nell’adipocita il segnale favorisce il traffico e la fusione di vescicole contenenti GLUT4 con la membrana plasmatica. Il cambiamento immediato riguarda la distribuzione di trasportatori già presenti: aumenta la loro disponibilità in superficie. Il glucosio attraversa GLUT4 mediante trasporto facilitato secondo gradiente; non percorre INSR. L’animazione rende separati questi oggetti e consente di fermarsi prima e dopo l’esposizione del trasportatore. Non assegna un valore di glicemia al numero di molecole disegnate."
+    },
+    {
+      "id": "rtk-insulin-02",
+      "title": "Lo stesso ormone, risposte diverse nei tessuti",
+      "refs": [
+        "K-INSULIN"
+      ],
+      "text": "Un disegno sul muscolo non è una mappa completa del metabolismo. Il fegato non regola l’ingresso del glucosio attraverso la stessa redistribuzione di GLUT4. L’insulina modifica anche produzione epatica di glucosio, sintesi e deposito di substrati. Nel tessuto adiposo, l’aumento dell’utilizzo di glucosio si accompagna al controllo della mobilizzazione dei lipidi; nel muscolo si collega al metabolismo del glicogeno e delle proteine. La risposta deriva dall’insieme delle proteine e dei circuiti disponibili in quel tessuto.\n\nQuesta organizzazione aiuta a collegare il meccanismo alla patologia senza ridurre il diabete a un solo interruttore. Un’insufficiente disponibilità di insulina e una risposta ridotta dei tessuti sono problemi differenti, anche quando contribuiscono entrambi all’alterazione della glicemia. La scena mostra un ramo funzionante e non misura l’insulino-resistenza: lascia fuori difetti di segnalazione, produzione epatica, secrezione pancreatica, ormoni controregolatori e condizioni del paziente. Non basta rallentare il trasportatore disegnato per simulare una malattia.\n\nPer leggere il risultato occorre quindi indicare il livello osservato. Il legame al recettore è un evento molecolare; la presenza di GLUT4 è un evento di traffico cellulare; l’utilizzazione di glucosio è un processo metabolico; la glicemia è una variabile dell’intero organismo. Un cambiamento al primo livello non quantifica automaticamente l’ultimo. La stessa prudenza serve nel ragionamento farmacologico: conoscere il bersaglio di un’insulina non fornisce da solo né una dose né una previsione individuale del beneficio o del rischio."
+    },
+    {
+      "id": "rtk-insulin-03",
+      "title": "Regolare, lispro e glargine: ciò che cambia prima del bersaglio",
+      "refs": [
+        "K-INSULIN",
+        "EMA-INSULIN-PRODUCTS"
+      ],
+      "text": "La classificazione rapida o basale descrive un profilo di preparazione ed esposizione, non tre vie intracellulari indipendenti. L’insulina umana regolare è una forma solubile; una preparazione isofano della stessa proteina può prolungarne l’assorbimento. Perciò identità molecolare e formulazione devono restare separate anche nell’atlante: aggiungere una nuova scheda di prodotto non significa aver scoperto una nuova molecola.\n\nLispro modifica le posizioni B28 e B29, con minore autoassociazione rispetto all’insulina umana regolare e assorbimento sottocutaneo più rapido. Lantus utilizza invece glargine in una soluzione acida che forma un deposito di microprecipitati nel sottocute. Dopo l’assorbimento, il metabolita M1 è importante per l’attività. Sono percorsi diversi di accesso al segnale insulinico; il cinema con insulina umana non riproduce le cinetiche dei tre preparati e non rappresenta glargine immodificata come unica specie attiva in circolo.\n\nLa durata dell’effetto non coincide con la permanenza di una singola molecola sul recettore. Assorbimento dal deposito, biotrasformazione ed eliminazione vanno distinti: un parametro misurato dopo iniezione sottocutanea può riflettere il rilascio dalla sede, anziché la sola rimozione dal plasma. Per questo non viene assegnata una singola emivita universale a tutte le insuline. Anche una preparazione prolungata mantiene il rischio di ipoglicemia; concentrazioni, miscele e dispositivi non si sostituiscono per semplice analogia. Le schede collegate delimitano i prodotti EMA consultati e non propongono conversioni di dose."
     }
   ],
   "checks": [
@@ -220,6 +253,18 @@ export const THEORY_RTK = Object.freeze({
     {
       "question": "Un miglioramento della sopravvivenza senza progressione dimostra automaticamente un miglioramento della sopravvivenza complessiva?",
       "answer": "No. PFS e OS misurano esiti diversi e vanno valutati separatamente, insieme al disegno dello studio. Non si possono sostituire con una percentuale generica di successo o con la sola plausibilità del meccanismo."
+    },
+    {
+      "question": "Il glucosio entra attraverso il recettore insulinico?",
+      "answer": "No. INSR riconosce il segnale e avvia fosforilazioni; nel muscolo e nell’adipocita GLUT4 è il trasportatore che viene redistribuito verso la membrana."
+    },
+    {
+      "question": "Una preparazione basale implica che la stessa molecola resti legata a INSR per tutta la durata dell’effetto?",
+      "answer": "No. Deposito, assorbimento, biotrasformazione e segnalazione sono processi distinti. Nel caso della glargine sottocutanea è rilevante anche il metabolita attivo M1."
+    },
+    {
+      "question": "Possiamo usare la scena GLUT4 per rappresentare direttamente la risposta epatica o l’insulino-resistenza di una persona?",
+      "answer": "No. La scena è circoscritta a un ramo del segnale nel muscolo e nell’adipocita; non calcola la risposta del fegato, una glicemia o un difetto patologico individuale."
     }
   ],
   "references": [
@@ -295,6 +340,23 @@ export const THEORY_RTK = Object.freeze({
       "title": "FDA · sotorasib con panitumumab, KRAS G12C",
       "detail": "Comunicazione16/01/2025, letta il25/10/2026: carcinoma colorettale metastatico dopo le terapie specificate; confronto tra PFS e OS. ContestoUSA, non autorizzazione o rimborsabilità italiana.",
       "url": "https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-sotorasib-panitumumab-kras-g12c-mutated-colorectal-cancer"
+    },
+    {
+      "id": "K-INSULIN",
+      "title": "Katzung · insulina e metabolismo",
+      "detail": "IX italiana2014, originale XII2012: PDF856–862 (stampate836–842), testo completo dell’intervallo letto; figure controllate a857–858. Informazioni storiche su disponibilità e formulazioni non assunte come attuali."
+    },
+    {
+      "id": "REACTOME-INSULIN",
+      "title": "Reactome · Signaling by Insulin receptor",
+      "detail": "Descrizione del percorso umano R-HSA-74752 consultata02/12/2026; non revisione completa di tutti gli eventi o delle figure.",
+      "url": "https://reactome.org/content/detail/R-HSA-74752"
+    },
+    {
+      "id": "EMA-INSULIN-PRODUCTS",
+      "title": "Documenti EMA · Actrapid, Humalog, Lantus",
+      "detail": "Sezioni selezionate dei primi SmPC consultate02/12/2026. Registrazione dei prodotti, dei passaggi e delle lacune nel registro insulin-signaling; nessuna verifica di disponibilità italiana.",
+      "url": "./data/insulin-signaling-reading.json"
     }
   ],
   "drugs": [],
@@ -315,6 +377,18 @@ export const THEORY_RTK = Object.freeze({
     {
       "id": "CHEMBL1201585",
       "label": "Trastuzumab"
+    },
+    {
+      "id": "CHEMBL1201631",
+      "label": "INSULIN HUMAN"
+    },
+    {
+      "id": "CHEMBL1201538",
+      "label": "INSULIN LISPRO"
+    },
+    {
+      "id": "CHEMBL1201497",
+      "label": "INSULIN GLARGINE"
     }
   ],
   "relatedExistingChapterIds": [
@@ -323,6 +397,7 @@ export const THEORY_RTK = Object.freeze({
     "desensibilizzazione-tolleranza",
     "anticorpi-biologici"
   ],
-  "coverage": "Capitolo ampliato su intervalli delimitati di tre libri, appunti e diapositive del corso di Farmacologia II. Non sono stati letti integralmente libri o corsi. Gli altri materiali del corso di Farmacologia restano nel percorso di riconciliazione; nessuna nuova lettura completa di Farmaco I in questo lotto. Figure controllate solo alle pagine dichiarate. Esempi clinici confrontati con fonti ufficiali, senza algoritmo di trattamento o revisione clinica indipendente.",
-  "wordCount": 3352
-});
+  "coverage": "Capitolo ampliato su intervalli delimitati di tre libri, appunti e diapositive del corso di Farmacologia II. Non sono stati letti integralmente libri o corsi. Gli altri materiali del corso di Farmacologia restano nel percorso di riconciliazione; nessuna nuova lettura completa di Farmaco I in questo lotto. Figure controllate solo alle pagine dichiarate. Esempi clinici confrontati con fonti ufficiali, senza algoritmo di trattamento o revisione clinica indipendente. Addendum insulinico del02/12/2026: tre sezioni e tre domande; intervallo e fonti delimitati in data/insulin-signaling-reading.json. Le precedenti18sezioni non sono conteggiate come nuova lettura.",
+  "wordCount": 4005
+}
+);
