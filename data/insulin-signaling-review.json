@@ -15,7 +15,7 @@
   "browserAndDeployment": "Recorded separately after actual tests; this record is not a publication receipt.",
   "localRuntimeVerified": true,
   "moduleSha256": {
-    "elix-insulin-batch.js": "7bc4e4ec96b874f57570e3edc02f669395ddca301d0b0c2d095306c0fd05df1e",
+    "elix-insulin-batch.js": "0617fa098065e8f7ff840d08b1e03bf6f470281817406e7d037cb9ade63cc952",
     "elix-insulin-cinema.js": "e712434a333e67b10c78ffd5c943e499272549a467e0cb81cc5e975521d83d6e",
     "elix-insulin-cinema.css": "5e09c13a0028759bb114650d3542be68c8ba59c1ba81ef8978d374d6ed334866",
     "elix-theory-rtk.js": "3ec0549a61ba0f1571d87779d896b09dcef1063c0d7a64da425b818a45d644d8"
