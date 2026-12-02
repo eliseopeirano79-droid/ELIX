@@ -1,27 +1,31 @@
 {
-  "schemaVersion": 1,
-  "batch": "inhibitor-lifecycle",
+  "batch": "nicotinic-cinema",
+  "candidateVersion": "0.151.0",
   "status": "integrated_local_verified_pending_ci",
-  "baseCommit": "13ffd57ea308a5950bb0e04c529c774c3466818c",
-  "lastVerifiedRelease": "0.149.0",
-  "candidateRelease": "0.150.0",
+  "updatedAt": "2026-12-02T18:06:35.396243+00:00",
+  "baseCommit": "209202fdbedfbd93dfb20d3881842b0374fdc0a9",
+  "lastVerifiedRelease": "0.150.0",
+  "scope": "One new adult muscle nicotinic cinema scenario, acetylcholine transmission versus rocuronium competitive blockade; preserve five GPCR scenarios.",
+  "deliveryCounts": {
+    "newIdentities": 0,
+    "newDrugSummaries": 0,
+    "newPKContexts": 0,
+    "newNews": 0,
+    "newTargetProfiles": 0,
+    "newChapters": 0,
+    "newCinemaScenarios": 1
+  },
+  "sources": {
+    "reused": "data/nmj-reading.json; no new whole book or course reading",
+    "next": "Reread Rang PDF253-254 and inspect these two pages; official SmPC selected mechanism; original visuals only"
+  },
+  "nextAction": "Commit, final CI, deploy, online and public150→151upgrade verification; receipt remains150.",
+  "batchComplete": false,
+  "schemaVersion": 1,
+  "candidateRelease": "0.151.0",
+  "branch": "codex/nicotinic-cinema",
   "published": false,
   "deliveryVerified": false,
-  "batchComplete": false,
-  "branch": "codex/inhibitor-lifecycle",
-  "updatedAt": "2026-12-01T04:56:38.428736+00:00",
-  "lastVerifiedPublication": {
-    "version": "0.149.0",
-    "commit": "13ffd57ea308a5950bb0e04c529c774c3466818c",
-    "verifiedAt": "2026-12-01T04:15:23.021187+00:00",
-    "receipt": "../../outputs/ELIX-latest-verification.json",
-    "precedence": "Ricevuta post-deploy prevale sul vecchio stato preparatorio0.149."
-  },
-  "scope": [
-    "Un laboratorio originale con due percorsi animati di cinque passaggi e confronto aritmetico dei componenti.",
-    "Ampliare tre sintesi esistenti e aggiungere due contesti PK per amoxicillina/acido clavulanico500/125mgUK.",
-    "Integrare tre sezioni e domande in due capitoli esistenti, collegandoli al laboratorio."
-  ],
   "counts": {
     "identities": 4226,
     "editorial": 129,
@@ -32,85 +36,102 @@
     "extendedChapters": 27,
     "briefChapters": 40,
     "news": 15,
-    "importedLabelsWithoutEditorial": 91
+    "importedLabelsWithoutEditorial": 91,
+    "cinemaScenarios": 6
   },
-  "prepared": {
-    "labFiles": [
-      "elix-inhibitor-lifecycle.js",
-      "elix-inhibitor-lifecycle.css"
-    ],
-    "contentFile": "elix-inhibitor-lifecycle-batch.js",
-    "theoryDraft": "data/inhibitor-lifecycle-draft.json",
-    "readingManifest": "data/inhibitor-lifecycle-reading.json",
-    "registeredInApp": true,
-    "newRouteRegistered": true,
-    "versionIncremented": true
+  "lastVerifiedPublication": {
+    "version": "0.150.0",
+    "commit": "209202fdbedfbd93dfb20d3881842b0374fdc0a9",
+    "receipt": "../../outputs/ELIX-latest-verification.json"
   },
   "reading": {
-    "fullTextReadPages": [
-      134,
-      135,
-      136,
-      137,
-      138,
-      139,
-      140
-    ],
-    "visualInspectedPages": [
-      134,
-      135,
-      136,
-      137,
-      138,
-      139,
-      140
-    ],
-    "newUniqueTextPages": [
-      134,
-      135,
-      136,
-      137,
-      138,
-      140
-    ],
-    "duplicateTextPages": [
+    "batch": "nicotinic-cinema",
+    "checkedAt": "2026-12-01",
+    "books": [
       {
-        "page": 139,
-        "duplicateOf": 30
+        "title": "Rang & Dale, Farmacologia",
+        "edition": "8ª edizione italiana, 2016",
+        "chapter": 13,
+        "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+        "pageNumbering": "One-based PDF indices, not printed pages",
+        "pdfPagesReread": [
+          253,
+          254
+        ],
+        "fullTextReread": true,
+        "visualInspectedPages": [
+          253,
+          254
+        ],
+        "visualScope": "Figure13.1 (historical cat experiment, not used in new drawing); placement and adult muscle portion of Table13.1. No source artwork reproduced. Marginal handwriting excluded.",
+        "deduplication": "Same hash and pages in data/nmj-reading.json: zero new unique text pages; two rereads.",
+        "newUniqueTextPages": 0,
+        "reusedEarlierReading": [
+          268,
+          269,
+          270,
+          271
+        ],
+        "fullBookRead": false
       }
     ],
-    "integratedPages": [
-      134,
-      135,
-      136
+    "officialSources": [
+      {
+        "url": "https://www.medicines.org.uk/emc/product/13173/smpc",
+        "title": "Rocuronium bromide Kalceks 10 mg/ml SmPC",
+        "jurisdiction": "UK",
+        "textRevision": "2026-04-02",
+        "sectionsReadThisBatch": [
+          "5.1 mechanism",
+          "4.4 respiratory paralysis passage",
+          "10 revision"
+        ],
+        "scope": "Qualitative competitive non-depolarizing blockade. No new dose, time or monitoring recommendation imported."
+      }
     ],
-    "wholeCorpusRead": false,
-    "independentClinicalReview": false
+    "research": [
+      {
+        "title": "Acetylcholine receptor channels activated by a single agonist molecule",
+        "authors": "Jha and Auerbach",
+        "year": 2010,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20441747/",
+        "doi": "10.1016/j.bpj.2010.01.025",
+        "readScope": "PubMed abstract in full; full PMC article returned browser challenge, not read. No full figure inspection or numerical parameter reused.",
+        "model": "Adult mouse muscle receptors, single-channel experiments; not patient outcomes."
+      },
+      {
+        "title": "Functional differences between neurotransmitter binding sites of muscle acetylcholine receptors",
+        "year": 2014,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25422413/",
+        "readScope": "Indexed abstract excerpt identifying alpha-delta and alpha-epsilon adult sites; direct page did not return full abstract. No full text claimed."
+      }
+    ],
+    "gaps": [
+      "IUPHAR family76 direct pages redirected to sign-in; not read in full.",
+      "No new Katzung, course-slide or transcript interval read.",
+      "No experimental atomic model associated with this scene.",
+      "No independent clinical review or full current guideline review."
+    ],
+    "conflicts": [
+      {
+        "source": "Rang PDF254",
+        "issue": "Absolute requirement that both agonist sites be occupied for every opening.",
+        "resolution": "Use probabilistic wording: ACh favors opening. Jha/Auerbach2010 abstract documents mono-liganded and unliganded gating in experimental receptors. No kinetics extrapolated to patients."
+      }
+    ],
+    "changes": {
+      "newIdentities": 0,
+      "newDrugSummaries": 0,
+      "newProductPKContexts": 0,
+      "newNews": 0,
+      "newTargetProfiles": 0,
+      "newChapters": 0,
+      "expandedChapters": 0,
+      "newCinemaScenarios": 1,
+      "newCinemaPaths": 2,
+      "statesPerPath": 6
+    }
   },
-  "localVerification": {
-    "validators": 67,
-    "newLabConfigurations": 8,
-    "reactionStatesPerConfiguration": 10,
-    "composition": true,
-    "keyboard": true,
-    "playPauseAndAutoStop": true,
-    "cleanup": true,
-    "appNavigation": true,
-    "offline": true,
-    "update": "0.149.0 → 0.150.0",
-    "savedDataPreserved": true,
-    "previousSummariesPreserved": 129,
-    "previousPKProfilesPreserved": 87,
-    "previousChaptersPreserved": 65,
-    "brandingConfigurations": 16,
-    "visualInspection": true,
-    "online": false
-  },
-  "remaining": [
-    "Controllo finale dei collegamenti dalle schede; commit e CI sul contenuto finale.",
-    "Deploy concluso e verifiche online di asset, laboratorio, aggiornamento e percorsi storici."
-  ],
-  "nextAction": "Concludere il lotto corrente con CI, pubblicazione e riscontro online prima di aggiornare la ricevuta.",
   "nextInterval": {
     "source": "DAB",
     "pages": [
@@ -118,41 +139,32 @@
       145
     ],
     "status": "heading_inventory_only_not_read",
-    "deferredUntilCurrentBatchComplete": true
+    "deferredUntilCurrentBatchComplete": false,
+    "scheduledForNextBatch": false,
+    "deferredReason": "Cinema recettoriale prioritario; intervallo DAB conservato come inventario non letto."
   },
-  "limits": [
-    "Versione candidata0.150.0: ultima pubblicazione verificata0.149.0.",
-    "FII-B39 resta parziale; nessuna nuova lettura Katzung o corso completato.",
-    "Articolo Ehmann letto per sezioni; figure e supplementi non riesaminati.",
-    "La fonte FDA2026 restituita dal motore di ricerca non è stata scaricabile direttamente(HTTP404); non usata nel candidato. Esempi e PK basati su SmPC UK acquisiti e controllati.",
-    "Sintesi didattica selettiva; disponibilità italiana e revisione clinica indipendente non verificate."
+  "limitations": [
+    "Didactic schematic states; no dosing, occupancy, timing, TOF or clinical outcome calculation.",
+    "No independent clinical review.",
+    "No new identity, drug summary, PK context, chapter or news item in this cinema delivery."
   ],
-  "resolvedToolIssues": [
-    "Browser Chromium gestito non installato; usato Chrome già disponibile e verifiche superate.",
-    "Il download diretto della fonte FDA ha restituito404; adottate fonti UK accessibili, senza trasferire dati USA al candidato."
-  ],
-  "outputDirectory": "/Users/eliseopeirano/.codex/.chatgpt-projects/g-p-6ad7cacc404c819192a95c0aea344d60/outputs/ELIX-dab-134-140-preparation-2026-12-01",
-  "sourceIntegrity": {
-    "sha256": "e42abac9e89ea4c51ad4bb45e8ef4888955bb511a5e7fb5fc1fcf4ca5882ebe2",
-    "unchanged": true
-  },
-  "receiptUnchanged": {
-    "version": "0.149.0",
-    "sha256": "3c0f514940a53f7b3cc4f238483418b254a67fa02eed7837fa715a58dfebf601"
-  },
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 0,
-    "expandedDrugSummaries": 3,
-    "newProductPKContexts": 2,
-    "newPKFields": 12,
-    "newDocumentedPKFields": 11,
-    "newExplicitPKGaps": 1,
-    "newTargetProfiles": 0,
-    "newChapters": 0,
-    "expandedChapters": 2,
-    "newInteractiveLabs": 1,
-    "newNews": 0
-  },
-  "nextDeliveryPriority": "Ampliare il cinema recettoriale e le schede collegate: scegliere un meccanismo ancora assente, controllando prima le fonti e la copertura. Rassegna news da documenti ufficiali; non serializzare altri piccoli lotti della stessa famiglia."
+  "validation": {
+    "dataScripts": 68,
+    "newCinemaMatrix": 8,
+    "newCinemaStatesPerConfiguration": 12,
+    "previousGPCRsChecked": 5,
+    "offline": true,
+    "graphicalInspection": [
+      "cinema-1440.png",
+      "cinema-390.png",
+      "final-state-390.png",
+      "delivery-card.png"
+    ],
+    "smallVisualRefinementPendingRepeat": false,
+    "localUpgrade150To151": true,
+    "previousReleaseRegression": true,
+    "lifecycleRegression": true,
+    "brandingConfigurations": 16,
+    "contentPreservation": true
+  }
 }
