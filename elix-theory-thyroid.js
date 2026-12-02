@@ -321,6 +321,24 @@ export const THEORY_THYROID = Object.freeze({
       ],
       "text": "La dose nominale di levotiroxina non coincide con la quantità assorbita. Cibo, formulazione e condizioni gastrointestinali possono modificare l’esposizione. Il riassunto delle caratteristiche del prodotto consultato segnala interazioni con ferro, calcio e antiacidi, oltre all’effetto del pH gastrico durante uso di inibitori di pompa protonica. Questo è un problema di assorbimento, distinto dall’ingresso dell’ormone nelle cellule bersaglio: una generica competizione con tutte le proteine alimentari non ne costituisce una spiegazione adeguata.\n\nSeparare temporalmente due assunzioni e modificare il pH gastrico non sono lo stesso intervento. Le indicazioni sugli intervalli rispetto a cibo, ferro o calcio dipendono dal prodotto e dalla situazione; non è corretto estendere una sola regola a tutte le interazioni. In particolare, l’effetto degli inibitori di pompa sul pH non si interpreta come una semplice competizione simultanea nel lume.\n\nUn risultato inatteso può dipendere da esposizione variabile, legame plasmatico, metabolismo o interferenza della misura. La biotina può alterare alcuni immunodosaggi senza produrre una corrispondente alterazione fisiologica. NICE distingue inoltre l’interpretazione del TSH quando si sospetta una disfunzione centrale, situazione in cui è necessario considerare anche FT4. Il dato deve essere letto nel contesto dell’asse, non come comando automatico alla prescrizione.\n\nPer la sostituzione nell’ipotiroidismo primario, NICE richiama l’obiettivo di evitare soppressione del TSH e tireotossicosi. Il prodotto consultato segnala rischi cardiovascolari e ossei dell’eccesso di esposizione. Una risposta lenta, da sola, non dimostra che occorra aumentare subito l’apporto.\n\nL’esempio riunisce i livelli del capitolo: identificare la sede del problema, distinguere ormone totale e libero, considerare conversione e tempi di adattamento, poi interpretare sintomi e laboratorio. Dosi, intervalli dei controlli, emergenze, gravidanza e gestione specialistica degli antitiroidei restano fuori da questa sintesi didattica e richiedono fonti specifiche aggiornate.",
       "formula": "Dose assunta → assorbimento → distribuzione → metabolismo → risposta; il test misura solo una parte del sistema"
+    },
+    {
+      "id": "dati-di-prodotto-t4-t3",
+      "title": "T4 e T3 nelle schede: confrontare la stessa grandezza",
+      "refs": [
+        "KATZ",
+        "LT4DEC",
+        "LT3DEC",
+        "NICE"
+      ],
+      "text": "Il collegamento tra teoria e scheda del medicinale richiede di precisare che cosa misura ciascun numero. Per l’assorbimento, la domanda è quanto farmaco attraversa la barriera intestinale; per la biodisponibilità assoluta, quanto raggiunge la circolazione sistemica rispetto a un riferimento endovenoso. Sono domande collegate, ma non intercambiabili. La percentuale assorbita riportata per Cytomel non viene quindi trasformata in una misura di F assoluta.\n\nAnche l’emivita va letta insieme alla sua definizione. Lo SmPC della compressa UK di levotiroxina descrive la persistenza nella circolazione di soggetti sani; la label USA della liotironina parla di emivita biologica. Il valore storico di T3 nel Katzung e quello della label restano distinti: non si calcola una media e non si ricava un rapporto per sostituire i farmaci. La persistenza nel sangue, la risposta del tessuto e il riassestamento del controllo ipofisario non coincidono.\n\nInfine, un’autorizzazione e una raccomandazione hanno ambiti diversi. La label USA include l’ipotiroidismo tra gli impieghi della liotironina; NICE indica levotiroxina come prima scelta per l’ipotiroidismo primario e non propone T3 di routine. Per studiare questo passaggio, apri le due schede e confronta formulazione, contesto e fonte prima del valore. I prodotti esteri descritti non attestano disponibilità italiana e non forniscono equivalenze di dose.",
+      "formula": "Prodotto + popolazione + definizione della misura → confronto interpretabile",
+      "targetLinks": [
+        {
+          "id": "THR",
+          "label": "Dal farmaco al recettore nucleare"
+        }
+      ]
     }
   ],
   "drugs": [],
@@ -613,6 +631,18 @@ export const THEORY_THYROID = Object.freeze({
       "title": "British Thyroid Association / Society for Endocrinology · consenso sulla liotironina · 2023",
       "detail": "Ahluwalia et al., DOI10.1111/cen.14935. Consultati il19 novembre2026 abstract, contesto/metodi, §5.1.2, Box2 e§9.1 nell’HTML primario; PDF403. Non lettura integrale, supplementi o figure. Ambito britannico; parametri numerici esclusi.",
       "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/cen.14935"
+    },
+    {
+      "id": "LT4DEC",
+      "title": "Levothyroxine 100 microgrammi · SmPC UK · ricontrollo dicembre 2026",
+      "detail": "Testo revisionato 16/10/2026, pagina aggiornata 28/10/2026. §§2,4.1,4.3–4.5,5.1–5.2 e10 consultati selettivamente il02/12/2026. Profili specifici del prodotto; non RCP italiano.",
+      "url": "https://www.medicines.org.uk/emc/product/5682/smpc"
+    },
+    {
+      "id": "LT3DEC",
+      "title": "Cytomel · label USA · ricontrollo dicembre 2026",
+      "detail": "Revisione label04/2025, aggiornamento DailyMed18/05/2026. Avvertenza iniziale, §§1,4–5,7.1,7.3,11 e12.1–12.3 consultati il02/12/2026. Assorbimento distinto da F assoluta; emivita biologica distinta dalla persistenza circolante.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3"
     }
   ],
   "moleculeLinks": [
@@ -651,8 +681,8 @@ export const THEORY_THYROID = Object.freeze({
   ],
   "format": "extended",
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
-  "reviewedAt": "2026-11-19",
+  "reviewedAt": "2026-12-02",
   "readingManifest": "./data/terapia-tiroidea-reading.json",
-  "coverage": "77 pagine locali uniche pertinenti alla tiroide lette, 66 con passaggi integrati. Questo lotto: 5 pagine nuove e4 rilette, tutte9 controllate visivamente; 7 sostengono passaggi selezionati. Nessun libro o corso interamente letto; nessuna revisione clinica indipendente.",
-  "wordCount": 7957
+  "coverage": "77 pagine locali uniche pertinenti alla tiroide lette, 66 con passaggi integrati. Questo lotto: 5 pagine nuove e4 rilette, tutte9 controllate visivamente; 7 sostengono passaggi selezionati. Nessun libro o corso interamente letto; nessuna revisione clinica indipendente. Addendum del2dicembre: due schede di prodotto collegate, una sezione nuova; zero nuove pagine locali uniche. Registro specifico: data/thyroid-replacement-reading.json.",
+  "wordCount": 8160
 });

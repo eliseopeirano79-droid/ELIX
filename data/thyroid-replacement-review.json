@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "batch": "thyroid-replacement",
+  "reviewedAt": "2026-12-02T18:56:16.944760+00:00",
+  "status": "bounded_editorial_and_local_runtime_checks_passed",
+  "independentClinicalReview": false,
+  "conflicts": [
+    {
+      "id": "half-life",
+      "issue": "Katzung T3 about24hours versus Cytomel biological2.5days; LT4 label circulation about1week in healthy subjects.",
+      "resolution": "Definitions, source and product kept distinct; no averaging, dose conversion or treatment interval inferred."
+    },
+    {
+      "id": "absorption-f",
+      "issue": "95percent absorbed within4hours could be mistaken for absolute bioavailability.",
+      "resolution": "F remains not-reported with no numeric value. Absorption explained separately."
+    },
+    {
+      "id": "authorization-recommendation",
+      "issue": "USA T3 replacement indication and UK recommendation against routine T3 in primary hypothyroidism have different scopes.",
+      "resolution": "Both retained with jurisdiction and question made explicit."
+    },
+    {
+      "id": "shared-course-source",
+      "issue": "CFI847 embeds a2022 published primer.",
+      "resolution": "Not counted as independent evidence or a newly read course."
+    }
+  ],
+  "checks": [
+    "Two catalog parents receive editorial summaries; salts retain separate identities and do not inherit product PK.",
+    "TR family profile distinguishes nuclear TR from membrane TSH receptor.",
+    "One original theory section; previous25sections and31checks retained.",
+    "Only selected source claims; no full source reproduction or source artwork."
+  ],
+  "moduleSha256": {
+    "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
+    "elix-targets.js": "f43c6740b4e24159c3119fdfa3f18583caa652b570d644ce342ba8a205258a75",
+    "elix-theory-thyroid.js": "845e5e91577597d58666a1bc28a2fece1ed72c5b1263f711889e9d5e717f848a",
+    "receptors.js": "f6a7868e75d1e9fdeff1c45261c7ab2c85b698434c20486e7ae03ed2507d8632"
+  },
+  "validation": {
+    "dataScripts": 69,
+    "drugConfigurations": 16,
+    "chapterConfigurations": 8,
+    "brandingConfigurations": 16,
+    "previousCinemaScenarios": 6,
+    "offline": true,
+    "upgrade151To152": true,
+    "previousContentPreserved": true,
+    "visualReview": true
+  }
+}

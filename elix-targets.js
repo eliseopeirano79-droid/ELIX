@@ -525,5 +525,23 @@ export const ADDITIONAL_TARGETS = {
     "chapter": "metabolismo-trasportatori",
     "source": "https://www.uniprot.org/uniprotkb/Q9H228/entry",
     "reference": "UniProtKB Q9H228, identità, localizzazione ed espressione; consultato 24/10/2026. Farmacologia di ozanimod: RCP EMA nel laboratorio."
-  }
+  },
+"THR": {
+  "id": "THR",
+  "name": "TR · recettori degli ormoni tiroidei",
+  "kind": "Recettori nucleari · famiglia TRα/TRβ",
+  "tissue": "Risposta nei tessuti bersaglio degli ormoni tiroidei",
+  "signal": [
+    "T4 disponibile nel tessuto",
+    "Conversione locale in T3",
+    "T3 raggiunge i recettori nucleari TR",
+    "Modulazione della trascrizione",
+    "Variazione delle proteine e della risposta cellulare"
+  ],
+  "mechanism": "T3 lega recettori nucleari e modifica l’espressione di geni coinvolti nella risposta agli ormoni tiroidei. La levotiroxina fornisce T4, utilizzabile per produrre T3; la liotironina fornisce già T3. Trasporto nella cellula, conversione e risposta recettoriale sono passaggi distinti.",
+  "insight": "TRα e TRβ appartengono alla famiglia dei recettori nucleari: non sono il recettore del TSH sulla tiroide. Questo schema descrive la via genomica e non esaurisce tutte le azioni tiroidee. La presenza di T3 attiva non dimostra che un trattamento sia preferibile nell’ipotiroidismo.",
+  "chapter": "terapia-tiroidea",
+  "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3",
+  "reference": "Cytomel USA, §12.1 · meccanismo genomico; confronto didattico Katzung PDF791 nel registro di lettura"
+}
 };

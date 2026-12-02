@@ -45,7 +45,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   await page.evaluate(()=>{window.old=document.querySelector('elix-inhibitor-lifecycle');window.old.remove();});assert.equal(await page.evaluate(()=>window.old.timer),null);
   await moving.close();
   const app=await browser.newContext({serviceWorkers:'block'}),ap=await app.newPage();ap.on('pageerror',e=>errors.push(e.message));ap.setDefaultTimeout(45000);
-  await ap.goto(base+'#/home');await ap.waitForSelector('.eli-coverage dd');await ap.locator('.bl-release > .bl-release-links a[href="#/lab/inhibitor-lifecycle"]').click();await ap.waitForSelector('elix-inhibitor-lifecycle');
+  await ap.goto(base+'#/home');await ap.waitForSelector('.eli-coverage dd');await ap.locator('.bl-release-archive > summary').click();await ap.locator('.bl-release-archive a[href="#/lab/inhibitor-lifecycle"]').click();await ap.waitForSelector('elix-inhibitor-lifecycle');
   for(const [id,profile,prior] of [['CHEMBL1082','lifecycle-amoxicillina-amoxclav625-uk',true],['CHEMBL777','lifecycle-clavulanato-amoxclav625-uk',false]]){
     await ap.goto(base+'#/molecule/'+id);await ap.waitForSelector('[data-pk-context]');assert.equal(await ap.locator('a[href="#/lab/inhibitor-lifecycle"]').count(),1);await ap.locator('details[data-ev-section$=":adme"]>summary').click();await ap.waitForSelector('[data-reviewed-pk]');
     if(await ap.locator('#ev-pk-formulation').count())await ap.locator('#ev-pk-formulation').selectOption(profile);

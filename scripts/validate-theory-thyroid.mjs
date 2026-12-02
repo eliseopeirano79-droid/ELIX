@@ -65,4 +65,4 @@ for(const key of seen)assert.ok(cumulativeRead.has(key));
 assert.deepEqual(l.cumulativeSources.find(s=>s.id==='APP').pdfPagesRead,[333,334,335]);
 assert.equal(l.sources.some(s=>s.id==='APP'),true);
 assert.equal(l.sources.filter(s=>s.collectionAlias).reduce((n,s)=>n+Object.keys(s.collectionAlias.pages).length,0),0);
-console.log('Thyroid PASS:25 sections;9 batch pages,5 new/4 reread;77 cumulative pages,66 integrated.');
+console.log('Thyroid PASS:26 sections; historical scope:9 batch pages,5 new/4 reread;77 cumulative pages,66 integrated.');
