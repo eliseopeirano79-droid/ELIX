@@ -46,8 +46,8 @@ assert.deepEqual(l.sources.find(s=>s.id==='CFI').substantiveExtractedTextReadPag
 assert.deepEqual(l.sources.find(s=>s.id==='KATZ').reusedPreviouslyReadPages,[791,795]);
 assert.match(c.sections.find(s=>s.id==='deiodinasi').text,/D3.*inattivante/s);
 assert.match(c.sections.find(s=>s.id==='follicolo-e-ioduro').text,/NIS.*simporto/s);
-assert.equal(c.moleculeLinks.length,6);
-assert.equal(c.checks.length,31);
+assert.equal(c.moleculeLinks.length,7);
+assert.equal(c.checks.length,33);
 assert.deepEqual(l.sources.find(s=>s.id==='RANG').reusedPreviouslyReadPages,[656]);
 assert.deepEqual(l.previouslyReadNewlyIntegratedPages,{});
 assert.deepEqual(l.sources.find(s=>s.id==='CFI').bibliographyOnlyPdfPages,[]);
@@ -65,4 +65,4 @@ for(const key of seen)assert.ok(cumulativeRead.has(key));
 assert.deepEqual(l.cumulativeSources.find(s=>s.id==='APP').pdfPagesRead,[333,334,335]);
 assert.equal(l.sources.some(s=>s.id==='APP'),true);
 assert.equal(l.sources.filter(s=>s.collectionAlias).reduce((n,s)=>n+Object.keys(s.collectionAlias.pages).length,0),0);
-console.log('Thyroid PASS:26 sections; historical scope:9 batch pages,5 new/4 reread;77 cumulative pages,66 integrated.');
+console.log('Thyroid PASS:27 sections; historical scope:9 batch pages,5 new/4 reread;77 cumulative pages,66 integrated.');

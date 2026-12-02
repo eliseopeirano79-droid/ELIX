@@ -339,6 +339,32 @@ export const THEORY_THYROID = Object.freeze({
           "label": "Dal farmaco al recettore nucleare"
         }
       ]
+    },
+    {
+      "id": "tionamidi-sintesi-riserva-conversione",
+      "title": "Tre tionamidi, quattro passaggi: dal profarmaco alla risposta",
+      "refs": [
+        "KATZ",
+        "CFI",
+        "THIOPTU",
+        "THIOCARB",
+        "THIOATA",
+        "THIONICE",
+        "THIOMMI"
+      ],
+      "text": "Metimazolo, carbimazolo e propiltiouracile permettono di separare quattro domande: quale specie arriva al bersaglio, quale reazione viene frenata, che cosa rimane già disponibile e che cosa avviene nei tessuti. Il carbimazolo richiede la formazione di metimazolo, chiamato anche tiamazolo. È una relazione fra profarmaco e specie attiva: due nomi diversi nel catalogo non significano due meccanismi indipendenti. Al contrario, metimazolo e tiamazolo designano la stessa identità.\n\nLa TPO lavora alla costruzione degli ormoni sulla tireoglobulina. Il suo ruolo nell’organificazione e nell’accoppiamento è successivo all’approvvigionamento dello ioduro. Una tionamide agisce quindi su una fase di sintesi, non sul trasporto NIS e non sul recettore nucleare che risponde a T3. Questa distinzione permette di collegare la scheda del farmaco al punto corretto del circuito, senza trasformare ogni bersaglio in un recettore.\n\nIl deposito colloidale introduce una memoria del lavoro precedente. Quando diminuisce la nuova sintesi, il materiale già presente può ancora essere utilizzato per liberare ormone. Non c’è contraddizione fra un bersaglio inibito e una risposta che non è ancora scomparsa: la disponibilità dipende da ciò che era stato accumulato, oltre che dalla produzione attuale. L’emivita plasmatica del farmaco non misura il tempo necessario a esaurire questa riserva né il tempo di risposta del TSH.\n\nIl confronto diventa ancora più chiaro cambiando la causa dell’eccesso. Nell’iperproduzione, la nuova sintesi alimenta il problema. Nel rilascio da danno tiroideo, invece, il deposito perde materiale già formato: l’inibizione della fabbrica non ripara la perdita. ATA distingue per questo la fase tireotossica distruttiva dall’ipertiroidismo da aumentata attività. Il laboratorio usa due estremi didattici; non classifica situazioni miste o pazienti reali.\n\nPTU aggiunge una riduzione della conversione periferica di T4 in T3. Il testo storico e la slide differiscono nel modo di descrivere un eventuale effetto minore del metimazolo: la mappa evidenzia la proprietà clinicamente caratteristica del PTU, senza pretendere di dimostrare uno zero molecolare per le altre sostanze. Due punti d’azione non dimostrano maggiore utilità in ogni situazione. La label USA limita l’impiego del PTU anche per il rischio di grave danno epatico; NICE distingue le circostanze in cui considerarlo dalla scelta del carbimazolo quando si opta per un antitiroideo nel Graves adulto.\n\nInfine, il numero farmacocinetico appartiene a un contesto. I valori del profilo PTU sono quelli dello specifico prodotto UK e non una media con il manuale storico. Per carbimazolo, l’attribuzione di alcuni parametri a profarmaco o metabolita nella fonte consultata non è abbastanza chiara per creare qui un profilo numerico. La scheda resta utile per il meccanismo e i rischi, mentre la lacuna PK rimane esplicita.",
+      "formula": "Profarmaco → specie attiva; TPO → nuova sintesi; riserva → rilascio; tessuti → conversione",
+      "targetLinks": [
+        {
+          "id": "TPO",
+          "label": "Individua il bersaglio della sintesi"
+        },
+        {
+          "id": "THR",
+          "label": "Distinguilo dal recettore del segnale"
+        }
+      ],
+      "thyroidSynthesisLab": true
     }
   ],
   "drugs": [],
@@ -468,6 +494,14 @@ export const THEORY_THYROID = Object.freeze({
     {
       "question": "Perché una spiegazione basata sulle deiodinasi non dimostra da sola la superiorità della terapia combinata?",
       "answer": "Perché la plausibilità del meccanismo va distinta dagli esiti clinici: servono prove di beneficio e sicurezza. Modificare il segnale non garantisce di migliorare la qualità della vita."
+    },
+    {
+      "question": "Perché una tirotoxicità da rilascio non è spiegata dalla stessa mappa terapeutica di un’iperproduzione?",
+      "answer": "Perché nel rilascio distruttivo l’ormone proviene da riserve già formate. Bloccare la nuova sintesi non corregge la causa della liberazione."
+    },
+    {
+      "question": "Perché il profilo PK del metimazolo non va copiato automaticamente sul carbimazolo?",
+      "answer": "Carbimazolo è un profarmaco e metimazolo la specie attiva. Occorre sapere quale sostanza è misurata, con quale formulazione e in quale contesto."
     }
   ],
   "references": [
@@ -643,6 +677,36 @@ export const THEORY_THYROID = Object.freeze({
       "title": "Cytomel · label USA · ricontrollo dicembre 2026",
       "detail": "Revisione label04/2025, aggiornamento DailyMed18/05/2026. Avvertenza iniziale, §§1,4–5,7.1,7.3,11 e12.1–12.3 consultati il02/12/2026. Assorbimento distinto da F assoluta; emivita biologica distinta dalla persistenza circolante.",
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=51452b31-ff68-4e0c-b982-c15502ebf1d3"
+    },
+    {
+      "id": "THIOPTU",
+      "title": "Propiltiouracile · UK e USA · dicembre2026",
+      "url": "https://www.medicines.org.uk/emc/product/3123/smpc",
+      "detail": "SmPC Wockhardt50mg: §§4.1,4.3–4.6,4.8,5.1–5.2 e10; testo06/02/2026. Confronto separato della label USA Par Health (avvertenza iniziale e clinical pharmacology), pagina25/08/2026. Dettagli nel registro thyroid-synthesis."
+    },
+    {
+      "id": "THIOCARB",
+      "title": "Carbimazolo · Morningside UK",
+      "url": "https://www.medicines.org.uk/emc/product/12111/smpc",
+      "detail": "SmPC5mg, testo21/08/2023; §§4.1,4.3–4.5,5.1–5.2 e10 consultati02/12/2026. Attribuzione PK ambigua mantenuta come lacuna."
+    },
+    {
+      "id": "THIOMMI",
+      "title": "Metimazolo · Rising Pharma USA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=289ec852-176e-41aa-9f9a-b1f9b4196771",
+      "detail": "Revisione02/2025, pagina06/03/2025. Farmacologia, indicazioni, avvertenze e interazioni consultate selettivamente02/12/2026."
+    },
+    {
+      "id": "THIOATA",
+      "title": "ATA · informazione sulla tiroidite",
+      "url": "https://www.thyroid.org/thyroiditis/",
+      "detail": "Cause e trattamento della fase tireotossica: lettura selettiva02/12/2026. Pagina informativa, non linea guida clinica completa."
+    },
+    {
+      "id": "THIONICE",
+      "title": "NICE NG145 · antitiroidei",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+      "detail": "Passaggi ufficiali indicizzati1.6.21–1.6.26 ricontrollati02/12/2026; apertura diretta non accessibile. Nessuna lettura integrale, schema di dose o disponibilità italiana inferita."
     }
   ],
   "moleculeLinks": [
@@ -669,6 +733,10 @@ export const THEORY_THYROID = Object.freeze({
     {
       "id": "CHEMBL2108738",
       "label": "NIVOLUMAB"
+    },
+    {
+      "id": "CHEMBL508102",
+      "label": "CARBIMAZOLE"
     }
   ],
   "relatedExistingChapterIds": [
@@ -683,6 +751,6 @@ export const THEORY_THYROID = Object.freeze({
   "reviewStatus": "revisione_editoriale_mirata_eseguita_non_validazione_clinica",
   "reviewedAt": "2026-12-02",
   "readingManifest": "./data/terapia-tiroidea-reading.json",
-  "coverage": "77 pagine locali uniche pertinenti alla tiroide lette, 66 con passaggi integrati. Questo lotto: 5 pagine nuove e4 rilette, tutte9 controllate visivamente; 7 sostengono passaggi selezionati. Nessun libro o corso interamente letto; nessuna revisione clinica indipendente. Addendum del2dicembre: due schede di prodotto collegate, una sezione nuova; zero nuove pagine locali uniche. Registro specifico: data/thyroid-replacement-reading.json.",
-  "wordCount": 8160
+  "coverage": "77 pagine locali uniche pertinenti alla tiroide lette, 66 con passaggi integrati. Questo lotto: 5 pagine nuove e4 rilette, tutte9 controllate visivamente; 7 sostengono passaggi selezionati. Nessun libro o corso interamente letto; nessuna revisione clinica indipendente. Addendum del2dicembre: due schede di prodotto collegate, una sezione nuova; zero nuove pagine locali uniche. Registro specifico: data/thyroid-replacement-reading.json. Secondo addendum del2dicembre: tre sintesi di tionamidi, un profilo PTU e laboratorio originale collegato. Quattro pagine rilette, tre riviste nelle figure, zero nuove pagine uniche. Registro: data/thyroid-synthesis-reading.json.",
+  "wordCount": 8583
 });

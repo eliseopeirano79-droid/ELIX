@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "f43c6740b4e24159c3119fdfa3f18583caa652b570d644ce342ba8a205258a75",
-    "elix-theory-thyroid.js": "845e5e91577597d58666a1bc28a2fece1ed72c5b1263f711889e9d5e717f848a",
-    "receptors.js": "f6a7868e75d1e9fdeff1c45261c7ab2c85b698434c20486e7ae03ed2507d8632"
+    "elix-targets.js": "6fbfcc1794acdf69dbc26d19787dc730846962138c3f13cbbb03de9b38004c4c",
+    "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
+    "receptors.js": "dc6c107f626da6ea7c92543430b5c3699cbb08239d9822e14e0c8489e78b77cd"
   },
   "validation": {
     "dataScripts": 69,
@@ -48,5 +48,18 @@
     "upgrade151To152": true,
     "previousContentPreserved": true,
     "visualReview": true
-  }
+  },
+  "originalModuleSha256": {
+    "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
+    "elix-targets.js": "f43c6740b4e24159c3119fdfa3f18583caa652b570d644ce342ba8a205258a75",
+    "elix-theory-thyroid.js": "845e5e91577597d58666a1bc28a2fece1ed72c5b1263f711889e9d5e717f848a",
+    "receptors.js": "f6a7868e75d1e9fdeff1c45261c7ab2c85b698434c20486e7ae03ed2507d8632"
+  },
+  "addenda": [
+    {
+      "batch": "thyroid-synthesis",
+      "scope": "TPO profile, three new backlinks and one appended section; prior THR profile, two summaries, PK and26sections preserved. No new full clinical review.",
+      "reviewManifest": "data/thyroid-synthesis-review.json"
+    }
+  ]
 }

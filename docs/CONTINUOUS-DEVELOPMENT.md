@@ -4,25 +4,29 @@ Un solo lotto e un solo integratore: questa chat. Nessun incarico ad altre chat,
 
 ## Priorità dell’utente
 
-Dal30novembre2026 l’utente chiede aggiornamenti sostanziali nell’app intera: farmaci, news, animazioni e teoria. Collegare i contenuti in consegne utilizzabili; non creare versioni per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, sintesi, profili PK, capitoli e strumenti. L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
+Dal 30 novembre 2026 l’utente chiede aggiornamenti sostanziali nell’app intera: farmaci, news, animazioni e teoria. Collegare i contenuti in consegne utilizzabili; non creare versioni per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, sintesi, profili PK, capitoli e strumenti. L’unica attività continuativa resta `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
 
 ## Ultima pubblicazione verificata
 
-0.151.0, lotto `nicotinic-cinema`, commit c85e0c1fe0e32b0f9a7be4b653d99b931abced0f, PR146. Ricevuta post-deploy 02/12/2026 18:42UTC: CI e deploy completati,341file online, desktop/mobile, sei scenari del cinema, aggiornamento reale150→151, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
+0.152.0, lotto `thyroid-replacement`, commit 8778edccafb590a4d380e1c1951bc71fc9665302, PR147. Ricevuta post-deploy 02/12/2026 20:07UTC: CI e deploy completati, 346 file online, desktop/mobile, aggiornamento reale151→152, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
 
-Totali pubblicati:4.226identità,129sintesi,89contestiPK,534campi,37bersagli,67capitoli (27estesi/40brevi),15notizie,6scenari. La0.151 ha aggiunto un cinema nicotinico con due percorsi; nessuna nuova sintesi o identità.
+Totali pubblicati: 4.226 identità, 131 sintesi, 91 contesti PK, 546 campi, 38 bersagli, 67 capitoli (27 estesi/40 brevi), 15 notizie, 6 scenari cinema. La0.152 ha aggiunto due sintesi e due profili di prodotto per T4/T3, un profilo TR e una sezione tiroidea; nessuna nuova identità o animazione.
 
-## Lotto in corso: thyroid-replacement
+## Lotto in corso: thyroid-synthesis
 
-Candidata0.152.0, branch `codex/thyroid-replacement`, base0.151. Due sintesi mancanti: levotiroxina e liotironina, identità già presenti. Due profili PK di prodotto, dodici campi; un profilo della famiglia dei recettori nucleari TR, una sezione nel capitolo tiroideo esistente. Collegamenti home→farmaci→bersaglio→teoria. Nessuna nuova identità, notizia, animazione o capitolo. Totali candidati:131sintesi,91contestiPK,546campi,38bersagli; il resto conservato.
+Candidata0.153.0, branch `codex/thyroid-synthesis`, base0.152. Tre sintesi mancanti: metimazolo/tiamazolo (una sola identità), carbimazolo e propiltiouracile. Un profilo PK Wockhardt UK di PTU con sei campi; un profilo dell’enzima TPO; un laboratorio originale su profarmaco, sintesi, riserva e conversione. Quattro scelte di farmaco, due cause dell’eccesso, quattro passaggi. Controlli di avanzamento, animazione, pausa e tastiera; riduzione del movimento e arresto quando la pagina è nascosta o si cambia percorso.
 
-Registri `data/thyroid-replacement-reading.json` e `data/thyroid-replacement-review.json`. KatzungIXitaliana2014 (originaleXII2012): PDF791/795 testo riletto,791 controllata visivamente. CorsoFarmacoI2025–26: PDF847 riletta e vista,846 solo parzialmente riletta in questo lotto; materiale incorporato da un Primer2022, non conferma indipendente. Zero nuove pagine uniche. Dati di prodotto UK/USA e NICE confrontati selettivamente. Distinti assorbimento e F assoluta, emivita biologica e circolante, autorizzazione e raccomandazione. Nessuna media fra dati eterogenei, equivalenza di dose o disponibilità italiana inferita.
+Una sezione e due autoverifiche aggiunte al capitolo tiroideo; le precedenti26sezioni e31domande sono conservate. Home→laboratorio→farmaco→bersaglio→teoria, con accessi alle consegne precedenti. Nessuna nuova identità, notizia, capitolo o scenario del cinema. Totali candidati: 134 sintesi, 92 contesti PK, 552 campi, 39 bersagli; il resto conservato.
 
-## Verifiche e ripresa
+## Lettura, prove e limiti
 
-Prove private in `../../outputs/ELIX-thyroid-replacement-2026-12-02/`. Controlli locali passati:69script dati,16combinazioni per le schede,8per il capitolo,16per il marchio; cinema precedente, collegamenti da tastiera, ricerca bilingue, sali senza PK ereditata, offline e aggiornamento reale151→152. Contenuti precedenti preservati. Consultare il checkpoint per i risultati successivi. Prima di pubblicare: dati, percorsi, ricerca, grafica desktop/mobile, accessibilità, offline, aggiornamento151→152, commit, CI, deploy e funzionamento online. La ricevuta resta0.151 finché la nuova consegna non è verificata.
+Registri `data/thyroid-synthesis-reading.json` e `data/thyroid-synthesis-review.json`. Katzung IX italiana2014 (originale XII2012): PDF792–794 testi riletti,793–794 anche viste. FarmacoI2025–26: PDF815 riletta e vista, figura incorporata dal Katzung2009: non fonte indipendente. Zero nuove pagine locali uniche. Dati UK/USA, NICE e informazione ATA confrontati selettivamente. NICE accessibile solo nei passaggi ufficiali indicizzati; nessuna lettura integrale. Nessuna nuova lettura di altri libri o corsi.
 
-Notizie:15 conservate; ultimo controllo01/12/2026, prossima rassegna settimanale08/12/2026 nel flusso unico. Non ricontare i vecchi candidati. Dopo questo lotto scegliere un solo tema utile; DAB141–145 resta inventario dei titoli non letto, non intervallo automatico. Non aprire un secondo lotto in questo ciclo.
+PK di PTU distinta dai numeri storici. Nessun profilo numerico inventato per metimazolo o carbimazolo; l’attribuzione ambigua di un parametro nel documento del carbimazolo resta una lacuna. TPO distinta da TR e dalla conversione periferica. Il laboratorio non svuota istantaneamente le riserve e non presenta PTU come terapia della tiroidite distruttiva. Nessuna dose, efficacia quantitativa, previsione clinica o disponibilità italiana inferita; nessuna revisione clinica indipendente.
+
+Prove private in `../../outputs/ELIX-thyroid-synthesis-2026-12-02/`. Controlli locali: 70 script dati; 32 stati del modello; 64 combinazioni browser e256stati;24configurazioni delle nuove schede;16delle precedenti schede tiroidee;8del capitolo;16del marchio. Offline, ricerca, percorsi, preferiti, progressi, temi e aggiornamento reale152→153 controllati. Prima di dichiarare la pubblicazione: commit, CI sul commit esatto, deploy concluso, file e comportamento online e aggiornamento pubblico. Consultare il checkpoint per gli esiti successivi; la ricevuta resta0.152 fino a verifica completa.
+
+Notizie:15 conservate; ultimo controllo01/12/2026, prossima rassegna settimanale08/12/2026 nel flusso unico. DAB141–145 resta inventario dei titoli non letto, non intervallo automatico. Se incompleto riprendere questo lotto; dopo la sua consegna non aprire un secondo lotto nello stesso ciclo.
 
 ## Vincoli
 
