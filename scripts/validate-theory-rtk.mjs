@@ -7,7 +7,7 @@ import {RTK_MODES,rtkState} from '../elix-rtk-explorer.js';
 import {renderTheorySection,renderTheoryExtras} from '../elix-theory-reader.js';
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8');
 assert.equal(ELIX_CHAPTERS.length,67);assert.equal(ELIX_CHAPTERS.filter(x=>x.id===c.id).length,1);assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,27);
-assert.equal(c.sections.length,18);assert.equal(c.checks.length,8);assert.equal(c.wordCount,c.sections.map(s=>s.text).join(' ').split(/\s+/).length);assert.ok(c.wordCount>3000);
+assert.equal(c.sections.length,21);assert.equal(c.checks.length,11);assert.equal(c.wordCount,c.sections.map(s=>s.text).join(' ').split(/\s+/).length);assert.ok(c.wordCount>3000);
 const refs=new Set(c.references.map(r=>r.id));assert.equal(refs.size,c.references.length);
 for(const s of c.sections){assert.ok(s.text.length>700);assert.ok(s.refs.length);s.refs.forEach(id=>assert.ok(refs.has(id),id));}
 assert.equal(c.sections.filter(s=>s.rtkLab).length,1);assert.ok(renderTheorySection(c.sections.find(s=>s.rtkLab),15).includes('<elix-rtk-explorer>'));
@@ -20,4 +20,4 @@ for(const file of ['elix-theory-rtk.js','elix-rtk-explorer.js','elix-rtk.css','d
 const expected={rest:[false,false,false],ligand:[true,true,true],external:[false,false,false],kinase:[false,false,false],bypass:[false,true,true]};
 for(const m of RTK_MODES){const s=rtkState(m.id);assert.deepEqual([s.receptor,s.ras,s.mapk],expected[m.id]);}
 assert.equal(rtkState('invalid').id,'rest');
-console.log('RTK theory PASS: 18 sections, '+c.wordCount+' body words, 8 checks, 5 qualitative scenarios; existing catalog links and bounded provenance.');
+console.log('RTK theory PASS: 21 sections, '+c.wordCount+' body words, 11 checks, 5 qualitative scenarios; existing catalog links and bounded provenance.');

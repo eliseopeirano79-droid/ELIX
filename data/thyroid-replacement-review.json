@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "6fbfcc1794acdf69dbc26d19787dc730846962138c3f13cbbb03de9b38004c4c",
+    "elix-targets.js": "449ac4ed10569978aaf0a8fc10f8ecb4bfaa612b8ed739cfedc33e53ad409927",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "dc6c107f626da6ea7c92543430b5c3699cbb08239d9822e14e0c8489e78b77cd"
+    "receptors.js": "a62755d8c0009dcc7f608c8f9a2bb3cc7c39e231ad1541ef5dd1051a7da36047"
   },
   "validation": {
     "dataScripts": 69,
@@ -61,5 +61,19 @@
       "scope": "TPO profile, three new backlinks and one appended section; prior THR profile, two summaries, PK and26sections preserved. No new full clinical review.",
       "reviewManifest": "data/thyroid-synthesis-review.json"
     }
-  ]
+  ],
+  "insulinIntegration": {
+    "date": "2026-12-02",
+    "scope": "Added INSR target and navigation. Prior thyroid target objects preserved; no new thyroid scientific review.",
+    "hashChanges": {
+      "elix-targets.js": {
+        "previous": "6fbfcc1794acdf69dbc26d19787dc730846962138c3f13cbbb03de9b38004c4c",
+        "current": "449ac4ed10569978aaf0a8fc10f8ecb4bfaa612b8ed739cfedc33e53ad409927"
+      },
+      "receptors.js": {
+        "previous": "dc6c107f626da6ea7c92543430b5c3699cbb08239d9822e14e0c8489e78b77cd",
+        "current": "a62755d8c0009dcc7f608c8f9a2bb3cc7c39e231ad1541ef5dd1051a7da36047"
+      }
+    }
+  }
 }

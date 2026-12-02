@@ -1,0 +1,121 @@
+{
+  "batch": "insulin-signaling",
+  "checkedAt": "2026-12-02",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "newUniqueLocalPages": 7,
+  "sources": [
+    {
+      "id": "K-INSULIN",
+      "title": "Katzung · Farmacologia generale e clinica",
+      "edition": "IX italiana, Piccin2014; XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": [
+        856,
+        862
+      ],
+      "printedPages": [
+        836,
+        842
+      ],
+      "automaticExtraction": "whole file extracted for inventory; not equivalent to reading",
+      "fullExtractedTextRead": [
+        856,
+        857,
+        858,
+        859,
+        860,
+        861,
+        862
+      ],
+      "figuresReviewed": [
+        857,
+        858
+      ],
+      "allContentsRead": false,
+      "sourceUnchanged": true,
+      "figureLimits": "Historical formulation table and clamp graph at859 not visually reviewed or reused."
+    }
+  ],
+  "existingChapterSources": "Previous RTK bounded reading remains in data/tirosinchinasi-reading.json; no new reading of those other books or lectures in this batch.",
+  "officialSources": [
+    {
+      "id": "actrapid",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/actrapid-epar-product-information_en.pdf",
+      "jurisdiction": "EU",
+      "product": "First SmPC: human soluble insulin",
+      "fullTextSections": [
+        "4.1",
+        "4.5"
+      ],
+      "selectedPassages": [
+        "4.4: hypoglycaemia, transfer, injection site, medication errors",
+        "5.1: mechanism and absorption/formulation",
+        "5.2: absorption vs elimination; M1 for glargine"
+      ],
+      "fullDocumentRead": false,
+      "revisionDate": "not confirmed",
+      "checkedAt": "2026-12-02",
+      "sha256": "ade3655c1fe49f32845b18a44598531b9a6c464c01849fa3c2d264410742fc65"
+    },
+    {
+      "id": "humalog",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/humalog-epar-product-information_en.pdf",
+      "jurisdiction": "EU",
+      "product": "First SmPC: lispro100units/ml solution; not mixtures",
+      "fullTextSections": [
+        "4.1",
+        "4.5"
+      ],
+      "selectedPassages": [
+        "4.4: hypoglycaemia, transfer, injection site, medication errors",
+        "5.1: mechanism and absorption/formulation",
+        "5.2: absorption vs elimination; M1 for glargine"
+      ],
+      "fullDocumentRead": false,
+      "revisionDate": "not confirmed",
+      "checkedAt": "2026-12-02",
+      "sha256": "346311c779d97c64bfc351999eb6d3faf359f3deec2a8964d33b453a851cb74f"
+    },
+    {
+      "id": "lantus",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/lantus-epar-product-information_en.pdf",
+      "jurisdiction": "EU",
+      "product": "First SmPC: glargine100units/ml",
+      "fullTextSections": [
+        "4.1",
+        "4.5"
+      ],
+      "selectedPassages": [
+        "4.4: hypoglycaemia, transfer, injection site, medication errors",
+        "5.1: mechanism and absorption/formulation",
+        "5.2: absorption vs elimination; M1 for glargine"
+      ],
+      "fullDocumentRead": false,
+      "revisionDate": "not confirmed",
+      "checkedAt": "2026-12-02",
+      "sha256": "675b799bf0c080ebd4fa5597f08423cd1cb573541330b2cc6a5cdd808c8fe620"
+    }
+  ],
+  "pathwaySource": {
+    "url": "https://reactome.org/content/detail/R-HSA-74752",
+    "scope": "Human pathway description read, not all reactions or images",
+    "checkedAt": "2026-12-02"
+  },
+  "deduplication": "Existing identities confirmed; no summaries, PK contexts or INSR profile before this batch. All existing reading manifests searched for Katzung856–862: no prior interval found.",
+  "conflictsAndLimits": [
+    "IRS is a docking substrate, not an autonomous tyrosine kinase; historical wording corrected.",
+    "PI3K is a lipid kinase. Diagram arrows abbreviate recruitment and intermediate kinases, not direct phosphorylation of AKT by PI3K.",
+    "Historical availability, all-products100units/ml and only-regular-IV claims not transferred. Current product documents take precedence.",
+    "GLUT4 scene limited to muscle/adipose; liver effects and insulin resistance not simulated.",
+    "Glargine after SC involves M1; reference insulin cinema does not treat unchanged glargine as the sole active circulating entity.",
+    "No automatic product substitution or dose recommendation. No independent clinical review.",
+    "No numerical PK profile created. No Italian availability or reimbursement verification."
+  ],
+  "unintegratedSources": {
+    "CFI": "Automatic search only, no insulin reading or figure claim.",
+    "DAB141To145": "Automatic text inspected;141 image-only, figures unchecked, not integrated.",
+    "otherBooksAndLectures": "No new reading claim."
+  },
+  "originality": "Only original synthesis and diagram published; no source PDF, transcription or figure included."
+}

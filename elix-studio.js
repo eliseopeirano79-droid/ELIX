@@ -1,3 +1,4 @@
+import {renderInsulinCinema} from './elix-insulin-cinema.js';
 import {renderNicotinicCinema} from './elix-nicotinic-cinema.js';
 import {renderTheorySection,renderTheoryExtras,renderTheoryRelated,theoryReviewLabel} from "./elix-theory-reader.js";
 import { ELIX_VOLUMES, ELIX_CHAPTERS, ELIX_QUESTIONS } from "./elix-content.js";
@@ -37,6 +38,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "INSR": {name:"Insulina · recettore e GLUT4",kind:"insulin"},
   "NACHR_MUSCLE": {name:"Nicotinico muscolare · acetilcolina / rocuronio",kind:"channel"},
   "ADRB2": {
     "name": "Recettore β₂-adrenergico",
@@ -230,6 +232,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='insulin')return renderInsulinCinema(cinemaModels);
     if(model.kind==='channel')return renderNicotinicCinema(cinemaModels);
     const stage=stages[step];
     const helix=Array.from({length:7},(_,i)=>"<i class='ex-helix h"+(i+1)+"'></i>").join("");

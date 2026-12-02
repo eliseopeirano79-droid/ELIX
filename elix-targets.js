@@ -1,5 +1,23 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"INSR":{
+  "id": "INSR",
+  "name": "INSR · recettore insulinico",
+  "kind": "Recettore tirosin-chinasico · complesso α₂β₂",
+  "tissue": "Muscolo e tessuto adiposo nella scena GLUT4; effetti distinti anche in fegato e altri tessuti",
+  "signal": [
+    "Insulina extracellulare",
+    "INSR e substrati IRS",
+    "PI3K · PIP3 · AKT",
+    "Traffico di GLUT4",
+    "Trasporto del glucosio"
+  ],
+  "mechanism": "Il complesso è preassemblato: il legame modifica la sua attività, favorisce autofosforilazione e reclutamento del segnale. La via IRS–PI3K–AKT regola il traffico di GLUT4 nel muscolo e nel tessuto adiposo. INSR non è il trasportatore del glucosio; IRS è un substrato di aggancio e PI3K è una chinasi lipidica.",
+  "insight": "Il ramo metabolico illustrato non esaurisce gli effetti dell’insulina, che coinvolgono anche sintesi, degradazione e regolazione genica. Formulazione e assorbimento spiegano molte differenze tra preparati: non si deducono dalla sola appartenenza al bersaglio. Dopo glargine sottocutanea è rilevante il metabolita M1.",
+  "chapter": "tirosinchinasi",
+  "source": "./data/insulin-signaling-reading.json",
+  "reference": "Katzung e documenti EMA · lettura delimitata, 2 dicembre 2026"
+},
 "TPO":{
   "id": "TPO",
   "name": "TPO · sintesi degli ormoni tiroidei",
