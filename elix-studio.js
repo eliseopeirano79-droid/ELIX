@@ -1,3 +1,4 @@
+import {renderKatpCinema} from './elix-katp-cinema.js';
 import {renderIncretinCinema} from './elix-incretin-cinema.js';
 import {renderInsulinCinema} from './elix-insulin-cinema.js';
 import {renderNicotinicCinema} from './elix-nicotinic-cinema.js';
@@ -39,6 +40,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "KATP_BETA": {name:"KATP · potassio, calcio e insulina",kind:"katp"},
   "GLP1R": {name:"GLP-1 · glucosio e secrezione",kind:"incretin"},
   "INSR": {name:"Insulina · recettore e GLUT4",kind:"insulin"},
   "NACHR_MUSCLE": {name:"Nicotinico muscolare · acetilcolina / rocuronio",kind:"channel"},
@@ -234,6 +236,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='katp')return renderKatpCinema(cinemaModels);
     if(model.kind==='incretin')return renderIncretinCinema(cinemaModels);
     if(model.kind==='insulin')return renderInsulinCinema(cinemaModels);
     if(model.kind==='channel')return renderNicotinicCinema(cinemaModels);

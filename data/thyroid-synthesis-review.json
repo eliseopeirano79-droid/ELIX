@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "849b34665b285946a7493adc3271fdd8445fd4d6c5306edcbaed2da0f4c26336",
+    "elix-targets.js": "e503b0dd7154fe33a97c5463082c83767cd6f11ad4d771f44a1597d28a5d28ee",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "54dcd369f2e88bb1e6e60526f73b2aeb9880876cd26cde04880f8a196e4b33ab"
+    "receptors.js": "19139ed38708da60c1cbf87984cd7c8385fb5635e67cf6d91077d0e263cf0ca1"
   },
   "runtimeVerified": true,
   "validation": {
@@ -89,6 +89,20 @@
       "receptors.js": {
         "previous": "a62755d8c0009dcc7f608c8f9a2bb3cc7c39e231ad1541ef5dd1051a7da36047",
         "current": "54dcd369f2e88bb1e6e60526f73b2aeb9880876cd26cde04880f8a196e4b33ab"
+      }
+    }
+  },
+  "katpIntegration": {
+    "date": "2026-12-03",
+    "scope": "Added KATP target and navigation. Prior thyroid target objects unchanged; no new thyroid scientific review.",
+    "hashChanges": {
+      "receptors.js": {
+        "previous": "54dcd369f2e88bb1e6e60526f73b2aeb9880876cd26cde04880f8a196e4b33ab",
+        "current": "19139ed38708da60c1cbf87984cd7c8385fb5635e67cf6d91077d0e263cf0ca1"
+      },
+      "elix-targets.js": {
+        "previous": "849b34665b285946a7493adc3271fdd8445fd4d6c5306edcbaed2da0f4c26336",
+        "current": "e503b0dd7154fe33a97c5463082c83767cd6f11ad4d771f44a1597d28a5d28ee"
       }
     }
   }
