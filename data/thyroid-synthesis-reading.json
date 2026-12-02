@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "batch": "thyroid-synthesis",
+  "checkedAt": "2026-12-02",
+  "localSources": [
+    {
+      "id": "KATZ",
+      "edition": "IX italiana2014, originale XII2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPagesFullyReread": [
+        792,
+        793,
+        794
+      ],
+      "printedPages": [
+        772,
+        773,
+        774
+      ],
+      "visuallyCheckedPdfPages": [
+        793,
+        794
+      ],
+      "integratedPdfPages": [
+        793,
+        794
+      ],
+      "newUniqueReadPages": 0,
+      "fullBookOrCourseRead": false,
+      "deduplicatedAgainst": "data/terapia-tiroidea-reading.json",
+      "note": "792 context only. Historical doses, adverse-event frequencies, Italy availability, pregnancy categories and treatment algorithms excluded."
+    },
+    {
+      "id": "CFI",
+      "edition": "FarmacoI, AA2025–26",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPagesFullyReread": [
+        815
+      ],
+      "printedPages": [
+        "813di934"
+      ],
+      "visuallyCheckedPdfPages": [
+        815
+      ],
+      "integratedPdfPages": [
+        815
+      ],
+      "newUniqueReadPages": 0,
+      "fullBookOrCourseRead": false,
+      "deduplicatedAgainst": "data/terapia-tiroidea-reading.json",
+      "note": "Figure reproduced from Katzung Basic&Clinical11th2009 figure38-1; not independent evidence. No figure republished."
+    }
+  ],
+  "newUniqueTextPages": 0,
+  "textRereads": 4,
+  "visualRereads": 3,
+  "fullBooksOrCoursesRead": false,
+  "officialSources": [
+    {
+      "id": "thionamide-mmi-us",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=289ec852-176e-41aa-9f9a-b1f9b4196771",
+      "jurisdiction": "USA",
+      "labelRevision": "2025-02",
+      "pageUpdated": "2025-03-06",
+      "readScope": [
+        "clinical pharmacology",
+        "indications",
+        "warnings",
+        "drug interactions"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "id": "thionamide-ptu-us",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b0c23a2c-b250-4c0d-9b2a-c1483faa2ca0",
+      "jurisdiction": "USA",
+      "pageUpdated": "2026-08-25",
+      "labelRevision": null,
+      "readScope": [
+        "boxed warning",
+        "clinical pharmacology"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "id": "thionamide-ptu-uk",
+      "url": "https://www.medicines.org.uk/emc/product/3123/smpc",
+      "jurisdiction": "UK",
+      "textRevision": "2026-02-06",
+      "pageUpdated": "2026-02-17",
+      "readScope": [
+        "4.1",
+        "4.3–4.6",
+        "4.8",
+        "5.1–5.2",
+        "10"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "id": "thionamide-carb-uk",
+      "url": "https://www.medicines.org.uk/emc/product/12111/smpc",
+      "jurisdiction": "UK",
+      "textRevision": "2023-08-21",
+      "readScope": [
+        "4.1",
+        "4.3–4.5",
+        "5.1–5.2",
+        "10"
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "id": "thionamide-nice",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations",
+      "jurisdiction": "UK guideline",
+      "readScope": [
+        "indexed official text1.6.21–1.6.26"
+      ],
+      "directPageAccessible": false,
+      "fullDocumentRead": false
+    },
+    {
+      "id": "thyroiditis-ata",
+      "url": "https://www.thyroid.org/thyroiditis/",
+      "jurisdiction": "US society patient information",
+      "readScope": [
+        "causes",
+        "treatment of thyrotoxic phase"
+      ],
+      "fullDocumentRead": false
+    }
+  ],
+  "gaps": [
+    "No current Italian availability assessment.",
+    "No independent clinical review.",
+    "No new Rang, other-book, D’Avolio or Serpe interval read.",
+    "No numerical PK assigned to methimazole or carbimazole in this batch.",
+    "NICE direct page unavailable; selected indexed official passages only."
+  ],
+  "deduplication": {
+    "existingIdentities": [
+      "CHEMBL1515",
+      "CHEMBL1518",
+      "CHEMBL508102"
+    ],
+    "newIdentities": 0,
+    "existingChapter": "terapia-tiroidea"
+  },
+  "changes": {
+    "newDrugSummaries": 3,
+    "newProductPKContexts": 1,
+    "newPKFields": 6,
+    "newTargetProfiles": 1,
+    "expandedExistingChapters": 1,
+    "newSections": 1,
+    "newSelfChecks": 2,
+    "newInteractiveLabs": 1,
+    "newChapters": 0,
+    "newNews": 0,
+    "newCinemaScenarios": 0
+  },
+  "sourceFiguresPublished": false
+}

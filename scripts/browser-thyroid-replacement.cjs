@@ -35,9 +35,9 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    await page.goto(base+'#/home');await page.waitForSelector('.eli-coverage dd');await page.locator('[data-act="search-open"]').click();await page.locator('#global-search').fill(query);await page.waitForSelector(`#search-overlay a[href="#/molecule/${id}"]`);await page.locator(`#search-overlay a[href="#/molecule/${id}"]`).first().click();await page.waitForSelector(`[data-ev-section="${id}:mechanism"]`);
   }
   await page.goto(base+'#/home');await page.waitForSelector('.eli-coverage dd');
-  assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(x=>Number(x.replace(/[^0-9]/g,''))),[4226,131,91,90]);
+  assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(x=>Number(x.replace(/[^0-9]/g,''))),[4226,134,92,90]);
   for(const [width,theme] of [[1440,'dark'],[390,'light']]){await page.setViewportSize({width,height:1000});if(await page.locator('body').getAttribute('data-theme')!==theme)await page.locator('[data-act="theme"]').click();await page.locator('.bl-release').screenshot({path:out+`/home-${width}.png`,style:'.topbar,.elix-skip{visibility:hidden!important}'});}
-  for(const drug of batch.drugs){await page.goto(base+'#/home');await page.locator('.bl-release > .bl-release-links a[href="#/molecule/'+drug.chembl+'"]').click();await page.waitForSelector('[data-pk-context]');}
+  for(const drug of batch.drugs){await page.goto(base+'#/home');await page.locator('.bl-release-archive summary').click();await page.locator('.bl-release a[href="#/molecule/'+drug.chembl+'"]').click();await page.waitForSelector('[data-pk-context]');}
   for(const id of ['CHEMBL2103741','CHEMBL1201119']){await page.goto(base+'#/molecule/'+id);await page.locator('[data-ev="expand-all"]').click();assert.equal(await page.locator('[data-reviewed-pk]').count(),0);}
   await context.close();
   const offline=await browser.newContext(),q=await offline.newPage();q.on('pageerror',e=>errors.push(e.message));await q.goto(base+'#/home');await q.waitForSelector('.eli-coverage dd');await q.waitForFunction(()=>!!navigator.serviceWorker.controller);await offline.setOffline(true);

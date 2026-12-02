@@ -1,61 +1,114 @@
 {
   "schemaVersion": 1,
-  "batch": "thyroid-replacement",
+  "batch": "thyroid-synthesis",
   "status": "integrated_local_verified_pending_ci",
-  "baseCommit": "c85e0c1fe0e32b0f9a7be4b653d99b931abced0f",
-  "candidateVersion": "0.152.0",
-  "lastVerifiedRelease": "0.151.0",
+  "baseCommit": "8778edccafb590a4d380e1c1951bc71fc9665302",
+  "lastVerifiedRelease": "0.152.0",
   "lastVerifiedPublication": {
-    "version": "0.151.0",
-    "commit": "c85e0c1fe0e32b0f9a7be4b653d99b931abced0f",
-    "verifiedAt": "2026-12-02T18:42:43.262945+00:00",
+    "version": "0.152.0",
+    "commit": "8778edccafb590a4d380e1c1951bc71fc9665302",
+    "verifiedAt": "2026-12-02T20:07:37.719157+00:00",
     "receipt": "../../outputs/ELIX-latest-verification.json",
-    "precedence": "Post-deploy receipt supersedes prepublication checkpoint for same batch/version."
+    "precedence": "Post-deploy receipt supersedes same-version preparatory documents."
   },
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
-  "branch": "codex/thyroid-replacement",
-  "updatedAt": "2026-12-02T19:05:06.694004+00:00",
-  "scope": "Fill missing levothyroxine/liothyronine summaries and product PK, connect nuclear thyroid receptor and existing thyroid theory; clarify absorption versus bioavailability and non-equivalent half-life definitions.",
+  "branch": "codex/thyroid-synthesis",
+  "startedAt": "2026-12-02T20:12:16.189127+00:00",
+  "scope": "Three existing antithyroid identities gain summaries; one product PTU PK profile; thyroid peroxidase target and original interactive synthesis/stores/conversion lab, connected to the existing chapter.",
   "plannedChanges": {
     "newIdentities": 0,
-    "newDrugSummaries": 2,
-    "newPKContexts": 2,
+    "newDrugSummaries": 3,
+    "newPKContexts": 1,
     "newTargetProfiles": 1,
     "expandedChapters": 1,
-    "newCinemaScenarios": 0,
+    "newInteractiveLabs": 1,
     "newNews": 0
   },
   "deduplication": {
-    "existingParentIds": [
-      "CHEMBL1624",
-      "CHEMBL1544"
+    "existingIds": [
+      "CHEMBL1515",
+      "CHEMBL1518",
+      "CHEMBL508102"
     ],
-    "existingSaltIds": [
-      "CHEMBL2103741",
-      "CHEMBL1201119"
-    ],
-    "missingEditorialAndPKVerified": true,
-    "existingTheory": "terapia-tiroidea",
-    "newUniqueSourcePages": 0
+    "editorialAndPKMissingVerified": true,
+    "TPOProfileMissingVerified": true,
+    "newUniqueLocalPages": 0
   },
-  "nextAction": "Commit candidate; verify PR CI, merge/deploy, online and public151→152upgrade. Receipt remains0.151 until all verified.",
-  "reading": {
-    "rereadTextComplete": [
-      "KATZ791",
-      "KATZ795",
-      "CFI847"
+  "sourcesReadSoFar": {
+    "fullExtractedTextReread": [
+      "KATZ792",
+      "KATZ793",
+      "KATZ794",
+      "CFI815"
     ],
-    "partiallyReadThisTurn": [
-      "CFI846"
+    "figuresReviewedThisBatch": [
+      "KATZ793",
+      "KATZ794",
+      "CFI815"
     ],
-    "visualInspected": [
-      "KATZ791",
-      "CFI847"
-    ],
-    "fullBooksOrCoursesRead": false,
-    "reusedManifest": "data/terapia-tiroidea-reading.json"
+    "previousCoverageManifest": "data/terapia-tiroidea-reading.json",
+    "fullBookOrCourseRead": false
+  },
+  "news": {
+    "preserved": 15,
+    "lastReview": "2026-12-01",
+    "nextWeeklyReview": "2026-12-08"
+  },
+  "nextAction": "Commit candidate, verify PR CI, merge/deploy, online and public152→153upgrade. Publication receipt remains152 until all checks pass.",
+  "candidateVersion": "0.153.0",
+  "updatedAt": "2026-12-02T20:28:25.779482+00:00",
+  "readingManifest": "data/thyroid-synthesis-reading.json",
+  "reviewManifest": "data/thyroid-synthesis-review.json",
+  "counts": {
+    "identities": 4226,
+    "editorial": 134,
+    "productPKContexts": 92,
+    "pkFields": 552,
+    "targetProfiles": 39,
+    "chapters": 67,
+    "extendedChapters": 27,
+    "briefChapters": 40,
+    "news": 15,
+    "cinemaScenarios": 6,
+    "importedLabelsWithoutEditorial": 90
+  },
+  "deliveryCounts": {
+    "newDrugSummaries": 3,
+    "newProductPKContexts": 1,
+    "newPKFields": 6,
+    "newTargetProfiles": 1,
+    "expandedExistingChapters": 1,
+    "newSections": 1,
+    "newSelfChecks": 2,
+    "newInteractiveLabs": 1,
+    "newChapters": 0,
+    "newNews": 0,
+    "newCinemaScenarios": 0
+  },
+  "validation": {
+    "dataScripts": 70,
+    "modelStates": 32,
+    "browserLabConfigurations": 64,
+    "browserStates": 256,
+    "drugConfigurations": 24,
+    "previousThyroidDrugConfigurations": 16,
+    "chapterConfigurations": 8,
+    "brandingConfigurations": 16,
+    "offline": true,
+    "upgrade152To153": true,
+    "clinicalValidation": false
+  },
+  "contentPreservation": {
+    "passed": true,
+    "previousSummariesPreserved": 131,
+    "previousPKPreserved": 91,
+    "previousTargetsPreserved": 38,
+    "previousThyroidSectionsPreserved": 26,
+    "previousSelfChecksPreserved": 31,
+    "catalogUnchanged": true,
+    "newsUnchanged": true
   },
   "nextInterval": {
     "source": "DAB",
@@ -64,54 +117,13 @@
       145
     ],
     "status": "heading_inventory_only_not_read",
-    "scheduledForNextBatch": false,
-    "deferredReason": "Current coherent thyroid-drug gap selected; no re-reading count inflation."
+    "scheduledForNextBatch": false
   },
-  "news": {
-    "lastReview": "2026-12-01",
-    "nextWeeklyReviewDue": "2026-12-08",
-    "preserved": 15,
-    "newNews": 0,
-    "candidateStateUnchanged": true
-  },
-  "receiptRule": "Latest verification remains 0.151.0 until this batch is deployed and verified.",
-  "candidateRelease": "0.152.0",
-  "counts": {
-    "identities": 4226,
-    "editorial": 131,
-    "productPKContexts": 91,
-    "pkFields": 546,
-    "targetProfiles": 38,
-    "chapters": 67,
-    "extendedChapters": 27,
-    "briefChapters": 40,
-    "news": 15,
-    "importedLabelsWithoutEditorial": 90,
-    "cinemaScenarios": 6
-  },
-  "readingManifest": "data/thyroid-replacement-reading.json",
-  "reviewManifest": "data/thyroid-replacement-review.json",
-  "deliveryCounts": {
-    "newIdentities": 0,
-    "newDrugSummaries": 2,
-    "newPKContexts": 2,
-    "newPKFields": 12,
-    "newTargetProfiles": 1,
-    "newChapters": 0,
-    "expandedChapters": 1,
-    "newSections": 1,
-    "newNews": 0,
-    "newCinemaScenarios": 0
-  },
-  "validation": {
-    "dataScripts": 69,
-    "drugConfigurations": 16,
-    "chapterConfigurations": 8,
-    "brandingConfigurations": 16,
-    "previousCinemaScenarios": 6,
-    "offline": true,
-    "upgrade151To152": true,
-    "previousContentPreserved": true,
-    "visualReview": true
-  }
+  "limitations": [
+    "No independent clinical review or Italian availability assessment.",
+    "No numerical PK assigned to methimazole/carbimazole; carbimazole parameter attribution remains ambiguous.",
+    "Original qualitative lab, no quantitative efficacy, timing or clinical prediction.",
+    "Zero new unique local pages; not a whole-book or course review.",
+    "No new news or catalog identity."
+  ]
 }

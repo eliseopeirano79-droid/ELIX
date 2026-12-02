@@ -1,5 +1,22 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"TPO":{
+  "id": "TPO",
+  "name": "TPO · sintesi degli ormoni tiroidei",
+  "kind": "Enzima · tireoperossidasi",
+  "tissue": "Interfaccia apicale del tireocita e colloide",
+  "signal": [
+    "Ioduro e tireoglobulina",
+    "TPO · organificazione",
+    "Accoppiamento dei residui iodati",
+    "T3/T4 nella tireoglobulina"
+  ],
+  "mechanism": "La TPO sostiene iodazione e accoppiamento durante la costruzione degli ormoni. Le tionamidi frenano queste reazioni; non sono antagonisti dei recettori nucleari TR e non bloccano direttamente la captazione dello ioduro. Il carbimazolo agisce attraverso il metimazolo che ne deriva.",
+  "insight": "La nuova sintesi e la riserva sono due livelli distinti: l’inibizione enzimatica non distrugge l’ormone già formato. PTU aggiunge un’azione periferica sulla conversione T4→T3, separata dalla TPO. Il bersaglio non decide da solo la scelta clinica.",
+  "chapter": "terapia-tiroidea",
+  "source": "./data/thyroid-synthesis-reading.json",
+  "reference": "Fonti e limiti · sintesi selettiva del 2 dicembre 2026"
+},
 "PBP_BACTERIAL":{
   "id": "PBP_BACTERIAL",
   "name": "PBP · costruzione della parete batterica",

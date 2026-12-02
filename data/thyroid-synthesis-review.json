@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "batch": "thyroid-synthesis",
+  "reviewedAt": "2026-12-02T20:21:57.888076+00:00",
+  "status": "bounded_editorial_and_local_runtime_checks_passed",
+  "independentClinicalReview": false,
+  "conflicts": [
+    {
+      "id": "peripheral-conversion",
+      "issue": "Katzung794 mentions a weaker methimazole peripheral effect;CFI815 singles out PTU.",
+      "resolution": "PTU property shown qualitatively using current USA label; no assertion of molecular-zero activity for other thionamides."
+    },
+    {
+      "id": "ptu-pk",
+      "issue": "Historical textbook F50–80percent and half-life1.5h differ from product UK50–75percent and1–3h.",
+      "resolution": "Product-specific values retained with source and measurement; no averaging or dosing interval inferred."
+    },
+    {
+      "id": "carbimazole-pk",
+      "issue": "SmPC5.2 mixes thiamazole properties with a half-life sentence attributed to carbimazole.",
+      "resolution": "No numeric carbimazole PK created; no automatic inheritance from active metabolite."
+    },
+    {
+      "id": "source-dependence",
+      "issue": "Course figure reproduces Katzung2009.",
+      "resolution": "Reused evidence, not independent corroboration or new unique pages."
+    },
+    {
+      "id": "causal-pathology",
+      "issue": "Thyrotoxicosis can arise from increased synthesis or destructive release.",
+      "resolution": "Lab separates causes;PTU peripheral mechanism is not presented as thyroiditis treatment."
+    },
+    {
+      "id": "clinical-context",
+      "issue": "USA label restrictions and UK guideline recommendations have different scopes.",
+      "resolution": "Both jurisdiction and conditional treatment choice retained; no universal-first-choice statement or pregnancy algorithm."
+    }
+  ],
+  "checks": [
+    "Three existing identities gain distinct summaries; methimazole and thiamazole remain one identity.",
+    "TPO is an enzyme; TR is a separate nuclear receptor.",
+    "Original qualitative model preserves preformed stores for every drug/cause/step.",
+    "PTU conversion reduction never represented as complete elimination.",
+    "No copied source figure, dose advice or arbitrary quantitative efficacy."
+  ],
+  "moduleSha256": {
+    "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
+    "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
+    "elix-targets.js": "6fbfcc1794acdf69dbc26d19787dc730846962138c3f13cbbb03de9b38004c4c",
+    "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
+    "receptors.js": "dc6c107f626da6ea7c92543430b5c3699cbb08239d9822e14e0c8489e78b77cd"
+  },
+  "runtimeVerified": true,
+  "validation": {
+    "dataScripts": 70,
+    "modelStates": 32,
+    "browserLabConfigurations": 64,
+    "browserStates": 256,
+    "drugConfigurations": 24,
+    "previousThyroidDrugConfigurations": 16,
+    "chapterConfigurations": 8,
+    "brandingConfigurations": 16,
+    "offline": true,
+    "upgrade152To153": true,
+    "clinicalValidation": false
+  }
+}
