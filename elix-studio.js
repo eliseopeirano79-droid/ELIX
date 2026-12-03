@@ -1,3 +1,4 @@
+import {renderNeuronalCinema} from './elix-neuronal-cinema.js';
 import {renderHerpesCinema} from './elix-herpes-cinema.js';
 import {renderFungalCinema} from './elix-fungal-cinema.js';
 import {renderCoxCinema} from './elix-cox-cinema.js';
@@ -47,6 +48,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "NEURONAL_EXCITABILITY": {name:"Antiepilettici · canale e vescicola",kind:"neuronal"},
   "HERPES_ACTIVATION": {name:"Herpes · attivazione e DNA",kind:"herpes"},
   "FUNGAL_BARRIERS": {name:"Antifungini · membrana e parete",kind:"fungal"},
   "COX_PROSTANOIDS": {name:"COX · prostanoidi e tessuti",kind:"cox"},
@@ -250,6 +252,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='neuronal')return renderNeuronalCinema(cinemaModels);
     if(model.kind==='herpes')return renderHerpesCinema(cinemaModels);
     if(model.kind==='fungal')return renderFungalCinema(cinemaModels);
     if(model.kind==='cox')return renderCoxCinema(cinemaModels);

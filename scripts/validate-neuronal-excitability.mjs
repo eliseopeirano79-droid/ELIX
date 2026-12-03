@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createHash} from 'node:crypto';
+import {neuronalState} from '../elix-neuronal-cinema.js';
+import {NEURONAL_BATCH,expandNeuronalSummary} from '../elix-neuronal-batch.js';
+import {THEORY_NEURONAL as chapter} from '../elix-theory-neuronal.js';
+import {EXPANDED_CHAPTERS} from '../elix-expanded-chapters.js';
+import {ELIX_CHAPTERS} from '../elix-content.js';
+import {appendAllContentBatches} from '../elix-batch-registry.js';
+import {renderBatchPharmacology} from '../elix-content-batches.js';
+const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>JSON.parse(text(f));
+for(const mode of ['control','carbamazepina','lamotrigina','levetiracetam']) for(const rhythm of ['spaced','rapid']) for(let step=0;step<6;step++) {
+ const s=neuronalState(step,mode,rhythm),nav=['carbamazepina','lamotrigina'].includes(mode);
+ assert.equal(s.navBound,nav&&step>=2);assert.equal(s.recoveryLimited,nav&&step>=3);assert.equal(s.frequencyMatters,nav&&step>=3&&rhythm==='rapid');assert.equal(s.sv2aBound,mode==='levetiracetam'&&step>=4);
+ assert.equal(s.outcome,step===5?'mechanism-not-clinical-response':'in-progress');
+ if(mode==='levetiracetam')assert.equal(s.navBound,false);
+}
+for(const args of [[-1],[6],[.5],[NaN],['2'],[2,'invalid'],[1,'control','invalid']])assert.throws(()=>neuronalState(...args),RangeError);
+assert.deepEqual(chapter.sections.slice(8),EXPANDED_CHAPTERS.find(c=>c.id===chapter.id).sections);assert.equal(ELIX_CHAPTERS.find(c=>c.id===chapter.id),chapter);assert.equal(chapter.checks.length,6);
+for(const s of chapter.sections.slice(0,8))for(const id of s.refs)assert.ok(chapter.references.some(r=>r.id===id));
+const e=read('data/editorial.json'),p=read('data/pk-reviewed.json');appendAllContentBatches(e,p);assert.equal(e.drugs.length,156);assert.equal(p.profiles.length,92);assert.equal(read('data/catalog.json').molecules.length,4226);assert.equal(NEURONAL_BATCH.drugs.length,2);assert.equal(NEURONAL_BATCH.profiles.length,0);
+for(const id of ['CHEMBL108','CHEMBL741','CHEMBL1286'])assert.equal(e.drugs.filter(d=>d.chembl===id).length,1);
+for(const id of ['carbamazepina','lamotrigina','levetiracetam'])assert.ok(renderBatchPharmacology(e.drugs.find(d=>d.id===id),p.sources).includes('#/cinema/NEURONAL_EXCITABILITY'));
+const frozen=JSON.stringify(e);expandNeuronalSummary(e);assert.equal(JSON.stringify(e),frozen);
+assert.ok(e.drugs.find(d=>d.id==='carbamazepina').targets.includes('NAV_NEURONAL'));
+const lev=e.drugs.find(d=>d.id==='levetiracetam');assert.deepEqual(lev.targets,['SV2A']);
+const ledger=read('data/neuronal-excitability-reading.json');assert.equal(ledger.fullCorpusRead,false);assert.equal(ledger.clinicalValidation,false);assert.equal(ledger.sources.reduce((n,s)=>n+s.fullExtractedTextRead.length,0),17);assert.equal(ledger.newFullExtractedTextPages,15);assert.equal(ledger.reusedTextPages,2);assert.equal(ledger.sources.reduce((n,s)=>n+s.visuallyCheckedPages.length,0),10);assert.deepEqual(ledger.deduplication.previousSelectedPages,{S1:[486],C1:[501]});
+const review=read('data/neuronal-excitability-review.json');assert.equal(review.independentClinicalReview,false);
+for(const[f,h]of Object.entries(review.moduleHashes))assert.equal(createHash('sha256').update(text(f)).digest('hex'),h);
+for(const f of [...Object.keys(review.moduleHashes),'data/neuronal-excitability-reading.json','data/neuronal-excitability-review.json'])assert.ok(text('sw.js').includes('./'+f));
+console.log('NEURONAL_PASS: 48 states, 2 new summaries, bounded source traceability and prior chapter sections preserved.');

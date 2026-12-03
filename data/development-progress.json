@@ -1,15 +1,15 @@
 {
-  "batch": "herpes-activation",
+  "batch": "neuronal-excitability",
   "status": "local_verified_publication_pending",
-  "baseCommit": "daea62a876cfe189cc71f5136888243abd82b409",
-  "lastVerifiedRelease": "0.162.0",
-  "candidateVersion": "0.163.0",
+  "baseCommit": "d85140c0ee8106a57b96e0dab507a1bfe844255d",
+  "lastVerifiedRelease": "0.163.0",
+  "candidateVersion": "0.164.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "startedAt": "2026-12-03T08:34:40.317Z",
-  "updatedAt": "2026-12-03T09:08:54.861258+00:00",
-  "scope": "Aciclovir, valaciclovir e foscarnet: attivazione e DNA di HSV; capitolo, schede, bersaglio e cinema collegati.",
+  "startedAt": "2026-12-03T10:14:41.991Z",
+  "updatedAt": "2026-12-03T10:39:53.914551+00:00",
+  "scope": "Lamotrigina, levetiracetam e carbamazepina: NaV e SV2A; capitolo, schede, bersagli e cinema collegati.",
   "plannedDelta": {
     "newIdentities": 0,
     "newDrugSummaries": 2,
@@ -18,7 +18,7 @@
     "expandedChapters": 1,
     "newCinema": 1,
     "newNews": 0,
-    "newTargetProfiles": 1
+    "newTargetProfiles": 2
   },
   "weeklyNews": {
     "lastReview": "2026-12-01",
@@ -28,8 +28,8 @@
   },
   "reading": {
     "schemaVersion": 1,
-    "batch": "herpes-activation",
-    "chapterId": "antivirali",
+    "batch": "neuronal-excitability",
+    "chapterId": "antiepilettici",
     "status": "bounded_reading_and_editorial_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
@@ -37,321 +37,278 @@
       {
         "id": "K",
         "title": "Katzung",
-        "editionOrYear": "IX italiana 2014 / XII originale 2012",
+        "editionOrYear": "IX italiana2014 / XII originale2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "fullExtractedTextRead": [
-          984,
-          985,
-          986,
-          987,
-          991
+          471,
+          472,
+          475,
+          477,
+          478,
+          483,
+          484
         ],
-        "visuallyReadImageOnlyPages": [],
-        "usedForScopePages": [
-          984,
-          985,
-          986,
-          987,
-          991
-        ],
-        "readOutsideScopePages": [],
         "reusedPages": [],
-        "visuallyCheckedPages": [
-          985,
-          986
+        "newlyReadPages": [
+          471,
+          472,
+          475,
+          477,
+          478,
+          483,
+          484
         ],
-        "figuresReviewed": [
-          985,
-          986
+        "visuallyCheckedPages": [
+          472,
+          475,
+          484
         ],
         "metadataFrontispiecesViewed": [],
         "printedPages": [
-          964,
-          965,
-          966,
-          967,
-          971
+          451,
+          452,
+          455,
+          457,
+          458,
+          463,
+          464
         ],
         "allContentsRead": false
       },
       {
         "id": "R",
         "title": "Rang & Dale",
-        "editionOrYear": "VIII italiana 2016 / originale 2015",
+        "editionOrYear": "VIII italiana2016 / originale2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "fullExtractedTextRead": [
-          980,
-          981,
-          982
-        ],
-        "visuallyReadImageOnlyPages": [],
-        "usedForScopePages": [
-          982
-        ],
-        "readOutsideScopePages": [
-          980,
-          981
+          843,
+          844,
+          849,
+          850
         ],
         "reusedPages": [],
-        "visuallyCheckedPages": [
-          982
+        "newlyReadPages": [
+          843,
+          844,
+          849,
+          850
         ],
-        "figuresReviewed": [],
+        "visuallyCheckedPages": [
+          844
+        ],
         "metadataFrontispiecesViewed": [],
         "printedPages": null,
         "allContentsRead": false
       },
       {
-        "id": "DA",
-        "title": "Antonio D’Avolio · Farmaco II slide",
-        "editionOrYear": "2026–27 dal nome file; docente dal frontespizio",
-        "sha256": "5bcf1690acad9a4fd9f404939a1bc4804b77fe5697382f400242f7637f814cd5",
+        "id": "S1",
+        "title": "Loredana Serpe · FarmacoI slide",
+        "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio",
+        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
         "fullExtractedTextRead": [
-          180,
-          181,
-          182,
-          191
+          478,
+          479,
+          485,
+          486,
+          503
         ],
-        "visuallyReadImageOnlyPages": [
-          183
+        "reusedPages": [
+          486
         ],
-        "usedForScopePages": [
-          180,
-          181,
-          191
+        "newlyReadPages": [
+          478,
+          479,
+          485,
+          503
         ],
-        "readOutsideScopePages": [
-          182,
-          183
-        ],
-        "reusedPages": [],
         "visuallyCheckedPages": [
-          180,
-          181,
-          182,
-          183,
-          191
-        ],
-        "figuresReviewed": [
-          180,
-          181,
-          191
-        ],
-        "metadataFrontispiecesViewed": [
-          1
-        ],
-        "printedPages": null,
-        "allContentsRead": false
-      },
-      {
-        "id": "D15",
-        "title": "Antonio D’Avolio · lezione 15 del 15/01/2026",
-        "editionOrYear": "2025–26; docente, numero e data verificati nel frontespizio",
-        "sha256": "16c847198f3166af3b0c477f6c57ade56f1662f0d75c711a63451b47244bdeae",
-        "fullExtractedTextRead": [
-          15,
-          16,
-          17,
-          18
-        ],
-        "visuallyReadImageOnlyPages": [],
-        "usedForScopePages": [
-          15,
-          16
-        ],
-        "readOutsideScopePages": [
-          17,
-          18
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          15,
-          16
-        ],
-        "figuresReviewed": [
-          15
+          478,
+          479,
+          485,
+          486,
+          503
         ],
         "metadataFrontispiecesViewed": [
           1
         ],
         "printedPages": [
-          15,
-          16,
-          17,
-          18
+          476,
+          477,
+          483,
+          484,
+          501
+        ],
+        "allContentsRead": false
+      },
+      {
+        "id": "C1",
+        "title": "Massimo Collino · FarmacoI slide",
+        "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio",
+        "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+        "fullExtractedTextRead": [
+          501
+        ],
+        "reusedPages": [
+          501
+        ],
+        "newlyReadPages": [],
+        "visuallyCheckedPages": [
+          501
+        ],
+        "metadataFrontispiecesViewed": [
+          1
+        ],
+        "printedPages": [
+          499
         ],
         "allContentsRead": false
       }
     ],
-    "newFullExtractedTextPages": 16,
-    "imageOnlyPagesRead": 1,
-    "usedForScopeTextPages": 11,
+    "newFullExtractedTextPages": 15,
+    "reusedTextPages": 2,
     "visuallyCheckedPageCount": 10,
     "metadataFrontispiecesCount": 2,
     "deduplication": {
-      "method": "Exact source SHA256 with structured read arrays; normalized NFKC page text for mapped copies",
-      "manifestsChecked": 462,
-      "previousSelectedPages": {},
-      "slideMapping": {
-        "180": [
-          168
+      "method": "Exact source SHA256 with structured page arrays; selected pages compared before reading",
+      "manifestsChecked": 314,
+      "previousSelectedPages": {
+        "S1": [
+          486
         ],
-        "181": [
-          169
-        ],
-        "182": [
-          170
+        "C1": [
+          501
         ]
       },
-      "compiledTranscriptMapping": {
-        "15": 298,
-        "16": 299,
-        "17": 300,
-        "18": 301
-      },
-      "priorReadOverlapForMappedPages": [],
-      "identicalTranscriptCopy": "D3.pdf not counted again",
-      "limitations": "Text equivalence does not prove image equivalence. Image-only slide183 not claimed as new unique artwork. Automatic extraction is not reading."
+      "limits": "Other editions and figure-only duplicates not exhaustively mapped; no whole-corpus coverage claimed."
     },
     "officialSources": [
       {
-        "id": "valtrex",
-        "url": "https://www.medicines.org.uk/emc/product/5467/smpc",
+        "id": "keppra",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/keppra-epar-product-information_en.pdf",
         "checkedAt": "2026-12-03",
-        "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
-        "fullDocumentRead": false,
-        "scope": "4.1,4.3–4.4, meccanismo e resistenza5.1; composizione; 4.5 non integralmente letta"
+        "sourceVersion": "EPAR01/04/2026",
+        "sha256": "0c9c2dbe2cf9e6cd5c8f5c1f489027f4a1e9204a5531ad8b866e3bc0e64b2e72",
+        "fullExtractedTextRead": [
+          2,
+          5,
+          6,
+          7,
+          12,
+          14,
+          15
+        ],
+        "fullDocumentRead": false
       },
       {
-        "id": "foscavir",
-        "url": "https://www.medicines.org.uk/emc/product/874/smpc",
+        "id": "lamictal",
+        "url": "https://www.medicines.org.uk/emc/product/8052/smpc",
         "checkedAt": "2026-12-03",
-        "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
-        "fullDocumentRead": false,
-        "scope": "1–4.1,4.3–4.5,5.1; nessun trasferimento IC50 o posologia"
+        "sourceVersion": "emc19/11/2025",
+        "scope": "4.1, avvio/ripresa4.2,4.3–4.5,5.1 meccanismo; web text",
+        "fullDocumentRead": false
       },
       {
-        "id": "zovirax-iv",
-        "url": "https://www.medicines.org.uk/emc/product/5472/smpc",
+        "id": "nice",
+        "url": "https://www.nice.org.uk/guidance/ng217/chapter/5-Treating-epileptic-seizures-in-children-young-people-and-adults",
         "checkedAt": "2026-12-03",
-        "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
-        "fullDocumentRead": false,
-        "scope": "4.1,4.3–4.5,meccanismo5.1"
+        "scope": "Official indexed excerpts5.1.4,5.2.1–2,5.4.3–5; full page open unavailable",
+        "fullDocumentRead": false
       },
       {
-        "id": "nih-hsv",
-        "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/herpes-simplex",
+        "id": "carbamazepine",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f9535b1-ff6a-41b3-bbb2-efcf8fbacf4c",
         "checkedAt": "2026-12-03",
-        "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
-        "fullDocumentRead": false,
-        "scope": "Managing Treatment Failure in Mucocutaneous Disease e monitoraggio adiacente; data pagina"
-      },
-      {
-        "id": "cdc-hsv",
-        "url": "https://www.cdc.gov/std/treatment-guidelines/herpes.htm",
-        "checkedAt": "2026-12-03",
-        "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
-        "fullDocumentRead": false,
-        "scope": "Episodica/soppressiva, trasmissione, malattia grave e resistenza; non intera linea guida"
+        "sourceVersion": "28/08/2026",
+        "scope": "Boxed warning and Clinical Pharmacology; earlier PK context preserved",
+        "fullDocumentRead": false
       }
     ],
     "conflicts": [
       {
-        "source": "D15p16",
-        "finding": "Tutti i farmaci antiherpes presentati come profarmaci da fosforilare",
-        "resolution": "Separati conversione del valaciclovir, fosforilazione dell’aciclovir e foscarnet diretto."
+        "source": "Serpe503",
+        "finding": "CYP450 involvement asserted; absent protein binding",
+        "resolution": "EMA: main hydrolysis not CYP-mediated, low binding rather than absolute absence. No numeric PK added."
       },
       {
-        "source": "K985/R982",
-        "finding": "Attivazione solo nelle cellule infette",
-        "resolution": "Descritta preferenza selettiva senza inferire assenza di tossicità."
+        "source": "Serpe486/K483",
+        "finding": "Broad contraindication vs broad efficacy in myoclonus",
+        "resolution": "NICE and Lamictal: possible worsening of myoclonic seizures; not a blanket statement for every syndrome."
       },
       {
-        "source": "D15p16",
-        "finding": "Finestra generale 48–72 ore",
-        "resolution": "Distinta dalla terapia episodica HSV-2 del CDC; nessuna finestra applicata a tutte le sedi."
+        "source": "K478/Serpe478",
+        "finding": "Historical first-choice wording for carbamazepine",
+        "resolution": "NICE focal monotherapy places lamotrigine/levetiracetam first and carbamazepine later; UK context explicit."
       },
       {
-        "source": "K987",
-        "finding": "Confronti di esposizione orale ed EV",
-        "resolution": "Nessuna equivalenza di dose o sostituzione di formulazione dedotta."
+        "source": "K477 vs US label",
+        "finding": "NaV mechanism vs mechanism incompletely known",
+        "resolution": "Explain pharmacological model while preserving cautious product-specific wording."
       },
       {
-        "source": "CDC2021/NIH2026",
-        "finding": "Indisponibilità assoluta vs limitata dei test genotipici",
-        "resolution": "Mantenuti anno, popolazione e limiti di disponibilità; nessuna promessa di test locale."
+        "source": "K484 OCR",
+        "finding": "Protein binding misread as100% and escalation24weeks",
+        "resolution": "Visual page states less than10% and2–4weeks; no dose or numeric PK imported."
       },
       {
-        "source": "DA191",
-        "finding": "Elenco CMV con farmaci storici",
-        "resolution": "Usato solo meccanismo foscarnet; nessuna affermazione di disponibilità corrente del fomivirsen."
-      },
-      {
-        "source": "D15p17-18",
-        "finding": "Contenuti su CMV/COVID e classificazioni non riconciliate",
-        "resolution": "Fuori dal perimetro HSV; non integrati e non presentati come aggiornati."
-      },
-      {
-        "source": "DA183",
-        "finding": "Nota AIFA 2012 solo in immagine",
-        "resolution": "Letta visivamente come contesto storico su brivudina, non adottata come revisione corrente né nuovo articolo news."
+        "source": "R849–850",
+        "finding": "Adjacent drugs described with overly broad safety claims and historical availability",
+        "resolution": "Adjacent content outside selected3-drug scope; not adopted as current recommendations."
       }
     ],
     "gaps": [
-      "No independent clinical review or full course/book reading.",
-      "Collino and Serpe FarmacoI not newly read in this batch.",
-      "No quantitative PK additions or dosing algorithm.",
+      "No complete book/course reading or independent clinical review.",
+      "No lecture transcript newly read in this batch; FarmacoII Collino index screened only, no matching antiepileptic section. D’Avolio and FarmacoII Serpe not reread.",
+      "No numerical PK, dosing, pregnancy risk ranking, or complete epilepsy treatment review.",
       "Italian availability and reimbursement not verified.",
-      "Cinema assumes sensitive polymerase; not isolate susceptibility or molecular dynamics.",
-      "HIV, influenza, hepatitis, CMV and COVID content adjacent to selected pages not independently reconciled in this batch."
+      "SV2A animation deliberately qualitative; no percentage inhibition or clinical prediction."
     ],
     "newIdentities": 0,
     "newDrugSummaries": [
-      "valaciclovir",
-      "foscarnet"
+      "lamotrigina",
+      "levetiracetam"
     ],
     "expandedDrugSummaries": [
-      "aciclovir"
+      "carbamazepina"
     ],
     "newPKProfiles": 0,
     "newTargetProfiles": [
-      "HSV_DNA_POL"
+      "NAV_NEURONAL",
+      "SV2A"
     ],
     "expandedChapters": [
-      "antivirali"
+      "antiepilettici"
     ],
     "newCinema": [
-      "HERPES_ACTIVATION"
+      "NEURONAL_EXCITABILITY"
     ],
     "newNews": 0
   },
-  "readingManifest": "data/herpes-activation-reading.json",
-  "reviewManifest": "data/herpes-activation-review.json",
-  "branch": "codex/herpes-activation",
+  "readingManifest": "data/neuronal-excitability-reading.json",
+  "reviewManifest": "data/neuronal-excitability-review.json",
+  "branch": "codex/neuronal-excitability",
   "counts": {
     "identities": 4226,
-    "editorial": 154,
+    "editorial": 156,
     "productPKContexts": 92,
     "pkFields": 552,
-    "targetProfiles": 50,
+    "targetProfiles": 52,
     "chapters": 67,
-    "extendedChapters": 35,
-    "briefChapters": 32,
+    "extendedChapters": 36,
+    "briefChapters": 31,
     "news": 15,
-    "cinemaScenarios": 16,
-    "importedLabelsWithoutEditorial": 83
+    "cinemaScenarios": 17,
+    "importedLabelsWithoutEditorial": 81
   },
-  "nextAction": "Commit, exact candidate CI, merge, exact main CI and completed deploy, public files/browser/upgrade; only then update publication receipt.",
+  "nextAction": "Commit verified candidate; complete exact candidate CI, merge, deployed runtime verification and public update. Keep publication receipt0.163 until all pass.",
   "remaining": [
-    "candidate commit and CI",
-    "merge and deploy",
-    "online verification and public upgrade",
-    "post-deploy publication receipt"
+    "exact candidate CI",
+    "main CI and completed deploy",
+    "online browser/assets/legacy and public163→164update"
   ],
   "validation": {
     "dataPassed": true,
     "localBrowser": true,
-    "realUpgrade162To163": true,
+    "realUpgrade163To164": true,
     "preservation": true,
     "sourceOriginalsUnchanged": true,
     "visualInspection": true,
@@ -359,14 +316,15 @@
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade162To163": false,
-    "dataScripts": 80,
-    "brandConfigurations": 16,
-    "previousFungalRegression": true
+    "publicUpgrade163To164": false,
+    "dataScripts": 81,
+    "previousHerpesRegression": true,
+    "brandConfigurations": 16
   },
   "localValidationFixes": [
-    "Moved kinase arrows to avoid their labels.",
-    "Moved pyrophosphate label away from the foscarnet arrow.",
-    "Aligned absent-activation cross with kinase arrow."
-  ]
+    "Current counts reflect156 summaries and81 label-only entries; existing levetiracetam PK preserved.",
+    "Visible impulse patterns respond to rhythm; moving levetiracetam follows arrow route.",
+    "Arrow route moved clear of release labels."
+  ],
+  "ciBudgetNote": "Added full384-state cinema suite to an audit previously taking24–25min; browser step30min/job40min. All existing checks retained."
 }
