@@ -1,5 +1,43 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+
+  "HRH2": {
+    "id": "HRH2",
+    "name": "H₂ · recettore istaminergico",
+    "kind": "Recettore accoppiato a proteine G",
+    "tissue": "Cellula parietale gastrica nel percorso illustrato; distribuzione anche extragastrica",
+    "mechanism": "Il recettore HRH2 riceve istamina e favorisce la via Gs–adenilato ciclasi–cAMP. La cooperazione con altri segnali sostiene la secrezione gastrica. Famotidina riduce questo ingresso regolatorio, senza bloccare direttamente la pompa protonica.",
+    "insight": "H₂ non è H₁ e non è il trasportatore dei protoni. La persistenza di altri segnali non implica una secrezione invariata: conta la cooperazione della rete.",
+    "signal": [
+      "Istamina dalle ECL",
+      "H₂ · Gs",
+      "Adenilato ciclasi · cAMP",
+      "Cooperazione dei segnali",
+      "Secrezione regolata"
+    ],
+    "chapter": "acidita-gastrica",
+    "reference": "Katzung, Rang & Dale, Serpe e riscontri ufficiali · intervalli nel registro",
+    "source": "./data/gastric-secretion-reading.json"
+  },
+  "ATP4A": {
+    "id": "ATP4A",
+    "name": "H⁺/K⁺-ATPasi · pompa gastrica",
+    "kind": "Pompa ionica · ATPasi di tipo P",
+    "tissue": "Membrana canalicolare della cellula parietale gastrica",
+    "mechanism": "Il complesso comprende la subunità catalitica ATP4A e la subunità ATP4B. Usa ATP per scambiare protoni diretti al canalicolo con potassio. Omeprazolo attivato nel compartimento acido modifica covalentemente il bersaglio.",
+    "insight": "La pompa è un effettore di trasporto, distinto da H₂. Legame persistente e recupero della secrezione dell’organo descrivono livelli diversi. Nessun modello atomico è attribuito per semplice somiglianza.",
+    "signal": [
+      "Segnali secretori",
+      "Pompa canalicolare",
+      "ATP e scambio H⁺/K⁺",
+      "H⁺ verso il lume",
+      "Inibizione da PPI attivato"
+    ],
+    "chapter": "acidita-gastrica",
+    "reference": "Katzung, Rang & Dale, Serpe e riscontri ufficiali · intervalli nel registro",
+    "source": "./data/gastric-secretion-reading.json"
+  }
+,
 "KATP_BETA":{"id": "KATP_BETA", "name": "KATP · canale della β-cellula", "kind": "Canale del potassio sensibile ai nucleotidi · Kir6.2 / SUR1", "tissue": "Membrana della β-cellula pancreatica nel percorso illustrato", "signal": ["Metabolismo o secretagogo", "Attività KATP ridotta", "Depolarizzazione", "Ingresso Ca²⁺", "Esocitosi di insulina"], "mechanism": "Kir6.2 forma il poro e SUR1 contribuisce alla regolazione. L’inibizione da ATP e il legame dei secretagoghi non sono lo stesso evento molecolare. La riduzione della corrente uscente di K⁺ favorisce depolarizzazione e apertura di canali del calcio distinti.", "insight": "Il complesso non è GLP-1R né INSR. Il modello richiede una β-cellula funzionante e non predice risposta, rischio individuale o equivalenza tra sulfoniluree e glinidi. Altri tessuti esprimono complessi KATP diversi.", "chapter": "metabolismo-diabetico", "reference": "Katzung, Rang & Dale, Collino II e riscontri ufficiali · intervalli delimitati", "source": "./data/katp-secretagogues-reading.json"},
 "GLP1R":{id:"GLP1R",name:"GLP-1R · recettore delle incretine",kind:"Recettore accoppiato a proteine G",tissue:"β-cellula pancreatica nel percorso illustrato; distribuzione ed effetti anche extrapancreatici",signal:["GLP-1 / agonista","GLP-1R · Gs","Adenilato ciclasi · cAMP","PKA / Epac","Amplificazione della secrezione stimolata dal glucosio"],mechanism:"Il segnale incretinico interagisce con quello del glucosio e con l’apparato secretorio. Il calcio e la preparazione dei granuli contribuiscono all’esocitosi. Non è il recettore dell’insulina e non è un trasportatore del glucosio.",insight:"Il modello mostra il ramo GLP-1R nella β-cellula. Non descrive GIPR, appetito, svuotamento gastrico o tutti gli effetti sistemici. La dipendenza dal glucosio non annulla il rischio di ipoglicemia nelle associazioni con insulina o sulfoniluree.",reference:"Katzung, Rang & Dale, Collino II, Reactome umano e sezioni EMA: registro delimitato",source:"./data/incretin-secretion-reading.json",chapter:"metabolismo-diabetico"},
 "INSR":{

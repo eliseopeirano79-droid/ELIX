@@ -1,139 +1,164 @@
 {
   "schemaVersion": 1,
-  "batch": "renal-loop",
-  "status": "integrated_local_verified_pending_ci",
-  "startedAt": "2026-12-03T00:38:48.540117+00:00",
-  "updatedAt": "2026-12-03T00:51:28.519210+00:00",
-  "baseCommit": "dcbaf6de35167daf9f4ad1d73be0f43056dbdc7a",
-  "lastVerifiedRelease": "0.156.0",
-  "lastVerifiedPublication": {
-    "version": "0.156.0",
-    "commit": "dcbaf6de35167daf9f4ad1d73be0f43056dbdc7a",
-    "verifiedAt": "2026-12-03T00:26:41.315267+00:00"
-  },
+  "batch": "gastric-secretion",
+  "status": "corrected_candidate_ci_pending",
+  "baseCommit": "018054d9475594cb6965f6ecba658e36d59faf35",
+  "lastVerifiedRelease": "0.157.0",
+  "startedAt": "2026-12-03T01:39:03.969Z",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "One integrated renal loop-diuretic pathway: two summaries for existing identities, existing NKCC2 target, original segment animation and expansion of diuretici-elettroliti.",
+  "scope": "One gastric pathway: new famotidine summary, existing omeprazole expansion with US summary and PK preserved, two target profiles, cinema and chapter.",
   "plannedDelta": {
     "newIdentities": 0,
-    "newDrugSummaries": 2,
+    "newDrugSummaries": 1,
     "newPKContexts": 0,
-    "newTargetProfiles": 0,
+    "newTargetProfiles": 2,
     "expandedExistingChapters": 1,
     "newCinemaScenarios": 1,
-    "newNews": 0
+    "newNews": 0,
+    "expandedDrugSummaries": 1
   },
+  "nextAction": "Verify fresh exact-head CI after correcting three stale global chapter counts; then publish and check online.",
+  "nextInterval": "Resume this batch; no second mechanism. News review remains 2026-12-08.",
+  "remaining": [
+    "Commit, CI and deploy",
+    "Online verification and publication receipt"
+  ],
+  "weeklyNews": {
+    "lastReview": "2026-12-01",
+    "nextReview": "2026-12-08",
+    "preserveItems": 15,
+    "noCandidatesRecounted": true
+  },
+  "branch": "codex/gastric-secretion",
+  "candidateVersion": "0.158.0",
+  "readingManifest": "data/gastric-secretion-reading.json",
+  "reviewManifest": "data/gastric-secretion-review.json",
   "reading": {
-    "batch": "renal-loop",
+    "batch": "gastric-secretion",
     "checkedAt": "2026-12-03",
     "fullCorpusRead": false,
     "clinicalValidation": false,
     "sources": [
       {
-        "id": "K-LOOP",
+        "id": "K-GASTRIC",
         "title": "Katzung IX italiana 2014 / XII originale 2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "allContentsRead": false,
         "sourceUnchanged": true,
-        "inventory": "Estrazione automatica per localizzare; intervallo effettivamente letto indicato separatamente.",
         "fullExtractedTextRead": [
-          299,
-          300,
-          301,
-          302,
-          303,
-          308,
-          309,
-          310
+          1250,
+          1251,
+          1252,
+          1253,
+          1254,
+          1255,
+          1256,
+          1257
         ],
         "figuresReviewed": [
-          300,
-          302,
-          303
+          1251,
+          1256
         ],
-        "printedPages": "279–283, 288–290"
+        "printedPages": "1230–1237"
       },
       {
-        "id": "R-LOOP",
+        "id": "R-GASTRIC",
         "title": "Rang & Dale VIII italiana 2016 / originale 2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "allContentsRead": false,
         "sourceUnchanged": true,
-        "inventory": "Estrazione automatica per localizzare; intervallo effettivamente letto indicato separatamente.",
         "fullExtractedTextRead": [
-          559,
-          560,
-          561,
-          562,
-          565,
-          566,
-          567
+          576,
+          577,
+          578,
+          579,
+          580,
+          581,
+          582,
+          583
         ],
         "figuresReviewed": [
-          560,
-          561,
-          566
+          576,
+          578
         ],
         "printedPages": "Paginazione stampata non mappata"
+      },
+      {
+        "id": "SI-GASTRIC",
+        "title": "Loredana Serpe · Farmaco I · file 2025–2026",
+        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+        "allContentsRead": false,
+        "sourceUnchanged": true,
+        "fullExtractedTextRead": [
+          306,
+          307,
+          315,
+          319,
+          320,
+          321,
+          322,
+          323
+        ],
+        "figuresReviewed": [
+          306,
+          319,
+          320
+        ],
+        "printedPages": "Slide 304,305,313,317–321"
       }
     ],
     "officialSources": [
       {
-        "id": "torasemide",
-        "url": "https://assets.hpra.ie/products/Human/37759/Licence_PA22871-014-003_11102024183244.pdf",
+        "id": "famotidine",
+        "url": "https://assets.hpra.ie/products/Human/40636/Licence_PA1142-043-001_06072026125401.pdf",
         "status": 200,
-        "contentType": "application/pdf",
-        "sha256": "3f017c8d90c84117442ba1999d245b905883aabdef4f2b2ac5c224892e0f785d",
+        "sha256": "a42007e02c45e9aac2776ce8b300102688865d09744ed6d098f714a6e27998e2",
         "checkedAt": "2026-12-03"
       },
       {
-        "id": "bumetanide",
-        "url": "https://assets.hpra.ie/products/Human/13953/Licence_PA22650-001-001_05012026112450.pdf",
+        "id": "omeprazole",
+        "url": "https://www.medicines.org.uk/emc/product/4895/smpc",
         "status": 200,
-        "contentType": "application/pdf",
-        "sha256": "bc79c8e89765170379055457b8c733dedfde248ad81e7d52414b62a840dd8762",
+        "sha256": "fac417ed5c3bd364a05967cf5aaa496dacfd9bf43fc45ce0cdec5d41d4325266",
         "checkedAt": "2026-12-03"
       },
       {
-        "id": "nice-ng106",
-        "url": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
+        "id": "nice",
+        "url": "https://www.nice.org.uk/guidance/cg184/chapter/recommendations",
         "status": 200,
-        "sha256": "caa5c4047b56f3a0f37faf466bceb4ca7dc83bdad167b27e69ddac4fe0c50af9",
-        "readScope": "Header and recommendation 1.9.1 only; updated 3 September 2025, recommendation dated 2003. Not whole guideline.",
+        "sha256": "975ceff09e6ea34b9c8358142ebc4ba5e37cd96398c826aacabf0443c1a6a27e",
         "checkedAt": "2026-12-03"
       }
     ],
     "deduplication": {
-      "method": "SHA-256 dei file e confronto delle pagine già registrate prima della lettura; copie di release escluse; hash normalizzati delle pagine selezionate.",
-      "newTextPages": 15,
+      "method": "SHA-256 originali e pagine normalizzate; confronto registri precedenti con stesso SHA prima della lettura.",
+      "newTextPages": 24,
       "reusedTextPages": 0,
-      "newVisuallyInspectedPages": 6,
+      "newVisuallyInspectedPages": 7,
       "duplicateSelectedPages": 0
     },
-    "officialReading": {
-      "bumetanide": "Burinex 1 mg: §§4.1,4.3–4.5,4.8,5.1–5.2 e metadati. Nessun profilo PK aggiunto.",
-      "torasemide": "Torasemide Azure 10 mg: §§4.1,4.3–4.5,4.8,5.1–5.2 e metadati. Nessun profilo PK aggiunto.",
-      "nice": "NG106: titolo, data di aggiornamento e raccomandazione 1.9.1 soltanto; non intera linea guida."
-    },
     "conflicts": [
-      "Rang & Dale descrive in modo assoluto l’assenza di filtrazione; si distingue invece frazione libera, legame proteico e secrezione luminale, senza inferire valori PK.",
-      "Il riciclo apicale del potassio sostiene il lume positivo; calcio e magnesio seguono la via paracellulare e non attraversano NKCC2.",
-      "Il tratto ascendente spesso riassorbe sale senza acqua: l’aumento della diuresi è un risultato integrato, non acqua che attraversa il segmento disegnato.",
-      "Durate d’azione e curve di potenza storiche differiscono fra testi e prodotti. Nessuna equivalenza di dose o dato numerico trasferito al modello.",
-      "La formula storica sull’ototossicità soltanto a dosi molto alte non è adottata: si conservano le avvertenze e le interazioni dei prodotti attuali.",
-      "Le indicazioni storiche, comprese quelle relative al danno renale acuto, non sono trasformate in raccomandazioni attuali.",
-      "Torasemide CHEMBL1148 ha una segnalazione veterinaria nel catalogo; la nuova sintesi riguarda un prodotto umano HPRA. Segnalazione non esclusiva, catalogo originale preservato.",
-      "Burinex: data del documento 05/01/2026 e revisione del testo dicembre 2024 distinte. Torasemide Azure autorizzata ma non commercializzata in Irlanda; Italia non verificata.",
-      "Rang PDF 567 contiene un paragrafo duplicato: pagina conteggiata una sola volta; testo non ripubblicato.",
-      "NICE: pagina aggiornata 03/09/2025, raccomandazione 1.9.1 datata 2003. Non attribuita una nuova evidenza del 2025 alla singola frase."
+      "Katzung PDF1256 usa una nomenclatura italiana sulfonamidica non concordante con le slide Serpe319–320: adottata forma reattiva/sulfenamide senza riprodurre formule chimiche.",
+      "Rang PDF581 riporta vie biliari per la cellula parietale: corretto in canalicoli secretori gastrici.",
+      "Peso della via diretta della gastrina diverso nei manuali: evidenziata la via ECL–istamina senza escludere altre componenti.",
+      "Percentuali storiche di soppressione acida divergenti: nessuna percentuale o equivalenza di dose trasferita al cinema.",
+      "Le indicazioni storiche su ranitidina, H. pylori, ulcera da stress e gravidanza non sono presentate come raccomandazioni attuali.",
+      "Non adottata la generalizzazione di interazioni con contraccettivi o di effetti del cibo su tutti i PPI; prodotto e formulazione restano distinti.",
+      "Inibizione covalente della pompa e recupero della secrezione dell’organo sono livelli diversi; emivita plasmatica non equivale a durata dell’effetto.",
+      "NICE CG184: aggiornamento pagina 18/10/2019, raccomandazioni 2004/2014; omeprazolo emc pagina 04/11/2026, revisione testo 02/06/2026.",
+      "IUPHAR restituisce una pagina di login: non dichiarata lettura diretta. NCBI Gene accesso diretto con verifica browser; soli metadati identificativi da risultati primari indicizzati, non lettura integrale.",
+      "Serpe306 usa una descrizione compressa del circuito colinergico e della gastroprotezione: non adottata come protezione totale da danno FANS.",
+      "Figura Katzung62-1 ripetuta nel frontespizio PDF9: controllata soltanto PDF1251, conteggiata una volta."
     ],
     "limitations": [
-      "Confronto mirato dei prodotti con NICE; non revisione sistematica o clinica indipendente.",
-      "Nessuna nuova pagina di Farmaco I/II o sbobina attribuita come letta; lacuna da colmare.",
-      "Piccoli valori nelle figure non validati; nessuna curva numerica riprodotta.",
-      "ESC 2026 incontrata nella ricerca ma non accessibile, non citata come letta.",
-      "Nessun PDF, figura o trascrizione originale pubblicata."
+      "Lettura per intervalli, non di libri o corsi interi.",
+      "Anno Serpe attribuito dal nome del file autorizzato; frontespizio conferma docente, non anno accademico.",
+      "Collino I/II: inventario automatico mirato senza pagine lette; nessuna nuova lettura attribuita a D’Avolio o alle sbobine.",
+      "Nessuna disponibilità italiana verificata, dose equivalente o nuovo profilo PK.",
+      "Confronto selettivo dei documenti, non revisione clinica indipendente.",
+      "Piccoli valori nelle figure non validati; nessuna figura o trascrizione originale pubblicata."
     ],
     "courseInventory": [
       {
@@ -142,15 +167,7 @@
         "fileName": "FarmacoII-Collino-lezioni-2026-27.pdf",
         "automaticExtractionOnly": true,
         "newPagesRead": [],
-        "note": "Nessun candidato trovato dalla ricerca mirata; non prova di assenza dell’argomento."
-      },
-      {
-        "id": "SI",
-        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
-        "fileName": "FarmacoI-Serpe-2025-26.pdf",
-        "automaticExtractionOnly": true,
-        "newPagesRead": [],
-        "note": "Nessun candidato trovato dalla ricerca mirata; non prova di assenza dell’argomento."
+        "note": "Ricerca automatica senza risultati mirati; non prova di assenza dell’argomento."
       },
       {
         "id": "CI",
@@ -158,81 +175,89 @@
         "fileName": "FarmacoI-Collino-2025-26.pdf",
         "automaticExtractionOnly": true,
         "newPagesRead": [],
-        "note": "Nessun candidato trovato dalla ricerca mirata; non prova di assenza dell’argomento."
+        "note": "Ricerca automatica senza risultati mirati; non prova di assenza dell’argomento."
       }
-    ]
+    ],
+    "officialReading": {
+      "famotidine": "RCP HPRA 7 pagine: §§4.1–4.5,4.8,5.1–5.2 e metadati; non nuova PK numerica.",
+      "omeprazole": "Sandoz/emc: §§4.1–4.5,4.8,5.1,10. Indicazioni e interazioni selezionate, non intera pagina come revisione clinica.",
+      "nice": "Titolo/date e raccomandazioni 1.4.2,1.5.1,1.6.2–1.6.9.",
+      "identityMetadata": "Risultati indicizzati NCBI Gene3274 HRH2 e495 ATP4A; ATP4B496. Nessuna struttura PDB assegnata."
+    }
   },
-  "limitations": [
-    "Selective product/guideline comparison, not independent clinical review.",
-    "Italian availability not verified.",
-    "No dose equivalence or quantitative urine prediction.",
-    "Figures inspected only for listed pages; small numerical labels not validated.",
-    "ESC 2026 guideline encountered in search but inaccessible; not used as read evidence."
-  ],
-  "news": {
-    "preserved": 15,
-    "lastReview": "2026-12-01",
-    "nextWeeklyReview": "2026-12-08",
-    "newNews": 0
-  },
-  "nextAction": "Commit candidate, exact-head CI, merge, main CI/deploy, online and public156→157 upgrade. Receipt156 remains authoritative until verified publication.",
-  "nextInterval": "Resume renal-loop; no second batch. No further source pages assigned before deduplication.",
-  "remaining": [
-    "Commit and candidate CI",
-    "Merge and main CI/deploy",
-    "Online verification and publication receipt"
-  ],
-  "branch": "codex/renal-loop",
-  "candidateVersion": "0.157.0",
-  "readingManifest": "data/renal-loop-reading.json",
-  "reviewManifest": "data/renal-loop-review.json",
+  "updatedAt": "2026-12-03T02:05:43.756379+00:00",
   "counts": {
     "identities": 4226,
-    "editorial": 143,
+    "editorial": 144,
     "productPKContexts": 92,
     "pkFields": 552,
-    "targetProfiles": 42,
+    "targetProfiles": 44,
     "chapters": 67,
-    "extendedChapters": 29,
-    "briefChapters": 38,
+    "extendedChapters": 30,
+    "briefChapters": 37,
     "news": 15,
-    "cinemaScenarios": 10,
-    "importedLabelsWithoutEditorial": 84
+    "cinemaScenarios": 11,
+    "importedLabelsWithoutEditorial": 83
   },
   "deliveryCounts": {
     "newIdentities": 0,
-    "newDrugSummaries": 2,
+    "newDrugSummaries": 1,
     "newPKContexts": 0,
-    "newTargetProfiles": 0,
+    "newTargetProfiles": 2,
     "expandedExistingChapters": 1,
     "newCinemaScenarios": 1,
     "newNews": 0,
+    "expandedDrugSummaries": 1,
     "newSections": 10,
     "newSelfChecks": 6,
     "newChapters": 0
   },
   "validation": {
-    "dataScripts": 74,
-    "causalContexts": 12,
-    "browserStates": 96,
-    "browserConfigurations": 8,
-    "drugConfigurations": 16,
-    "offline": true,
-    "actualMovement": true,
-    "real156To157Upgrade": true,
-    "previousKatpStates": 288,
-    "brandingConfigurations": 16
+    "dataValidators": 75,
+    "dataPass": true,
+    "preservation": true,
+    "localBrowser": true,
+    "localConfigurations": 8,
+    "localStates": 144,
+    "localDrugConfigurations": 16,
+    "localOffline": true,
+    "localUpgrade157To158": true,
+    "renalRegression": true,
+    "branding16Configurations": true,
+    "visualInspected": true,
+    "sourceOriginalsUnchanged": true,
+    "candidateCI": false,
+    "mainCI": false,
+    "deployed": false,
+    "onlineBrowser": false,
+    "publicUpgrade157To158": false,
+    "theoryRegression3Suites": true,
+    "releaseTailRegression3Suites": true
   },
-  "contentPreservation": {
-    "passed": true,
-    "previousSummaries": 141,
-    "expandedOnly": [],
-    "previousPK": 92,
-    "previousTargets": 42,
-    "previousChapters": 67,
-    "expandedOnlyChapter": "diuretici-elettroliti",
-    "fourPreviousSectionsPreserved": true,
-    "catalogUnchanged": true,
-    "newsUnchanged": true
-  }
+  "localTestNotes": [
+    "Primo controllo branding e primo avvio della regressione renale falliti durante prove concorrenti: causa non accertata. Ripetizioni sequenziali complete riuscite senza modifiche al codice; verificare anche CI e online.",
+    "Older local server18950 failed one dynamic app.js request during final release smoke check; cause not independently established. Same unweakened three suites passed on isolated server18951; original failure log retained."
+  ],
+  "headCommit": "91e214fbcf14a91e0f4ec129c9a81d6602b593fd",
+  "pullRequest": 153,
+  "pullRequestUrl": "https://github.com/eliseopeirano79-droid/ELIX/pull/153",
+  "ciFailures": [
+    {
+      "run": 47016884266,
+      "head": "505fc6d8d9eca9c2b92079ab3cb8e424a3e0d296",
+      "cause": "Three browser theory tests retained the old total 29 extended chapters. Actual30 matches the gastric expansion. Updated the global-count expectations only; chapter-specific counts and functional assertions preserved.",
+      "resolved": false,
+      "localCorrectionVerified": true
+    },
+    {
+      "run": 47017917351,
+      "head": "91e214fbcf14a91e0f4ec129c9a81d6602b593fd",
+      "cause": "Offline home browser test retained string143; rendered144 is the correct new summary total. Updated that expectation only. Gastric matrix and all preceding browser suites passed on this candidate.",
+      "resolved": false,
+      "localCorrectionVerified": true
+    }
+  ],
+  "maintenanceBacklog": [
+    "Centralize global catalog/chapter expectations in future test maintenance so a new summary or chapter does not require many duplicated count edits; do not broaden this content batch."
+  ]
 }
