@@ -1,8 +1,8 @@
 {
   "batch": "beta-selectivity",
-  "status": "ready_for_candidate_ci",
+  "status": "layout_correction_ready_for_ci",
   "startedAt": "2026-12-03T19:18:33.153591+00:00",
-  "baseCommit": "9c903c966b3ef8c03caeb28edac2e34a89caf8b2",
+  "baseCommit": "c9dfdd70137c5dc1e3f43528fb7cf1597584792e",
   "lastVerifiedRelease": "0.168.1",
   "published": false,
   "batchComplete": false,
@@ -1324,7 +1324,7 @@
     "Real public upgrade observer",
     "Post-deploy receipt"
   ],
-  "nextAction": "Commit, candidate CI and publication checks for beta-selectivity only",
+  "nextAction": "Verify scoped layout correction, exact CI, deploy and public update 0.169.0 to 0.169.1 before receipt",
   "weeklyNews": {
     "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
@@ -1334,8 +1334,8 @@
   "limits": [
     "Esmolol parent and hydrochloride already in catalog; upstream withdrawn flag is not an adjudicated market-status assertion. Verify current official product evidence and show the distinction without changing source catalog."
   ],
-  "branch": "codex/beta-selectivity",
-  "candidateVersion": "0.169.0",
+  "branch": "codex/beta-status-layout",
+  "candidateVersion": "0.169.1",
   "readingManifest": "data/beta-selectivity-reading.json",
   "reviewManifest": "data/beta-selectivity-review.json",
   "counts": {
@@ -1364,7 +1364,7 @@
     "onlineBrowser": false,
     "publicUpgrade": false
   },
-  "updatedAt": "2026-12-03T19:42:46.647328+00:00",
+  "updatedAt": "2026-12-03T20:13:41.213478+00:00",
   "verificationDetails": {
     "data": "All existing validation programs and beta-selectivity checks passed after final content and diagram adjustment",
     "browser": "160 states, 24 drug and 16 target configurations; offline, keyboard, reduced motion and actual movement passed after final diagram adjustment",
@@ -1378,6 +1378,10 @@
       "Old validation counts updated to 163 summaries and 41 extended chapters",
       "Seven membrane segments corrected in original drawing; fresh capture inspected and full browser matrix passed",
       "Private upgrade fixture initially requested an uninstalled legacy path offline; corrected to follow actual canonical redirect; separate legacy fallback browser checks passed"
-    ]
-  }
+    ],
+    "layoutCorrection": "Online visual review found esmolol source note split into three flex columns on mobile. Scoped prose layout correction is part of the same beta-selectivity delivery; no new content counts. Local 160-state browser matrix and real update passed; mobile screenshot inspected. Source link underlined for visibility."
+  },
+  "contentCandidateCommit": "f306464927d51c9e3115eeec95a1762d51b27cc6",
+  "contentMainCommit": "c9dfdd70137c5dc1e3f43528fb7cf1597584792e",
+  "contentPullRequest": 165
 }
