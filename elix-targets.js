@@ -1,5 +1,22 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
-export const ADDITIONAL_TARGETS = {
+export const ADDITIONAL_TARGETS = {"ADORA1":{
+  "id": "ADORA1",
+  "name": "A1 · recettore dell’adenosina",
+  "kind": "GPCR · recettore purinergico",
+  "tissue": "Nodo AV e altri tessuti; confronto didattico centrato sulla conduzione nodale",
+  "signal": [
+    "Adenosina extracellulare",
+    "A1 / ADORA1",
+    "Proteine Gi/o",
+    "cAMP ridotto e corrente K⁺ favorita",
+    "Modulazione della conduzione nodale"
+  ],
+  "mechanism": "A1 riconosce adenosina e si accoppia a proteine G inibitorie. Nel contesto nodale, segnalazione su adenilato ciclasi e canali ionici contribuisce al rallentamento della conduzione. Non è un canale del calcio e non esaurisce gli effetti degli altri recettori dell’adenosina.",
+  "insight": "Un effetto sul nodo AV può interrompere un circuito che lo richiede, senza eliminare un’aritmia atriale indipendente. Il contesto diagnostico in infusione e quello del bolo restano separati; FA preeccitata discussa nel capitolo.",
+  "chapter": "antiaritmici",
+  "source": "https://www.uniprot.org/uniprotkb/P30542/entry",
+  "reference": "UniProt P30542 · identità e accoppiamento verificati 03/12/2026; confronto nodale da letture delimitate"
+},
   "MME": {
     "id": "MME",
     "name": "Neprilisina · MME",

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "batch": "cardiac-excitability",
+  "version": "0.168.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-cardiac-batch.js": "a6574337372270347a3cd1df04e61c5a34187b6b90f029bdba5486bfee4a3197",
+    "elix-theory-cardiac.js": "6e28faf667602c6f547e11e9417877e8da230a9e55fce9a26d0c3d31ea9a08ea",
+    "elix-cardiac-explorer.js": "9b3c68070cf68002791ba35a72e4934c58262ea32c112c19950beaaa784892f3",
+    "elix-cardiac.css": "adcad647117dd0b103342d3e54d2b908debd4ec83e640fd6d5519ca9cc7caaa5"
+  },
+  "limits": [
+    "Nessuna lettura completa di libro, corso o lezione; nessuna revisione clinica indipendente.",
+    "FarmacoI Collino e Serpe: orientamento degli indici automatici già disponibili, non nuove letture complete. D’Avolio e sbobine Serpe non riletti in questo lotto.",
+    "OUP non accessibile integralmente: letti estratti indicizzati delle linee guida primarie, non intera guida o evidence review.",
+    "SmPC UK: non verifica di disponibilità o rimborsabilità italiane. Nessuna posologia, nuovo dato quantitativo PK o algoritmo terapeutico.",
+    "C2PDF208–212 fuori nucleo; PDF211 contiene solo numero nell’estrazione e non è stata controllata visivamente.",
+    "Deduplicazione iniziale511registri; pagine aggiuntive riconciliate dopo la lettura nel controllo dell’unione. Non deduplicazione semantica completa del corpus.",
+    "Curve schematiche senza calibrazione; SA e AV raggruppati soltanto per il contributo calcico nodale. Nessun ECG, modello atomico o previsione di proaritmia."
+  ],
+  "runtimeVerifiedAt": "2026-12-03T17:40:49.466875+00:00",
+  "localBrowser": {
+    "states": 320,
+    "drugConfigurations": 24,
+    "targetConfigurations": 32,
+    "offline": true,
+    "actualMovement": true
+  }
+}
