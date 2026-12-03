@@ -22,6 +22,6 @@
     "GINA2026: pagina PDF68/stampata67 letta dalla copia locale già disponibile; pagina ufficiale corrente verificata, download PDF web non riuscito. Non intera linea guida.",
     "Figure originali non ripubblicate. Nuovo laboratorio qualitativo, senza occupazione, pressione, frequenza, dose o previsione individuale."
   ],
-  "runtimeScope": "Local: 160 states, 24 drug and 16 target configurations; desktop/mobile, keyboard, reduced motion, actual movement and offline. Publication not yet verified.",
+  "runtimeScope": "Local: 160 states, 24 drug and 16 target configurations; desktop/mobile, keyboard, reduced motion, actual movement and offline. Publication not yet verified. Delayed catalog arrival preserves mode and step in beta, cardiac and natriuretic laboratories.",
   "layoutCorrection": "Regulatory note checked as continuous 13px prose with inline source link on mobile and desktop."
 }

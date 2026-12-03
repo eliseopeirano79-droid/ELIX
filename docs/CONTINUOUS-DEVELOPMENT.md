@@ -45,3 +45,5 @@ Dopo il completamento: scegliere un solo nucleo coerente ancora sintetico, previ
 ## Correzione nello stesso lotto
 
 La verifica visiva online di 0.169.0 ha rilevato la nota regolatoria dell’esmololo divisa in tre colonne dal layout flex. La candidata 0.169.1 applica al solo avviso un normale flusso di testo con collegamento incorporato e carattere di 13 px. Nessun nuovo contenuto o conteggio. Completare verifica locale, CI, deploy, controllo online e aggiornamento reale 0.169.0→0.169.1 prima della ricevuta; la ricevuta resta 0.168.1.
+
+La stessa correzione preserva le scelte nei laboratori beta, cardiaco e natriuretico quando il catalogo arriva dopo l’interazione. Il reset è stato riprodotto e la prova con caricamento ritardato ora conserva elemento, modalità e passaggio in tutti e tre.

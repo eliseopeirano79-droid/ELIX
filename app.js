@@ -388,7 +388,7 @@ receptorAtlas = createReceptorAtlas({drugs:DRUGS,refresh:render});
 home=()=>renderEliHome(evidenceAtlas?.homeSnapshot());
 
 // Catalog arrivals must not rebuild independent interactive scenes mid-exercise.
-evidenceAtlas = createEvidenceAtlas({refresh:()=>{const page=routeParts()[0];if(page!=='cinema'&&(page!=='receptors'||s.overlay)&&(page!=='lab'||!['joint-exposure','inhibitor-lifecycle','thyroid-synthesis'].includes(routeParts()[1])||s.overlay))render();}, legacyDrugs: DRUGS});
+evidenceAtlas = createEvidenceAtlas({refresh:()=>{const page=routeParts()[0];if(page!=='cinema'&&(page!=='receptors'||s.overlay)&&(page!=='lab'||!['joint-exposure','inhibitor-lifecycle','thyroid-synthesis','natriuretic-balance','cardiac-excitability','beta-selectivity'].includes(routeParts()[1])||s.overlay))render();}, legacyDrugs: DRUGS});
 render();
 // Install offline cache only in HTTP(S), never for file:// standalone.
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){
