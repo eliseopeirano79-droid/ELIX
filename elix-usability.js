@@ -120,8 +120,13 @@ export function installUsability(){
  if(typeof document==='undefined')return;
  installStructureObserver();
  if('serviceWorker' in navigator){
-  const hadController=Boolean(navigator.serviceWorker.controller);let shown=false;
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadController||shown)return;shown=true;showUpdateBanner();});
+  let hasBeenControlled=Boolean(navigator.serviceWorker.controller),shown=false;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{
+   if(!navigator.serviceWorker.controller)return;
+   // The first install is silent, but later updates in this same page are not.
+   if(!hasBeenControlled){hasBeenControlled=true;return;}
+   if(shown)return;shown=true;showUpdateBanner();
+  });
  }
  document.addEventListener('click',e=>{const b=e.target.closest?.('[data-structure-zoom]');if(b){e.preventDefault();openStructure(b);}});
  const update=()=>{let banner=document.getElementById('elix-offline');if(!navigator.onLine){if(!banner){banner=document.createElement('div');banner.id='elix-offline';banner.role='status';banner.textContent='Sei offline. Sono disponibili i contenuti già salvati; nuove fonti e modelli 3D richiedono la rete.';notificationStack().prepend(banner);}}else banner?.remove();};
