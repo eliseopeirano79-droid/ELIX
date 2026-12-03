@@ -205,6 +205,7 @@ export function createEvidenceAtlas({refresh,legacyDrugs}){
  <header class="ev-drug-hero"><div class="ev-drug-intro">${title(italianType(m.type),name(m),"Nome internazionale (EN): "+english(m))}
   <div class="ev-tags">${m.atc.map(a=>pill(a)).join("")}${m.withdrawn?pill("Ritiro storico segnalato · verificare il Paese","amber"):""}${m.veterinary?pill("Uso veterinario registrato · non necessariamente esclusivo"):""}${m.parent!==m.id?pill("Forma chimica correlata"):""}</div>
   <div class="ev-intro-state"><span class="ev-intro-dot" aria-hidden="true"></span>${esc(qualityNote)}</div>
+  ${['CHEMBL768','CHEMBL1201115'].includes(m.id)?'<p class="ev-intro-state" data-esmolol-status>Il flag storico di ritiro non stabilisce lo stato in ogni Paese. Una <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c1e3a64-0ef0-4071-ad6f-63ff8789b198" target="_blank" rel="noopener noreferrer">label US aggiornata il 28/10/2026</a> è disponibile; disponibilità italiana non verificata. Catalogo originale conservato.</p>':''}
   ${identityDetail}
   </div>${chemistry(m)}</header>
  ${drugSummary(m,d,l)}<div class="ev-sheet-actions"><button type="button" data-ev="expand-all">Apri tutte le sezioni</button><button type="button" data-ev="collapse-all">Richiudi tutto</button>${d&&d.quizAvailable!==false?`<a href="#/quiz/${encodeURIComponent(d.id)}">Allenati su questo farmaco →</a>`:""}</div>

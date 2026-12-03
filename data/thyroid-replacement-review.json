@@ -36,7 +36,7 @@
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
     "elix-targets.js": "6952517dc626ef18932db343d9acdc464e8d65159bce5235c546372d67eeab93",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "73989895b3a45b1e2604a9834a304116b69caad3ea172aed9c1cbff3a632483a"
+    "receptors.js": "ec21fd16235fd603354a73b6d288ae585cd440056cf78eb0de7eb11e9c0ccf3f"
   },
   "validation": {
     "dataScripts": 69,
@@ -217,6 +217,18 @@
         }
       ],
       "note": "Added A1 profile and cardiac navigation; historical thyroid targets, drugs, PK, theory and reading unchanged, structural preservation audit passed."
+    },
+    {
+      "batch": "beta-selectivity",
+      "checkedAt": "2026-12-03",
+      "changes": [
+        {
+          "file": "receptors.js",
+          "previous": "73989895b3a45b1e2604a9834a304116b69caad3ea172aed9c1cbff3a632483a",
+          "current": "ec21fd16235fd603354a73b6d288ae585cd440056cf78eb0de7eb11e9c0ccf3f"
+        }
+      ],
+      "note": "Added beta1/beta2 explanatory navigation only. Existing receptor definitions/PDB structures, thyroid content, PK and source readings unchanged; structural preservation audit passed."
     }
   ]
 }

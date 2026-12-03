@@ -1,31 +1,31 @@
 {
-  "batch": "cardiac-excitability",
-  "status": "update_notice_fix_locally_verified_pending_ci",
-  "startedAt": "2026-12-03T17:17:51.613492+00:00",
-  "baseCommit": "654a00ba35b002472e7147784cbed8265b21fb59",
-  "lastVerifiedRelease": "0.167.0",
+  "batch": "beta-selectivity",
+  "status": "ready_for_candidate_ci",
+  "startedAt": "2026-12-03T19:18:33.153591+00:00",
+  "baseCommit": "9c903c966b3ef8c03caeb28edac2e34a89caf8b2",
+  "lastVerifiedRelease": "0.168.1",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "Nodo, conduzione e ripolarizzazione: ampliare il capitolo antiaritmici, aggiungere la sintesi della flecainide già nel catalogo, distinguere adenosina in bolo dal precedente contesto diagnostico e collegare amiodarone a un laboratorio qualitativo originale.",
+  "scope": "β1/β2: same Gs signal with tissue-dependent responses; expand the brief beta-adrenergici chapter, create esmolol summary on existing identity and enrich propranolol/salbutamol, connecting an original receptor-to-tissue interactive comparison.",
   "countsBefore": {
     "identities": 4226,
-    "summaries": 161,
+    "summaries": 162,
     "pkContexts": 92,
     "pkFields": 552,
-    "targets": 54,
+    "targets": 55,
     "chapters": 68,
-    "extendedChapters": 39,
-    "briefChapters": 29,
+    "extendedChapters": 40,
+    "briefChapters": 28,
     "cinemaScenarios": 19,
     "news": 15,
     "labelWithoutEditorial": 81
   },
   "reading": {
     "schemaVersion": 1,
-    "batch": "cardiac-excitability",
-    "chapterId": "antiaritmici",
-    "status": "bounded_reading_and_editorial_reconciliation_completed",
+    "batch": "beta-selectivity",
+    "chapterId": "beta-adrenergici",
+    "status": "bounded_reading_and_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
     "sources": [
@@ -35,57 +35,43 @@
         "editionOrYear": "IX italiana 2014 / XII originale 2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "automaticTextInspected": [
-          272,
-          273,
-          274,
-          275,
-          278,
-          279,
-          280,
-          281,
-          287,
-          288,
-          289,
-          292
+          168,
+          169,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201
         ],
         "fullExtractedTextRead": [
-          272,
-          273,
-          274,
-          275,
-          278,
-          279,
-          280,
-          281,
-          287,
-          288,
-          289,
-          292
+          168,
+          169,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201
         ],
         "newlyReadPages": [
-          272,
-          273,
-          274,
-          275,
-          278,
-          279,
-          280,
-          281,
-          287,
-          288,
-          289,
-          292
+          196,
+          197,
+          198,
+          199,
+          200,
+          201
         ],
-        "reusedPages": [],
+        "reusedPages": [
+          168,
+          169
+        ],
         "visuallyCheckedPages": [
-          272,
-          275,
-          279,
-          281,
-          287
+          168,
+          197,
+          200
         ],
         "imageOnlyPagesReviewed": [],
-        "imageOnlyPagesNotReviewed": [],
         "allContentsRead": false
       },
       {
@@ -94,459 +80,1273 @@
         "editionOrYear": "VIII italiana 2016 / originale 2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "automaticTextInspected": [
-          390,
-          392,
-          408,
-          410,
-          411
+          284,
+          285,
+          292,
+          297,
+          298,
+          299,
+          300,
+          301
         ],
         "fullExtractedTextRead": [
-          390,
-          392,
-          408,
-          410,
-          411
+          284,
+          285,
+          292,
+          297,
+          298,
+          299,
+          300,
+          301
         ],
         "newlyReadPages": [
-          390,
-          392,
-          408,
-          410,
-          411
+          284,
+          285,
+          292,
+          297,
+          298,
+          299,
+          300,
+          301
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          392,
-          408,
-          411
+          284,
+          300
         ],
         "imageOnlyPagesReviewed": [],
-        "imageOnlyPagesNotReviewed": [],
+        "allContentsRead": false
+      },
+      {
+        "id": "C1",
+        "title": "Massimo Collino · slide Farmacologia I",
+        "editionOrYear": "2025–26; PDF633/636, stampate631/634 di934",
+        "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+        "automaticTextInspected": [
+          633,
+          636
+        ],
+        "fullExtractedTextRead": [
+          633,
+          636
+        ],
+        "newlyReadPages": [],
+        "reusedPages": [
+          633,
+          636
+        ],
+        "visuallyCheckedPages": [],
+        "imageOnlyPagesReviewed": [],
+        "allContentsRead": false
+      },
+      {
+        "id": "S1",
+        "title": "Luigi Serpe · slide Farmacologia I",
+        "editionOrYear": "2025–26; PDF115–117, stampate113–115 di566",
+        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+        "automaticTextInspected": [
+          115,
+          116,
+          117
+        ],
+        "fullExtractedTextRead": [],
+        "newlyReadPages": [],
+        "reusedPages": [],
+        "visuallyCheckedPages": [
+          115,
+          116,
+          117
+        ],
+        "imageOnlyPagesReviewed": [
+          115,
+          116,
+          117
+        ],
         "allContentsRead": false
       },
       {
         "id": "C2",
-        "title": "Massimo Collino · Farmacologia II",
-        "editionOrYear": "Raccolta 2026–27; data del contenitore distinta dalle figure e dalle lezioni",
+        "title": "Massimo Collino · slide Farmacologia II",
+        "editionOrYear": "Raccolta2026–27; data del contenitore distinta dalle lezioni",
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
         "automaticTextInspected": [
-          208,
-          209,
-          210,
-          211,
-          212,
-          219,
-          220,
-          221,
-          222,
-          223,
-          224,
-          225,
-          226,
-          230,
-          231,
-          232,
-          233,
-          234,
-          235
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
         ],
         "fullExtractedTextRead": [
-          208,
-          209,
-          210,
-          212,
-          219,
-          220,
-          222,
-          223,
-          224,
-          225,
-          226,
-          230,
-          231,
-          232,
-          233,
-          235
+          14,
+          16,
+          17,
+          20,
+          21,
+          22
         ],
         "newlyReadPages": [
-          208,
-          209,
-          210,
-          212,
-          219,
-          220,
-          222,
-          223,
-          224,
-          225,
-          226,
-          230,
-          231,
-          232,
-          233,
-          235
+          14,
+          16,
+          17,
+          20,
+          21,
+          22
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          219,
-          220,
-          221,
-          222,
-          224,
-          230,
-          231,
-          233,
-          234,
-          235
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
         ],
         "imageOnlyPagesReviewed": [
-          221,
-          234
-        ],
-        "imageOnlyPagesNotReviewed": [
-          211
+          15,
+          18,
+          19
         ],
         "allContentsRead": false
       },
       {
         "id": "FII",
-        "title": "Massimo Collino · sbobine Farmacologia II",
-        "editionOrYear": "Lezione 4 del 04/11/2025: PDF82–83, interne16–17; lezione5 del05/11/2025: PDF84–86, interne1–3",
+        "title": "Massimo Collino · sbobina Farmacologia II",
+        "editionOrYear": "Lezione3 del31/10/2025; PDF54–58, interne5–9",
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "automaticTextInspected": [
-          82,
-          83,
-          84,
-          85,
-          86
+          54,
+          55,
+          56,
+          57,
+          58
         ],
         "fullExtractedTextRead": [
-          82,
-          83,
-          84,
-          85,
-          86
+          54,
+          55,
+          56,
+          57,
+          58
         ],
         "newlyReadPages": [
-          82,
-          83
+          54,
+          55,
+          56,
+          57,
+          58
         ],
-        "reusedPages": [
-          84,
-          85,
-          86
-        ],
+        "reusedPages": [],
         "visuallyCheckedPages": [
-          82,
-          83
+          54,
+          55
         ],
         "imageOnlyPagesReviewed": [],
-        "imageOnlyPagesNotReviewed": [],
         "allContentsRead": false
       }
     ],
-    "fullExtractedTextPages": 38,
-    "newFullExtractedTextPages": 35,
-    "newTopicTextPages": 31,
-    "imageOnlyTopicPagesReviewed": 2,
-    "reusedTextPages": 3,
-    "visuallyCheckedPageCount": 20,
+    "deduplication": {
+      "manifestsChecked": 513,
+      "selected": {
+        "K": [
+          168,
+          169,
+          196,
+          197,
+          198,
+          199,
+          200,
+          201
+        ],
+        "R": [
+          284,
+          285,
+          292,
+          297,
+          298,
+          299,
+          300,
+          301
+        ],
+        "C1": [
+          633,
+          636
+        ],
+        "S1": [
+          115,
+          116,
+          117
+        ],
+        "C2": [
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "FII": [
+          54,
+          55,
+          56,
+          57,
+          58
+        ]
+      },
+      "priorEvidence": [
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "work/ELIX-branding/data/asma-e-broncodilatatori-reading.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-686-690-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "textReadNow",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedNow",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-636-640-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-661-665-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-641-645-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-656-660-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-646-650-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-666-670-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-681-685-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-676-680-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-651-655-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            636
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "newlyReadTextPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-671-675-2026-11-05/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-631-635-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "textReadNow",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-631-635-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "visuallyCheckedNow",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-631-635-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "newPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-631-635-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "pdfPagesRead",
+          "pages": [
+            633
+          ]
+        },
+        {
+          "manifest": "outputs/ELIX-course-631-635-2026-11-04/reading-ledger.json",
+          "source": "C1",
+          "field": "readButNotIntegratedPdfPages",
+          "pages": [
+            633
+          ]
+        }
+      ],
+      "timing": "Before full selected page reading",
+      "limits": "Exact source hash and structured numeric reading arrays; prose-only intervals and duplicate copies require additional reconciliation. Not semantic deduplication of entire corpus.",
+      "manualPriorReading": [
+        {
+          "source": "K",
+          "pages": [
+            168,
+            169
+          ],
+          "manifest": "data/mirabegron-reading.json",
+          "mode": "books.pdfPages with explicit complete extracted text readMode"
+        },
+        {
+          "source": "C1",
+          "pages": [
+            633,
+            636
+          ],
+          "manifest": "data/asma-e-broncodilatatori-reading.json",
+          "mode": "Historical arrays in cumulative ledger; reuse"
+        }
+      ]
+    },
+    "fullExtractedTextPages": 29,
+    "newFullExtractedTextPages": 25,
+    "reusedTextPages": 4,
+    "visuallyCheckedPageCount": 19,
+    "imageOnlyTopicPagesReviewed": 6,
+    "outOfScopeOrMixedPages": {
+      "R": [
+        297
+      ],
+      "FII": [
+        54
+      ]
+    },
     "metadataHeaderOnly": [
       {
         "source": "FII",
-        "pdfPage": 67,
-        "scope": "Prime650caratteri per data/docente; non pagina completa"
-      }
-    ],
-    "outOfScopePages": {
-      "C2": [
-        208,
-        209,
-        210,
-        211,
-        212
-      ]
-    },
-    "deduplication": {
-      "initial": {
-        "manifestsChecked": 511,
-        "selected": {
-          "K": [
-            272,
-            273,
-            274,
-            275,
-            278,
-            279,
-            280,
-            281,
-            288,
-            289,
-            292
-          ],
-          "R": [
-            390,
-            392,
-            408,
-            410,
-            411
-          ],
-          "C2": [
-            208,
-            209,
-            210,
-            211,
-            212,
-            220,
-            221,
-            222,
-            230,
-            231,
-            232
-          ],
-          "FII": [
-            82,
-            83,
-            84,
-            85,
-            86
-          ]
-        },
-        "priorEvidence": {
-          "K": [],
-          "R": [],
-          "C2": [],
-          "FII": [
-            {
-              "manifest": "work/ELIX-branding/data/natriuretic-balance-reading.json",
-              "field": "fullExtractedTextRead",
-              "pages": [
-                84
-              ]
-            },
-            {
-              "manifest": "work/ELIX-branding/data/natriuretic-balance-reading.json",
-              "field": "newlyReadPages",
-              "pages": [
-                84
-              ]
-            },
-            {
-              "manifest": "outputs/ELIX-natriuretic-balance-2026-12-03/checkpoint.json",
-              "field": "fullExtractedTextRead",
-              "pages": [
-                84
-              ]
-            },
-            {
-              "manifest": "outputs/ELIX-natriuretic-balance-2026-12-03/checkpoint.json",
-              "field": "newlyReadPages",
-              "pages": [
-                84
-              ]
-            }
-          ]
-        },
-        "limits": "Exact hash and structured numeric reading arrays; separate duplicate copies and historical prose intervals reviewed separately."
-      },
-      "postReadUnionReport": "Private checkpoint: deduplication-union-review.json",
-      "mappedCopyReuse": [
-        {
-          "source": "FII",
-          "page": 85,
-          "priorSource": "CII5",
-          "priorPage": 2,
-          "normalizedSimilarity": 0.9897330595482546
-        },
-        {
-          "source": "FII",
-          "page": 86,
-          "priorSource": "CII5",
-          "priorPage": 3,
-          "normalizedSimilarity": 0.9928603302097277
-        }
-      ],
-      "mappedCopyNote": "FII85–86 corrispondono quasi integralmente a CII5PDF2–3 già letti e visti; similarità normalizzata0.9897/0.9929, trattati come riuso. Non deduplicazione pixel per pixel."
-    },
-    "officialSources": [
-      {
-        "id": "cardiac-flec",
-        "url": "https://www.medicines.org.uk/emc/product/3086/smpc",
-        "sourceVersion": "Testo12/06/2026;emc18/06/2026",
-        "scope": "4.1,4.3–4.5,5.1",
-        "checkedAt": "2026-12-03",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "cardiac-ado",
-        "url": "https://www.medicines.org.uk/emc/product/3337/smpc",
-        "sourceVersion": "Testo18/02/2026;emc05/03/2026",
-        "scope": "4.1–4.5 e5.1; nessuna dose trasferita",
-        "checkedAt": "2026-12-03",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "cardiac-amio",
-        "url": "https://www.medicines.org.uk/emc/product/101141/smpc",
-        "sourceVersion": "Testo07/10/2026;emc14/10/2026",
-        "scope": "4.3–4.4,5.1–5.2 selezionati",
-        "checkedAt": "2026-12-03",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "cardiac-esc-svt",
-        "url": "https://doi.org/10.1093/eurheartj/ehz467",
-        "sourceVersion": "2019",
-        "scope": "Estratti9.1.2/11.3.10.1",
-        "checkedAt": "2026-12-03",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "cardiac-esc-af",
-        "url": "https://academic.oup.com/eurheartj/article/45/36/3314/7738779",
-        "sourceVersion": "2024",
-        "scope": "Estratti cardioversione farmacologica e selezione del contesto",
-        "checkedAt": "2026-12-03",
-        "fullDocumentRead": false
+        "pdfPages": [
+          49,
+          50,
+          51
+        ],
+        "scope": "Primi650caratteri per data/docente; non pagine complete"
       }
     ],
     "conflicts": [
       {
-        "source": "K279",
-        "finding": "Didascalia con blocco bidirezionale, corpo e schema con blocco unidirezionale",
-        "resolution": "Descritto il rientro con blocco unidirezionale; figura non riprodotta."
+        "source": "FII56",
+        "finding": "Selettività come saturazione completa di β1 prima di β2; bronchocostrizione da attivazione β2.",
+        "resolution": "Preferenza relativa; il blocco riduce il sostegno broncodilatatore β2, non lo attiva."
       },
       {
-        "source": "K287",
-        "finding": "Flecainide descritta come priva di effetto sul QT",
-        "resolution": "SmPC corrente distingue QRS, QT e JT; evitata affermazione assoluta."
+        "source": "FII56",
+        "finding": "Tutti i segnali di ipoglicemia inclusa sudorazione sembrano mascherati.",
+        "resolution": "Distinti tachicardia attenuata e altri segnali che possono persistere; SmPC esmololo UK."
       },
       {
-        "source": "R392",
-        "finding": "Fase0 descritta come assente nelle cellule nodali",
-        "resolution": "Distinta la salita calcica dall’assenza di salita rapida sodica."
+        "source": "FII55–56 / K197 / C217",
+        "finding": "Esperimento con adrenalina prima e dopo propranololo interpretato come effetto pressorio della prima dose.",
+        "resolution": "Preservata la distinzione fra provocazione sperimentale animale e terapia clinica; figura ripetuta non nuova figura originale."
       },
       {
-        "source": "R408",
-        "finding": "Ipercalcemia elencata in relazione a QT/TdP",
-        "resolution": "Non trasferita la lista; nessuna nuova regola elettrolitica derivata."
+        "source": "FII57",
+        "finding": "Spiegazione del tremore esplicitamente aggiunta da ChatGPT nella sbobina.",
+        "resolution": "Esclusa come evidenza del docente o del libro."
       },
       {
-        "source": "FII83",
-        "finding": "Ivabradina descritta come interazione con cAMP",
-        "resolution": "HCN è il bersaglio del farmaco; cAMP modulatore fisiologico distinto."
+        "source": "FII58",
+        "finding": "Propranololo descritto come mai usato per ipertensione e unico farmaco per emangiomi.",
+        "resolution": "Non trasferite affermazioni assolute; SmPC UK mantiene ipertensione, diversa dalla posizione in linee guida."
       },
       {
-        "source": "C2 230/FII84",
-        "finding": "ClasseIc senza variazioni di refrattarietà, legame limitato allo stato inattivo",
-        "resolution": "Separati APD, recupero dal blocco e refrattarietà; evitati stato esclusivo e assenza assoluta di effetto."
+        "source": "R299",
+        "finding": "Adrenalina definita ipoglicemizzante nel contesto della controregolazione.",
+        "resolution": "Refuso non trasferito."
       },
       {
-        "source": "C2 231",
-        "finding": "cAMP fosforila PKA e tutte le azioni HCN passano per PKA",
-        "resolution": "cAMP attiva PKA; modulazione diretta HCN distinta."
+        "source": "R300–301",
+        "finding": "Ipotesi di beta-bloccanti nell’asma.",
+        "resolution": "Non presentata come raccomandazione; GINA2026 limita la decisione a contesti selezionati e supervisione specialistica."
       },
       {
-        "source": "C2 222/FII82",
-        "finding": "Sotalolo selettivo e scarso significato clinico della classificazione",
-        "resolution": "Riconosciuta attività beta-bloccante; classificazione utile ma insufficiente per prescrivere."
+        "source": "R298 / K201",
+        "finding": "Superiorità generale o sicurezza ricavata da generazione o breve durata.",
+        "resolution": "Nessuna graduatoria automatica; durata breve non annulla bradicardia, ipotensione o broncospasmo."
       },
       {
-        "source": "C2 234",
-        "finding": "Intervallo di emivita stampato15–14giorni con media58",
-        "resolution": "Errore materiale non corretto per intuito; nessun valore nuovo trasferito, PK precedente conservato."
+        "source": "C222",
+        "finding": "Testo estratto contiene ulteriori righe rispetto alla tabella effettivamente visibile nel PDF.",
+        "resolution": "Non attribuite al contenuto visibile le righe nascoste; nessuna graduatoria basata sulle generazioni."
       },
       {
-        "source": "C2 219/220",
-        "finding": "Diagramma cardiaco unico accostato all’ECG",
-        "resolution": "Cellula nodale separata dal miocita; curve originali non calibrate e non ECG."
+        "source": "S1116",
+        "finding": "Alcuni esempi in fondo alla figura risultano tagliati.",
+        "resolution": "Utilizzata solo distinzione visibile agonismo diretto/indiretto; dettagli illeggibili esclusi."
       },
       {
-        "source": "C2 223",
-        "finding": "Indicazione ivabradina semplificata a un solo scenario",
-        "resolution": "Nessuna nuova indicazione clinica derivata dalla slide."
+        "source": "C1636",
+        "finding": "Schema storico LABA può essere letto fuori dal contesto antinfiammatorio.",
+        "resolution": "Nessuna raccomandazione di monoterapia LABA/SABA; rinvio al capitolo asma."
       },
       {
-        "source": "FII85–86",
-        "finding": "Beneficio/tossicità ricavati direttamente dal numero di canali; PK media assoluta",
-        "resolution": "Meccanismo, esito clinico e tossicità extracardiaca distinti; nessun nuovo valorePK."
-      },
-      {
-        "source": "FII82 e C2 220/222",
-        "finding": "Due diagrammi già ripetuti in slide e sbobina",
-        "resolution": "Riconosciuti come riuso grafico, non nuove figure lette o pubblicabili."
+        "source": "Catalogo CHEMBL768/1201115",
+        "finding": "Flag withdrawn storico presente, label statunitense esmololo aggiornata28/10/2026.",
+        "resolution": "Catalogo originale conservato; nota specifica visibile; non certificata disponibilità italiana."
       }
     ],
     "gaps": [
-      "Nessuna lettura completa di libro, corso o lezione; nessuna revisione clinica indipendente.",
-      "FarmacoI Collino e Serpe: orientamento degli indici automatici già disponibili, non nuove letture complete. D’Avolio e sbobine Serpe non riletti in questo lotto.",
-      "OUP non accessibile integralmente: letti estratti indicizzati delle linee guida primarie, non intera guida o evidence review.",
-      "SmPC UK: non verifica di disponibilità o rimborsabilità italiane. Nessuna posologia, nuovo dato quantitativo PK o algoritmo terapeutico.",
-      "C2PDF208–212 fuori nucleo; PDF211 contiene solo numero nell’estrazione e non è stata controllata visivamente.",
-      "Deduplicazione iniziale511registri; pagine aggiuntive riconciliate dopo la lettura nel controllo dell’unione. Non deduplicazione semantica completa del corpus.",
-      "Curve schematiche senza calibrazione; SA e AV raggruppati soltanto per il contributo calcico nodale. Nessun ECG, modello atomico o previsione di proaritmia."
+      "Nessun libro, corso o lezione interamente letto; nessuna revisione clinica indipendente.",
+      "D’Avolio e sbobine Serpe non riletti in questo lotto; Serpe è rappresentato dalle sole slide indicate.",
+      "Annotazioni manoscritte Rang escluse come fonte del libro. R297 e gran parte di FII54 fuori nucleo beta.",
+      "Deduplicazione per hash e registri strutturati, integrata manualmente per K168–169; non verifica semantica integrale.",
+      "C1 figure riutilizzate da lettura precedente; nessun nuovo controllo visivo in questo lotto.",
+      "Documenti US/UK non attestano disponibilità, autorizzazioni o rimborso in Italia. Nessuna dose o nuova PK quantitativa.",
+      "GINA2026: pagina PDF68/stampata67 letta dalla copia locale già disponibile; pagina ufficiale corrente verificata, download PDF web non riuscito. Non intera linea guida.",
+      "Figure originali non ripubblicate. Nuovo laboratorio qualitativo, senza occupazione, pressione, frequenza, dose o previsione individuale."
     ],
     "newIdentities": 0,
     "newDrugSummaries": [
-      "flecainide"
+      "esmololo"
     ],
     "expandedDrugSummaries": [
-      "adenosina",
-      "amiodarone"
+      "propranololo",
+      "salbutamolo"
     ],
     "newPKProfiles": 0,
-    "newTargetProfiles": [
-      "ADORA1"
+    "newTargetProfiles": [],
+    "expandedTargetProfiles": [
+      "ADRB1",
+      "ADRB2"
     ],
     "expandedChapters": [
-      "antiaritmici"
+      "beta-adrenergici"
     ],
     "newChapters": [],
     "newLabs": [
-      "cardiac-excitability"
+      "beta-selectivity"
     ],
     "newNews": 0,
-    "identityReview": {
-      "flecainide": "Identità catalogo CHEMBL652/C01BC04 esistente; nessuna nuova identità aggiunta.",
-      "ADORA1": "UniProt P30542 umano; identità e accoppiamento G verificati nel record ufficiale, non intero record strutturale."
-    }
+    "officialSources": [
+      {
+        "id": "beta-esmolol-us",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c1e3a64-0ef0-4071-ad6f-63ff8789b198",
+        "sourceVersion": "Label aggiornata28/10/2026; revisione stampata06/2025",
+        "scope": "1,4,5.5–5.6,12.1–12.3 selezionati",
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "beta-esmolol-uk",
+        "url": "https://www.medicines.org.uk/emc/product/3057/smpc",
+        "sourceVersion": "Testo20/08/2020; pagina corrente controllata",
+        "scope": "4.1,4.3–4.4,5.1 selezionati",
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "beta-propranolol",
+        "url": "https://www.medicines.org.uk/emc/product/100087/smpc",
+        "sourceVersion": "Testo18/03/2026; emc07/04/2026",
+        "scope": "4.1,4.3–4.5,5.1 selezionati",
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "beta-salbutamol",
+        "url": "https://www.medicines.org.uk/emc/product/850/smpc",
+        "sourceVersion": "Testo11/09/2026; emc16/09/2026",
+        "scope": "4.1,4.4–4.5,4.8,5.1 selezionati",
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "beta-gina",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/",
+        "sourceVersion": "2026",
+        "scope": "PDF68/stampata67: solo paragrafo beta-bloccanti impiegato nel capitolo; pagina estratta letta integralmente",
+        "sha256": "33d0453df2d6d49be525a93ae547f71943e9af4f138ab44b9e5eaa765a04b445",
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false
+      }
+    ]
+  },
+  "plannedDelta": {
+    "newIdentities": 0,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 2,
+    "newPKProfiles": 0,
+    "newTargetProfiles": 0,
+    "expandedTargetProfiles": 2,
+    "expandedChapters": 1,
+    "newChapters": 0,
+    "newLabs": 1,
+    "newNews": 0
   },
   "remaining": [
-    "Verifica correzione avviso, CI e pubblicazione0.168.1",
-    "Verifica pubblica168→168.1 e ricevuta finale"
+    "Commit and candidate CI",
+    "Merge and main CI",
+    "Completed deploy",
+    "Online files and browser checks",
+    "Real public upgrade observer",
+    "Post-deploy receipt"
   ],
+  "nextAction": "Commit, candidate CI and publication checks for beta-selectivity only",
   "weeklyNews": {
     "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
     "count": 15,
     "newNews": 0
   },
-  "nextAction": "Complete this batch; do not start a second topic. Publication receipt remains verified0.167.",
-  "candidateVersion": "0.168.1",
-  "branch": "codex/cardiac-update-notice",
-  "readingManifest": "data/cardiac-excitability-reading.json",
-  "reviewManifest": "data/cardiac-excitability-review.json",
-  "plannedDelta": {
-    "newIdentities": 0,
-    "newDrugSummaries": 1,
-    "expandedDrugSummaries": 2,
-    "newPKProfiles": 0,
-    "newTargetProfiles": 1,
-    "expandedChapters": 1,
-    "newChapters": 0,
-    "newLabs": 1,
-    "newCinema": 0,
-    "newNews": 0
-  },
+  "limits": [
+    "Esmolol parent and hydrochloride already in catalog; upstream withdrawn flag is not an adjudicated market-status assertion. Verify current official product evidence and show the distinction without changing source catalog."
+  ],
+  "branch": "codex/beta-selectivity",
+  "candidateVersion": "0.169.0",
+  "readingManifest": "data/beta-selectivity-reading.json",
+  "reviewManifest": "data/beta-selectivity-review.json",
   "counts": {
     "identities": 4226,
-    "summaries": 162,
+    "summaries": 163,
     "pkContexts": 92,
     "pkFields": 552,
     "targets": 55,
     "chapters": 68,
-    "extendedChapters": 40,
-    "briefChapters": 28,
+    "extendedChapters": 41,
+    "briefChapters": 27,
     "cinemaScenarios": 19,
     "news": 15,
     "labelWithoutEditorial": 81
@@ -562,27 +1362,22 @@
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade": false,
-    "dataPrograms": 85,
-    "branding": true,
-    "previousLabRegression": true
+    "publicUpgrade": false
   },
-  "updatedAt": "2026-12-03T18:20:49.919581+00:00",
-  "updateNoticeFix": {
-    "firstLongHeldPublicAttempt": "167→168: banner timeout180s, cause not established; error preserved",
-    "controlledPublicReplay": "Passed167→168 with verified old files seeded and current files fetched online; saved data and offline retained",
-    "reproducedDefect": "First installation without reloading ignored the next activated worker; fixed by remembering first controller acquisition",
-    "contentDelta": 0,
-    "firstSessionRegressionBefore": {
-      "secondWorkerActivated": true,
-      "bannerCount": 0
-    },
-    "firstSessionRegressionAfter": {
-      "secondWorkerActivated": true,
-      "bannerCount": 1
-    },
-    "bannerMatrixPassed": true,
-    "bannerConfigurations": 32,
-    "localUpgrade168To1681": true
+  "updatedAt": "2026-12-03T19:42:46.647328+00:00",
+  "verificationDetails": {
+    "data": "All existing validation programs and beta-selectivity checks passed after final content and diagram adjustment",
+    "browser": "160 states, 24 drug and 16 target configurations; offline, keyboard, reduced motion and actual movement passed after final diagram adjustment",
+    "branding": "16 desktop/mobile theme configurations; canonical and legacy links, saved data and offline passed",
+    "previousCardiac": "320 states and original links passed",
+    "upgrade": "0.168.1 to 0.169.0: canonical route and both legacy entry routes passed, following their actual redirect; saved favorites, progress, theme and offline passed",
+    "preservation": "162 previous summaries conserved (2 expanded); 67 other chapters, 92 PK contexts, target definitions/PDB, catalog and news preserved",
+    "originals": "Six source PDF hashes unchanged",
+    "issuesCorrected": [
+      "Drug-to-lab allowlist initially missing beta-selectivity; fixed and rerun passed",
+      "Old validation counts updated to 163 summaries and 41 extended chapters",
+      "Seven membrane segments corrected in original drawing; fresh capture inspected and full browser matrix passed",
+      "Private upgrade fixture initially requested an uninstalled legacy path offline; corrected to follow actual canonical redirect; separate legacy fallback browser checks passed"
+    ]
   }
 }
