@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "batch": "microtubule-dynamics",
+  "chapterId": "oncologia-citotossici",
+  "status": "bounded_reading_and_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrYear": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "automaticTextInspected": [
+        1085,
+        1086,
+        1087,
+        1088,
+        1093,
+        1094,
+        1095,
+        1096,
+        1097,
+        1098,
+        1099,
+        1100,
+        1101
+      ],
+      "fullExtractedTextRead": [
+        1085,
+        1086,
+        1087,
+        1088,
+        1093,
+        1094,
+        1095,
+        1096,
+        1097,
+        1098,
+        1099,
+        1100,
+        1101
+      ],
+      "newlyReadPages": [
+        1085,
+        1086,
+        1087,
+        1088,
+        1093,
+        1094,
+        1095,
+        1096,
+        1097,
+        1098,
+        1099,
+        1100,
+        1101
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        1085,
+        1086,
+        1100
+      ],
+      "printedPages": "1065–1068,1073–1081",
+      "allContentsRead": false
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrYear": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "automaticTextInspected": [
+        1025,
+        1026,
+        1027,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036
+      ],
+      "fullExtractedTextRead": [
+        1025,
+        1026,
+        1027,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036
+      ],
+      "newlyReadPages": [
+        1025,
+        1026,
+        1027,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        1032,
+        1035
+      ],
+      "printedPages": "Numerazione stampata non identificata nelle pagine selezionate",
+      "allContentsRead": false
+    },
+    {
+      "id": "FII",
+      "title": "Loredana Serpe · Farmacologia II",
+      "editionOrYear": "Lezione 2 del 29/10/2025; PDF34 riusa un paragrafo della sbobina 2024–25",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "automaticTextInspected": [
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        46,
+        47,
+        48
+      ],
+      "fullExtractedTextRead": [
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        46,
+        47,
+        48
+      ],
+      "newlyReadPages": [
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        46,
+        47,
+        48
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        28,
+        33,
+        35,
+        36,
+        37,
+        47,
+        48
+      ],
+      "printedPages": "1,5–10,19–21",
+      "allContentsRead": false
+    }
+  ],
+  "inventoryOnly": [
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "fullTextRead": false,
+      "note": "Ricerca nel testo automatico senza corrispondenze centrali; non prova assenza di contenuto nelle figure."
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "fullTextRead": false,
+      "note": "Ricerca nel testo automatico senza corrispondenze centrali; non prova assenza di contenuto nelle figure."
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "fullTextRead": false,
+      "note": "Ricerca nel testo automatico senza corrispondenze centrali; non prova assenza di contenuto nelle figure."
+    }
+  ],
+  "deduplication": {
+    "structuredManifestsChecked": 293,
+    "priorMatchingSelectedPages": [],
+    "limit": "Confronto identificatori/hash e campi pagina, non deduplicazione semantica integrale."
+  },
+  "counts": {
+    "selectedPages": 32,
+    "fullExtractedTextRead": 32,
+    "visuallyChecked": 12,
+    "wholeBooksOrCourses": 0
+  },
+  "conflicts": [
+    {
+      "source": "K1085;FII34–35",
+      "finding": "Il log-kill deriva da modelli storici; FII34 dichiara riuso della sbobina 2024–25.",
+      "resolution": "Spiegazione concettuale senza curve di guarigione, calendari universali o dosi; illustrazioni correlate non contate come prove indipendenti."
+    },
+    {
+      "source": "K1086",
+      "finding": "Percentuali delle fasi del ciclo illustrative.",
+      "resolution": "Nessuna durata o percentuale trasferita al paziente."
+    },
+    {
+      "source": "K1100;R1035–36",
+      "finding": "Tabelle di tossicità o frase solo durante mitosi possono suggerire sicurezza globale o assenza di effetti neuronali.",
+      "resolution": "Distinte tossicità midollare, neurologica e funzioni in interfase; avvertenza IV vincristina da SmPC corrente."
+    },
+    {
+      "source": "FII36",
+      "finding": "Grafico metotrexato con leucovorina; testo più generico.",
+      "resolution": "Non presentare metotrexato come universalmente poco mielotossico; escluse indicazioni generali a partire basso e aumentare."
+    },
+    {
+      "source": "FII37",
+      "finding": "MESNA accanto a necrosi da stravaso nella tabella.",
+      "resolution": "Tabella e protocolli di salvataggio non riprodotti; tema fuori dal nucleo verificato."
+    },
+    {
+      "source": "K1101;FII48;EMA Abraxane §4.4",
+      "finding": "Fonti didattiche suggeriscono assenza/eliminazione di ipersensibilità per nab-paclitaxel.",
+      "resolution": "Corretto: sono possibili reazioni gravi anche fatali; formulazioni non sostituibili automaticamente."
+    },
+    {
+      "source": "FII47;EMA §5.1",
+      "finding": "Schema gp60/SPARC può sembrare prova di selettività tumorale universale.",
+      "resolution": "Ipotesi di trasporto, non previsione di risposta individuale; figura originale non pubblicata."
+    },
+    {
+      "source": "FII48;K1094",
+      "finding": "Asparaginasi e timing di salvataggio con glucarpidasi: passaggi fuori dal nucleo e non riconciliati.",
+      "resolution": "Non integrati; nessuna raccomandazione tratta da questi passaggi."
+    },
+    {
+      "source": "S1 frontespizio;FII28",
+      "finding": "Identità docente Loredana Serpe.",
+      "resolution": "Usato nome verificato nel presente registro; vecchi registri che riportano Luigi richiedono correzione di metadati separata."
+    }
+  ],
+  "limits": [
+    "Nessun libro, corso o intera lezione dichiarato letto.",
+    "Collino e D’Avolio non riletti in questo lotto; altre slide solo inventario.",
+    "Nessun PDF, trascrizione o figura di fonte pubblicati.",
+    "Sintesi didattica originale, non revisione clinica indipendente."
+  ],
+  "newIdentities": [],
+  "newDrugSummaries": [
+    "paclitaxel",
+    "vincristina"
+  ],
+  "newPKProfiles": [],
+  "newTargetProfiles": [],
+  "newChapters": [],
+  "expandedChapters": [
+    "oncologia-citotossici"
+  ]
+}

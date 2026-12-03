@@ -8,42 +8,38 @@ Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news, coll
 
 ## Ultima pubblicazione verificata
 
-0.168.1, cardiac-excitability, commit 9c903c966b3ef8c03caeb28edac2e34a89caf8b2, PR 163 e 164. Ricevuta post-deploy 03/12/2026: CI candidato/main, deploy, 474 file online, desktop/mobile, aggiornamento pubblico 168→168.1, offline e accessi storici verificati. La correzione del primo avviso aggiornamenti è stata riprodotta e verificata. Il primo timeout pubblico 167→168 resta registrato, senza causa retroattivamente attribuita.
+0.169.1, beta-selectivity, commit 0481540c52576cb3a48c8130e0ef3303387502b9, PR165/166. Ricevuta post-deploy03/12/2026: CI candidato/main, deploy,482 file online,desktop/mobile,offline,aggiornamenti pubblici168.1→169.0→169.1 e accessi storici verificati. Corrette la nota dell’esmololo e la perdita di selezioni nei laboratori durante il caricamento tardivo del catalogo.
 
-Totali pubblicati: 4.226 identità,162 sintesi,92 contesti PK,552 campi,55 bersagli,68 capitoli(40 estesi/28 brevi),15 notizie,19 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
+Totali pubblicati:4.226 identità,163 sintesi,92 contesti PK,552 campi,55 bersagli,68 capitoli(41 estesi/27 brevi),15 notizie,19 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
 
-## Lotto in corso: beta-selectivity
+## Lotto in corso: microtubule-dynamics
 
-Candidata 0.169.0, branch codex/beta-selectivity, base 0.168.1. Nuova sintesi esmololo CHEMBL768 / C07AB09, identità già presente con cloridrato correlato. Ampliamenti di propranololo CHEMBL27 e salbutamolo CHEMBL714. Conservati campi e PK precedenti. Nessuna nuova identità, posologia o profilo PK.
+Candidata0.170.0,branch codex/microtubule-dynamics,base0481540. Due nuove sintesi su identità già presenti: paclitaxel CHEMBL428647/L01CD01 e vincristina CHEMBL90555/L01CA02. Il solfato CHEMBL501867 resta record correlato, non una seconda sintesi. Nessuna nuova identità, posologia, profilo PK o bersaglio. Paclitaxel convenzionale e albuminico restano prodotti distinti; disponibilità italiana non verificata.
 
-Capitolo beta-adrenergici ampliato da 3 brevi sezioni a 8 sezioni approfondite e 6 autoverifiche: via Gs–cAMP–PKA, tessuto cardiaco/bronchiale, selettività relativa, agonismo/antagonismo, durata, rischi e lettura delle prove. Altri 67 capitoli conservati. ADRB1 e ADRB2 ampliati e collegati, mantenendo strutture PDB e cautele: nessun nuovo bersaglio.
+Capitolo oncologia-citotossici ampliato da4 brevi sezioni a8 sezioni,1554 parole di corpo e6 autoverifiche: ciclo, DNA, antimetaboliti, microtubuli, vinca/taxani, neuroni, formulazione, resistenza e limiti. Altri67 capitoli e tutte le163 sintesi precedenti conservati.
 
-Laboratorio originale beta-selectivity: 4 modalità,5 passaggi, due pannelli dal recettore all’effettore. Propranololo attenua entrambi i contributi; esmololo mantiene esplicita l’incertezza bronchiale; salbutamolo mostra β2 senza dichiarare assenti effetti cardiaci. Nessuna dose, occupazione, pressione, frequenza o previsione individuale. Animazione su richiesta, pausa, arresto a fine percorso/cambio contesto/visibilità/route, tastiera e riduzione movimento.
+Laboratorio originale microtubule-dynamics:3 modalità,2 contesti,5 passaggi. Riferimento rimodellabile, assemblaggio ostacolato con vincristina, persistenza illustrata con paclitaxel. Fuso e trasporto assonale distinti. Lunghezze e tempi grafici non sono concentrazioni, efficacia o rischio. Alterare la dinamica non richiede una grande variazione di massa. Nessun movimento automatico; pausa, fine, cambio contesto, visibilità, navigazione e riduzione movimento gestiti.
 
-Home e collegamenti farmaci/recettori/capitolo integrati; consegne precedenti nell’archivio. Totali candidati: 163 sintesi,55 bersagli,68 capitoli(41 estesi/27 brevi). Nuovo laboratorio distinto dai 19 scenari cinema. 15 notizie conservate.
+Home, ricerca, due schede, capitolo e laboratorio collegati. Percorso beta conservato nell’archivio della home. Totali candidati:165 sintesi,42 capitoli estesi/26 brevi. Nuovo laboratorio distinto dai19 scenari cinema.
 
-## Fonti e limiti
+## Letture e limiti
 
-Registri data/beta-selectivity-reading.json e data/beta-selectivity-review.json. 35 posizioni selezionate: 29 con testo significativo letto integralmente,4 di queste già lette e riusate;6 prevalentemente grafiche viste. 19 controlli visivi. Non 35 nuove pagine di testo; R297 e gran parte di FII54 fuori nucleo. Nessun libro, corso o lezione interamente letto.
+Registri data/microtubule-dynamics-reading.json e data/microtubule-dynamics-review.json.32 pagine di testo estratto lette integralmente;12 pagine controllate visivamente. Nessun libro, corso o lezione interamente letto. Deduplicazione su293 registri strutturati con identificatori/hash e campi pagina: nessun riscontro sulle pagine selezionate, non controllo semantico integrale.
 
-Katzung IX italiana 2014/XII originale 2012:PDF 168–169(riuso),196–201. Rang VIII italiana 2016/originale 2015:PDF 284–285,292,297–301; manoscritti esclusi. Collino · Farmaco I 2025–26:PDF 633/636(riuso; non nuove figure). Serpe · Farmaco I 2025–26:PDF 115–117 solo immagini; parti tagliate 116 escluse. Collino · Farmaco II raccolta 2026–27:PDF 14–22; data del contenitore distinta dalle lezioni. Sbobina Collino lezione 3 del 31/10/2025:PDF 54–58/interne 5–9. D’Avolio e sbobine Serpe non riletti in questo lotto.
+Katzung IX italiana2014/XII originale2012:PDF1085–1088,1093–1101;stampate1065–1068,1073–1081;figure1085,1086,1100. Rang VIII italiana2016/originale2015:PDF1025–1027,1031–1036;figure1032,1035;stampate non identificate. Loredana Serpe, FarmacoII,lezione2 del29/10/2025:PDF28,32–37,46–48;interne1,5–10,19–21;figure28,33,35,36,37,47,48. PDF34 riusa un paragrafo log-kill della sbobina2024–25: distinto dall’anno della lezione. Collino FarmacoI/II e Serpe FarmacoI soltanto inventario in questo lotto; nessuna nuova lettura D’Avolio.
 
-Deduplicazione iniziale 513 registri e hash, integrata manualmente per K168–169; non verifica semantica integrale. L’esperimento di adrenalina prima/dopo propranololo ricompare in K197,C217,FII55: riconosciuto riuso, non tre prove indipendenti. Nessuna figura, PDF o trascrizione ripubblicati.
+Fonti ufficiali controllate03/12/2026: vincristina SmPC UK testo08/2026/emc12agosto; paclitaxel convenzionale testo02/2026/emc23marzo; Abraxane EMA paragrafi selezionati PDF2,7,17, data revisione non accertata. Jordan1993: solo abstract preclinico tramite risultato PMC indicizzato dopo controllo browser, non articolo intero. ASCO2020 neuropatia: abstract/raccomandazioni indicizzate, non documento intero né nuovo aggiornamento2026; eventuali aggiornamenti successivi non esclusi. Nessun trattamento preventivo o della neuropatia proposto.
 
-Fonti ufficiali controllate 03/12/2026: label esmololo US aggiornata 28 ottobre 2026 (testo revisione 06/2025), SmPC UK esmololo 20 agosto 2020, propranololo 18 marzo 2026, salbutamolo 11 settembre 2026. Sezioni delimitate nel registro, nessun documento dichiarato interamente letto. GINA 2026: pagina ufficiale verificata e PDF 68/stampata 67 letta dalla copia locale già disponibile; download web PDF non riuscito. Non intera linea guida.
+Conflitti corretti/esclusi: stabilizzazione non equivale a funzione; antimitotico non significa assenza di azioni in interfase; minore mielosoppressione non sicurezza globale; albumina non elimina ipersensibilità; gp60/SPARC non garantiscono selettività clinica. Nessun calendario log-kill, curva di guarigione, tabella MESNA/stravaso o protocollo di salvataggio riprodotto. Metotrexato nel grafico con leucovorina non generalizzato come poco mielotossico. Nessuna revisione clinica indipendente.
 
-Conflitti risolti o esclusi: β2 bloccatore non agonista costrittore; preferenza non saturazione sequenziale; ipoglicemia non cancella necessariamente sudorazione; nessuna superiorità automatica da generazioni o breve durata; aggiunta ChatGPT in sbobina 57 esclusa; esperimento animale distinto dalla prima dose clinica. Righe del testo estratto C222 non visibili nel PDF non attribuite alla tabella vista. Flag withdrawn esmololo conservato con nota specifica visibile: label US corrente non attesta disponibilità italiana né risolve lo stato globale. Nessuna revisione clinica indipendente.
+Identità docente: frontespizio Serpe e intestazione della lezione confermano Loredana. Vecchi registri che riportano Luigi richiedono correzione di metadati in un intervento circoscritto; non sono stati silenziosamente riscritti.
 
 ## Verifica e prosecuzione
 
-Prove private in ../../outputs/ELIX-beta-selectivity-2026-12-03/. Controlli locali superati: dati, conservazione, 160 stati del nuovo laboratorio, 24 configurazioni farmaco, 16 bersaglio, desktop/mobile, movimento effettivo, tastiera, offline e aggiornamento 0.168.1→0.169.0 con dati salvati. Verificati anche 320 stati del laboratorio cardiaco precedente e 16 configurazioni della testata. Le sei fonti originali conservano gli hash iniziali. Restano CI sul commit esatto, deploy concluso e funzionamento online prima della ricevuta. Ricevuta resta 0.168.1. Se incompleto riprendere questo lotto senza iniziarne un altro.
+Prove private in ../../outputs/ELIX-microtubule-dynamics-2026-12-03/. Dati e240 stati del laboratorio passati;16 configurazioni farmaco,ricerca,navigazione,tastiera,movimento,riduzione movimento,offline e caricamento tardivo verificati. Aggiornamento locale169.1→170.0 con preferiti/progressi/tema conservati, anche dagli accessi storici. Conservazione dei contenuti e hash delle6 fonti originali verificati. Primo tentativo browser terminato per timeout prima del laboratorio; diagnostica successiva e ripetizione completa passate, causa non attribuita retroattivamente. Corrette attese di conteggi aggregate dei test e rimossa una prova inapplicabile di doppia inizializzazione del registro.
 
-News: ultima rassegna 1 dicembre, prossima 8 dicembre;15 notizie. Novità dell’app separate dalla rassegna clinica. Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi /PHARMA/ e /eli/. Non modificare ISOELETTRICA.
+Restano CI sul commit esatto,candidato/main,deploy concluso,confronto file online,browser e aggiornamento pubblico reale. Ricevuta resta0.169.1. Se incompleto riprendere questo lotto senza iniziarne un altro.
 
-Dopo il completamento: scegliere un solo nucleo coerente ancora sintetico, previo inventario; nessun altro capitolo assegnato. Rassegna settimanale nel medesimo flusso.
+News: ultima rassegna1dicembre,prossima8dicembre;15 notizie conservate,0 nuove in questo lotto. Novità dell’app separate dalla rassegna clinica. Conservare ELIX,stile Isoelettrica,logo trasparente,testata centrata,firma,dati locali e percorsi /PHARMA/ e /eli/. Non modificare ISOELETTRICA.
 
-## Correzione nello stesso lotto
-
-La verifica visiva online di 0.169.0 ha rilevato la nota regolatoria dell’esmololo divisa in tre colonne dal layout flex. La candidata 0.169.1 applica al solo avviso un normale flusso di testo con collegamento incorporato e carattere di 13 px. Nessun nuovo contenuto o conteggio. Completare verifica locale, CI, deploy, controllo online e aggiornamento reale 0.169.0→0.169.1 prima della ricevuta; la ricevuta resta 0.168.1.
-
-La stessa correzione preserva le scelte nei laboratori beta, cardiaco e natriuretico quando il catalogo arriva dopo l’interazione. Il reset è stato riprodotto e la prova con caricamento ritardato ora conserva elemento, modalità e passaggio in tutti e tre.
+Dopo il completamento: scegliere un solo nucleo coerente ancora sintetico, previo inventario. Rassegna settimanale nel medesimo flusso; nessun capitolo assegnato ad altre chat.
