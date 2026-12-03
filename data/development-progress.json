@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "batch": "gastric-secretion",
-  "status": "locally_verified_publication_pending",
+  "status": "corrected_candidate_ci_pending",
   "baseCommit": "018054d9475594cb6965f6ecba658e36d59faf35",
   "lastVerifiedRelease": "0.157.0",
   "startedAt": "2026-12-03T01:39:03.969Z",
@@ -19,7 +19,7 @@
     "newNews": 0,
     "expandedDrugSummaries": 1
   },
-  "nextAction": "Commit candidate158, verify exact-head CI, deploy, online behavior and public157→158 update before receipt.",
+  "nextAction": "Verify fresh exact-head CI after correcting three stale global chapter counts; then publish and check online.",
   "nextInterval": "Resume this batch; no second mechanism. News review remains 2026-12-08.",
   "remaining": [
     "Commit, CI and deploy",
@@ -185,7 +185,7 @@
       "identityMetadata": "Risultati indicizzati NCBI Gene3274 HRH2 e495 ATP4A; ATP4B496. Nessuna struttura PDB assegnata."
     }
   },
-  "updatedAt": "2026-12-03T02:04:20.479781+00:00",
+  "updatedAt": "2026-12-03T02:05:43.756379+00:00",
   "counts": {
     "identities": 4226,
     "editorial": 144,
@@ -230,9 +230,22 @@
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade157To158": false
+    "publicUpgrade157To158": false,
+    "theoryRegression3Suites": true
   },
   "localTestNotes": [
     "Primo controllo branding e primo avvio della regressione renale falliti durante prove concorrenti: causa non accertata. Ripetizioni sequenziali complete riuscite senza modifiche al codice; verificare anche CI e online."
+  ],
+  "headCommit": "505fc6d8d9eca9c2b92079ab3cb8e424a3e0d296",
+  "pullRequest": 153,
+  "pullRequestUrl": "https://github.com/eliseopeirano79-droid/ELIX/pull/153",
+  "ciFailures": [
+    {
+      "run": 47016884266,
+      "head": "505fc6d8d9eca9c2b92079ab3cb8e424a3e0d296",
+      "cause": "Three browser theory tests retained the old total 29 extended chapters. Actual30 matches the gastric expansion. Updated the global-count expectations only; chapter-specific counts and functional assertions preserved.",
+      "resolved": false,
+      "localCorrectionVerified": true
+    }
   ]
 }
