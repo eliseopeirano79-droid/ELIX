@@ -1,5 +1,23 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"HSV_DNA_POL":{
+  "id": "HSV_DNA_POL",
+  "name": "DNA-polimerasi di HSV",
+  "kind": "Enzima virale · replicazione del DNA",
+  "tissue": "Cellula infetta durante la replicazione produttiva di HSV; distinto dalla latenza",
+  "signal": [
+    "DNA virale come stampo",
+    "Deossinucleotidi trifosfato",
+    "DNA-polimerasi virale",
+    "Allungamento della catena",
+    "Nuove copie del genoma"
+  ],
+  "mechanism": "Aciclovir trifosfato compete nel processo di sintesi e termina la catena dopo incorporazione. Foscarnet interviene direttamente al sito del pirofosfato, senza attivazione tramite chinasi. La timidina-chinasi attiva aciclovir: non è il bersaglio da inibire in questo percorso.",
+  "insight": "Valaciclovir libera aciclovir e conserva la dipendenza dalla sua attivazione. Difetti di timidina-chinasi e alterazioni della polimerasi sono cause differenti di resistenza; nessuna sensibilità clinica è dedotta dal solo schema.",
+  "chapter": "antivirali",
+  "source": "./data/herpes-activation-reading.json",
+  "reference": "Katzung, Rang & Dale, D’Avolio; intervalli e documenti correnti consultati 03/12/2026"
+},
 "CYP51_FUNGAL":{
   "name": "14α-demetilasi degli steroli · fungo",
   "kind": "Enzima · famiglia CYP51",

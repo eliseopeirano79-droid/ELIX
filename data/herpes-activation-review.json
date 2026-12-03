@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "batch": "herpes-activation",
+  "version": "0.163.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-herpes-batch.js": "d5bd8c248d66225e00c87a21a9145e95f6106a03549a9adfc2e781f242925133",
+    "elix-theory-herpes.js": "87dc4e912ed45380a8d90341a39fbd7031f52bec68a44914dba4e5a177c6c66c",
+    "elix-herpes-cinema.js": "deaa8656c390e0c6a23e757e64bcb37a943a668f33196b102a51118df6c0e092",
+    "elix-herpes-cinema.css": "624f1f3f30cb65445be5a87a33e169fc3c52936459d1e045d8f234cc07a565e1"
+  },
+  "limits": [
+    "No independent clinical review or full course/book reading.",
+    "Collino and Serpe FarmacoI not newly read in this batch.",
+    "No quantitative PK additions or dosing algorithm.",
+    "Italian availability and reimbursement not verified.",
+    "Cinema assumes sensitive polymerase; not isolate susceptibility or molecular dynamics.",
+    "HIV, influenza, hepatitis, CMV and COVID content adjacent to selected pages not independently reconciled in this batch."
+  ],
+  "integrationNotes": [
+    "0.163: added HSV pathway, retained prior modules. Current hash updates: elix-herpes-cinema.js"
+  ],
+  "runtimeScope": "Local data, 384 model views, 24 drug views, navigation, keyboard, actual movement, offline, 162 to 163 upgrade; no publication claim."
+}
