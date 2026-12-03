@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "batch": "natriuretic-balance",
+  "version": "0.167.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-natriuretic-batch.js": "f9094befd990b296e0bd8d647924e59a46ddd6edc06d82bba91a3e03b9b846c4",
+    "elix-theory-heart-failure.js": "11ba46a6f476f886d5ec1a296c2bcda296a01b804e394e3545acdac537ce3384",
+    "elix-natriuretic-explorer.js": "43206ec2a543a99a13970da9b6acd05d5c5aed83bc672f20baf87fc32e905efe",
+    "elix-natriuretic.css": "c3026c728c0adb860bd14e3202bdd5519782a62ed90c2354007efa350c8d265b"
+  },
+  "limits": [
+    "Nessuna lettura completa di libri, corsi o lezioni; nessuna revisione clinica indipendente.",
+    "FarmacoI Collino/Serpe: orientamento degli indici automatici, non nuova lettura completa; D’Avolio e sbobine Serpe non riletti.",
+    "PDF EMA aggiornato6novembre2026 non accessibile: non dichiarato letto né equivalente alla versione UK. Disponibilità e rimborsabilità italiane non verificate.",
+    "Nessun nuovo dato quantitativo PK, posologia o algoritmo terapeutico. Formulazioni e popolazioni speciali non riesaminate integralmente.",
+    "Figure originali non pubblicate; diagrammi ripetuti C2 174–175/FII93 riconosciuti, non nuove figure originali.",
+    "La simulazione qualitativa non calcola concentrazioni, pressione, prognosi o dimensione del beneficio."
+  ]
+}

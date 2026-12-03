@@ -1,348 +1,25 @@
 {
-  "batch": "nitrate-cgmp",
+  "batch": "natriuretic-balance",
   "status": "local_verified_pending_exact_ci_and_publication",
-  "baseCommit": "f960d7816d23ece1ad53416ba929179aa71dc278",
-  "lastVerifiedRelease": "0.165.0",
-  "candidateVersion": "0.166.0",
+  "baseCommit": "0f0bb18b156f1c6d5172e676e2c15bd47b269106",
+  "lastVerifiedRelease": "0.166.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "startedAt": "2026-12-03T13:56:29.599401+00:00",
-  "updatedAt": "2026-12-03T14:20:07.051283+00:00",
-  "scope": "NO–cGMP e nitrati: due nuove sintesi di identità già presenti, nitroglicerina ampliata, capitolo dedicato e cinema. Il capitolo angina ipotizzato non esiste nel catalogo: nuovo capitolo, non ampliamento contato impropriamente.",
+  "startedAt": "2026-12-03T15:15:23.424460+00:00",
+  "scope": "Ampliamento del capitolo esistente scompenso: bilancio neuro-ormonale, peptidi natriuretici e neprilisina; nuova sintesi sacubitril esistente e ampliamento valsartan, collegati a un confronto interattivo. NPR1/MME da verificare prima di aggiungere profili.",
   "remaining": [
-    "candidate CI",
-    "main CI/deploy",
-    "online and public update"
+    "Exact candidate CI",
+    "Merge and exact main CI/deploy",
+    "Online browser/assets/public update/legacy paths"
   ],
-  "nextAction": "Complete exact candidate/main CI and deployment checks, then online/public upgrade. Receipt remains0.165 until verified.",
   "weeklyNews": {
     "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
     "count": 15,
     "newNews": 0
   },
-  "branch": "codex/nitrate-cgmp",
-  "reading": {
-    "schemaVersion": 1,
-    "batch": "nitrate-cgmp",
-    "chapterId": "angina-nitrati",
-    "status": "bounded_reading_and_editorial_reconciliation_completed",
-    "fullCorpusRead": false,
-    "clinicalValidation": false,
-    "sources": [
-      {
-        "id": "K",
-        "title": "Katzung",
-        "editionOrYear": "IX italiana2014 / XII originale2012",
-        "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
-        "fullExtractedTextRead": [
-          237,
-          238,
-          239,
-          240,
-          241
-        ],
-        "newlyReadPages": [
-          237,
-          238,
-          239,
-          240,
-          241
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          237
-        ],
-        "metadataFrontispiecesViewed": [],
-        "printedPages": [
-          217,
-          218,
-          219,
-          220,
-          221
-        ],
-        "allContentsRead": false
-      },
-      {
-        "id": "R",
-        "title": "Rang & Dale",
-        "editionOrYear": "VIII italiana2016 / originale2015",
-        "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
-        "fullExtractedTextRead": [
-          414,
-          415,
-          416,
-          417
-        ],
-        "newlyReadPages": [
-          414,
-          415,
-          416,
-          417
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          415
-        ],
-        "metadataFrontispiecesViewed": [],
-        "printedPages": null,
-        "allContentsRead": false
-      },
-      {
-        "id": "CII",
-        "title": "Massimo Collino · slide FarmacoII · cardiopatia ischemica",
-        "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio PDF1",
-        "sha256": "aa4786d10dc14da76ab50fd3a4e3bcf4fe72e84fe574fb048ac3d65b4995423c",
-        "fullExtractedTextRead": [
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          14,
-          16,
-          17
-        ],
-        "newlyReadPages": [
-          6,
-          7,
-          8,
-          9,
-          10,
-          11,
-          12,
-          14,
-          16,
-          17
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          6,
-          7,
-          9,
-          13
-        ],
-        "metadataFrontispiecesViewed": [
-          1
-        ],
-        "printedPages": null,
-        "allContentsRead": false
-      },
-      {
-        "id": "FII",
-        "title": "Massimo Collino · sbobina FarmacoII",
-        "editionOrYear": "Lezione4 del04/11/2025 dal frontespizio PDF67; inserto dichiarato anno precedente aPDF80 distinto e non usato",
-        "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
-        "fullExtractedTextRead": [
-          78,
-          79,
-          80
-        ],
-        "newlyReadPages": [
-          78,
-          79,
-          80
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          79,
-          80
-        ],
-        "metadataFrontispiecesViewed": [
-          67
-        ],
-        "printedPages": [
-          12,
-          13,
-          14
-        ],
-        "allContentsRead": false
-      }
-    ],
-    "newFullExtractedTextPages": 22,
-    "reusedTextPages": 0,
-    "visuallyCheckedPageCount": 8,
-    "metadataFrontispiecesCount": 2,
-    "figureOnlyPages": {
-      "CII": [
-        13
-      ]
-    },
-    "blankPagesViewed": {
-      "CII": [
-        15
-      ]
-    },
-    "knownRepeatedFigures": [
-      "CII6 riprende lo schema NO/cGMP del libro; FII79 contiene figure presenti in CII6/9. Controlli di pagina, non conteggio di figure originali nuove."
-    ],
-    "deduplication": {
-      "method": "Exact source SHA256 with structured read/view page arrays; selected pages compared before reading",
-      "manifestsChecked": 344,
-      "previousSelectedPages": {},
-      "limits": "No prior selected-page evidence in inspected fields. Other editions and figure-only duplicates not exhaustively mapped."
-    },
-    "officialSources": [
-      {
-        "id": "nitrate-gtn",
-        "url": "https://www.medicines.org.uk/emc/product/674/smpc",
-        "checkedAt": "2026-12-03",
-        "sourceVersion": "emc20/06/2023",
-        "scope": "4.1; cautele selezionate4.3–4.5,4.8–4.9;5.1–5.2",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "nitrate-isdn",
-        "url": "https://www.medicines.org.uk/emc/product/12900/smpc",
-        "checkedAt": "2026-12-03",
-        "sourceVersion": "Revisione15/02/2025; emc12/06/2025",
-        "scope": "4.1;4.3–4.5;4.8;5.1–5.2; ATC corretto mediante WHO",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "nitrate-ismn",
-        "url": "https://www.medicines.org.uk/emc/product/2698/smpc",
-        "checkedAt": "2026-12-03",
-        "sourceVersion": "Revisione23/06/2026; emc01/07/2026",
-        "scope": "4.1; principio di intervallo4.2 senza dosi;4.3–4.5;4.8;5.1–5.2",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "nitrate-esc",
-        "url": "https://academic.oup.com/eurheartj/article/45/36/3415/7743115",
-        "checkedAt": "2026-12-03",
-        "sourceVersion": "2024; estratti consultati03/12/2026, non intera linea guida",
-        "scope": "Estratti ufficiali indicizzati: terapia antianginosa individualizzata, sintomi e prevenzione degli eventi",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "nitrate-atc",
-        "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C01DA08",
-        "checkedAt": "2026-12-03",
-        "sourceVersion": "Indice aggiornato20/01/2026",
-        "scope": "C01DA08 e pagina C01DA14; classificazione, non posologia",
-        "fullDocumentRead": false
-      }
-    ],
-    "identityReview": {
-      "result": "ChEMBL6622 dinitrate and1311 mononitrate independently match names and ATC. Existing identities only; common active hierarchy reference is not chemical equivalence.",
-      "urls": [
-        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL6622.json",
-        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1311.json"
-      ]
-    },
-    "conflicts": [
-      {
-        "source": "K241",
-        "finding": "Suggerito intervallo di6ore tra nitrati e sildenafil",
-        "resolution": "Non riprodotto: documenti correnti controindicano l’associazione. Nessun intervallo fai-da-te."
-      },
-      {
-        "source": "FII80",
-        "finding": "Tolleranza attribuita all’esaurimento di adenilato ciclasi",
-        "resolution": "Distinta guanilato ciclasi; spiegazione multifattoriale con bioattivazione/redox e compensazione."
-      },
-      {
-        "source": "FII79",
-        "finding": "Incontro con reduttasi presentato come perdita di efficacia",
-        "resolution": "Distinguere bioattivazione, inattivazione e metaboliti attivi."
-      },
-      {
-        "source": "R417",
-        "finding": "Mononitrato più idralazina descritto nello scompenso",
-        "resolution": "Non trasferita equivalenza: combinazione con dinitrato distinta; scompenso fuori dal confronto clinico scelto."
-      },
-      {
-        "source": "CII16",
-        "finding": "Metemoglobinemia da nitrati esclusa negli adulti",
-        "resolution": "Nessuna esclusione assoluta: SmPC considera il rischio in particolare nel sovradosaggio."
-      },
-      {
-        "source": "FII80",
-        "finding": "Trattamento con metemoglobina-reduttasi",
-        "resolution": "Non riprodotto; gestione dell’intossicazione fuori scope."
-      },
-      {
-        "source": "CII14",
-        "finding": "Gerarchia universale di seconda scelta",
-        "resolution": "ESC2024 individualizza il controllo dei sintomi; non scala universale di efficacia."
-      },
-      {
-        "source": "SmPC12900 §5.1",
-        "finding": "CodiceC01DA14 per isosorbide dinitrato",
-        "resolution": "WHOATC corrente C01DA08 per dinitrato, C01DA14 per mononitrato; usata classificazioneWHO."
-      },
-      {
-        "source": "K241",
-        "finding": "Rassicurazione generale sul glaucoma",
-        "resolution": "Non riprodotta: rispettare cautele del prodotto specifico."
-      },
-      {
-        "source": "CII13",
-        "finding": "Prevenzione secondaria nella tabella delle indicazioni",
-        "resolution": "Distinto controllo sintomatico dalla dimostrazione di riduzione degli eventi."
-      }
-    ],
-    "gaps": [
-      "No complete book, course, lecture or guideline review. No independent clinical validation.",
-      "FarmacoI Serpe/Collino indexes screened only. FarmacoII2026–27 PDF168–170 oriented via extracted text; not reconciled as new full-page reading. D’Avolio and Serpe transcripts not reread.",
-      "No quantitative PK, doses, treatment algorithm, Italian availability or reimbursement review.",
-      "No source PDF, transcript or figure published. No simulation of tolerance, basal compartments or other cyclases.",
-      "ESC full article and essential-messages PDF not accessible directly; selected official indexed excerpts only. Handwritten annotations in Rang not treated as published book text."
-    ],
-    "newIdentities": 0,
-    "newDrugSummaries": [
-      "isosorbide-dinitrato",
-      "isosorbide-mononitrato"
-    ],
-    "expandedDrugSummaries": [
-      "nitroglicerina"
-    ],
-    "newPKProfiles": 0,
-    "newTargetProfiles": [],
-    "expandedTargetProfiles": [
-      "GUCY1A1"
-    ],
-    "expandedChapters": [],
-    "newChapters": [
-      "angina-nitrati"
-    ],
-    "newCinema": [
-      "NITRATE_CGMP"
-    ],
-    "newNews": 0
-  },
-  "readingManifest": "data/nitrate-cgmp-reading.json",
-  "reviewManifest": "data/nitrate-cgmp-review.json",
-  "plannedDelta": {
-    "newIdentities": 0,
-    "newDrugSummaries": 2,
-    "expandedDrugSummaries": 1,
-    "newPKProfiles": 0,
-    "newTargetProfiles": 0,
-    "expandedTargetProfiles": 1,
-    "expandedChapters": 0,
-    "newChapters": 1,
-    "newCinema": 1,
-    "newNews": 0
-  },
-  "validation": {
-    "dataPassed": true,
-    "localBrowser": true,
-    "realUpgrade165To166": true,
-    "preservation": true,
-    "sourceOriginalsUnchanged": true,
-    "visualInspection": true,
-    "candidateCI": false,
-    "mainCI": false,
-    "deployed": false,
-    "onlineBrowser": false,
-    "publicUpgrade165To166": false
-  },
-  "counts": {
+  "countsBefore": {
     "identities": 4226,
     "summaries": 160,
     "pkContexts": 92,
@@ -355,31 +32,354 @@
     "news": 15,
     "labelWithoutEditorial": 81
   },
+  "nextAction": "Complete candidate and main CI, deployment and online checks; only then update publication receipt. No second batch in this cycle.",
+  "branch": "codex/natriuretic-balance",
+  "candidateVersion": "0.167.0",
+  "reading": {
+    "schemaVersion": 1,
+    "batch": "natriuretic-balance",
+    "chapterId": "scompenso",
+    "status": "bounded_reading_and_editorial_reconciliation_completed",
+    "fullCorpusRead": false,
+    "clinicalValidation": false,
+    "sources": [
+      {
+        "id": "K",
+        "title": "Katzung",
+        "editionOrYear": "IX italiana 2014 / XII originale 2012",
+        "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+        "fullExtractedTextRead": [
+          257,
+          258,
+          263,
+          264
+        ],
+        "newlyReadPages": [
+          257,
+          258,
+          263,
+          264
+        ],
+        "reusedPages": [],
+        "visuallyCheckedPages": [
+          257,
+          258
+        ],
+        "metadataFrontispiecesViewed": [],
+        "allContentsRead": false,
+        "printedPages": [
+          237,
+          238,
+          243,
+          244
+        ]
+      },
+      {
+        "id": "R",
+        "title": "Rang & Dale",
+        "editionOrYear": "VIII italiana 2016 / originale 2015",
+        "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+        "fullExtractedTextRead": [
+          401,
+          402
+        ],
+        "newlyReadPages": [
+          401,
+          402
+        ],
+        "reusedPages": [],
+        "visuallyCheckedPages": [
+          401
+        ],
+        "metadataFrontispiecesViewed": [],
+        "allContentsRead": false,
+        "scopeNote": "PDF402 letto ma fuori dal nucleo scompenso: non contato come approfondimento utile del capitolo. Annotazioni manoscritte escluse."
+      },
+      {
+        "id": "C2",
+        "title": "Massimo Collino · raccolta Farmacologia II",
+        "editionOrYear": "2026–27 dal frontespizio PDF1; anno della raccolta distinto dalle figure citate 2017/2024",
+        "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+        "fullExtractedTextRead": [
+          148,
+          149,
+          150,
+          151,
+          172,
+          173,
+          174,
+          175
+        ],
+        "newlyReadPages": [
+          148,
+          149,
+          150,
+          151,
+          172,
+          173,
+          174,
+          175
+        ],
+        "reusedPages": [],
+        "visuallyCheckedPages": [
+          173,
+          174,
+          175
+        ],
+        "metadataFrontispiecesViewed": [
+          1
+        ],
+        "allContentsRead": false
+      },
+      {
+        "id": "FII",
+        "title": "Massimo Collino · sbobina Farmacologia II",
+        "editionOrYear": "Lezione5 del05/11/2025 dal testo PDF84; non intera lezione",
+        "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+        "fullExtractedTextRead": [
+          84,
+          87,
+          88,
+          92,
+          93,
+          94
+        ],
+        "newlyReadPages": [
+          84,
+          87,
+          88,
+          92,
+          93,
+          94
+        ],
+        "reusedPages": [],
+        "visuallyCheckedPages": [
+          88,
+          93,
+          94
+        ],
+        "metadataFrontispiecesViewed": [],
+        "allContentsRead": false,
+        "scopeNote": "PDF84 letto per metadati e orientamento: inizio lezione sulle aritmie fuori scope; pagine interne4–5 e9–11 per il nucleo selezionato."
+      }
+    ],
+    "newFullExtractedTextPages": 20,
+    "topicContentPages": 18,
+    "orientationOrOutOfScopePages": {
+      "R": [
+        402
+      ],
+      "FII": [
+        84
+      ]
+    },
+    "visuallyCheckedPageCount": 9,
+    "metadataFrontispiecesCount": 1,
+    "deduplication": {
+      "manifestsChecked": 346,
+      "selected": {
+        "K": [
+          257,
+          258,
+          263,
+          264
+        ],
+        "R": [
+          401,
+          402
+        ],
+        "C2": [
+          148,
+          149,
+          150,
+          151,
+          172,
+          173,
+          174,
+          175
+        ],
+        "FII": [
+          84,
+          87,
+          88,
+          92,
+          93,
+          94
+        ]
+      },
+      "priorEvidence": {
+        "K": [],
+        "R": [],
+        "C2": [],
+        "FII": []
+      },
+      "limits": "Exact source hashes and numeric reading/view arrays; nonstructured historical intervals and figures need separate review."
+    },
+    "officialSources": [
+      {
+        "id": "natriuretic-smPC",
+        "url": "https://www.medicines.org.uk/emc/product/7751/smpc",
+        "checkedAt": "2026-12-03",
+        "sourceVersion": "SmPC UK: revisione3marzo2026; emc29aprile2026",
+        "scope": "4.1;4.3–4.5;5.1 meccanismo e PARADIGM-HF/TITRATION;5.2 sola biotrasformazione",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "natriuretic-nice",
+        "url": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
+        "checkedAt": "2026-12-03",
+        "sourceVersion": "NG106, testo corrente con aggiornamenti2025 e rinvii2026",
+        "scope": "Sezioni1.4–1.7 delle raccomandazioni; non intera guida o evidence review",
+        "fullDocumentRead": false
+      }
+    ],
+    "conflicts": [
+      {
+        "source": "K257",
+        "finding": "Soglie e raccomandazioni storiche",
+        "resolution": "Non trasferite come criteri correnti."
+      },
+      {
+        "source": "C2 149/151",
+        "finding": "HFpEF descritta come priva di terapie efficaci, ma seguito non coerente",
+        "resolution": "Distinte classi di frazione di eiezione e indicazioni correnti; nessuna affermazione assoluta."
+      },
+      {
+        "source": "C2 174 e FII93",
+        "finding": "Percentuali di trial diversi sommate come raddoppio di protezione",
+        "resolution": "Confronti non additivi; PARADIGM-HF usa enalapril e un endpoint composito distinto dalla mortalità totale."
+      },
+      {
+        "source": "FII93",
+        "finding": "Comparatore PARADIGM descritto come sartano",
+        "resolution": "Corretto in enalapril secondo SmPC5.1."
+      },
+      {
+        "source": "FII93",
+        "finding": "Valsartan impedirebbe aumento della concentrazione di AngII",
+        "resolution": "Blocca AT1; non equivale a bloccare la produzione di AngII."
+      },
+      {
+        "source": "FII93",
+        "finding": "Nesiritide non peptidico perché sintetico",
+        "resolution": "Ricombinante resta peptidico; nessuna nuova indicazione proposta."
+      },
+      {
+        "source": "FII94",
+        "finding": "REGN5381 descritto soltanto come miglioratore di affinità e meno aggressivo",
+        "resolution": "Ricerca di agonismo NPR1; nessuna deduzione di sicurezza o approvazione. Articolo completo non letto."
+      },
+      {
+        "source": "FII94",
+        "finding": "Assenza del cuore in un diagramma scambiata per assenza di azioni cardiache RAAS",
+        "resolution": "Non dedurre assenza di effetti tissutali dalla selezione grafica."
+      },
+      {
+        "source": "C2 151",
+        "finding": "Indicazione FDA estesa trasferibile a tutti i paesi",
+        "resolution": "Indicate giurisdizione e popolazione; documento UK adulto riferito a FE ridotta."
+      },
+      {
+        "source": "R401 e C2 173",
+        "finding": "Rischio di confondere sorgenti e vie di rimozione del cGMP",
+        "resolution": "NPR1 di membrana distinto da sGC; neprilisina extracellulare distinta da PDE5 intracellulare."
+      }
+    ],
+    "gaps": [
+      "Nessuna lettura completa di libri, corsi o lezioni; nessuna revisione clinica indipendente.",
+      "FarmacoI Collino/Serpe: orientamento degli indici automatici, non nuova lettura completa; D’Avolio e sbobine Serpe non riletti.",
+      "PDF EMA aggiornato6novembre2026 non accessibile: non dichiarato letto né equivalente alla versione UK. Disponibilità e rimborsabilità italiane non verificate.",
+      "Nessun nuovo dato quantitativo PK, posologia o algoritmo terapeutico. Formulazioni e popolazioni speciali non riesaminate integralmente.",
+      "Figure originali non pubblicate; diagrammi ripetuti C2 174–175/FII93 riconosciuti, non nuove figure originali.",
+      "La simulazione qualitativa non calcola concentrazioni, pressione, prognosi o dimensione del beneficio."
+    ],
+    "newIdentities": 0,
+    "newDrugSummaries": [
+      "sacubitril"
+    ],
+    "expandedDrugSummaries": [
+      "valsartan"
+    ],
+    "newPKProfiles": 0,
+    "newTargetProfiles": [
+      "MME",
+      "NPR1"
+    ],
+    "expandedChapters": [
+      "scompenso"
+    ],
+    "newChapters": [],
+    "newLabs": [
+      "natriuretic-balance"
+    ],
+    "newNews": 0,
+    "identityReview": {
+      "sacubitril": "ChEMBL3137301 online verified; no single-agent ATC assigned by ChEMBL.",
+      "valsartan": "Existing CHEMBL1069/C09CA03 identity preserved; current API500/timeout, no identity or PK change.",
+      "targets": "UniProt P16066 NPR1 and P08473 MME identities verified through official REST records.",
+      "fullTargetDocumentsRead": false
+    }
+  },
+  "updatedAt": "2026-12-03T15:39:55.315582+00:00",
+  "plannedDelta": {
+    "newIdentities": 0,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 1,
+    "newPKProfiles": 0,
+    "newTargetProfiles": 2,
+    "expandedChapters": 1,
+    "newChapters": 0,
+    "newLabs": 1,
+    "newCinema": 0,
+    "newNews": 0
+  },
+  "counts": {
+    "identities": 4226,
+    "summaries": 161,
+    "pkContexts": 92,
+    "pkFields": 552,
+    "targets": 54,
+    "chapters": 68,
+    "extendedChapters": 39,
+    "briefChapters": 29,
+    "cinemaScenarios": 19,
+    "news": 15,
+    "labelWithoutEditorial": 81
+  },
+  "validation": {
+    "dataPassed": true,
+    "localBrowser": true,
+    "preservation": true,
+    "sourceOriginalsUnchanged": true,
+    "visualInspection": true,
+    "localUpgrade": true,
+    "candidateCI": false,
+    "mainCI": false,
+    "deployed": false,
+    "onlineBrowser": false,
+    "publicUpgrade": false
+  },
+  "readingManifest": "data/natriuretic-balance-reading.json",
+  "reviewManifest": "data/natriuretic-balance-review.json",
   "nextInterval": {
-    "candidateTopic": "Scompenso: segnale natriuretico e degradazione",
+    "candidateTopic": "Antiaritmici: nodo, conduzione e ripolarizzazione",
     "status": "not_started",
-    "action": "Inventory and deduplicate bounded sources and existing drug summaries; preserve unfinished current batch first."
+    "action": "After completing current batch, inventory existing summaries and deduplicate bounded sources before choosing one coherent expansion. Weekly news next review2026-12-08."
   },
   "verificationEvidence": {
-    "dataScripts": 83,
-    "localBrowserStates": 768,
-    "drugConfigurations": 24,
-    "previousRaasStates": 480,
+    "dataScripts": 84,
+    "localBrowserStates": 320,
+    "drugConfigurations": 16,
+    "targetConfigurations": 16,
     "brandingConfigurations": 16,
-    "widths": [
-      1440,
-      768,
-      390,
-      320
-    ],
-    "themes": [
-      "dark",
-      "light"
-    ],
-    "artifacts": "../../outputs/ELIX-nitrate-cgmp-2026-12-03/",
-    "localUpgrade": "upgrade-report.json",
-    "preservation": "preservation.json",
-    "sourceIntegrity": "source-integrity.json",
-    "visualInspection": "visual-review.json"
+    "sourceHashes": 6,
+    "localUpgrade": "0.166.0 → 0.167.0",
+    "priorChapterPreservation": "67 unchanged; scompenso expanded",
+    "artifacts": "../../outputs/ELIX-natriuretic-balance-2026-12-03/",
+    "testObservations": [
+      "First browser run had a fresh-context home-load timeout; repeat of complete suite passed. No app failure reproduced.",
+      "Previous nitrate test updated to open the home archive before following its link.",
+      "Reading total corrected from preparatory arithmetic22 to actual20 selected PDF pages; two orientation/out-of-scope pages distinguished."
+    ]
   }
 }

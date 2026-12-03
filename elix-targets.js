@@ -1,5 +1,42 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+  "MME": {
+    "id": "MME",
+    "name": "Neprilisina · MME",
+    "kind": "Proteasi di membrana · metalloendopeptidasi",
+    "tissue": "Superficie cellulare, dominio catalitico extracellulare; presente in più tessuti, fra cui il rene",
+    "signal": [
+      "Peptidi extracellulari",
+      "Riconoscimento da parte di MME",
+      "Taglio proteolitico",
+      "Contributo alla rimozione del ligando",
+      "LBQ657 riduce questa via"
+    ],
+    "mechanism": "La neprilisina degrada diversi peptidi vasoattivi, compresi peptidi natriuretici. LBQ657, metabolita di sacubitril, inibisce l’enzima. Non è un recettore per ANP né una fosfodiesterasi del cGMP.",
+    "insight": "L’inibizione modifica una via di rimozione, non crea il peptide. La presenza di più substrati contribuisce al razionale del blocco AT1 associato; il modello non simula l’intera rete.",
+    "chapter": "scompenso",
+    "source": "https://www.uniprot.org/uniprotkb/P08473/entry",
+    "reference": "UniProt P08473 · identità verificata; meccanismo e limiti nel capitolo e nel registro03/12/2026"
+  },
+  "NPR1": {
+    "id": "NPR1",
+    "name": "NPR1 · recettore natriuretico A",
+    "kind": "Recettore con attività guanilato ciclasi di membrana",
+    "tissue": "Membrane di cellule vascolari, renali e altri tessuti responsivi ai peptidi natriuretici",
+    "signal": [
+      "ANP o BNP extracellulare",
+      "Legame a NPR1 / GC-A",
+      "Dominio catalitico intracellulare",
+      "GTP → cGMP",
+      "Segnalazione vascolare e renale"
+    ],
+    "mechanism": "ANP e BNP attivano NPR1, che produce cGMP. Il recettore è una ciclasi di membrana, diversa dalla guanilato ciclasi solubile sensibile al NO. Il cGMP attiva effettori intracellulari, fra cui PKG, collegando il peptide alla risposta del tessuto.",
+    "insight": "Sacubitril non è un agonista diretto di NPR1: la relazione è indiretta, attraverso la degradazione del ligando. Non viene attribuita una struttura atomica o un farmaco sperimentale approvato.",
+    "chapter": "scompenso",
+    "source": "https://www.uniprot.org/uniprotkb/P16066/entry",
+    "reference": "UniProt P16066 · identità verificata; letture didattiche e limiti nel capitolo03/12/2026"
+  }
+,
 "NAV_NEURONAL":{
   "id": "NAV_NEURONAL",
   "name": "NaV neuronali",

@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "batch": "natriuretic-balance",
+  "chapterId": "scompenso",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrYear": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        257,
+        258,
+        263,
+        264
+      ],
+      "newlyReadPages": [
+        257,
+        258,
+        263,
+        264
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        257,
+        258
+      ],
+      "metadataFrontispiecesViewed": [],
+      "allContentsRead": false,
+      "printedPages": [
+        237,
+        238,
+        243,
+        244
+      ]
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrYear": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        401,
+        402
+      ],
+      "newlyReadPages": [
+        401,
+        402
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        401
+      ],
+      "metadataFrontispiecesViewed": [],
+      "allContentsRead": false,
+      "scopeNote": "PDF402 letto ma fuori dal nucleo scompenso: non contato come approfondimento utile del capitolo. Annotazioni manoscritte escluse."
+    },
+    {
+      "id": "C2",
+      "title": "Massimo Collino · raccolta Farmacologia II",
+      "editionOrYear": "2026–27 dal frontespizio PDF1; anno della raccolta distinto dalle figure citate 2017/2024",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "fullExtractedTextRead": [
+        148,
+        149,
+        150,
+        151,
+        172,
+        173,
+        174,
+        175
+      ],
+      "newlyReadPages": [
+        148,
+        149,
+        150,
+        151,
+        172,
+        173,
+        174,
+        175
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        173,
+        174,
+        175
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "FII",
+      "title": "Massimo Collino · sbobina Farmacologia II",
+      "editionOrYear": "Lezione5 del05/11/2025 dal testo PDF84; non intera lezione",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "fullExtractedTextRead": [
+        84,
+        87,
+        88,
+        92,
+        93,
+        94
+      ],
+      "newlyReadPages": [
+        84,
+        87,
+        88,
+        92,
+        93,
+        94
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        88,
+        93,
+        94
+      ],
+      "metadataFrontispiecesViewed": [],
+      "allContentsRead": false,
+      "scopeNote": "PDF84 letto per metadati e orientamento: inizio lezione sulle aritmie fuori scope; pagine interne4–5 e9–11 per il nucleo selezionato."
+    }
+  ],
+  "newFullExtractedTextPages": 20,
+  "topicContentPages": 18,
+  "orientationOrOutOfScopePages": {
+    "R": [
+      402
+    ],
+    "FII": [
+      84
+    ]
+  },
+  "visuallyCheckedPageCount": 9,
+  "metadataFrontispiecesCount": 1,
+  "deduplication": {
+    "manifestsChecked": 346,
+    "selected": {
+      "K": [
+        257,
+        258,
+        263,
+        264
+      ],
+      "R": [
+        401,
+        402
+      ],
+      "C2": [
+        148,
+        149,
+        150,
+        151,
+        172,
+        173,
+        174,
+        175
+      ],
+      "FII": [
+        84,
+        87,
+        88,
+        92,
+        93,
+        94
+      ]
+    },
+    "priorEvidence": {
+      "K": [],
+      "R": [],
+      "C2": [],
+      "FII": []
+    },
+    "limits": "Exact source hashes and numeric reading/view arrays; nonstructured historical intervals and figures need separate review."
+  },
+  "officialSources": [
+    {
+      "id": "natriuretic-smPC",
+      "url": "https://www.medicines.org.uk/emc/product/7751/smpc",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "SmPC UK: revisione3marzo2026; emc29aprile2026",
+      "scope": "4.1;4.3–4.5;5.1 meccanismo e PARADIGM-HF/TITRATION;5.2 sola biotrasformazione",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "natriuretic-nice",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "NG106, testo corrente con aggiornamenti2025 e rinvii2026",
+      "scope": "Sezioni1.4–1.7 delle raccomandazioni; non intera guida o evidence review",
+      "fullDocumentRead": false
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "K257",
+      "finding": "Soglie e raccomandazioni storiche",
+      "resolution": "Non trasferite come criteri correnti."
+    },
+    {
+      "source": "C2 149/151",
+      "finding": "HFpEF descritta come priva di terapie efficaci, ma seguito non coerente",
+      "resolution": "Distinte classi di frazione di eiezione e indicazioni correnti; nessuna affermazione assoluta."
+    },
+    {
+      "source": "C2 174 e FII93",
+      "finding": "Percentuali di trial diversi sommate come raddoppio di protezione",
+      "resolution": "Confronti non additivi; PARADIGM-HF usa enalapril e un endpoint composito distinto dalla mortalità totale."
+    },
+    {
+      "source": "FII93",
+      "finding": "Comparatore PARADIGM descritto come sartano",
+      "resolution": "Corretto in enalapril secondo SmPC5.1."
+    },
+    {
+      "source": "FII93",
+      "finding": "Valsartan impedirebbe aumento della concentrazione di AngII",
+      "resolution": "Blocca AT1; non equivale a bloccare la produzione di AngII."
+    },
+    {
+      "source": "FII93",
+      "finding": "Nesiritide non peptidico perché sintetico",
+      "resolution": "Ricombinante resta peptidico; nessuna nuova indicazione proposta."
+    },
+    {
+      "source": "FII94",
+      "finding": "REGN5381 descritto soltanto come miglioratore di affinità e meno aggressivo",
+      "resolution": "Ricerca di agonismo NPR1; nessuna deduzione di sicurezza o approvazione. Articolo completo non letto."
+    },
+    {
+      "source": "FII94",
+      "finding": "Assenza del cuore in un diagramma scambiata per assenza di azioni cardiache RAAS",
+      "resolution": "Non dedurre assenza di effetti tissutali dalla selezione grafica."
+    },
+    {
+      "source": "C2 151",
+      "finding": "Indicazione FDA estesa trasferibile a tutti i paesi",
+      "resolution": "Indicate giurisdizione e popolazione; documento UK adulto riferito a FE ridotta."
+    },
+    {
+      "source": "R401 e C2 173",
+      "finding": "Rischio di confondere sorgenti e vie di rimozione del cGMP",
+      "resolution": "NPR1 di membrana distinto da sGC; neprilisina extracellulare distinta da PDE5 intracellulare."
+    }
+  ],
+  "gaps": [
+    "Nessuna lettura completa di libri, corsi o lezioni; nessuna revisione clinica indipendente.",
+    "FarmacoI Collino/Serpe: orientamento degli indici automatici, non nuova lettura completa; D’Avolio e sbobine Serpe non riletti.",
+    "PDF EMA aggiornato6novembre2026 non accessibile: non dichiarato letto né equivalente alla versione UK. Disponibilità e rimborsabilità italiane non verificate.",
+    "Nessun nuovo dato quantitativo PK, posologia o algoritmo terapeutico. Formulazioni e popolazioni speciali non riesaminate integralmente.",
+    "Figure originali non pubblicate; diagrammi ripetuti C2 174–175/FII93 riconosciuti, non nuove figure originali.",
+    "La simulazione qualitativa non calcola concentrazioni, pressione, prognosi o dimensione del beneficio."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": [
+    "sacubitril"
+  ],
+  "expandedDrugSummaries": [
+    "valsartan"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [
+    "MME",
+    "NPR1"
+  ],
+  "expandedChapters": [
+    "scompenso"
+  ],
+  "newChapters": [],
+  "newLabs": [
+    "natriuretic-balance"
+  ],
+  "newNews": 0,
+  "identityReview": {
+    "sacubitril": "ChEMBL3137301 online verified; no single-agent ATC assigned by ChEMBL.",
+    "valsartan": "Existing CHEMBL1069/C09CA03 identity preserved; current API500/timeout, no identity or PK change.",
+    "targets": "UniProt P16066 NPR1 and P08473 MME identities verified through official REST records.",
+    "fullTargetDocumentsRead": false
+  }
+}

@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "381ae88a52533778af294c2a2bc9d4cec6d66bb7df794618bff71a22cdbc134d",
+    "elix-targets.js": "2e96cc3afada699fd96e0379683d71e08c4eb0d44aa0b934eb6241976b9ae3a2",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "06b1f69bcc03b693831f55b631861b0d59cf7b35f81078a16d3fcd5b1726c44e"
+    "receptors.js": "079942b296236c0c41e863c10bc11a3d2cec8451a97dd353c88b2d9eb963eacb"
   },
   "validation": {
     "dataScripts": 69,
@@ -183,6 +183,23 @@
         "receptors.js"
       ],
       "note": "Only nitrate integration; historical thyroid content and readings unchanged."
+    },
+    {
+      "batch": "natriuretic-balance",
+      "checkedAt": "2026-12-03",
+      "changes": [
+        {
+          "file": "elix-targets.js",
+          "previous": "381ae88a52533778af294c2a2bc9d4cec6d66bb7df794618bff71a22cdbc134d",
+          "current": "2e96cc3afada699fd96e0379683d71e08c4eb0d44aa0b934eb6241976b9ae3a2"
+        },
+        {
+          "file": "receptors.js",
+          "previous": "06b1f69bcc03b693831f55b631861b0d59cf7b35f81078a16d3fcd5b1726c44e",
+          "current": "079942b296236c0c41e863c10bc11a3d2cec8451a97dd353c88b2d9eb963eacb"
+        }
+      ],
+      "note": "Added NPR1/MME and navigation. Historical thyroid targets, drugs, PK, theory and readings unchanged; structural preservation audit passed."
     }
   ]
 }
