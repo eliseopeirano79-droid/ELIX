@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "batch": "beta-selectivity",
+  "version": "0.169.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-beta-selectivity-batch.js": "908dba7dfea910cb4579a1f52ee9a1ebbf787296d347d637a2ab20e1bc2afaf6",
+    "elix-theory-beta-selectivity.js": "482d9cb4879cbaff88ac1323723778b8bcb15f486deae911cc30cafe418d28a4",
+    "elix-beta-selectivity.js": "b1f8b220b2b294d977754716cbfa3049ac331a2b01eb3d12ca7b9cc6c6c4d3ff",
+    "elix-beta-selectivity.css": "f4a595b90ddf3db131bc2f095ac2fa9813dd3002f64b7ba902760cc178229388"
+  },
+  "limits": [
+    "Nessun libro, corso o lezione interamente letto; nessuna revisione clinica indipendente.",
+    "D’Avolio e sbobine Serpe non riletti in questo lotto; Serpe è rappresentato dalle sole slide indicate.",
+    "Annotazioni manoscritte Rang escluse come fonte del libro. R297 e gran parte di FII54 fuori nucleo beta.",
+    "Deduplicazione per hash e registri strutturati, integrata manualmente per K168–169; non verifica semantica integrale.",
+    "C1 figure riutilizzate da lettura precedente; nessun nuovo controllo visivo in questo lotto.",
+    "Documenti US/UK non attestano disponibilità, autorizzazioni o rimborso in Italia. Nessuna dose o nuova PK quantitativa.",
+    "GINA2026: pagina PDF68/stampata67 letta dalla copia locale già disponibile; pagina ufficiale corrente verificata, download PDF web non riuscito. Non intera linea guida.",
+    "Figure originali non ripubblicate. Nuovo laboratorio qualitativo, senza occupazione, pressione, frequenza, dose o previsione individuale."
+  ],
+  "runtimeScope": "Local: 160 states, 24 drug and 16 target configurations; desktop/mobile, keyboard, reduced motion, actual movement and offline. Publication not yet verified."
+}
