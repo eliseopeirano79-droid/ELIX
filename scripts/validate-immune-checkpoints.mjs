@@ -1,0 +1,13 @@
+import assert from'node:assert/strict';import fs from'node:fs';import{createHash}from'node:crypto';
+import{immuneState}from'../elix-immune-checkpoints.js';import{IMMUNE_BATCH as b}from'../elix-immune-batch.js';import{THEORY_IMMUNE as c}from'../elix-theory-immune.js';import{ELIX_CHAPTERS}from'../elix-content.js';import{appendAllContentBatches}from'../elix-batch-registry.js';
+const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>JSON.parse(text(f));
+assert.equal(immuneState(4,'ipilimumab','ctla').blocked,true);assert.equal(immuneState(4,'nivolumab','pd1').blocked,true);
+assert.equal(immuneState(4,'ipilimumab','pd1').blocked,false);assert.equal(immuneState(4,'nivolumab','ctla').blocked,false);
+assert.equal(immuneState(4,'nivolumab','pd1',false).blocked,true);assert.match(immuneState(4,'nivolumab','pd1',false).outcome,/assente/);
+assert.equal(immuneState(2,'nivolumab','pd1').brake,true);assert.equal(immuneState(3,'nivolumab','pd1').brake,false);
+for(const a of [[-1],[5],[.5],[NaN],['1'],[1,'x'],[1,'reference','x'],[1,'reference','pd1',1]])assert.throws(()=>immuneState(...a),RangeError);
+assert.equal(ELIX_CHAPTERS.length,68);assert.equal(ELIX_CHAPTERS.find(x=>x.id===c.id),c);assert.equal(c.sections.length,8);assert.equal(c.checks.length,6);for(const s of c.sections){assert.ok(s.text.split(/\s+/).length>120,s.id);for(const id of s.refs)assert.ok(c.references.some(r=>r.id===id));}for(const id of c.relatedExistingChapterIds)assert.ok(ELIX_CHAPTERS.some(x=>x.id===id),id);
+const e=read('data/editorial.json'),p=read('data/pk-reviewed.json');appendAllContentBatches(e,p);assert.equal(e.drugs.length,167);assert.equal(p.profiles.length,92);const cat=read('data/catalog.json');assert.equal(cat.molecules.length,4226);for(const d of b.drugs){assert.equal(e.drugs.filter(x=>x.chembl===d.chembl).length,1);assert.ok(cat.molecules.some(x=>x.id===d.chembl));assert.ok(d.learningLabs.some(l=>l.id==='immune-checkpoints'));assert.ok(d.learningChapters.some(l=>l.id===c.id));}
+assert.equal(b.profiles.length,0);const l=read('data/immune-checkpoints-reading.json');assert.equal(l.fullCorpusRead,false);assert.equal(l.clinicalValidation,false);assert.equal(l.sources.reduce((n,s)=>n+s.fullExtractedTextRead.length,0),29);assert.equal(l.sources.reduce((n,s)=>n+s.visuallyCheckedPages.length,0),9);assert.equal(l.deduplication.previouslyRecorded,3);
+for(const[f,h]of Object.entries(read('data/immune-checkpoints-review.json').moduleHashes)){assert.equal(createHash('sha256').update(text(f)).digest('hex'),h,f);assert.ok(text('sw.js').includes('./'+f));}
+console.log('IMMUNE_PASS: distinct targets, antigen required, unique identities, connected chapter and bounded provenance.');

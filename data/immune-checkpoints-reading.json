@@ -1,0 +1,202 @@
+{
+  "batch": "immune-checkpoints",
+  "checkedAt": "2026-12-03",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "independentClinicalReview": false,
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "inventory": true,
+      "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+      "fullExtractedTextRead": [
+        1118,
+        1119,
+        1120,
+        1125,
+        1126,
+        1127,
+        1142,
+        1143,
+        1144
+      ],
+      "visuallyCheckedPages": [
+        1126,
+        1143
+      ],
+      "previouslyRecordedPages": [
+        1142,
+        1143,
+        1144
+      ],
+      "status": "bounded_text_and_selected_figures_reviewed"
+    },
+    {
+      "id": "R",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "inventory": true,
+      "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+      "fullExtractedTextRead": [
+        125,
+        126,
+        127,
+        131,
+        134,
+        1037,
+        1038
+      ],
+      "visuallyCheckedPages": [
+        126,
+        127
+      ],
+      "previouslyRecordedPages": [],
+      "status": "bounded_text_and_selected_figures_reviewed"
+    },
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPages": 935,
+      "inventory": true,
+      "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "status": "inventory_and_keyword_search_only"
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "pdfPages": 567,
+      "inventory": true,
+      "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "status": "inventory_and_keyword_search_only"
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "inventory": true,
+      "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "status": "inventory_and_keyword_search_only"
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "inventory": true,
+      "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+      "fullExtractedTextRead": [
+        2,
+        19,
+        20,
+        142,
+        158,
+        159,
+        160,
+        168,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "visuallyCheckedPages": [
+        2,
+        19,
+        168,
+        177,
+        179
+      ],
+      "previouslyRecordedPages": [],
+      "status": "bounded_text_and_selected_figures_reviewed"
+    }
+  ],
+  "sourceMetadata": [
+    {
+      "id": "K-IC",
+      "title": "Katzung · IX italiana2014 / XII originale2012",
+      "detail": "PDF1118–1120,1125–1127,1142–1144; stampate1098–1100,1105–1107,1122–1124. Ultime3 pagine già registrate, riesaminate.",
+      "url": "./data/immune-checkpoints-reading.json"
+    },
+    {
+      "id": "R-IC",
+      "title": "Rang & Dale · VIII italiana2016 / originale2015",
+      "detail": "PDF125–127,131,134,1037–1038. Pagine stampate non identificate; conflitto PD-1/Fas corretto.",
+      "url": "./data/immune-checkpoints-reading.json"
+    },
+    {
+      "id": "F-IC",
+      "title": "Loredana Serpe · Farmacologia II · 2025–26",
+      "detail": "Lez.1 del27/10/2025:PDF2,19–20; lez.9 del17/11:PDF142,158–160; lez.10 del18/11:PDF168,175–179. Brani dell’anno precedente distinti.",
+      "url": "./data/immune-checkpoints-reading.json"
+    }
+  ],
+  "deduplication": {
+    "manifestsChecked": 227,
+    "method": "SHA256 esatto e array numerici di lettura/figure; non deduplicazione semantica universale",
+    "textPagesReviewed": 29,
+    "previouslyRecorded": 3,
+    "newlyRecordedWithinMatchedLedgers": 26,
+    "visualPagesReviewed": 9
+  },
+  "conflicts": [
+    {
+      "source": "K PDF1118/1126",
+      "finding": "Ipilimumab definito umanizzato",
+      "resolution": "EMA: anticorpo umano IgG1, distinto da umanizzato."
+    },
+    {
+      "source": "R PDF125/127",
+      "finding": "PD-1 incluso fra recettori della morte con dominio di morte",
+      "resolution": "Corretto: recettore coinibitorio, distinto da Fas/TNFR; EMA5.1 e abstract Hui2017."
+    },
+    {
+      "source": "FII PDF19–20",
+      "finding": "CD154 indicato nell’interazione CTLA-4 e nivolumab attribuito al ripristino via CTLA-4",
+      "resolution": "CD80/CD86 per CTLA-4; ipilimumab anti-CTLA-4, nivolumab anti-PD-1. Figura PDF19 e Katzung confermano coppie distinte."
+    },
+    {
+      "source": "FII PDF177–179",
+      "finding": "Indicazioni, premedicazioni e biomarcatori generalizzati; tumor molecular burden",
+      "resolution": "TMB mutational; nessun trasferimento automatico di indicazioni, dosi o premedicazioni. Hodgkin non attribuito a ipilimumab; nessuna indicazione pan-tumorale dedotta."
+    },
+    {
+      "source": "FII PDF176/160 e K PDF1142–44, R PDF126–127",
+      "finding": "Ulteriori errori o generalizzazioni fuori dal lotto: BCG chiamato micoplasma; bevacizumab associato al recettore; HER2 con ligando naturale; diagramma Fas/TNF e caspasi",
+      "resolution": "Non importati nella sintesi; revisione di quei temi fuori perimetro."
+    }
+  ],
+  "limitations": [
+    "Nessun libro o corso intero dichiarato letto.",
+    "Slide Collino I/II e Serpe I: inventario e ricerca automatica soltanto; nessuna nuova lettura completa. D’Avolio non riconciliato in questo intervallo.",
+    "FII: brani attribuiti all’anno precedente a PDF177/179 non riclassificati come nuova lezione; figure importate nelle sbobine non considerate slide originali autonome.",
+    "Tabella FII158 non controllata visivamente, segnalata illeggibile dalla sbobina; esclusa.",
+    "Rang: pagine PDF, non pagine stampate.",
+    "Fonti cliniche consultate per sezioni; nessuna revisione integrale delle linee guida o verifica di disponibilità italiana.",
+    "Solo elaborazioni originali pubblicate; PDF, estratti e figure restano privati."
+  ],
+  "newIdentities": [],
+  "newSummaries": [
+    "ipilimumab",
+    "nivolumab"
+  ],
+  "newPKProfiles": [],
+  "newTargetProfiles": [],
+  "expandedChapters": [
+    "oncologia-immunoterapia"
+  ],
+  "newLabs": [
+    "immune-checkpoints"
+  ],
+  "newsDelta": 0,
+  "nextInterval": "Completare verifiche dati, percorsi, grafica, offline e aggiornamento; nessun nuovo lotto prima della consegna di questo."
+}
