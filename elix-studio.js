@@ -1,3 +1,4 @@
+import {renderRenalCinema} from './elix-renal-cinema.js';
 import {renderKatpCinema} from './elix-katp-cinema.js';
 import {renderIncretinCinema} from './elix-incretin-cinema.js';
 import {renderInsulinCinema} from './elix-insulin-cinema.js';
@@ -40,6 +41,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "SLC12A1": {name:"NKCC2 · sale, acqua e diuretici",kind:"renal"},
   "KATP_BETA": {name:"KATP · potassio, calcio e insulina",kind:"katp"},
   "GLP1R": {name:"GLP-1 · glucosio e secrezione",kind:"incretin"},
   "INSR": {name:"Insulina · recettore e GLUT4",kind:"insulin"},
@@ -236,6 +238,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='renal')return renderRenalCinema(cinemaModels);
     if(model.kind==='katp')return renderKatpCinema(cinemaModels);
     if(model.kind==='incretin')return renderIncretinCinema(cinemaModels);
     if(model.kind==='insulin')return renderInsulinCinema(cinemaModels);

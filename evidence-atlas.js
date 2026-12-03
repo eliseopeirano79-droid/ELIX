@@ -203,7 +203,7 @@ export function createEvidenceAtlas({refresh,legacyDrugs}){
  const identityDetail=`<details class="ev-identity-disclosure"><summary>Identità chimica e sinonimi</summary><p><strong>Nome internazionale (EN):</strong> <span lang="en">${esc(english(m))}</span></p><p><strong>Altri sinonimi:</strong> ${esc(m.aliases.join(" · ")||"Non presenti nel record")}</p>${m.parent!==m.id?`<p><a href="#/molecule/${encodeURIComponent(m.parent)}">Apri la molecola parent →</a></p>`:""}${m.smiles?`<p class="ev-smiles">SMILES: ${esc(m.smiles)}</p>`:""}</details>`;
  return `${nav()}<div class="ev-drug-sheet"><a class="rx-back" href="#/atlas">← Torna ai farmaci</a>
  <header class="ev-drug-hero"><div class="ev-drug-intro">${title(italianType(m.type),name(m),"Nome internazionale (EN): "+english(m))}
-  <div class="ev-tags">${m.atc.map(a=>pill(a)).join("")}${m.withdrawn?pill("Ritiro storico segnalato · verificare il Paese","amber"):""}${m.veterinary?pill("Uso veterinario"):""}${m.parent!==m.id?pill("Forma chimica correlata"):""}</div>
+  <div class="ev-tags">${m.atc.map(a=>pill(a)).join("")}${m.withdrawn?pill("Ritiro storico segnalato · verificare il Paese","amber"):""}${m.veterinary?pill("Uso veterinario registrato · non necessariamente esclusivo"):""}${m.parent!==m.id?pill("Forma chimica correlata"):""}</div>
   <div class="ev-intro-state"><span class="ev-intro-dot" aria-hidden="true"></span>${esc(qualityNote)}</div>
   ${identityDetail}
   </div>${chemistry(m)}</header>

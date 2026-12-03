@@ -1,0 +1,34 @@
+{
+  "batch": "renal-loop",
+  "reviewedAt": "2026-12-03",
+  "outcome": "editorial_and_local_runtime_verified_pending_publication",
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "runtimeVerified": true,
+  "checks": [
+    "Versanti luminale/basolaterale, stechiometria NKCC2 e riciclo ROMK distinti.",
+    "Ca/Mg paracellulari; acqua non attraversa il tratto ascendente spesso.",
+    "Conseguenze distali qualitative, nessuna dose o previsione di volume urinario.",
+    "Due identità esistenti, due sintesi nuove; nessun profilo PK e nessuna nuova identità.",
+    "Quattro sezioni precedenti conservate.",
+    "Versioni, giurisdizioni, lacune e conflitti registrati."
+  ],
+  "moduleHashes": {
+    "elix-renal-loop-batch.js": "f8f775d2e8f2be0e6a8bd2d4dc5d877a2fb9e6ec770c7e9f454dfdf637b144d5",
+    "elix-theory-renal-loop.js": "64e39c2f6e5ede9f97f3d3d5f254e523198c587d2cb01e9b7aa3a62386f7ae92",
+    "elix-renal-cinema.js": "1f6c0d4c241265b923828ce5aecaa66ab4c3849ed5593e93311951ece8659d06",
+    "elix-renal-cinema.css": "3510ccc63cd34a5c805b3c7acd03105aa561c9eead1a085e251bed2833196641"
+  },
+  "validation": {
+    "dataScripts": 74,
+    "causalContexts": 12,
+    "browserStates": 96,
+    "browserConfigurations": 8,
+    "drugConfigurations": 16,
+    "offline": true,
+    "actualMovement": true,
+    "real156To157Upgrade": true,
+    "previousKatpStates": 288,
+    "brandingConfigurations": 16
+  }
+}

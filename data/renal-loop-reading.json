@@ -1,0 +1,138 @@
+{
+  "batch": "renal-loop",
+  "checkedAt": "2026-12-03",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K-LOOP",
+      "title": "Katzung IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "allContentsRead": false,
+      "sourceUnchanged": true,
+      "inventory": "Estrazione automatica per localizzare; intervallo effettivamente letto indicato separatamente.",
+      "fullExtractedTextRead": [
+        299,
+        300,
+        301,
+        302,
+        303,
+        308,
+        309,
+        310
+      ],
+      "figuresReviewed": [
+        300,
+        302,
+        303
+      ],
+      "printedPages": "279–283, 288–290"
+    },
+    {
+      "id": "R-LOOP",
+      "title": "Rang & Dale VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "allContentsRead": false,
+      "sourceUnchanged": true,
+      "inventory": "Estrazione automatica per localizzare; intervallo effettivamente letto indicato separatamente.",
+      "fullExtractedTextRead": [
+        559,
+        560,
+        561,
+        562,
+        565,
+        566,
+        567
+      ],
+      "figuresReviewed": [
+        560,
+        561,
+        566
+      ],
+      "printedPages": "Paginazione stampata non mappata"
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "torasemide",
+      "url": "https://assets.hpra.ie/products/Human/37759/Licence_PA22871-014-003_11102024183244.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "sha256": "3f017c8d90c84117442ba1999d245b905883aabdef4f2b2ac5c224892e0f785d",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "bumetanide",
+      "url": "https://assets.hpra.ie/products/Human/13953/Licence_PA22650-001-001_05012026112450.pdf",
+      "status": 200,
+      "contentType": "application/pdf",
+      "sha256": "bc79c8e89765170379055457b8c733dedfde248ad81e7d52414b62a840dd8762",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "nice-ng106",
+      "url": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
+      "status": 200,
+      "sha256": "caa5c4047b56f3a0f37faf466bceb4ca7dc83bdad167b27e69ddac4fe0c50af9",
+      "readScope": "Header and recommendation 1.9.1 only; updated 3 September 2025, recommendation dated 2003. Not whole guideline.",
+      "checkedAt": "2026-12-03"
+    }
+  ],
+  "deduplication": {
+    "method": "SHA-256 dei file e confronto delle pagine già registrate prima della lettura; copie di release escluse; hash normalizzati delle pagine selezionate.",
+    "newTextPages": 15,
+    "reusedTextPages": 0,
+    "newVisuallyInspectedPages": 6,
+    "duplicateSelectedPages": 0
+  },
+  "officialReading": {
+    "bumetanide": "Burinex 1 mg: §§4.1,4.3–4.5,4.8,5.1–5.2 e metadati. Nessun profilo PK aggiunto.",
+    "torasemide": "Torasemide Azure 10 mg: §§4.1,4.3–4.5,4.8,5.1–5.2 e metadati. Nessun profilo PK aggiunto.",
+    "nice": "NG106: titolo, data di aggiornamento e raccomandazione 1.9.1 soltanto; non intera linea guida."
+  },
+  "conflicts": [
+    "Rang & Dale descrive in modo assoluto l’assenza di filtrazione; si distingue invece frazione libera, legame proteico e secrezione luminale, senza inferire valori PK.",
+    "Il riciclo apicale del potassio sostiene il lume positivo; calcio e magnesio seguono la via paracellulare e non attraversano NKCC2.",
+    "Il tratto ascendente spesso riassorbe sale senza acqua: l’aumento della diuresi è un risultato integrato, non acqua che attraversa il segmento disegnato.",
+    "Durate d’azione e curve di potenza storiche differiscono fra testi e prodotti. Nessuna equivalenza di dose o dato numerico trasferito al modello.",
+    "La formula storica sull’ototossicità soltanto a dosi molto alte non è adottata: si conservano le avvertenze e le interazioni dei prodotti attuali.",
+    "Le indicazioni storiche, comprese quelle relative al danno renale acuto, non sono trasformate in raccomandazioni attuali.",
+    "Torasemide CHEMBL1148 ha una segnalazione veterinaria nel catalogo; la nuova sintesi riguarda un prodotto umano HPRA. Segnalazione non esclusiva, catalogo originale preservato.",
+    "Burinex: data del documento 05/01/2026 e revisione del testo dicembre 2024 distinte. Torasemide Azure autorizzata ma non commercializzata in Irlanda; Italia non verificata.",
+    "Rang PDF 567 contiene un paragrafo duplicato: pagina conteggiata una sola volta; testo non ripubblicato.",
+    "NICE: pagina aggiornata 03/09/2025, raccomandazione 1.9.1 datata 2003. Non attribuita una nuova evidenza del 2025 alla singola frase."
+  ],
+  "limitations": [
+    "Confronto mirato dei prodotti con NICE; non revisione sistematica o clinica indipendente.",
+    "Nessuna nuova pagina di Farmaco I/II o sbobina attribuita come letta; lacuna da colmare.",
+    "Piccoli valori nelle figure non validati; nessuna curva numerica riprodotta.",
+    "ESC 2026 incontrata nella ricerca ma non accessibile, non citata come letta.",
+    "Nessun PDF, figura o trascrizione originale pubblicata."
+  ],
+  "courseInventory": [
+    {
+      "id": "C",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "fileName": "FarmacoII-Collino-lezioni-2026-27.pdf",
+      "automaticExtractionOnly": true,
+      "newPagesRead": [],
+      "note": "Nessun candidato trovato dalla ricerca mirata; non prova di assenza dell’argomento."
+    },
+    {
+      "id": "SI",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "fileName": "FarmacoI-Serpe-2025-26.pdf",
+      "automaticExtractionOnly": true,
+      "newPagesRead": [],
+      "note": "Nessun candidato trovato dalla ricerca mirata; non prova di assenza dell’argomento."
+    },
+    {
+      "id": "CI",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "fileName": "FarmacoI-Collino-2025-26.pdf",
+      "automaticExtractionOnly": true,
+      "newPagesRead": [],
+      "note": "Nessun candidato trovato dalla ricerca mirata; non prova di assenza dell’argomento."
+    }
+  ]
+}

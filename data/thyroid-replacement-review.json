@@ -36,7 +36,7 @@
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
     "elix-targets.js": "e503b0dd7154fe33a97c5463082c83767cd6f11ad4d771f44a1597d28a5d28ee",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "19139ed38708da60c1cbf87984cd7c8385fb5635e67cf6d91077d0e263cf0ca1"
+    "receptors.js": "c90eb098056cf14c50cd351af2b9f6aa7f854bac0bcd95cb8d15ef57004925cb"
   },
   "validation": {
     "dataScripts": 69,
@@ -101,6 +101,16 @@
       "elix-targets.js": {
         "previous": "849b34665b285946a7493adc3271fdd8445fd4d6c5306edcbaed2da0f4c26336",
         "current": "e503b0dd7154fe33a97c5463082c83767cd6f11ad4d771f44a1597d28a5d28ee"
+      }
+    }
+  },
+  "renalLoopIntegration": {
+    "date": "2026-12-03",
+    "scope": "Added renal summaries and NKCC2 cinema navigation. All prior target objects and thyroid content unchanged; no new thyroid scientific review.",
+    "hashChanges": {
+      "receptors.js": {
+        "previous": "19139ed38708da60c1cbf87984cd7c8385fb5635e67cf6d91077d0e263cf0ca1",
+        "current": "c90eb098056cf14c50cd351af2b9f6aa7f854bac0bcd95cb8d15ef57004925cb"
       }
     }
   }
