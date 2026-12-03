@@ -1,263 +1,315 @@
 {
   "schemaVersion": 1,
-  "batch": "gastric-secretion",
-  "status": "corrected_candidate_ci_pending",
-  "baseCommit": "018054d9475594cb6965f6ecba658e36d59faf35",
-  "lastVerifiedRelease": "0.157.0",
-  "startedAt": "2026-12-03T01:39:03.969Z",
+  "batch": "platelet-adp",
+  "status": "candidate_ready_ci_pending",
+  "baseCommit": "a1c3403348a1e3c3124ad0aaaa65292d19205a7d",
+  "lastVerifiedRelease": "0.158.0",
+  "candidateVersion": "0.159.0",
+  "startedAt": "2026-12-03T03:27:21.080326+00:00",
+  "updatedAt": "2026-12-03T03:45:49.483124+00:00",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "One gastric pathway: new famotidine summary, existing omeprazole expansion with US summary and PK preserved, two target profiles, cinema and chapter.",
+  "scope": "Expand antiaggreganti; new summaries ticagrelor and prasugrel, preserve and extend clopidogrel; causal ADP cinema, existing P2Y12 target expansion and P2Y1 profile, home navigation. No new identity or numeric PK.",
   "plannedDelta": {
     "newIdentities": 0,
-    "newDrugSummaries": 1,
-    "newPKContexts": 0,
-    "newTargetProfiles": 2,
-    "expandedExistingChapters": 1,
-    "newCinemaScenarios": 1,
-    "newNews": 0,
-    "expandedDrugSummaries": 1
+    "newDrugSummaries": 2,
+    "expandedDrugSummaries": 1,
+    "newPKProfiles": 0,
+    "newTargetProfiles": 1,
+    "expandedTargetProfiles": 1,
+    "expandedChapters": 1,
+    "newCinema": 1,
+    "newNews": 0
   },
-  "nextAction": "Verify fresh exact-head CI after correcting three stale global chapter counts; then publish and check online.",
-  "nextInterval": "Resume this batch; no second mechanism. News review remains 2026-12-08.",
+  "nextInterval": "Finish platelet-adp; next news review 2026-12-08. No second mechanism in this cycle.",
   "remaining": [
-    "Commit, CI and deploy",
-    "Online verification and publication receipt"
+    "Complete bounded source text and figures",
+    "Check current official product information and guideline scope",
+    "Integrate and verify app locally",
+    "Exact commit CI, deploy, online and public update checks"
   ],
+  "nextAction": "Commit candidate; complete sequential previous-gastric regression and exact-head CI before publication.",
   "weeklyNews": {
+    "count": 15,
     "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
-    "preserveItems": 15,
-    "noCandidatesRecounted": true
+    "newNews": 0
   },
-  "branch": "codex/gastric-secretion",
-  "candidateVersion": "0.158.0",
-  "readingManifest": "data/gastric-secretion-reading.json",
-  "reviewManifest": "data/gastric-secretion-review.json",
+  "branch": "codex/platelet-adp",
+  "readingManifest": "data/platelet-adp-reading.json",
+  "reviewManifest": "data/platelet-adp-review.json",
   "reading": {
-    "batch": "gastric-secretion",
-    "checkedAt": "2026-12-03",
+    "schemaVersion": 1,
+    "batch": "platelet-adp",
+    "chapterId": "antiaggreganti",
+    "status": "bounded_reading_and_editorial_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
     "sources": [
       {
-        "id": "K-GASTRIC",
-        "title": "Katzung IX italiana 2014 / XII originale 2012",
+        "id": "K",
+        "title": "Katzung, Farmacologia generale e clinica",
+        "editionOrYear": "IX italiana 2014 / XII originale 2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
-        "allContentsRead": false,
-        "sourceUnchanged": true,
         "fullExtractedTextRead": [
-          1250,
-          1251,
-          1252,
-          1253,
-          1254,
-          1255,
-          1256,
-          1257
+          694,
+          695,
+          708,
+          709
         ],
+        "renderedPageTextRead": [],
         "figuresReviewed": [
-          1251,
-          1256
+          695
         ],
-        "printedPages": "1230–1237"
+        "printedPages": [
+          674,
+          675,
+          688,
+          689
+        ],
+        "allContentsRead": false,
+        "automaticExtractionOnly": false,
+        "note": "Intervalli delimitati; nessuna lettura integrale."
       },
       {
-        "id": "R-GASTRIC",
-        "title": "Rang & Dale VIII italiana 2016 / originale 2015",
+        "id": "R",
+        "title": "Rang & Dale, Farmacologia",
+        "editionOrYear": "VIII italiana 2016 / originale 2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
-        "allContentsRead": false,
-        "sourceUnchanged": true,
         "fullExtractedTextRead": [
-          576,
-          577,
-          578,
-          579,
-          580,
-          581,
-          582,
-          583
+          477,
+          478,
+          479,
+          480,
+          481
         ],
+        "renderedPageTextRead": [],
         "figuresReviewed": [
-          576,
-          578
+          478,
+          480
         ],
-        "printedPages": "Paginazione stampata non mappata"
-      },
-      {
-        "id": "SI-GASTRIC",
-        "title": "Loredana Serpe · Farmaco I · file 2025–2026",
-        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+        "printedPages": null,
         "allContentsRead": false,
-        "sourceUnchanged": true,
-        "fullExtractedTextRead": [
-          306,
-          307,
-          315,
-          319,
-          320,
-          321,
-          322,
-          323
-        ],
-        "figuresReviewed": [
-          306,
-          319,
-          320
-        ],
-        "printedPages": "Slide 304,305,313,317–321"
-      }
-    ],
-    "officialSources": [
-      {
-        "id": "famotidine",
-        "url": "https://assets.hpra.ie/products/Human/40636/Licence_PA1142-043-001_06072026125401.pdf",
-        "status": 200,
-        "sha256": "a42007e02c45e9aac2776ce8b300102688865d09744ed6d098f714a6e27998e2",
-        "checkedAt": "2026-12-03"
+        "automaticExtractionOnly": false,
+        "note": "Intervalli delimitati; nessuna lettura integrale."
       },
-      {
-        "id": "omeprazole",
-        "url": "https://www.medicines.org.uk/emc/product/4895/smpc",
-        "status": 200,
-        "sha256": "fac417ed5c3bd364a05967cf5aaa496dacfd9bf43fc45ce0cdec5d41d4325266",
-        "checkedAt": "2026-12-03"
-      },
-      {
-        "id": "nice",
-        "url": "https://www.nice.org.uk/guidance/cg184/chapter/recommendations",
-        "status": 200,
-        "sha256": "975ceff09e6ea34b9c8358142ebc4ba5e37cd96398c826aacabf0443c1a6a27e",
-        "checkedAt": "2026-12-03"
-      }
-    ],
-    "deduplication": {
-      "method": "SHA-256 originali e pagine normalizzate; confronto registri precedenti con stesso SHA prima della lettura.",
-      "newTextPages": 24,
-      "reusedTextPages": 0,
-      "newVisuallyInspectedPages": 7,
-      "duplicateSelectedPages": 0
-    },
-    "conflicts": [
-      "Katzung PDF1256 usa una nomenclatura italiana sulfonamidica non concordante con le slide Serpe319–320: adottata forma reattiva/sulfenamide senza riprodurre formule chimiche.",
-      "Rang PDF581 riporta vie biliari per la cellula parietale: corretto in canalicoli secretori gastrici.",
-      "Peso della via diretta della gastrina diverso nei manuali: evidenziata la via ECL–istamina senza escludere altre componenti.",
-      "Percentuali storiche di soppressione acida divergenti: nessuna percentuale o equivalenza di dose trasferita al cinema.",
-      "Le indicazioni storiche su ranitidina, H. pylori, ulcera da stress e gravidanza non sono presentate come raccomandazioni attuali.",
-      "Non adottata la generalizzazione di interazioni con contraccettivi o di effetti del cibo su tutti i PPI; prodotto e formulazione restano distinti.",
-      "Inibizione covalente della pompa e recupero della secrezione dell’organo sono livelli diversi; emivita plasmatica non equivale a durata dell’effetto.",
-      "NICE CG184: aggiornamento pagina 18/10/2019, raccomandazioni 2004/2014; omeprazolo emc pagina 04/11/2026, revisione testo 02/06/2026.",
-      "IUPHAR restituisce una pagina di login: non dichiarata lettura diretta. NCBI Gene accesso diretto con verifica browser; soli metadati identificativi da risultati primari indicizzati, non lettura integrale.",
-      "Serpe306 usa una descrizione compressa del circuito colinergico e della gastroprotezione: non adottata come protezione totale da danno FANS.",
-      "Figura Katzung62-1 ripetuta nel frontespizio PDF9: controllata soltanto PDF1251, conteggiata una volta."
-    ],
-    "limitations": [
-      "Lettura per intervalli, non di libri o corsi interi.",
-      "Anno Serpe attribuito dal nome del file autorizzato; frontespizio conferma docente, non anno accademico.",
-      "Collino I/II: inventario automatico mirato senza pagine lette; nessuna nuova lettura attribuita a D’Avolio o alle sbobine.",
-      "Nessuna disponibilità italiana verificata, dose equivalente o nuovo profilo PK.",
-      "Confronto selettivo dei documenti, non revisione clinica indipendente.",
-      "Piccoli valori nelle figure non validati; nessuna figura o trascrizione originale pubblicata."
-    ],
-    "courseInventory": [
       {
         "id": "C",
+        "title": "Massimo Collino, Farmacologia II, Definitivo - solo lezioni",
+        "editionOrYear": "2026-2027, docente e anno confermati nel frontespizio",
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
-        "fileName": "FarmacoII-Collino-lezioni-2026-27.pdf",
+        "fullExtractedTextRead": [],
+        "renderedPageTextRead": [
+          358,
+          359,
+          360,
+          361,
+          362
+        ],
+        "figuresReviewed": [
+          358,
+          359,
+          360,
+          361,
+          362
+        ],
+        "printedPages": [
+          358,
+          359,
+          360,
+          361,
+          362
+        ],
+        "allContentsRead": false,
+        "automaticExtractionOnly": false,
+        "note": "Collino 358-362 quasi prive di testo estraibile: lettura effettuata sulle immagini complete. Le fonti citate al loro interno non sono dichiarate lette direttamente."
+      },
+      {
+        "id": "SI",
+        "title": "Loredana Serpe, Farmaco I",
+        "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
+        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+        "fullExtractedTextRead": [],
+        "renderedPageTextRead": [],
+        "figuresReviewed": [],
+        "printedPages": null,
+        "allContentsRead": false,
         "automaticExtractionOnly": true,
-        "newPagesRead": [],
-        "note": "Ricerca automatica senza risultati mirati; non prova di assenza dell’argomento."
+        "note": "Intervalli delimitati; nessuna lettura integrale."
       },
       {
         "id": "CI",
+        "title": "Massimo Collino, Farmaco I",
+        "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
         "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
-        "fileName": "FarmacoI-Collino-2025-26.pdf",
+        "fullExtractedTextRead": [],
+        "renderedPageTextRead": [],
+        "figuresReviewed": [],
+        "printedPages": null,
+        "allContentsRead": false,
         "automaticExtractionOnly": true,
-        "newPagesRead": [],
-        "note": "Ricerca automatica senza risultati mirati; non prova di assenza dell’argomento."
+        "note": "Intervalli delimitati; nessuna lettura integrale."
       }
     ],
-    "officialReading": {
-      "famotidine": "RCP HPRA 7 pagine: §§4.1–4.5,4.8,5.1–5.2 e metadati; non nuova PK numerica.",
-      "omeprazole": "Sandoz/emc: §§4.1–4.5,4.8,5.1,10. Indicazioni e interazioni selezionate, non intera pagina come revisione clinica.",
-      "nice": "Titolo/date e raccomandazioni 1.4.2,1.5.1,1.6.2–1.6.9.",
-      "identityMetadata": "Risultati indicizzati NCBI Gene3274 HRH2 e495 ATP4A; ATP4B496. Nessuna struttura PDB assegnata."
-    }
+    "newExtractedTextPages": 9,
+    "renderedSlidePagesRead": 5,
+    "newReadingPagesTotal": 14,
+    "visuallyCheckedPageCount": 8,
+    "deduplication": {
+      "method": "Original SHA-256 and explicit page arrays across previous reading manifests; normalized text hashes for selected pages",
+      "previousSelectedPages": [],
+      "note": "Automatic whole-file extraction is only an index, not reading. Sources with matching SHA reused rather than copied."
+    },
+    "officialSources": [
+      {
+        "product": "brilique",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/brilique-epar-product-information_en.pdf",
+        "sha256": "f815638059a70571d33a6ddc4107523f2ae567aafc2b20551ad4a9b0fb2f2aca",
+        "httpLastModified": "Thu, 08 Oct 2026 09:52:15 GMT",
+        "pages": 110,
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false,
+        "readScope": "§4.1; §4.3; PDF4-6; §5.1 meccanismo e §5.2 metabolismo selezionati"
+      },
+      {
+        "product": "efient",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/efient-epar-product-information_en.pdf",
+        "sha256": "bf0eaa99dea4480cd15ea241fb41ce985dc8e97851472df117f97dc0c795a95e",
+        "httpLastModified": "Thu, 08 Oct 2026 09:35:21 GMT",
+        "pages": 37,
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false,
+        "readScope": "PDF2-4 completi; §5.1 primo paragrafo e passaggi farmacodinamici selezionati"
+      },
+      {
+        "product": "plavix",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/plavix-epar-product-information_en.pdf",
+        "sha256": "1e6a9d1e2861882ccf51f6506686a24b3c88e112fad66a7a9333c6e88547592c",
+        "httpLastModified": "Thu, 08 Oct 2026 09:35:14 GMT",
+        "pages": 52,
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false,
+        "readScope": "§4.3; PDF5 e8 completi"
+      }
+    ],
+    "guidelineComparison": [
+      {
+        "title": "ESC ACS Essential Messages 2023",
+        "scope": "Point 5 antithrombotic therapy from indexed official text; direct PDF403, full guideline not read",
+        "url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Slide%20sets/2023%20Gls/Essential%20Messages_2023%20ACS.pdf"
+      },
+      {
+        "title": "ACC/AHA ACS official communication",
+        "date": "2025-02-28",
+        "scope": "Official summary paragraph on DAPT and bleeding risk; full guideline not read",
+        "url": "https://www.acc.org/about-acc/press-releases/2025/02/28/17/51/acc-aha-issue-new-acute-coronary-syndromes-guideline"
+      }
+    ],
+    "conflicts": [
+      {
+        "source": "R PDF479",
+        "finding": "Titolo: recettore per adenosina; include ticagrelor fra le tienopiridine.",
+        "resolution": "P2Y12 è recettore ADP; ticagrelor distinto dalle tienopiridine."
+      },
+      {
+        "source": "R PDF480",
+        "finding": "Sconsiglia collettivamente gli inibitori di pompa; raccomandazioni e durate storiche.",
+        "resolution": "RCP Plavix corrente distingue omeprazolo/esomeprazolo; nessuna durata storica trasferita."
+      },
+      {
+        "source": "K PDF709",
+        "finding": "Indicazione generalizzata di genotipizzazione FDA e assenza assoluta di influenza genetica per prasugrel.",
+        "resolution": "Non trasferite come raccomandazioni universali. Nessun algoritmo genetico aggiunto."
+      },
+      {
+        "source": "C PDF359",
+        "finding": "Tabella chiama ticlopidina Active Drug.",
+        "resolution": "Non adottato; ticlopidina fuori dal confronto e senza nuova scheda."
+      },
+      {
+        "source": "C PDF358 e360",
+        "finding": "Etichetta irreversibile e schema P2Y1,2 sintetico; frecce e porzioni grafiche parziali.",
+        "resolution": "Due recettori distinti; ticagrelor reversibile; simboli causali originali, non replica della figura."
+      },
+      {
+        "source": "C PDF361-362",
+        "finding": "Percentuali metaboliche e semplificazioni di flusso.",
+        "resolution": "Non trasformate in particelle quantitative, curve o nuovi PK."
+      },
+      {
+        "source": "R PDF478",
+        "finding": "Affermazione assoluta che le piastrine non sintetizzino proteine.",
+        "resolution": "Non trasferita; descritto il ricambio piastrinico senza inferenze assolute sulla traduzione."
+      },
+      {
+        "source": "R PDF480",
+        "finding": "Riferimento alla riduzione di mortalità per cause ignote con ticagrelor.",
+        "resolution": "Non utilizzato; nessun confronto quantitativo di efficacia né ricostruzione di trial."
+      }
+    ],
+    "gaps": [
+      "D’Avolio and narrative sbobine not read in this batch; Collino file is explicitly a lecture package.",
+      "Other authorized books and course years not newly read.",
+      "IUPHAR direct P2Y1/P2Y12 pages redirect to login; identifiers only checked in indexed results, mechanism based on delimited course/manual reading.",
+      "ACC scientific statement 2026 identified but inaccessible: no claim to full current clinical evidence review.",
+      "Italian availability and reimbursement not verified."
+    ],
+    "newIdentities": 0,
+    "newDrugSummaries": 2,
+    "expandedDrugSummaries": [
+      "clopidogrel"
+    ],
+    "newPKProfiles": 0,
+    "newTargetProfiles": [
+      "P2RY1"
+    ],
+    "expandedTargetProfiles": [
+      "P2RY12"
+    ],
+    "expandedChapters": [
+      "antiaggreganti"
+    ],
+    "newCinema": [
+      "PLATELET_ADP"
+    ],
+    "newNews": 0,
+    "reviewLimits": "Editorial and conceptual check of bounded synthesis only, not independent clinical review."
   },
-  "updatedAt": "2026-12-03T02:05:43.756379+00:00",
   "counts": {
     "identities": 4226,
-    "editorial": 144,
+    "editorial": 146,
     "productPKContexts": 92,
     "pkFields": 552,
-    "targetProfiles": 44,
+    "targetProfiles": 45,
     "chapters": 67,
-    "extendedChapters": 30,
-    "briefChapters": 37,
+    "extendedChapters": 31,
+    "briefChapters": 36,
     "news": 15,
-    "cinemaScenarios": 11,
+    "cinemaScenarios": 12,
     "importedLabelsWithoutEditorial": 83
   },
-  "deliveryCounts": {
-    "newIdentities": 0,
-    "newDrugSummaries": 1,
-    "newPKContexts": 0,
-    "newTargetProfiles": 2,
-    "expandedExistingChapters": 1,
-    "newCinemaScenarios": 1,
-    "newNews": 0,
-    "expandedDrugSummaries": 1,
-    "newSections": 10,
-    "newSelfChecks": 6,
-    "newChapters": 0
-  },
   "validation": {
-    "dataValidators": 75,
+    "dataValidators": 76,
     "dataPass": true,
     "preservation": true,
     "localBrowser": true,
     "localConfigurations": 8,
-    "localStates": 144,
-    "localDrugConfigurations": 16,
+    "localStates": 192,
+    "localDrugConfigurations": 24,
     "localOffline": true,
-    "localUpgrade157To158": true,
-    "renalRegression": true,
+    "localUpgrade158To159": true,
     "branding16Configurations": true,
     "visualInspected": true,
     "sourceOriginalsUnchanged": true,
+    "gastricRegression": false,
     "candidateCI": false,
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade157To158": false,
-    "theoryRegression3Suites": true,
-    "releaseTailRegression3Suites": true
+    "publicUpgrade158To159": false
   },
   "localTestNotes": [
-    "Primo controllo branding e primo avvio della regressione renale falliti durante prove concorrenti: causa non accertata. Ripetizioni sequenziali complete riuscite senza modifiche al codice; verificare anche CI e online.",
-    "Older local server18950 failed one dynamic app.js request during final release smoke check; cause not independently established. Same unweakened three suites passed on isolated server18951; original failure log retained."
-  ],
-  "headCommit": "91e214fbcf14a91e0f4ec129c9a81d6602b593fd",
-  "pullRequest": 153,
-  "pullRequestUrl": "https://github.com/eliseopeirano79-droid/ELIX/pull/153",
-  "ciFailures": [
-    {
-      "run": 47016884266,
-      "head": "505fc6d8d9eca9c2b92079ab3cb8e424a3e0d296",
-      "cause": "Three browser theory tests retained the old total 29 extended chapters. Actual30 matches the gastric expansion. Updated the global-count expectations only; chapter-specific counts and functional assertions preserved.",
-      "resolved": false,
-      "localCorrectionVerified": true
-    },
-    {
-      "run": 47017917351,
-      "head": "91e214fbcf14a91e0f4ec129c9a81d6602b593fd",
-      "cause": "Offline home browser test retained string143; rendered144 is the correct new summary total. Updated that expectation only. Gastric matrix and all preceding browser suites passed on this candidate.",
-      "resolved": false,
-      "localCorrectionVerified": true
-    }
-  ],
-  "maintenanceBacklog": [
-    "Centralize global catalog/chapter expectations in future test maintenance so a new summary or chapter does not require many duplicated count edits; do not broaden this content batch."
+    "Previous gastric regression first attempt timed out on a fresh home load while tests were running concurrently. Cause not established; sequential rerun required. New platelet matrix and isolated real upgrade passed."
   ]
 }

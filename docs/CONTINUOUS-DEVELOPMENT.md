@@ -1,40 +1,40 @@
 # Sviluppo continuativo ELIX
 
-Un solo integratore e pubblicatore: questa chat. Nessun incarico ad altre chat, vecchio checkout riattivato o nuova automazione.
+Un solo integratore e pubblicatore: questa chat. Nessun incarico ad altre chat, vecchio checkout riattivato o nuova automazione. Sorgenti e file sincronizzati sono sola lettura.
 
 ## Priorità dell’utente
 
-Dal 30 novembre 2026: aggiornamenti sostanziali nell’app intera, collegando farmaci, animazioni, teoria e news in consegne utilizzabili. Nessuna versione per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, nuove sintesi, ampliamenti di sintesi, profili PK, bersagli, capitoli e strumenti. L’unico flusso continuativo è `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
+Aggiornamenti sostanziali nell’app intera: farmaci, animazioni, teoria e news in consegne utilizzabili. Nessuna versione per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, nuove sintesi, ampliamenti di sintesi, profili PK, bersagli, capitoli e strumenti. L’unico flusso continuativo è `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
 
 ## Ultima pubblicazione verificata
 
-0.157.0, lotto `renal-loop`, commit 018054d9475594cb6965f6ecba658e36d59faf35, PR 152. Ricevuta post-deploy del 3 dicembre 2026 alle 01:36 UTC: CI e deploy completati, 384 file online verificati, desktop/mobile, aggiornamento pubblico 156→157, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
+0.158.0, lotto `gastric-secretion`, commit a1c3403348a1e3c3124ad0aaaa65292d19205a7d, PR153. Ricevuta post-deploy del 3 dicembre 2026: CI, deploy, 392 file online, desktop/mobile, aggiornamento pubblico 157→158, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
 
-Totali pubblicati: 4.226 identità, 143 sintesi, 92 contesti PK, 552 campi, 42 bersagli, 67 capitoli (29 estesi/38 brevi), 15 notizie e 10 scenari cinema.
+Totali pubblicati: 4.226 identità, 144 sintesi, 92 contesti PK, 552 campi, 44 bersagli, 67 capitoli (30 estesi/37 brevi), 15 notizie e 11 scenari cinema.
 
-## Lotto in corso: gastric-secretion
+## Lotto in corso: platelet-adp
 
-Candidata 0.158.0, branch `codex/gastric-secretion`, base 0.157. Una nuova sintesi per famotidina CHEMBL902; un ampliamento di omeprazolo CHEMBL1503. La verifica del registro completo ha corretto l’ipotesi iniziale di due sintesi nuove: omeprazolo aveva già sintesi USA e PK, entrambe conservate. L’addendum Sandoz UK resta distinto. Nessuna nuova identità o PK; esomeprazolo non è deduplicato come sinonimo di omeprazolo.
+Candidata 0.159.0, branch `codex/platelet-adp`, base 0.158. Due nuove sintesi per prasugrel CHEMBL1201772 e ticagrelor CHEMBL398435. Ampliamento di clopidogrel CHEMBL1771 con sintesi e PK precedenti conservati. Nessuna nuova identità o contesto PK.
 
-Due nuovi profili: HRH2 e pompa gastrica ATP4A/ATP4B. Un cinema originale con sei fasi e tre contesti confronta circuito senza blocco, antagonismo H₂ e inibizione della pompa. Con famotidina si attenua il ramo cAMP e resta visibile il calcio; con omeprazolo sono presenti i segnali a monte ma cambia l’effettore. Assorbimento, distribuzione e attivazione canalicolare distinti. Nessun pH, dose, occupazione o efficacia comparativa numerica.
+Un nuovo profilo P2RY1 e un addendum a P2RY12. Cinema originale con sei fasi e quattro contesti: circuito senza blocco, clopidogrel, prasugrel, ticagrelor. Gq/calcio distinto da Gi/adenilato ciclasi/cAMP; fibrinogeno e integrina distinti da ADP. Attivazione dei profarmaci descritta nel percorso scritto; il legame reversibile non simula cessazione immediata dell’effetto. Il blocco lascia visibili gli altri rami e il potenziale residuo di aggregazione. Nessuna dose, occupazione, efficacia relativa o tempo clinico simulato.
 
-Dieci sezioni originali e sei autoverifiche ampliano `acidita-gastrica`; le quattro sintesi precedenti restano. Home, ricerca, schede, bersagli e teoria collegati. Totali candidati: 144 sintesi, 44 bersagli, 11 scenari, 30 capitoli estesi/37 brevi. Identità, 92 PK, 67 capitoli e 15 notizie invariati; 83 documenti importati restano senza sintesi. Nessun secondo lotto nel ciclo.
+Dieci sezioni originali e sei autoverifiche ampliano `antiaggreganti`; le quattro sezioni precedenti restano. Schede, cinema, bersagli, teoria e home collegati. Totali candidati: 146 sintesi, 45 bersagli, 12 scenari, 31 capitoli estesi/36 brevi. Identità, 92 PK, 67 capitoli e 15 notizie invariati; 83 documenti importati ancora senza sintesi. Nessun secondo lotto nel ciclo.
 
 ## Fonti e limiti
 
-Registri `data/gastric-secretion-reading.json` e `data/gastric-secretion-review.json`. Originali verificati con SHA-256 e invariati. Nuova lettura completa del testo estratto di Katzung PDF 1250–1257 (stampa 1230–1237), Rang & Dale PDF 576–583 (stampa non mappata), Serpe I PDF 306,307,315,319–323 (slide 304,305,313,317–321): 24 pagine dopo deduplicazione. Controllo visivo: Katzung1251,1256; Rang576,578; Serpe306,319,320, per 7 pagine. Nessuna lettura di libri o corsi interi. La figura Katzung ripetuta nel frontespizio non è conteggiata due volte.
+Registri `data/platelet-adp-reading.json` e `data/platelet-adp-review.json`. Originali verificati con SHA-256 e invariati. Nuova lettura completa del testo estratto di Katzung PDF694–695,708–709 (stampa674–675,688–689), Rang & Dale PDF477–481 (stampa non mappata): nove pagine. Cinque slide Collino II PDF358–362 lette nel rendering, perché prive quasi interamente di testo estraibile. Otto pagine controllate visivamente: Katzung695, Rang478/480, Collino358–362. Deduplicazione tramite SHA originali e registri precedenti; nessuna pagina selezionata già conteggiata. Nessuna lettura di libri o corsi interi.
 
-Serpe: docente confermata nel frontespizio; anno 2025–2026 attribuito dal nome del file autorizzato. La figura Goodman & Gilman nella slide non equivale a lettura diretta di quel libro. Collino I/II: inventario automatico mirato senza nuova pagina letta; nessuna lettura attribuita a D’Avolio o sbobine.
+Collino II: frontespizio conferma docente, A.A.2026–27 e pacchetto “Definitivo – solo lezioni”; distinto dalle sbobine narrative. Serpe I e Collino I: inventario automatico mirato senza nuova pagina letta. Nessuna nuova lettura attribuita a D’Avolio o altri libri. Figure delle slide non equivalgono a lettura diretta dei lavori citati.
 
-RCP Famotidine Amdipharm HPRA luglio 2026; Omeprazole Sandoz emc pagina 04/11/2026, revisione testo 02/06/2026. Sezioni selezionate tracciate. NICE CG184: pagina aggiornata 18/10/2019, raccomandazioni 1.4.2,1.5.1,1.6.2–1.6.9 lette con date proprie. Nessuna disponibilità italiana verificata né revisione clinica indipendente. IUPHAR restituisce login; NCBI accesso diretto con verifica browser, soli metadati identificativi dai risultati primari indicizzati.
+RCP EMA correnti Brilique, Efient e Plavix: download del 3 dicembre, sezioni selezionate tracciate. Data HTTP distinta dalla revisione clinica del testo. Confronto limitato: testo ufficiale indicizzato del punto5 delle Essential Messages ESC2023 (PDF diretto403) e comunicato ACC/AHA2025 sulla linea guida ACS. Linee guida integrali e scientific statement ACC2026 non letti. Pagine dirette IUPHAR richiedono login. Disponibilità italiana non verificata; nessuna revisione clinica indipendente.
 
-Conflitti esplicitati: sulfonamide/sulfenamide, canalicoli erroneamente chiamati biliari, contributo diretto della gastrina, percentuali storiche divergenti, interazioni e formulazioni, indicazioni datate. Nessun PDF, figura o trascrizione originale pubblicato.
+Conflitti esplicitati: ADP/adenosina, ticagrelor/tienopiridine, clopidogrel e generalizzazioni sui PPI, genetica, irreversibilità, sintesi proteica delle piastrine e tabella ticlopidina. Nessun PDF, figura o trascrizione originale pubblicato.
 
 ## Verifica e prosecuzione
 
-Prove private in `../../outputs/ELIX-gastric-secretion-2026-12-03/`. Controlli dati, conservazione strutturale, desktop/mobile, ricerca, collegamenti, tastiera, movimento effettivo, riduzione delle animazioni, arresto in pausa/cambio contesto/uscita, offline e aggiornamento reale 157→158. Le verifiche eseguite e quelle ancora pendenti sono distinte nel checkpoint.
+Prove private in `../../outputs/ELIX-platelet-adp-2026-12-03/`. Controlli dati, conservazione strutturale, desktop/mobile, ricerca, collegamenti, tastiera, movimento effettivo, riduzione delle animazioni, arresto in pausa/cambio contesto/uscita, offline e aggiornamento reale 158→159. Le verifiche eseguite e quelle ancora pendenti sono distinte nel checkpoint.
 
-Prima di dichiarare la pubblicazione: commit, CI sul commit esatto, deploy concluso, file e comportamento online e aggiornamento pubblico 157→158. Ricevuta ancora 0.157 fino alla verifica completa. Se incompleto riprendere questo lotto. Nel ciclo successivo scegliere un solo percorso ancora sintetico, delimitando e deduplicando prima l’intervallo di lettura. News: 15 conservate, ultima rassegna 1 dicembre 2026, prossima 8 dicembre. La home distingue la consegna dell’app dalla rassegna delle notizie.
+Prima di dichiarare la pubblicazione: commit, CI sul commit esatto, deploy concluso, file e comportamento online e aggiornamento pubblico 158→159. Ricevuta ancora 0.158 fino alla verifica completa. Se incompleto riprendere questo lotto. Nel ciclo successivo scegliere un solo percorso ancora sintetico, delimitando e deduplicando prima l’intervallo di lettura. News: 15 conservate, ultima rassegna 1 dicembre 2026, prossima 8 dicembre. La home distingue consegna dell’app e rassegna delle notizie.
 
 ## Vincoli
 

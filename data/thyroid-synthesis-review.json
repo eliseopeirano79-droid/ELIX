@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "c287413e11907aea909bb18f15cd1d2bf71497025ed1887ae8ff7c3c50dd34f9",
+    "elix-targets.js": "b7e7909b020000e1ad087d39d2fc04284efe92f9831c37682a43f65a82f4ca2d",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "df19d0e5ab4d63715fd1cab15817007ff5f8b26fff68add925ca3dcd53e39f99"
+    "receptors.js": "acf0b1a6b77aa5eeaf52451eb83150eb91a00ae679dd4482c463e36fc7402554"
   },
   "runtimeVerified": true,
   "validation": {
@@ -122,5 +122,19 @@
     "note": "Gastric summaries and links added; thyroid modules and claims unchanged. No new thyroid clinical review.",
     "previousTargetsHash": "e503b0dd7154fe33a97c5463082c83767cd6f11ad4d771f44a1597d28a5d28ee",
     "targetsNote": "Two new gastric targets appended; existing target values compared structurally and preserved."
+  },
+  "plateletIntegration": {
+    "date": "2026-12-03",
+    "scope": "P2Y1 profile, P2Y12 addendum, platelet drug summaries and links. Thyroid content unchanged; no new thyroid scientific review.",
+    "hashChanges": {
+      "receptors.js": {
+        "previous": "df19d0e5ab4d63715fd1cab15817007ff5f8b26fff68add925ca3dcd53e39f99",
+        "current": "acf0b1a6b77aa5eeaf52451eb83150eb91a00ae679dd4482c463e36fc7402554"
+      },
+      "elix-targets.js": {
+        "previous": "c287413e11907aea909bb18f15cd1d2bf71497025ed1887ae8ff7c3c50dd34f9",
+        "current": "b7e7909b020000e1ad087d39d2fc04284efe92f9831c37682a43f65a82f4ca2d"
+      }
+    }
   }
 }

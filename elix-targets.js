@@ -1,5 +1,23 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"P2RY1": {
+  "id": "P2RY1",
+  "name": "P2Y₁ · recettore ADP e calcio",
+  "kind": "GPCR · Gq",
+  "tissue": "Piastrine nel confronto illustrato; distribuzione anche in altri tessuti",
+  "signal": [
+    "ADP",
+    "P2Y₁ · Gq",
+    "Mobilizzazione di Ca²⁺",
+    "Attivazione iniziale",
+    "Cooperazione con P2Y₁₂"
+  ],
+  "mechanism": "P2Y₁ contribuisce al segnale del calcio e alle modificazioni iniziali della piastrina. La risposta completa all’ADP coinvolge la cooperazione con P2Y₁₂, un recettore distinto.",
+  "insight": "Clopidogrel, prasugrel e ticagrelor nel confronto sono diretti a P2Y₁₂: non diventano antagonisti di P2Y₁ perché l’agonista è condiviso.",
+  "chapter": "antiaggreganti",
+  "source": "./data/platelet-adp-reading.json",
+  "reference": "Collino II 2026–2027, slide 360; lettura e limiti nel registro"
+},
 
   "HRH2": {
     "id": "HRH2",
@@ -391,7 +409,7 @@ export const ADDITIONAL_TARGETS = {
       "cAMP ↓",
       "Attivazione piastrinica"
     ],
-    "mechanism": "P2Y₁₂ è un GPCR Gi-dipendente che contribuisce all'attivazione piastrinica in risposta all'ADP. Il metabolita attivo del clopidogrel inibisce irreversibilmente questo recettore.",
+    "mechanism": "P2Y₁₂ è un GPCR Gi-dipendente che contribuisce all'attivazione piastrinica in risposta all'ADP. Il metabolita attivo del clopidogrel inibisce irreversibilmente questo recettore. Approfondimento 03/12/2026: anche il metabolita di prasugrel dà un legame irreversibile; ticagrelor è diretto e reversibile. Il ramo Gi attenua il freno cAMP e coopera con altre vie nell’attivazione dell’integrina. P2Y₁ rimane un recettore distinto.",
     "insight": "L'emivita del metabolita attivo è breve ma la conseguenza piastrinica persiste fino al ricambio delle cellule interessate.",
     "chapter": "antiaggreganti"
   },
