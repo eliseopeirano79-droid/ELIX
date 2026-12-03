@@ -6,7 +6,7 @@ import {appendAllContentBatches} from '../elix-batch-registry.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(text(f));
 const e=json('data/editorial.json'),p=json('data/pk-reviewed.json'),cat=json('data/catalog.json');appendAllContentBatches(e,p);
-assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4226,163,92]);
+assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4226,165,92]);
 assert.deepEqual(ROLE_BATCH.drugs.map(d=>d.chembl),['CHEMBL403','CHEMBL4298137','CHEMBL4458276']);
 for(const d of ROLE_BATCH.drugs){assert.ok(cat.molecules.some(x=>x.id===d.chembl));assert.equal(e.drugs.filter(x=>x.chembl===d.chembl).length,1);}
 assert.deepEqual(ROLE_BATCH.drugs[0].targets,['PBP_BACTERIAL']);for(const d of ROLE_BATCH.drugs.slice(1))assert.deepEqual(d.targets,[]);

@@ -1,0 +1,88 @@
+{
+  "batch": "microtubule-dynamics",
+  "checkedAt": "2026-12-03",
+  "editorialReview": true,
+  "independentClinicalReview": false,
+  "sources": {
+    "sources": [
+      {
+        "id": "mt-vincristine",
+        "product": "Vincristina · Hospira UK · SmPC",
+        "url": "https://www.medicines.org.uk/emc/product/1501/smpc",
+        "section": "4.1, avvertenze selezionate 4.2–4.5, 5.1–5.2, 10; escluse istruzioni di salvataggio",
+        "sourceVersion": "Testo 08/2026; emc 12/08/2026",
+        "jurisdiction": "UK",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "mt-paclitaxel",
+        "product": "Paclitaxel convenzionale · Hospira UK · SmPC",
+        "url": "https://www.medicines.org.uk/emc/product/3891/smpc",
+        "section": "2,4.1, passaggi selezionati 4.2–4.4,5.1,10",
+        "sourceVersion": "Testo 02/2026; emc 23/03/2026",
+        "jurisdiction": "UK",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "mt-abraxane",
+        "product": "Abraxane · EMA · informazioni di prodotto",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/abraxane-epar-product-information_en.pdf",
+        "section": "PDF2:4.1/4.2;PDF7:4.4 ipersensibilità/midollo/neuropatia;PDF17:5.1 meccanismo e trasporto",
+        "sourceVersion": "Documento corrente consultato; data di revisione non accertata",
+        "jurisdiction": "UE",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "mt-jordan",
+        "product": "Jordan et al. · PNAS 1993",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8105478/",
+        "section": "Solo abstract originale reperito in PMC: HeLa e tubulina bovina in vitro; non studio clinico",
+        "sourceVersion": "1993; DOI 10.1073/pnas.90.20.9552",
+        "jurisdiction": "Ricerca preclinica",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "mt-asco",
+        "product": "ASCO · neuropatia da chemioterapia",
+        "url": "https://ascopubs.org/doi/10.1200/JCO.20.01399",
+        "section": "Solo abstract e raccomandazioni indicizzate; testo integrale non accessibile in questo controllo",
+        "sourceVersion": "2020, non aggiornamento 2026; nessuna raccomandazione terapeutica aggiunta",
+        "jurisdiction": "Linee guida",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "mt-reading",
+        "product": "Microtubuli · letture e limiti",
+        "url": "./data/microtubule-dynamics-reading.json",
+        "section": "Intervalli, edizioni, figure, conflitti ed esclusioni",
+        "sourceVersion": "03/12/2026",
+        "jurisdiction": "Didattica",
+        "checkedAt": "2026-12-03",
+        "language": "it"
+      }
+    ],
+    "limits": [
+      "Nessun documento dichiarato interamente letto.",
+      "ASCO 2020 identificata, abstract letto: aggiornamento successivo non escluso; nessun consiglio di trattamento della neuropatia pubblicato.",
+      "PMC/PubMed hanno mostrato controlli browser; abstract Jordan letto dal risultato indicizzato PMC, non articolo intero.",
+      "Nessuna verifica di disponibilità o rimborsabilità italiana."
+    ]
+  },
+  "moduleHashes": {
+    "elix-microtubule-batch.js": "5c583d7d5a2db317a1949cc7b7d1327b698b42062aa13200f5355620cf62a788",
+    "elix-theory-microtubules.js": "44827251e93de218de97390f01bf7f22452cbfdc3b3ea793a1e408d3a61f9558",
+    "elix-microtubules.js": "d334736c39551f5b4cc47f23d32f6d029cc7cde3d34e94f49f7efb67f87540c7",
+    "elix-microtubules.css": "54b17a7601651267f50304d0d8e620ab9627ff81fb29dae6c2212cc7a46dfb91",
+    "data/microtubule-dynamics-reading.json": "6fa92f940806ff01546c7abf27c99731627c05fd9b1662daad3636ad8ea984db"
+  },
+  "limits": [
+    "No dose or concentration simulation.",
+    "No complete guideline review or Italian availability check.",
+    "No new news: weekly review due8December."
+  ]
+}
