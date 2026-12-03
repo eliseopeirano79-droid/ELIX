@@ -1,35 +1,33 @@
 {
-  "batch": "neuronal-excitability",
-  "status": "local_verified_publication_pending",
-  "baseCommit": "d85140c0ee8106a57b96e0dab507a1bfe844255d",
-  "lastVerifiedRelease": "0.163.0",
-  "candidateVersion": "0.164.0",
+  "batch": "raas-kinins",
+  "status": "local_verified_pending_exact_ci_and_publication",
+  "baseCommit": "7e62119a5f457efd3b9ac20be64f3a1ba7e37650",
+  "lastVerifiedRelease": "0.164.0",
+  "candidateVersion": "0.165.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "startedAt": "2026-12-03T10:14:41.991Z",
-  "updatedAt": "2026-12-03T10:39:53.914551+00:00",
-  "scope": "Lamotrigina, levetiracetam e carbamazepina: NaV e SV2A; capitolo, schede, bersagli e cinema collegati.",
-  "plannedDelta": {
-    "newIdentities": 0,
-    "newDrugSummaries": 2,
-    "expandedDrugSummaries": 1,
-    "newPKProfiles": 0,
-    "expandedChapters": 1,
-    "newCinema": 1,
-    "newNews": 0,
-    "newTargetProfiles": 2
-  },
+  "startedAt": "2026-12-03T11:54:13.546Z",
+  "updatedAt": "2026-12-03T12:22:25.842609+00:00",
+  "scope": "ACE, AT1 e bradichinina: ampliare il capitolo ipertensione, colmare le schede di captopril e lisinopril dopo deduplicazione delle forme, collegare ramipril/losartan e un confronto interattivo originale.",
   "weeklyNews": {
     "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
     "count": 15,
-    "newCandidatesIntegratedThisBatch": 0
+    "newNews": 0,
+    "pendingReview": false
   },
+  "remaining": [
+    "candidate CI",
+    "main CI/deploy",
+    "online and public update"
+  ],
+  "nextAction": "Publish this complete RAAS batch only after exact candidate/main CI and deployment checks. Then verify online and public update; root receipt remains0.164 until completed.",
+  "branch": "codex/raas-kinins",
   "reading": {
     "schemaVersion": 1,
-    "batch": "neuronal-excitability",
-    "chapterId": "antiepilettici",
+    "batch": "raas-kinins",
+    "chapterId": "ipertensione",
     "status": "bounded_reading_and_editorial_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
@@ -40,38 +38,24 @@
         "editionOrYear": "IX italiana2014 / XII originale2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "fullExtractedTextRead": [
-          471,
-          472,
-          475,
-          477,
-          478,
-          483,
-          484
+          226,
+          227,
+          228
+        ],
+        "newlyReadPages": [
+          226,
+          227,
+          228
         ],
         "reusedPages": [],
-        "newlyReadPages": [
-          471,
-          472,
-          475,
-          477,
-          478,
-          483,
-          484
-        ],
         "visuallyCheckedPages": [
-          472,
-          475,
-          484
+          226
         ],
         "metadataFrontispiecesViewed": [],
         "printedPages": [
-          451,
-          452,
-          455,
-          457,
-          458,
-          463,
-          464
+          206,
+          207,
+          208
         ],
         "allContentsRead": false
       },
@@ -81,234 +65,245 @@
         "editionOrYear": "VIII italiana2016 / originale2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "fullExtractedTextRead": [
-          843,
-          844,
-          849,
-          850
+          436,
+          437,
+          438
+        ],
+        "newlyReadPages": [
+          436,
+          437,
+          438
         ],
         "reusedPages": [],
-        "newlyReadPages": [
-          843,
-          844,
-          849,
-          850
-        ],
         "visuallyCheckedPages": [
-          844
+          437,
+          438
         ],
         "metadataFrontispiecesViewed": [],
         "printedPages": null,
         "allContentsRead": false
       },
       {
-        "id": "S1",
-        "title": "Loredana Serpe · FarmacoI slide",
-        "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio",
-        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+        "id": "CII",
+        "title": "Massimo Collino · slide FarmacoII",
+        "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio PDF1",
+        "sha256": "0ebd06701c097cb28d29d7a99acd31d33a218d3a404116ac5565d974c66cdf45",
         "fullExtractedTextRead": [
-          478,
-          479,
-          485,
-          486,
-          503
-        ],
-        "reusedPages": [
-          486
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44
         ],
         "newlyReadPages": [
-          478,
-          479,
-          485,
-          503
+          31,
+          32,
+          33,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          42,
+          43,
+          44
         ],
+        "reusedPages": [],
         "visuallyCheckedPages": [
-          478,
-          479,
-          485,
-          486,
-          503
+          31,
+          38,
+          40,
+          41
         ],
         "metadataFrontispiecesViewed": [
           1
         ],
-        "printedPages": [
-          476,
-          477,
-          483,
-          484,
-          501
-        ],
+        "printedPages": null,
         "allContentsRead": false
       },
       {
-        "id": "C1",
-        "title": "Massimo Collino · FarmacoI slide",
-        "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio",
-        "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+        "id": "FII",
+        "title": "Massimo Collino · sbobina FarmacoII",
+        "editionOrYear": "Lezione3 del31/10/2025 dal frontespizio PDF50",
+        "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "fullExtractedTextRead": [
-          501
+          60,
+          61,
+          62,
+          63
         ],
-        "reusedPages": [
-          501
+        "newlyReadPages": [
+          60,
+          61,
+          62,
+          63
         ],
-        "newlyReadPages": [],
+        "reusedPages": [],
         "visuallyCheckedPages": [
-          501
+          60
         ],
         "metadataFrontispiecesViewed": [
-          1
+          50
         ],
         "printedPages": [
-          499
+          11,
+          12,
+          13,
+          14
         ],
         "allContentsRead": false
       }
     ],
-    "newFullExtractedTextPages": 15,
-    "reusedTextPages": 2,
-    "visuallyCheckedPageCount": 10,
+    "newFullExtractedTextPages": 22,
+    "reusedTextPages": 0,
+    "visuallyCheckedPageCount": 8,
     "metadataFrontispiecesCount": 2,
+    "figureOnlyPages": {
+      "CII": [
+        41
+      ]
+    },
+    "duplicateTextPages": {
+      "CII": {
+        "34": 32
+      }
+    },
     "deduplication": {
-      "method": "Exact source SHA256 with structured page arrays; selected pages compared before reading",
-      "manifestsChecked": 314,
-      "previousSelectedPages": {
-        "S1": [
-          486
-        ],
-        "C1": [
-          501
-        ]
-      },
-      "limits": "Other editions and figure-only duplicates not exhaustively mapped; no whole-corpus coverage claimed."
+      "method": "Exact source SHA256 with structured read/view page arrays; selected pages compared before reading",
+      "manifestsChecked": 402,
+      "previousSelectedPages": {},
+      "limits": "No prior selected-page evidence found in inspected fields. Other editions and figure-only duplicates not exhaustively mapped."
     },
     "officialSources": [
       {
-        "id": "keppra",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/keppra-epar-product-information_en.pdf",
+        "id": "raas-captopril",
+        "url": "https://www.medicines.org.uk/emc/product/5249/smpc",
         "checkedAt": "2026-12-03",
-        "sourceVersion": "EPAR01/04/2026",
-        "sha256": "0c9c2dbe2cf9e6cd5c8f5c1f489027f4a1e9204a5531ad8b866e3bc0e64b2e72",
-        "fullExtractedTextRead": [
-          2,
-          5,
-          6,
-          7,
-          12,
-          14,
-          15
-        ],
+        "sourceVersion": "emc22/09/2026",
+        "scope": "4.1; cambio formulazione4.2; cautele selezionate4.3–4.6",
         "fullDocumentRead": false
       },
       {
-        "id": "lamictal",
-        "url": "https://www.medicines.org.uk/emc/product/8052/smpc",
+        "id": "raas-lisinopril",
+        "url": "https://www.medicines.org.uk/emc/product/7144/smpc",
         "checkedAt": "2026-12-03",
-        "sourceVersion": "emc19/11/2025",
-        "scope": "4.1, avvio/ripresa4.2,4.3–4.5,5.1 meccanismo; web text",
+        "sourceVersion": "Testo06/11/2026; emc12/11/2026",
+        "scope": "4.1; cautele selezionate4.3–4.6;5.1 e metabolismo5.2",
         "fullDocumentRead": false
       },
       {
-        "id": "nice",
-        "url": "https://www.nice.org.uk/guidance/ng217/chapter/5-Treating-epileptic-seizures-in-children-young-people-and-adults",
+        "id": "raas-esc",
+        "url": "https://academic.oup.com/eurheartj/article/45/38/3912/7741010",
         "checkedAt": "2026-12-03",
-        "scope": "Official indexed excerpts5.1.4,5.2.1–2,5.4.3–5; full page open unavailable",
-        "fullDocumentRead": false
-      },
-      {
-        "id": "carbamazepine",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f9535b1-ff6a-41b3-bbb2-efcf8fbacf4c",
-        "checkedAt": "2026-12-03",
-        "sourceVersion": "28/08/2026",
-        "scope": "Boxed warning and Clinical Pharmacology; earlier PK context preserved",
+        "sourceVersion": "2024; estratto consultato03/12/2026, non intera linea guida",
+        "scope": "Estratto ufficiale indicizzato: classi iniziali e combinazioni",
         "fullDocumentRead": false
       }
     ],
+    "identityReview": {
+      "lisinopril": "CHEMBL419213 dihydrate links to active/parent CHEMBL1237 anhydrous in ChEMBL API checked03/12/2026. One summary, no new identity or inferred PK.",
+      "urls": [
+        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL419213.json",
+        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1237.json"
+      ]
+    },
     "conflicts": [
       {
-        "source": "Serpe503",
-        "finding": "CYP450 involvement asserted; absent protein binding",
-        "resolution": "EMA: main hydrolysis not CYP-mediated, low binding rather than absolute absence. No numeric PK added."
+        "source": "K226",
+        "finding": "Sodium delivery wording inconsistent with canonical renin physiology",
+        "resolution": "No sodium-delivery claim derived from this sentence; CII31 diagram distinguishes reduced delivery. Not reproduced as a rule."
       },
       {
-        "source": "Serpe486/K483",
-        "finding": "Broad contraindication vs broad efficacy in myoclonus",
-        "resolution": "NICE and Lamictal: possible worsening of myoclonic seizures; not a blanket statement for every syndrome."
+        "source": "FII61",
+        "finding": "Hyperkalaemia relevant only with pre-existing electrolyte imbalance",
+        "resolution": "Renal function and interacting drugs matter; prior imbalance is not necessary."
       },
       {
-        "source": "K478/Serpe478",
-        "finding": "Historical first-choice wording for carbamazepine",
-        "resolution": "NICE focal monotherapy places lamotrigine/levetiracetam first and carbamazepine later; UK context explicit."
+        "source": "FII62/CII41–42",
+        "finding": "Blanket reproductive-age exclusion and definite first-trimester teratogenicity",
+        "resolution": "Current SmPC distinguishes not recommended first trimester and contraindicated second/third; planning is individualized."
       },
       {
-        "source": "K477 vs US label",
-        "finding": "NaV mechanism vs mechanism incompletely known",
-        "resolution": "Explain pharmacological model while preserving cautious product-specific wording."
+        "source": "FII62",
+        "finding": "Short-half-life ACE inhibitors not used in hypertension",
+        "resolution": "Captopril retains authorized hypertension indication; duration is not absence of indication."
       },
       {
-        "source": "K484 OCR",
-        "finding": "Protein binding misread as100% and escalation24weeks",
-        "resolution": "Visual page states less than10% and2–4weeks; no dose or numeric PK imported."
+        "source": "FII63/R438",
+        "finding": "Universal ARB clinical superiority / absolute absence of cough",
+        "resolution": "Mechanism does not establish a universal superiority; cough and angioedema are less common, not impossible."
       },
       {
-        "source": "R849–850",
-        "finding": "Adjacent drugs described with overly broad safety claims and historical availability",
-        "resolution": "Adjacent content outside selected3-drug scope; not adopted as current recommendations."
+        "source": "CII37",
+        "finding": "ACE inhibitor preferred in every patient with diabetes",
+        "resolution": "Do not reproduce blanket algorithm; current product indications distinguish populations and renal disease."
+      },
+      {
+        "source": "CII40",
+        "finding": "PK table combines parent, active metabolite and terminal phases",
+        "resolution": "No numeric PK transferred; existing ramipril context retained."
+      },
+      {
+        "source": "FII63",
+        "finding": "Renin feedback wording for aliskiren",
+        "resolution": "Outside chosen four-drug scope; no aliskiren claim published."
       }
     ],
     "gaps": [
-      "No complete book/course reading or independent clinical review.",
-      "No lecture transcript newly read in this batch; FarmacoII Collino index screened only, no matching antiepileptic section. D’Avolio and FarmacoII Serpe not reread.",
-      "No numerical PK, dosing, pregnancy risk ranking, or complete epilepsy treatment review.",
-      "Italian availability and reimbursement not verified.",
-      "SV2A animation deliberately qualitative; no percentage inhibition or clinical prediction."
+      "No complete book, course, lecture or guideline review. No independent clinical validation.",
+      "FarmacoI Serpe/Collino and FarmacoII2026–27 indexes screened only; no new full-page reading in those files. D’Avolio and Serpe transcripts not reread in this batch.",
+      "No quantitative PK, doses, treatment algorithm, pregnancy risk ranking or Italian availability check.",
+      "No source PDF, transcript or figure published. ACE2, AT2, feedback and alternative pathways not quantitatively simulated.",
+      "Direct web download of emc blocked403; selected official text read through web tool. EMA referral not accessible; not claimed as consulted."
     ],
     "newIdentities": 0,
     "newDrugSummaries": [
-      "lamotrigina",
-      "levetiracetam"
+      "captopril",
+      "lisinopril"
     ],
     "expandedDrugSummaries": [
-      "carbamazepina"
+      "ramipril",
+      "losartan"
     ],
     "newPKProfiles": 0,
-    "newTargetProfiles": [
-      "NAV_NEURONAL",
-      "SV2A"
+    "newTargetProfiles": [],
+    "expandedTargetProfiles": [
+      "ACE",
+      "AGTR1"
     ],
     "expandedChapters": [
-      "antiepilettici"
+      "ipertensione"
     ],
     "newCinema": [
-      "NEURONAL_EXCITABILITY"
+      "RAAS_KININS"
     ],
     "newNews": 0
   },
-  "readingManifest": "data/neuronal-excitability-reading.json",
-  "reviewManifest": "data/neuronal-excitability-review.json",
-  "branch": "codex/neuronal-excitability",
-  "counts": {
-    "identities": 4226,
-    "editorial": 156,
-    "productPKContexts": 92,
-    "pkFields": 552,
-    "targetProfiles": 52,
-    "chapters": 67,
-    "extendedChapters": 36,
-    "briefChapters": 31,
-    "news": 15,
-    "cinemaScenarios": 17,
-    "importedLabelsWithoutEditorial": 81
+  "readingManifest": "data/raas-kinins-reading.json",
+  "reviewManifest": "data/raas-kinins-review.json",
+  "plannedDelta": {
+    "newIdentities": 0,
+    "newDrugSummaries": 2,
+    "expandedDrugSummaries": 2,
+    "newPKProfiles": 0,
+    "newTargetProfiles": 0,
+    "expandedTargetProfiles": 2,
+    "expandedChapters": 1,
+    "newCinema": 1,
+    "newNews": 0
   },
-  "nextAction": "Commit verified candidate; complete exact candidate CI, merge, deployed runtime verification and public update. Keep publication receipt0.163 until all pass.",
-  "remaining": [
-    "exact candidate CI",
-    "main CI and completed deploy",
-    "online browser/assets/legacy and public163→164update"
-  ],
   "validation": {
     "dataPassed": true,
     "localBrowser": true,
-    "realUpgrade163To164": true,
+    "realUpgrade164To165": true,
     "preservation": true,
     "sourceOriginalsUnchanged": true,
     "visualInspection": true,
@@ -316,15 +311,44 @@
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade163To164": false,
-    "dataScripts": 81,
-    "previousHerpesRegression": true,
-    "brandConfigurations": 16
+    "publicUpgrade164To165": false
   },
-  "localValidationFixes": [
-    "Current counts reflect156 summaries and81 label-only entries; existing levetiracetam PK preserved.",
-    "Visible impulse patterns respond to rhythm; moving levetiracetam follows arrow route.",
-    "Arrow route moved clear of release labels."
-  ],
-  "ciBudgetNote": "Added full384-state cinema suite to an audit previously taking24–25min; browser step30min/job40min. All existing checks retained."
+  "counts": {
+    "identities": 4226,
+    "summaries": 158,
+    "pkContexts": 92,
+    "pkFields": 552,
+    "targets": 52,
+    "chapters": 67,
+    "extendedChapters": 37,
+    "briefChapters": 30,
+    "cinemaScenarios": 18,
+    "news": 15,
+    "labelWithoutEditorial": 81
+  },
+  "verificationEvidence": {
+    "dataScripts": 82,
+    "localBrowserStates": 480,
+    "drugConfigurations": 32,
+    "widths": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "themes": [
+      "dark",
+      "light"
+    ],
+    "localUpgrade": "upgrade-report.json",
+    "preservation": "preservation.json",
+    "sourceIntegrity": "source-integrity.json",
+    "visualInspection": "visual-review.json",
+    "artifacts": "../../outputs/ELIX-raas-kinins-2026-12-03/"
+  },
+  "nextInterval": {
+    "candidateTopic": "Angina/antianginosi: NO–cGMP e nitrati",
+    "status": "not_started",
+    "action": "Inventory and deduplicate bounded source pages before reading; preserve unfinished current batch first."
+  }
 }

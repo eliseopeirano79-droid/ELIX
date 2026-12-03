@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "batch": "raas-kinins",
+  "chapterId": "ipertensione",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrYear": "IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        226,
+        227,
+        228
+      ],
+      "newlyReadPages": [
+        226,
+        227,
+        228
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        226
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": [
+        206,
+        207,
+        208
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrYear": "VIII italiana2016 / originale2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        436,
+        437,
+        438
+      ],
+      "newlyReadPages": [
+        436,
+        437,
+        438
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        437,
+        438
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "CII",
+      "title": "Massimo Collino · slide FarmacoII",
+      "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio PDF1",
+      "sha256": "0ebd06701c097cb28d29d7a99acd31d33a218d3a404116ac5565d974c66cdf45",
+      "fullExtractedTextRead": [
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        42,
+        43,
+        44
+      ],
+      "newlyReadPages": [
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        42,
+        43,
+        44
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        31,
+        38,
+        40,
+        41
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "FII",
+      "title": "Massimo Collino · sbobina FarmacoII",
+      "editionOrYear": "Lezione3 del31/10/2025 dal frontespizio PDF50",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "fullExtractedTextRead": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "newlyReadPages": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        60
+      ],
+      "metadataFrontispiecesViewed": [
+        50
+      ],
+      "printedPages": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "allContentsRead": false
+    }
+  ],
+  "newFullExtractedTextPages": 22,
+  "reusedTextPages": 0,
+  "visuallyCheckedPageCount": 8,
+  "metadataFrontispiecesCount": 2,
+  "figureOnlyPages": {
+    "CII": [
+      41
+    ]
+  },
+  "duplicateTextPages": {
+    "CII": {
+      "34": 32
+    }
+  },
+  "deduplication": {
+    "method": "Exact source SHA256 with structured read/view page arrays; selected pages compared before reading",
+    "manifestsChecked": 402,
+    "previousSelectedPages": {},
+    "limits": "No prior selected-page evidence found in inspected fields. Other editions and figure-only duplicates not exhaustively mapped."
+  },
+  "officialSources": [
+    {
+      "id": "raas-captopril",
+      "url": "https://www.medicines.org.uk/emc/product/5249/smpc",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "emc22/09/2026",
+      "scope": "4.1; cambio formulazione4.2; cautele selezionate4.3–4.6",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "raas-lisinopril",
+      "url": "https://www.medicines.org.uk/emc/product/7144/smpc",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "Testo06/11/2026; emc12/11/2026",
+      "scope": "4.1; cautele selezionate4.3–4.6;5.1 e metabolismo5.2",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "raas-esc",
+      "url": "https://academic.oup.com/eurheartj/article/45/38/3912/7741010",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "2024; estratto consultato03/12/2026, non intera linea guida",
+      "scope": "Estratto ufficiale indicizzato: classi iniziali e combinazioni",
+      "fullDocumentRead": false
+    }
+  ],
+  "identityReview": {
+    "lisinopril": "CHEMBL419213 dihydrate links to active/parent CHEMBL1237 anhydrous in ChEMBL API checked03/12/2026. One summary, no new identity or inferred PK.",
+    "urls": [
+      "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL419213.json",
+      "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1237.json"
+    ]
+  },
+  "conflicts": [
+    {
+      "source": "K226",
+      "finding": "Sodium delivery wording inconsistent with canonical renin physiology",
+      "resolution": "No sodium-delivery claim derived from this sentence; CII31 diagram distinguishes reduced delivery. Not reproduced as a rule."
+    },
+    {
+      "source": "FII61",
+      "finding": "Hyperkalaemia relevant only with pre-existing electrolyte imbalance",
+      "resolution": "Renal function and interacting drugs matter; prior imbalance is not necessary."
+    },
+    {
+      "source": "FII62/CII41–42",
+      "finding": "Blanket reproductive-age exclusion and definite first-trimester teratogenicity",
+      "resolution": "Current SmPC distinguishes not recommended first trimester and contraindicated second/third; planning is individualized."
+    },
+    {
+      "source": "FII62",
+      "finding": "Short-half-life ACE inhibitors not used in hypertension",
+      "resolution": "Captopril retains authorized hypertension indication; duration is not absence of indication."
+    },
+    {
+      "source": "FII63/R438",
+      "finding": "Universal ARB clinical superiority / absolute absence of cough",
+      "resolution": "Mechanism does not establish a universal superiority; cough and angioedema are less common, not impossible."
+    },
+    {
+      "source": "CII37",
+      "finding": "ACE inhibitor preferred in every patient with diabetes",
+      "resolution": "Do not reproduce blanket algorithm; current product indications distinguish populations and renal disease."
+    },
+    {
+      "source": "CII40",
+      "finding": "PK table combines parent, active metabolite and terminal phases",
+      "resolution": "No numeric PK transferred; existing ramipril context retained."
+    },
+    {
+      "source": "FII63",
+      "finding": "Renin feedback wording for aliskiren",
+      "resolution": "Outside chosen four-drug scope; no aliskiren claim published."
+    }
+  ],
+  "gaps": [
+    "No complete book, course, lecture or guideline review. No independent clinical validation.",
+    "FarmacoI Serpe/Collino and FarmacoII2026–27 indexes screened only; no new full-page reading in those files. D’Avolio and Serpe transcripts not reread in this batch.",
+    "No quantitative PK, doses, treatment algorithm, pregnancy risk ranking or Italian availability check.",
+    "No source PDF, transcript or figure published. ACE2, AT2, feedback and alternative pathways not quantitatively simulated.",
+    "Direct web download of emc blocked403; selected official text read through web tool. EMA referral not accessible; not claimed as consulted."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": [
+    "captopril",
+    "lisinopril"
+  ],
+  "expandedDrugSummaries": [
+    "ramipril",
+    "losartan"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [],
+  "expandedTargetProfiles": [
+    "ACE",
+    "AGTR1"
+  ],
+  "expandedChapters": [
+    "ipertensione"
+  ],
+  "newCinema": [
+    "RAAS_KININS"
+  ],
+  "newNews": 0
+}

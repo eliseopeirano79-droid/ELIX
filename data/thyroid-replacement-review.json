@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "35a154112b3df9a420a0ca79de70b95b9cab968389627a1433f0986e72a258f9",
+    "elix-targets.js": "525eb2075015b6da078a19645643ac46ad494545fba40887ad76be870010837b",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "f7f70df487d2117e90ae41b22364b9f54f72b18ef1f98337e5984fc8e1614d40"
+    "receptors.js": "a4650c5f3daee1d18aaeef4beed657f625926c1c544e71c7bb4d5edef4b848b0"
   },
   "validation": {
     "dataScripts": 69,
@@ -156,6 +156,22 @@
     "0.161: added PTGS2 and linked COX cinema; existing thyroid content preserved.",
     "0.162: added fungal targets and routes; previous thyroid modules unchanged.",
     "0.163: added HSV pathway, retained prior modules. Current hash updates: elix-targets.js, receptors.js",
-    "0.164: neuronal profiles and navigation added; thyroid modules and claims unchanged. Current hash updates: elix-targets.js, receptors.js"
+    "0.164: neuronal profiles and navigation added; thyroid modules and claims unchanged. Current hash updates: elix-targets.js, receptors.js",
+    {
+      "version": "0.165.0",
+      "reason": "Added RAAS cinema links and ACE provenance; thyroid content and profiles unchanged (structural preservation audit passed).",
+      "changes": [
+        {
+          "file": "elix-targets.js",
+          "previous": "35a154112b3df9a420a0ca79de70b95b9cab968389627a1433f0986e72a258f9",
+          "current": "525eb2075015b6da078a19645643ac46ad494545fba40887ad76be870010837b"
+        },
+        {
+          "file": "receptors.js",
+          "previous": "f7f70df487d2117e90ae41b22364b9f54f72b18ef1f98337e5984fc8e1614d40",
+          "current": "a4650c5f3daee1d18aaeef4beed657f625926c1c544e71c7bb4d5edef4b848b0"
+        }
+      ]
+    }
   ]
 }

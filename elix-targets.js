@@ -407,7 +407,8 @@ export const ADDITIONAL_TARGETS = {
     ],
     "mechanism": "ACE converte angiotensina I in angiotensina II e contribuisce alla degradazione di bradichinina. Gli ACE-inibitori agiscono a monte dei recettori AT₁, riducendo vasocostrizione e secrezione di aldosterone ma anche modificando i sistemi delle chinine.",
     "insight": "Tosse e angioedema possono essere collegati alla ridotta degradazione di bradichinina; iperkaliemia e cambiamenti di filtrazione dipendono invece dalla modulazione del RAAS.",
-    "chapter": "ipertensione"
+    "chapter": "ipertensione",
+    "source":"./data/raas-kinins-reading.json", "reference":"Katzung, Rang & Dale, Collino e confronti ufficiali selezionati03/12/2026"
   },
   "ADRA1": {
     "id": "ADRA1",
