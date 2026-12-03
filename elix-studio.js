@@ -1,3 +1,4 @@
+import {renderRaasCinema} from './elix-raas-cinema.js';
 import {renderNeuronalCinema} from './elix-neuronal-cinema.js';
 import {renderHerpesCinema} from './elix-herpes-cinema.js';
 import {renderFungalCinema} from './elix-fungal-cinema.js';
@@ -48,6 +49,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "RAAS_KININS": {name:"RAAS · ACE, AT1 e bradichinina",kind:"raas"},
   "NEURONAL_EXCITABILITY": {name:"Antiepilettici · canale e vescicola",kind:"neuronal"},
   "HERPES_ACTIVATION": {name:"Herpes · attivazione e DNA",kind:"herpes"},
   "FUNGAL_BARRIERS": {name:"Antifungini · membrana e parete",kind:"fungal"},
@@ -252,6 +254,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='raas')return renderRaasCinema(cinemaModels);
     if(model.kind==='neuronal')return renderNeuronalCinema(cinemaModels);
     if(model.kind==='herpes')return renderHerpesCinema(cinemaModels);
     if(model.kind==='fungal')return renderFungalCinema(cinemaModels);

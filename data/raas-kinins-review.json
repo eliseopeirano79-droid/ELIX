@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "batch": "raas-kinins",
+  "version": "0.165.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-raas-batch.js": "4a7538abd3aca51a91b9f149bc80f8993be7d391567ada06c5a8d93b77fa9f1b",
+    "elix-theory-raas.js": "60ca6cb896abc3a24be0b4a5cb8ba60d4b79dc10862abb085aa4497d2b340f36",
+    "elix-raas-cinema.js": "23e4d470b5e1c2f8ca64cef79bff28191480b44eed768e009f7d936f9628cbb0",
+    "elix-raas-cinema.css": "1d89472decd78c0d306fbb53cc34a0a08a53e2de9740220a5f26ea966c1a5548"
+  },
+  "limits": [
+    "No complete book, course, lecture or guideline review. No independent clinical validation.",
+    "FarmacoI Serpe/Collino and FarmacoII2026–27 indexes screened only; no new full-page reading in those files. D’Avolio and Serpe transcripts not reread in this batch.",
+    "No quantitative PK, doses, treatment algorithm, pregnancy risk ranking or Italian availability check.",
+    "No source PDF, transcript or figure published. ACE2, AT2, feedback and alternative pathways not quantitatively simulated.",
+    "Direct web download of emc blocked403; selected official text read through web tool. EMA referral not accessible; not claimed as consulted."
+  ],
+  "runtimeScope": "Local browser, offline, preservation and real0.164→0.165 update; publication not yet verified."
+}

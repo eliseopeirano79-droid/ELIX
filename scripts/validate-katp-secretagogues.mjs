@@ -25,7 +25,7 @@ for(const glucose of ['low','raised'])for(const mode of ['none','su','glinide'])
 }
 for(const args of [[-1],[6],[.5],[NaN],['2'],[2,'invalid'],[2,'low',true]])assert.throws(()=>katpState(...args),RangeError);
 const e=read('data/editorial.json'),p=read('data/pk-reviewed.json'),catalog=read('data/catalog.json');appendAllContentBatches(e,p);
-assert.equal(e.drugs.length,156);assert.equal(p.profiles.length,92);assert.equal(KATP_BATCH.drugs.length,3);assert.equal(KATP_BATCH.profiles.length,0);
+assert.equal(e.drugs.length,158);assert.equal(p.profiles.length,92);assert.equal(KATP_BATCH.drugs.length,3);assert.equal(KATP_BATCH.profiles.length,0);
 for(const d of KATP_BATCH.drugs){assert.ok(catalog.molecules.some(m=>m.id===d.chembl));assert.equal(e.drugs.filter(m=>m.chembl===d.chembl).length,1);assert.deepEqual(d.targets,['KATP_BETA']);assert.ok(d.references.length>=2);}
 assert.deepEqual(THEORY_KATP.sections.slice(6),THEORY_INCRETINS.sections);assert.deepEqual(THEORY_KATP.checks.slice(4),THEORY_INCRETINS.checks);assert.equal(THEORY_KATP.sections.length,18);assert.equal(THEORY_KATP.checks.length,10);assert.equal(ADDITIONAL_TARGETS.KATP_BETA.chapter,THEORY_KATP.id);
 for(const s of THEORY_KATP.sections.slice(0,6))for(const id of s.refs)assert.ok(THEORY_KATP.references.some(r=>r.id===id));
