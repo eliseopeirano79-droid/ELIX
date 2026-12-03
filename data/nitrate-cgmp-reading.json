@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "batch": "nitrate-cgmp",
+  "chapterId": "angina-nitrati",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrYear": "IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        237,
+        238,
+        239,
+        240,
+        241
+      ],
+      "newlyReadPages": [
+        237,
+        238,
+        239,
+        240,
+        241
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        237
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": [
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrYear": "VIII italiana2016 / originale2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        414,
+        415,
+        416,
+        417
+      ],
+      "newlyReadPages": [
+        414,
+        415,
+        416,
+        417
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        415
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "CII",
+      "title": "Massimo Collino · slide FarmacoII · cardiopatia ischemica",
+      "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio PDF1",
+      "sha256": "aa4786d10dc14da76ab50fd3a4e3bcf4fe72e84fe574fb048ac3d65b4995423c",
+      "fullExtractedTextRead": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "newlyReadPages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        6,
+        7,
+        9,
+        13
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "FII",
+      "title": "Massimo Collino · sbobina FarmacoII",
+      "editionOrYear": "Lezione4 del04/11/2025 dal frontespizio PDF67; inserto dichiarato anno precedente aPDF80 distinto e non usato",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "fullExtractedTextRead": [
+        78,
+        79,
+        80
+      ],
+      "newlyReadPages": [
+        78,
+        79,
+        80
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        79,
+        80
+      ],
+      "metadataFrontispiecesViewed": [
+        67
+      ],
+      "printedPages": [
+        12,
+        13,
+        14
+      ],
+      "allContentsRead": false
+    }
+  ],
+  "newFullExtractedTextPages": 22,
+  "reusedTextPages": 0,
+  "visuallyCheckedPageCount": 8,
+  "metadataFrontispiecesCount": 2,
+  "figureOnlyPages": {
+    "CII": [
+      13
+    ]
+  },
+  "blankPagesViewed": {
+    "CII": [
+      15
+    ]
+  },
+  "knownRepeatedFigures": [
+    "CII6 riprende lo schema NO/cGMP del libro; FII79 contiene figure presenti in CII6/9. Controlli di pagina, non conteggio di figure originali nuove."
+  ],
+  "deduplication": {
+    "method": "Exact source SHA256 with structured read/view page arrays; selected pages compared before reading",
+    "manifestsChecked": 344,
+    "previousSelectedPages": {},
+    "limits": "No prior selected-page evidence in inspected fields. Other editions and figure-only duplicates not exhaustively mapped."
+  },
+  "officialSources": [
+    {
+      "id": "nitrate-gtn",
+      "url": "https://www.medicines.org.uk/emc/product/674/smpc",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "emc20/06/2023",
+      "scope": "4.1; cautele selezionate4.3–4.5,4.8–4.9;5.1–5.2",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "nitrate-isdn",
+      "url": "https://www.medicines.org.uk/emc/product/12900/smpc",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "Revisione15/02/2025; emc12/06/2025",
+      "scope": "4.1;4.3–4.5;4.8;5.1–5.2; ATC corretto mediante WHO",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "nitrate-ismn",
+      "url": "https://www.medicines.org.uk/emc/product/2698/smpc",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "Revisione23/06/2026; emc01/07/2026",
+      "scope": "4.1; principio di intervallo4.2 senza dosi;4.3–4.5;4.8;5.1–5.2",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "nitrate-esc",
+      "url": "https://academic.oup.com/eurheartj/article/45/36/3415/7743115",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "2024; estratti consultati03/12/2026, non intera linea guida",
+      "scope": "Estratti ufficiali indicizzati: terapia antianginosa individualizzata, sintomi e prevenzione degli eventi",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "nitrate-atc",
+      "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C01DA08",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "Indice aggiornato20/01/2026",
+      "scope": "C01DA08 e pagina C01DA14; classificazione, non posologia",
+      "fullDocumentRead": false
+    }
+  ],
+  "identityReview": {
+    "result": "ChEMBL6622 dinitrate and1311 mononitrate independently match names and ATC. Existing identities only; common active hierarchy reference is not chemical equivalence.",
+    "urls": [
+      "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL6622.json",
+      "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1311.json"
+    ]
+  },
+  "conflicts": [
+    {
+      "source": "K241",
+      "finding": "Suggerito intervallo di6ore tra nitrati e sildenafil",
+      "resolution": "Non riprodotto: documenti correnti controindicano l’associazione. Nessun intervallo fai-da-te."
+    },
+    {
+      "source": "FII80",
+      "finding": "Tolleranza attribuita all’esaurimento di adenilato ciclasi",
+      "resolution": "Distinta guanilato ciclasi; spiegazione multifattoriale con bioattivazione/redox e compensazione."
+    },
+    {
+      "source": "FII79",
+      "finding": "Incontro con reduttasi presentato come perdita di efficacia",
+      "resolution": "Distinguere bioattivazione, inattivazione e metaboliti attivi."
+    },
+    {
+      "source": "R417",
+      "finding": "Mononitrato più idralazina descritto nello scompenso",
+      "resolution": "Non trasferita equivalenza: combinazione con dinitrato distinta; scompenso fuori dal confronto clinico scelto."
+    },
+    {
+      "source": "CII16",
+      "finding": "Metemoglobinemia da nitrati esclusa negli adulti",
+      "resolution": "Nessuna esclusione assoluta: SmPC considera il rischio in particolare nel sovradosaggio."
+    },
+    {
+      "source": "FII80",
+      "finding": "Trattamento con metemoglobina-reduttasi",
+      "resolution": "Non riprodotto; gestione dell’intossicazione fuori scope."
+    },
+    {
+      "source": "CII14",
+      "finding": "Gerarchia universale di seconda scelta",
+      "resolution": "ESC2024 individualizza il controllo dei sintomi; non scala universale di efficacia."
+    },
+    {
+      "source": "SmPC12900 §5.1",
+      "finding": "CodiceC01DA14 per isosorbide dinitrato",
+      "resolution": "WHOATC corrente C01DA08 per dinitrato, C01DA14 per mononitrato; usata classificazioneWHO."
+    },
+    {
+      "source": "K241",
+      "finding": "Rassicurazione generale sul glaucoma",
+      "resolution": "Non riprodotta: rispettare cautele del prodotto specifico."
+    },
+    {
+      "source": "CII13",
+      "finding": "Prevenzione secondaria nella tabella delle indicazioni",
+      "resolution": "Distinto controllo sintomatico dalla dimostrazione di riduzione degli eventi."
+    }
+  ],
+  "gaps": [
+    "No complete book, course, lecture or guideline review. No independent clinical validation.",
+    "FarmacoI Serpe/Collino indexes screened only. FarmacoII2026–27 PDF168–170 oriented via extracted text; not reconciled as new full-page reading. D’Avolio and Serpe transcripts not reread.",
+    "No quantitative PK, doses, treatment algorithm, Italian availability or reimbursement review.",
+    "No source PDF, transcript or figure published. No simulation of tolerance, basal compartments or other cyclases.",
+    "ESC full article and essential-messages PDF not accessible directly; selected official indexed excerpts only. Handwritten annotations in Rang not treated as published book text."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": [
+    "isosorbide-dinitrato",
+    "isosorbide-mononitrato"
+  ],
+  "expandedDrugSummaries": [
+    "nitroglicerina"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [],
+  "expandedTargetProfiles": [
+    "GUCY1A1"
+  ],
+  "expandedChapters": [],
+  "newChapters": [
+    "angina-nitrati"
+  ],
+  "newCinema": [
+    "NITRATE_CGMP"
+  ],
+  "newNews": 0
+}

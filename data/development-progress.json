@@ -1,33 +1,32 @@
 {
-  "batch": "raas-kinins",
+  "batch": "nitrate-cgmp",
   "status": "local_verified_pending_exact_ci_and_publication",
-  "baseCommit": "7e62119a5f457efd3b9ac20be64f3a1ba7e37650",
-  "lastVerifiedRelease": "0.164.0",
-  "candidateVersion": "0.165.0",
+  "baseCommit": "f960d7816d23ece1ad53416ba929179aa71dc278",
+  "lastVerifiedRelease": "0.165.0",
+  "candidateVersion": "0.166.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "startedAt": "2026-12-03T11:54:13.546Z",
-  "updatedAt": "2026-12-03T12:22:25.842609+00:00",
-  "scope": "ACE, AT1 e bradichinina: ampliare il capitolo ipertensione, colmare le schede di captopril e lisinopril dopo deduplicazione delle forme, collegare ramipril/losartan e un confronto interattivo originale.",
-  "weeklyNews": {
-    "lastReview": "2026-12-01",
-    "nextReview": "2026-12-08",
-    "count": 15,
-    "newNews": 0,
-    "pendingReview": false
-  },
+  "startedAt": "2026-12-03T13:56:29.599401+00:00",
+  "updatedAt": "2026-12-03T14:20:07.051283+00:00",
+  "scope": "NO–cGMP e nitrati: due nuove sintesi di identità già presenti, nitroglicerina ampliata, capitolo dedicato e cinema. Il capitolo angina ipotizzato non esiste nel catalogo: nuovo capitolo, non ampliamento contato impropriamente.",
   "remaining": [
     "candidate CI",
     "main CI/deploy",
     "online and public update"
   ],
-  "nextAction": "Publish this complete RAAS batch only after exact candidate/main CI and deployment checks. Then verify online and public update; root receipt remains0.164 until completed.",
-  "branch": "codex/raas-kinins",
+  "nextAction": "Complete exact candidate/main CI and deployment checks, then online/public upgrade. Receipt remains0.165 until verified.",
+  "weeklyNews": {
+    "lastReview": "2026-12-01",
+    "nextReview": "2026-12-08",
+    "count": 15,
+    "newNews": 0
+  },
+  "branch": "codex/nitrate-cgmp",
   "reading": {
     "schemaVersion": 1,
-    "batch": "raas-kinins",
-    "chapterId": "ipertensione",
+    "batch": "nitrate-cgmp",
+    "chapterId": "angina-nitrati",
     "status": "bounded_reading_and_editorial_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
@@ -38,24 +37,30 @@
         "editionOrYear": "IX italiana2014 / XII originale2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "fullExtractedTextRead": [
-          226,
-          227,
-          228
+          237,
+          238,
+          239,
+          240,
+          241
         ],
         "newlyReadPages": [
-          226,
-          227,
-          228
+          237,
+          238,
+          239,
+          240,
+          241
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          226
+          237
         ],
         "metadataFrontispiecesViewed": [],
         "printedPages": [
-          206,
-          207,
-          208
+          217,
+          218,
+          219,
+          220,
+          221
         ],
         "allContentsRead": false
       },
@@ -65,19 +70,20 @@
         "editionOrYear": "VIII italiana2016 / originale2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "fullExtractedTextRead": [
-          436,
-          437,
-          438
+          414,
+          415,
+          416,
+          417
         ],
         "newlyReadPages": [
-          436,
-          437,
-          438
+          414,
+          415,
+          416,
+          417
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          437,
-          438
+          415
         ],
         "metadataFrontispiecesViewed": [],
         "printedPages": null,
@@ -85,43 +91,39 @@
       },
       {
         "id": "CII",
-        "title": "Massimo Collino · slide FarmacoII",
+        "title": "Massimo Collino · slide FarmacoII · cardiopatia ischemica",
         "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio PDF1",
-        "sha256": "0ebd06701c097cb28d29d7a99acd31d33a218d3a404116ac5565d974c66cdf45",
+        "sha256": "aa4786d10dc14da76ab50fd3a4e3bcf4fe72e84fe574fb048ac3d65b4995423c",
         "fullExtractedTextRead": [
-          31,
-          32,
-          33,
-          35,
-          36,
-          37,
-          38,
-          39,
-          40,
-          42,
-          43,
-          44
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          16,
+          17
         ],
         "newlyReadPages": [
-          31,
-          32,
-          33,
-          35,
-          36,
-          37,
-          38,
-          39,
-          40,
-          42,
-          43,
-          44
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          16,
+          17
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          31,
-          38,
-          40,
-          41
+          6,
+          7,
+          9,
+          13
         ],
         "metadataFrontispiecesViewed": [
           1
@@ -132,29 +134,27 @@
       {
         "id": "FII",
         "title": "Massimo Collino · sbobina FarmacoII",
-        "editionOrYear": "Lezione3 del31/10/2025 dal frontespizio PDF50",
+        "editionOrYear": "Lezione4 del04/11/2025 dal frontespizio PDF67; inserto dichiarato anno precedente aPDF80 distinto e non usato",
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "fullExtractedTextRead": [
-          60,
-          61,
-          62,
-          63
+          78,
+          79,
+          80
         ],
         "newlyReadPages": [
-          60,
-          61,
-          62,
-          63
+          78,
+          79,
+          80
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          60
+          79,
+          80
         ],
         "metadataFrontispiecesViewed": [
-          50
+          67
         ],
         "printedPages": [
-          11,
           12,
           13,
           14
@@ -168,142 +168,171 @@
     "metadataFrontispiecesCount": 2,
     "figureOnlyPages": {
       "CII": [
-        41
+        13
       ]
     },
-    "duplicateTextPages": {
-      "CII": {
-        "34": 32
-      }
+    "blankPagesViewed": {
+      "CII": [
+        15
+      ]
     },
+    "knownRepeatedFigures": [
+      "CII6 riprende lo schema NO/cGMP del libro; FII79 contiene figure presenti in CII6/9. Controlli di pagina, non conteggio di figure originali nuove."
+    ],
     "deduplication": {
       "method": "Exact source SHA256 with structured read/view page arrays; selected pages compared before reading",
-      "manifestsChecked": 402,
+      "manifestsChecked": 344,
       "previousSelectedPages": {},
-      "limits": "No prior selected-page evidence found in inspected fields. Other editions and figure-only duplicates not exhaustively mapped."
+      "limits": "No prior selected-page evidence in inspected fields. Other editions and figure-only duplicates not exhaustively mapped."
     },
     "officialSources": [
       {
-        "id": "raas-captopril",
-        "url": "https://www.medicines.org.uk/emc/product/5249/smpc",
+        "id": "nitrate-gtn",
+        "url": "https://www.medicines.org.uk/emc/product/674/smpc",
         "checkedAt": "2026-12-03",
-        "sourceVersion": "emc22/09/2026",
-        "scope": "4.1; cambio formulazione4.2; cautele selezionate4.3–4.6",
+        "sourceVersion": "emc20/06/2023",
+        "scope": "4.1; cautele selezionate4.3–4.5,4.8–4.9;5.1–5.2",
         "fullDocumentRead": false
       },
       {
-        "id": "raas-lisinopril",
-        "url": "https://www.medicines.org.uk/emc/product/7144/smpc",
+        "id": "nitrate-isdn",
+        "url": "https://www.medicines.org.uk/emc/product/12900/smpc",
         "checkedAt": "2026-12-03",
-        "sourceVersion": "Testo06/11/2026; emc12/11/2026",
-        "scope": "4.1; cautele selezionate4.3–4.6;5.1 e metabolismo5.2",
+        "sourceVersion": "Revisione15/02/2025; emc12/06/2025",
+        "scope": "4.1;4.3–4.5;4.8;5.1–5.2; ATC corretto mediante WHO",
         "fullDocumentRead": false
       },
       {
-        "id": "raas-esc",
-        "url": "https://academic.oup.com/eurheartj/article/45/38/3912/7741010",
+        "id": "nitrate-ismn",
+        "url": "https://www.medicines.org.uk/emc/product/2698/smpc",
         "checkedAt": "2026-12-03",
-        "sourceVersion": "2024; estratto consultato03/12/2026, non intera linea guida",
-        "scope": "Estratto ufficiale indicizzato: classi iniziali e combinazioni",
+        "sourceVersion": "Revisione23/06/2026; emc01/07/2026",
+        "scope": "4.1; principio di intervallo4.2 senza dosi;4.3–4.5;4.8;5.1–5.2",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "nitrate-esc",
+        "url": "https://academic.oup.com/eurheartj/article/45/36/3415/7743115",
+        "checkedAt": "2026-12-03",
+        "sourceVersion": "2024; estratti consultati03/12/2026, non intera linea guida",
+        "scope": "Estratti ufficiali indicizzati: terapia antianginosa individualizzata, sintomi e prevenzione degli eventi",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "nitrate-atc",
+        "url": "https://atcddd.fhi.no/atc_ddd_index/?code=C01DA08",
+        "checkedAt": "2026-12-03",
+        "sourceVersion": "Indice aggiornato20/01/2026",
+        "scope": "C01DA08 e pagina C01DA14; classificazione, non posologia",
         "fullDocumentRead": false
       }
     ],
     "identityReview": {
-      "lisinopril": "CHEMBL419213 dihydrate links to active/parent CHEMBL1237 anhydrous in ChEMBL API checked03/12/2026. One summary, no new identity or inferred PK.",
+      "result": "ChEMBL6622 dinitrate and1311 mononitrate independently match names and ATC. Existing identities only; common active hierarchy reference is not chemical equivalence.",
       "urls": [
-        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL419213.json",
-        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1237.json"
+        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL6622.json",
+        "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL1311.json"
       ]
     },
     "conflicts": [
       {
-        "source": "K226",
-        "finding": "Sodium delivery wording inconsistent with canonical renin physiology",
-        "resolution": "No sodium-delivery claim derived from this sentence; CII31 diagram distinguishes reduced delivery. Not reproduced as a rule."
+        "source": "K241",
+        "finding": "Suggerito intervallo di6ore tra nitrati e sildenafil",
+        "resolution": "Non riprodotto: documenti correnti controindicano l’associazione. Nessun intervallo fai-da-te."
       },
       {
-        "source": "FII61",
-        "finding": "Hyperkalaemia relevant only with pre-existing electrolyte imbalance",
-        "resolution": "Renal function and interacting drugs matter; prior imbalance is not necessary."
+        "source": "FII80",
+        "finding": "Tolleranza attribuita all’esaurimento di adenilato ciclasi",
+        "resolution": "Distinta guanilato ciclasi; spiegazione multifattoriale con bioattivazione/redox e compensazione."
       },
       {
-        "source": "FII62/CII41–42",
-        "finding": "Blanket reproductive-age exclusion and definite first-trimester teratogenicity",
-        "resolution": "Current SmPC distinguishes not recommended first trimester and contraindicated second/third; planning is individualized."
+        "source": "FII79",
+        "finding": "Incontro con reduttasi presentato come perdita di efficacia",
+        "resolution": "Distinguere bioattivazione, inattivazione e metaboliti attivi."
       },
       {
-        "source": "FII62",
-        "finding": "Short-half-life ACE inhibitors not used in hypertension",
-        "resolution": "Captopril retains authorized hypertension indication; duration is not absence of indication."
+        "source": "R417",
+        "finding": "Mononitrato più idralazina descritto nello scompenso",
+        "resolution": "Non trasferita equivalenza: combinazione con dinitrato distinta; scompenso fuori dal confronto clinico scelto."
       },
       {
-        "source": "FII63/R438",
-        "finding": "Universal ARB clinical superiority / absolute absence of cough",
-        "resolution": "Mechanism does not establish a universal superiority; cough and angioedema are less common, not impossible."
+        "source": "CII16",
+        "finding": "Metemoglobinemia da nitrati esclusa negli adulti",
+        "resolution": "Nessuna esclusione assoluta: SmPC considera il rischio in particolare nel sovradosaggio."
       },
       {
-        "source": "CII37",
-        "finding": "ACE inhibitor preferred in every patient with diabetes",
-        "resolution": "Do not reproduce blanket algorithm; current product indications distinguish populations and renal disease."
+        "source": "FII80",
+        "finding": "Trattamento con metemoglobina-reduttasi",
+        "resolution": "Non riprodotto; gestione dell’intossicazione fuori scope."
       },
       {
-        "source": "CII40",
-        "finding": "PK table combines parent, active metabolite and terminal phases",
-        "resolution": "No numeric PK transferred; existing ramipril context retained."
+        "source": "CII14",
+        "finding": "Gerarchia universale di seconda scelta",
+        "resolution": "ESC2024 individualizza il controllo dei sintomi; non scala universale di efficacia."
       },
       {
-        "source": "FII63",
-        "finding": "Renin feedback wording for aliskiren",
-        "resolution": "Outside chosen four-drug scope; no aliskiren claim published."
+        "source": "SmPC12900 §5.1",
+        "finding": "CodiceC01DA14 per isosorbide dinitrato",
+        "resolution": "WHOATC corrente C01DA08 per dinitrato, C01DA14 per mononitrato; usata classificazioneWHO."
+      },
+      {
+        "source": "K241",
+        "finding": "Rassicurazione generale sul glaucoma",
+        "resolution": "Non riprodotta: rispettare cautele del prodotto specifico."
+      },
+      {
+        "source": "CII13",
+        "finding": "Prevenzione secondaria nella tabella delle indicazioni",
+        "resolution": "Distinto controllo sintomatico dalla dimostrazione di riduzione degli eventi."
       }
     ],
     "gaps": [
       "No complete book, course, lecture or guideline review. No independent clinical validation.",
-      "FarmacoI Serpe/Collino and FarmacoII2026–27 indexes screened only; no new full-page reading in those files. D’Avolio and Serpe transcripts not reread in this batch.",
-      "No quantitative PK, doses, treatment algorithm, pregnancy risk ranking or Italian availability check.",
-      "No source PDF, transcript or figure published. ACE2, AT2, feedback and alternative pathways not quantitatively simulated.",
-      "Direct web download of emc blocked403; selected official text read through web tool. EMA referral not accessible; not claimed as consulted."
+      "FarmacoI Serpe/Collino indexes screened only. FarmacoII2026–27 PDF168–170 oriented via extracted text; not reconciled as new full-page reading. D’Avolio and Serpe transcripts not reread.",
+      "No quantitative PK, doses, treatment algorithm, Italian availability or reimbursement review.",
+      "No source PDF, transcript or figure published. No simulation of tolerance, basal compartments or other cyclases.",
+      "ESC full article and essential-messages PDF not accessible directly; selected official indexed excerpts only. Handwritten annotations in Rang not treated as published book text."
     ],
     "newIdentities": 0,
     "newDrugSummaries": [
-      "captopril",
-      "lisinopril"
+      "isosorbide-dinitrato",
+      "isosorbide-mononitrato"
     ],
     "expandedDrugSummaries": [
-      "ramipril",
-      "losartan"
+      "nitroglicerina"
     ],
     "newPKProfiles": 0,
     "newTargetProfiles": [],
     "expandedTargetProfiles": [
-      "ACE",
-      "AGTR1"
+      "GUCY1A1"
     ],
-    "expandedChapters": [
-      "ipertensione"
+    "expandedChapters": [],
+    "newChapters": [
+      "angina-nitrati"
     ],
     "newCinema": [
-      "RAAS_KININS"
+      "NITRATE_CGMP"
     ],
     "newNews": 0
   },
-  "readingManifest": "data/raas-kinins-reading.json",
-  "reviewManifest": "data/raas-kinins-review.json",
+  "readingManifest": "data/nitrate-cgmp-reading.json",
+  "reviewManifest": "data/nitrate-cgmp-review.json",
   "plannedDelta": {
     "newIdentities": 0,
     "newDrugSummaries": 2,
-    "expandedDrugSummaries": 2,
+    "expandedDrugSummaries": 1,
     "newPKProfiles": 0,
     "newTargetProfiles": 0,
-    "expandedTargetProfiles": 2,
-    "expandedChapters": 1,
+    "expandedTargetProfiles": 1,
+    "expandedChapters": 0,
+    "newChapters": 1,
     "newCinema": 1,
     "newNews": 0
   },
   "validation": {
     "dataPassed": true,
     "localBrowser": true,
-    "realUpgrade164To165": true,
+    "realUpgrade165To166": true,
     "preservation": true,
     "sourceOriginalsUnchanged": true,
     "visualInspection": true,
@@ -311,25 +340,32 @@
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade164To165": false
+    "publicUpgrade165To166": false
   },
   "counts": {
     "identities": 4226,
-    "summaries": 158,
+    "summaries": 160,
     "pkContexts": 92,
     "pkFields": 552,
     "targets": 52,
-    "chapters": 67,
-    "extendedChapters": 37,
+    "chapters": 68,
+    "extendedChapters": 38,
     "briefChapters": 30,
-    "cinemaScenarios": 18,
+    "cinemaScenarios": 19,
     "news": 15,
     "labelWithoutEditorial": 81
   },
+  "nextInterval": {
+    "candidateTopic": "Scompenso: segnale natriuretico e degradazione",
+    "status": "not_started",
+    "action": "Inventory and deduplicate bounded sources and existing drug summaries; preserve unfinished current batch first."
+  },
   "verificationEvidence": {
-    "dataScripts": 82,
-    "localBrowserStates": 480,
-    "drugConfigurations": 32,
+    "dataScripts": 83,
+    "localBrowserStates": 768,
+    "drugConfigurations": 24,
+    "previousRaasStates": 480,
+    "brandingConfigurations": 16,
     "widths": [
       1440,
       768,
@@ -340,15 +376,10 @@
       "dark",
       "light"
     ],
+    "artifacts": "../../outputs/ELIX-nitrate-cgmp-2026-12-03/",
     "localUpgrade": "upgrade-report.json",
     "preservation": "preservation.json",
     "sourceIntegrity": "source-integrity.json",
-    "visualInspection": "visual-review.json",
-    "artifacts": "../../outputs/ELIX-raas-kinins-2026-12-03/"
-  },
-  "nextInterval": {
-    "candidateTopic": "Angina/antianginosi: NO–cGMP e nitrati",
-    "status": "not_started",
-    "action": "Inventory and deduplicate bounded source pages before reading; preserve unfinished current batch first."
+    "visualInspection": "visual-review.json"
   }
 }

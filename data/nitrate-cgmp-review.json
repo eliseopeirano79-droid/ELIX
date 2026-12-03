@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "batch": "nitrate-cgmp",
+  "version": "0.166.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-nitrate-batch.js": "1e2223f2a82fa8be896e9525163c738e104ad637860d9292410b464adc12f20a",
+    "elix-theory-nitrates.js": "d6151b89b31be28a90dce728b9e898b73677a364c089f4019e492e450691a48c",
+    "elix-nitrate-cinema.js": "b4b917280193973bec0513c465c982a0fa580fd96acc884e40ede19bd1ca0960",
+    "elix-nitrate-cinema.css": "ba3fd7ed138edcf9bf1f38e7b24f8bd21b727c1d89856c4f70fede8f72ee6b3c"
+  },
+  "limits": [
+    "No complete book, course, lecture or guideline review. No independent clinical validation.",
+    "FarmacoI Serpe/Collino indexes screened only. FarmacoII2026–27 PDF168–170 oriented via extracted text; not reconciled as new full-page reading. D’Avolio and Serpe transcripts not reread.",
+    "No quantitative PK, doses, treatment algorithm, Italian availability or reimbursement review.",
+    "No source PDF, transcript or figure published. No simulation of tolerance, basal compartments or other cyclases.",
+    "ESC full article and essential-messages PDF not accessible directly; selected official indexed excerpts only. Handwritten annotations in Rang not treated as published book text."
+  ]
+}

@@ -630,9 +630,10 @@ export const ADDITIONAL_TARGETS = {
       "PKG",
       "Rilassamento"
     ],
-    "mechanism": "La guanilato ciclasi solubile risponde a ossido nitrico e sintetizza cGMP, che promuove risposte di rilassamento nella muscolatura liscia. I nitrati organici influenzano questa via attraverso il segnale NO.",
-    "insight": "Inibitori PDE5 riducono la degradazione di cGMP: con nitrati possono amplificare pericolosamente la vasodilatazione.",
-    "chapter": "ipertensione"
+    "mechanism": "La guanilato ciclasi solubile risponde a NO e sintetizza cGMP da GTP. Il messaggero coinvolge PKG e la regolazione della contrazione. GUCY1A1 identifica la subunità α1 del complesso, non una ciclasi di membrana. I nitrati organici alimentano la via dopo bioattivazione.",
+    "insight": "sGC produce cGMP; PDE5 partecipa alla sua degradazione. Rallentare la rimozione non avvia da solo la sintesi. Nitrati con inibitori PDE5 sono controindicati per il rischio di grave ipotensione.",
+    "chapter": "angina-nitrati",
+    "source":"./data/nitrate-cgmp-reading.json", "reference":"Katzung, Rang & Dale, Collino e confronti ufficiali selezionati03/12/2026"
   },
   "HCN4": {
     "id": "HCN4",
