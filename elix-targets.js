@@ -1,5 +1,40 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"NAV_NEURONAL":{
+  "id": "NAV_NEURONAL",
+  "name": "NaV neuronali",
+  "kind": "Famiglia funzionale · canali del sodio voltaggio-dipendenti",
+  "tissue": "Membrana neuronale; non un singolo gene e non il profilo cardiaco SCN5A",
+  "signal": [
+    "Chiuso e disponibile",
+    "Depolarizzazione e apertura",
+    "Inattivazione",
+    "Recupero della disponibilità",
+    "Nuovo impulso"
+  ],
+  "mechanism": "Carbamazepina e lamotrigina ostacolano la disponibilità durante scariche ripetute con comportamento uso- e voltaggio-dipendente. Il recupero tra impulsi aiuta a comprendere la preferenza per determinate condizioni di attività.",
+  "insight": "Un bersaglio simile non rende identici spettro clinico, esposizione o rischi. Il profilo rappresenta una famiglia; non attribuisce selettività per un sottotipo molecolare né risposta a una specifica canalopatia.",
+  "chapter": "antiepilettici",
+  "source": "./data/neuronal-excitability-reading.json",
+  "reference": "Katzung, Rang & Dale, Serpe/Collino FarmacoI; EMA e documenti correnti consultati03/12/2026"
+},"SV2A":{
+  "id": "SV2A",
+  "name": "SV2A · proteina vescicolare sinaptica2A",
+  "kind": "Proteina della membrana vescicolare",
+  "tissue": "Vescicole delle terminazioni nervose; distinta dal recettore GABA-A postsinaptico",
+  "signal": [
+    "Preparazione della vescicola",
+    "SV2A nella membrana vescicolare",
+    "Interazione con levetiracetam",
+    "Modulazione della funzione vescicolare",
+    "Conseguenze sulla trasmissione"
+  ],
+  "mechanism": "Levetiracetam si lega a SV2A. L’interazione è associata alla modulazione del rilascio e contribuisce all’azione antiepilettica, il cui meccanismo completo resta da chiarire.",
+  "insight": "Il legame non significa blocco totale di ogni fusione né selettività esclusiva per sinapsi glutammatergiche. Il cinema non calcola una percentuale di neurotrasmettitore rilasciata.",
+  "chapter": "antiepilettici",
+  "source": "./data/neuronal-excitability-reading.json",
+  "reference": "Katzung, Rang & Dale, Serpe/Collino FarmacoI; EMA e documenti correnti consultati03/12/2026"
+},
 "HSV_DNA_POL":{
   "id": "HSV_DNA_POL",
   "name": "DNA-polimerasi di HSV",

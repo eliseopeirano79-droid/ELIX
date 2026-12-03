@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "batch": "neuronal-excitability",
+  "chapterId": "antiepilettici",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrYear": "IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        471,
+        472,
+        475,
+        477,
+        478,
+        483,
+        484
+      ],
+      "reusedPages": [],
+      "newlyReadPages": [
+        471,
+        472,
+        475,
+        477,
+        478,
+        483,
+        484
+      ],
+      "visuallyCheckedPages": [
+        472,
+        475,
+        484
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": [
+        451,
+        452,
+        455,
+        457,
+        458,
+        463,
+        464
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrYear": "VIII italiana2016 / originale2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        843,
+        844,
+        849,
+        850
+      ],
+      "reusedPages": [],
+      "newlyReadPages": [
+        843,
+        844,
+        849,
+        850
+      ],
+      "visuallyCheckedPages": [
+        844
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "S1",
+      "title": "Loredana Serpe · FarmacoI slide",
+      "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "fullExtractedTextRead": [
+        478,
+        479,
+        485,
+        486,
+        503
+      ],
+      "reusedPages": [
+        486
+      ],
+      "newlyReadPages": [
+        478,
+        479,
+        485,
+        503
+      ],
+      "visuallyCheckedPages": [
+        478,
+        479,
+        485,
+        486,
+        503
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": [
+        476,
+        477,
+        483,
+        484,
+        501
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "C1",
+      "title": "Massimo Collino · FarmacoI slide",
+      "editionOrYear": "2025–26 dal nomefile; docente dal frontespizio",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "fullExtractedTextRead": [
+        501
+      ],
+      "reusedPages": [
+        501
+      ],
+      "newlyReadPages": [],
+      "visuallyCheckedPages": [
+        501
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": [
+        499
+      ],
+      "allContentsRead": false
+    }
+  ],
+  "newFullExtractedTextPages": 15,
+  "reusedTextPages": 2,
+  "visuallyCheckedPageCount": 10,
+  "metadataFrontispiecesCount": 2,
+  "deduplication": {
+    "method": "Exact source SHA256 with structured page arrays; selected pages compared before reading",
+    "manifestsChecked": 314,
+    "previousSelectedPages": {
+      "S1": [
+        486
+      ],
+      "C1": [
+        501
+      ]
+    },
+    "limits": "Other editions and figure-only duplicates not exhaustively mapped; no whole-corpus coverage claimed."
+  },
+  "officialSources": [
+    {
+      "id": "keppra",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/keppra-epar-product-information_en.pdf",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "EPAR01/04/2026",
+      "sha256": "0c9c2dbe2cf9e6cd5c8f5c1f489027f4a1e9204a5531ad8b866e3bc0e64b2e72",
+      "fullExtractedTextRead": [
+        2,
+        5,
+        6,
+        7,
+        12,
+        14,
+        15
+      ],
+      "fullDocumentRead": false
+    },
+    {
+      "id": "lamictal",
+      "url": "https://www.medicines.org.uk/emc/product/8052/smpc",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "emc19/11/2025",
+      "scope": "4.1, avvio/ripresa4.2,4.3–4.5,5.1 meccanismo; web text",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "nice",
+      "url": "https://www.nice.org.uk/guidance/ng217/chapter/5-Treating-epileptic-seizures-in-children-young-people-and-adults",
+      "checkedAt": "2026-12-03",
+      "scope": "Official indexed excerpts5.1.4,5.2.1–2,5.4.3–5; full page open unavailable",
+      "fullDocumentRead": false
+    },
+    {
+      "id": "carbamazepine",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f9535b1-ff6a-41b3-bbb2-efcf8fbacf4c",
+      "checkedAt": "2026-12-03",
+      "sourceVersion": "28/08/2026",
+      "scope": "Boxed warning and Clinical Pharmacology; earlier PK context preserved",
+      "fullDocumentRead": false
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "Serpe503",
+      "finding": "CYP450 involvement asserted; absent protein binding",
+      "resolution": "EMA: main hydrolysis not CYP-mediated, low binding rather than absolute absence. No numeric PK added."
+    },
+    {
+      "source": "Serpe486/K483",
+      "finding": "Broad contraindication vs broad efficacy in myoclonus",
+      "resolution": "NICE and Lamictal: possible worsening of myoclonic seizures; not a blanket statement for every syndrome."
+    },
+    {
+      "source": "K478/Serpe478",
+      "finding": "Historical first-choice wording for carbamazepine",
+      "resolution": "NICE focal monotherapy places lamotrigine/levetiracetam first and carbamazepine later; UK context explicit."
+    },
+    {
+      "source": "K477 vs US label",
+      "finding": "NaV mechanism vs mechanism incompletely known",
+      "resolution": "Explain pharmacological model while preserving cautious product-specific wording."
+    },
+    {
+      "source": "K484 OCR",
+      "finding": "Protein binding misread as100% and escalation24weeks",
+      "resolution": "Visual page shows10% and2–4weeks; no dose or numeric PK imported."
+    },
+    {
+      "source": "R849–850",
+      "finding": "Adjacent drugs described with overly broad safety claims and historical availability",
+      "resolution": "Adjacent content outside selected3-drug scope; not adopted as current recommendations."
+    }
+  ],
+  "gaps": [
+    "No complete book/course reading or independent clinical review.",
+    "No lecture transcript newly read in this batch; FarmacoII Collino index screened only, no matching antiepileptic section. D’Avolio and FarmacoII Serpe not reread.",
+    "No numerical PK, dosing, pregnancy risk ranking, or complete epilepsy treatment review.",
+    "Italian availability and reimbursement not verified.",
+    "SV2A animation deliberately qualitative; no percentage inhibition or clinical prediction."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": [
+    "lamotrigina",
+    "levetiracetam"
+  ],
+  "expandedDrugSummaries": [
+    "carbamazepina"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [
+    "NAV_NEURONAL",
+    "SV2A"
+  ],
+  "expandedChapters": [
+    "antiepilettici"
+  ],
+  "newCinema": [
+    "NEURONAL_EXCITABILITY"
+  ],
+  "newNews": 0
+}

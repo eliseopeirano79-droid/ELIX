@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "batch": "neuronal-excitability",
+  "version": "0.164.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-neuronal-batch.js": "853e59322f2b9a4568d3cc36268db2128ff3a7528de6b37c6b461eb0f6bd7f5d",
+    "elix-theory-neuronal.js": "e9438771376930558129b76f40333a6744635a47b295c955f7c8e66feba2e017",
+    "elix-neuronal-cinema.js": "653a8435475b13acaa2165a1f5578f4d522902c49b2d0511462ed098a7d48040",
+    "elix-neuronal-cinema.css": "e02324d62e28cf4a05c53deab5980545249d0d3ab1bf2daefb902ace28c97c57"
+  },
+  "limits": [
+    "No complete book/course reading or independent clinical review.",
+    "No lecture transcript newly read in this batch; FarmacoII Collino index screened only, no matching antiepileptic section. D’Avolio and FarmacoII Serpe not reread.",
+    "No numerical PK, dosing, pregnancy risk ranking, or complete epilepsy treatment review.",
+    "Italian availability and reimbursement not verified.",
+    "SV2A animation deliberately qualitative; no percentage inhibition or clinical prediction."
+  ],
+  "runtimeScope": "Local: 384 rendered states, 24 drug views, navigation, keyboard, reduced motion, actual movement, lifecycle and offline; online verification pending."
+}
