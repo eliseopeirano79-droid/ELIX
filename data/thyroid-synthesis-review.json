@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "525eb2075015b6da078a19645643ac46ad494545fba40887ad76be870010837b",
+    "elix-targets.js": "381ae88a52533778af294c2a2bc9d4cec6d66bb7df794618bff71a22cdbc134d",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "a4650c5f3daee1d18aaeef4beed657f625926c1c544e71c7bb4d5edef4b848b0"
+    "receptors.js": "06b1f69bcc03b693831f55b631861b0d59cf7b35f81078a16d3fcd5b1726c44e"
   },
   "runtimeVerified": true,
   "validation": {
@@ -174,6 +174,17 @@
           "current": "a4650c5f3daee1d18aaeef4beed657f625926c1c544e71c7bb4d5edef4b848b0"
         }
       ]
+    }
+  ],
+  "continuationAudits": [
+    {
+      "batch": "nitrate-cgmp",
+      "checkedAt": "2026-12-03",
+      "changedModules": [
+        "elix-targets.js",
+        "receptors.js"
+      ],
+      "note": "Only nitrate integration; historical thyroid content and readings unchanged."
     }
   ]
 }

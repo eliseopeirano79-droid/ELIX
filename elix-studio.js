@@ -1,3 +1,4 @@
+import {renderNitrateCinema} from './elix-nitrate-cinema.js';
 import {renderRaasCinema} from './elix-raas-cinema.js';
 import {renderNeuronalCinema} from './elix-neuronal-cinema.js';
 import {renderHerpesCinema} from './elix-herpes-cinema.js';
@@ -49,6 +50,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "NITRATE_CGMP": {name:"Nitrati · NO, cGMP e precarico",kind:"nitrate"},
   "RAAS_KININS": {name:"RAAS · ACE, AT1 e bradichinina",kind:"raas"},
   "NEURONAL_EXCITABILITY": {name:"Antiepilettici · canale e vescicola",kind:"neuronal"},
   "HERPES_ACTIVATION": {name:"Herpes · attivazione e DNA",kind:"herpes"},
@@ -254,6 +256,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='nitrate')return renderNitrateCinema(cinemaModels);
     if(model.kind==='raas')return renderRaasCinema(cinemaModels);
     if(model.kind==='neuronal')return renderNeuronalCinema(cinemaModels);
     if(model.kind==='herpes')return renderHerpesCinema(cinemaModels);
