@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "2e96cc3afada699fd96e0379683d71e08c4eb0d44aa0b934eb6241976b9ae3a2",
+    "elix-targets.js": "6952517dc626ef18932db343d9acdc464e8d65159bce5235c546372d67eeab93",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "079942b296236c0c41e863c10bc11a3d2cec8451a97dd353c88b2d9eb963eacb"
+    "receptors.js": "73989895b3a45b1e2604a9834a304116b69caad3ea172aed9c1cbff3a632483a"
   },
   "runtimeVerified": true,
   "validation": {
@@ -202,6 +202,23 @@
         }
       ],
       "note": "Added NPR1/MME and navigation. Prior target contents preserved by structural comparison; no new review of historical clinical claims."
+    },
+    {
+      "batch": "cardiac-excitability",
+      "checkedAt": "2026-12-03",
+      "changes": [
+        {
+          "file": "elix-targets.js",
+          "previous": "2e96cc3afada699fd96e0379683d71e08c4eb0d44aa0b934eb6241976b9ae3a2",
+          "current": "6952517dc626ef18932db343d9acdc464e8d65159bce5235c546372d67eeab93"
+        },
+        {
+          "file": "receptors.js",
+          "previous": "079942b296236c0c41e863c10bc11a3d2cec8451a97dd353c88b2d9eb963eacb",
+          "current": "73989895b3a45b1e2604a9834a304116b69caad3ea172aed9c1cbff3a632483a"
+        }
+      ],
+      "note": "Added A1 profile and cardiac navigation; historical thyroid targets, drugs, PK, theory and reading unchanged, structural preservation audit passed."
     }
   ]
 }

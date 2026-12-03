@@ -1,44 +1,30 @@
 {
-  "batch": "natriuretic-balance",
-  "status": "local_verified_pending_exact_ci_and_publication",
-  "baseCommit": "0f0bb18b156f1c6d5172e676e2c15bd47b269106",
-  "lastVerifiedRelease": "0.166.0",
+  "batch": "cardiac-excitability",
+  "status": "locally_verified_pending_publication",
+  "startedAt": "2026-12-03T17:17:51.613492+00:00",
+  "baseCommit": "6b1cafd202be29c1ab7a39cf2aff53bb6e736045",
+  "lastVerifiedRelease": "0.167.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "startedAt": "2026-12-03T15:15:23.424460+00:00",
-  "scope": "Ampliamento del capitolo esistente scompenso: bilancio neuro-ormonale, peptidi natriuretici e neprilisina; nuova sintesi sacubitril esistente e ampliamento valsartan, collegati a un confronto interattivo. NPR1/MME da verificare prima di aggiungere profili.",
-  "remaining": [
-    "Exact candidate CI",
-    "Merge and exact main CI/deploy",
-    "Online browser/assets/public update/legacy paths"
-  ],
-  "weeklyNews": {
-    "lastReview": "2026-12-01",
-    "nextReview": "2026-12-08",
-    "count": 15,
-    "newNews": 0
-  },
+  "scope": "Nodo, conduzione e ripolarizzazione: ampliare il capitolo antiaritmici, aggiungere la sintesi della flecainide già nel catalogo, distinguere adenosina in bolo dal precedente contesto diagnostico e collegare amiodarone a un laboratorio qualitativo originale.",
   "countsBefore": {
     "identities": 4226,
-    "summaries": 160,
+    "summaries": 161,
     "pkContexts": 92,
     "pkFields": 552,
-    "targets": 52,
+    "targets": 54,
     "chapters": 68,
-    "extendedChapters": 38,
-    "briefChapters": 30,
+    "extendedChapters": 39,
+    "briefChapters": 29,
     "cinemaScenarios": 19,
     "news": 15,
     "labelWithoutEditorial": 81
   },
-  "nextAction": "Complete candidate and main CI, deployment and online checks; only then update publication receipt. No second batch in this cycle.",
-  "branch": "codex/natriuretic-balance",
-  "candidateVersion": "0.167.0",
   "reading": {
     "schemaVersion": 1,
-    "batch": "natriuretic-balance",
-    "chapterId": "scompenso",
+    "batch": "cardiac-excitability",
+    "chapterId": "antiaritmici",
     "status": "bounded_reading_and_editorial_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
@@ -48,285 +34,504 @@
         "title": "Katzung",
         "editionOrYear": "IX italiana 2014 / XII originale 2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+        "automaticTextInspected": [
+          272,
+          273,
+          274,
+          275,
+          278,
+          279,
+          280,
+          281,
+          287,
+          288,
+          289,
+          292
+        ],
         "fullExtractedTextRead": [
-          257,
-          258,
-          263,
-          264
+          272,
+          273,
+          274,
+          275,
+          278,
+          279,
+          280,
+          281,
+          287,
+          288,
+          289,
+          292
         ],
         "newlyReadPages": [
-          257,
-          258,
-          263,
-          264
+          272,
+          273,
+          274,
+          275,
+          278,
+          279,
+          280,
+          281,
+          287,
+          288,
+          289,
+          292
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          257,
-          258
+          272,
+          275,
+          279,
+          281,
+          287
         ],
-        "metadataFrontispiecesViewed": [],
-        "allContentsRead": false,
-        "printedPages": [
-          237,
-          238,
-          243,
-          244
-        ]
+        "imageOnlyPagesReviewed": [],
+        "imageOnlyPagesNotReviewed": [],
+        "allContentsRead": false
       },
       {
         "id": "R",
         "title": "Rang & Dale",
         "editionOrYear": "VIII italiana 2016 / originale 2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+        "automaticTextInspected": [
+          390,
+          392,
+          408,
+          410,
+          411
+        ],
         "fullExtractedTextRead": [
-          401,
-          402
+          390,
+          392,
+          408,
+          410,
+          411
         ],
         "newlyReadPages": [
-          401,
-          402
+          390,
+          392,
+          408,
+          410,
+          411
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          401
+          392,
+          408,
+          411
         ],
-        "metadataFrontispiecesViewed": [],
-        "allContentsRead": false,
-        "scopeNote": "PDF402 letto ma fuori dal nucleo scompenso: non contato come approfondimento utile del capitolo. Annotazioni manoscritte escluse."
+        "imageOnlyPagesReviewed": [],
+        "imageOnlyPagesNotReviewed": [],
+        "allContentsRead": false
       },
       {
         "id": "C2",
-        "title": "Massimo Collino · raccolta Farmacologia II",
-        "editionOrYear": "2026–27 dal frontespizio PDF1; anno della raccolta distinto dalle figure citate 2017/2024",
+        "title": "Massimo Collino · Farmacologia II",
+        "editionOrYear": "Raccolta 2026–27; data del contenitore distinta dalle figure e dalle lezioni",
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+        "automaticTextInspected": [
+          208,
+          209,
+          210,
+          211,
+          212,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235
+        ],
         "fullExtractedTextRead": [
-          148,
-          149,
-          150,
-          151,
-          172,
-          173,
-          174,
-          175
+          208,
+          209,
+          210,
+          212,
+          219,
+          220,
+          222,
+          223,
+          224,
+          225,
+          226,
+          230,
+          231,
+          232,
+          233,
+          235
         ],
         "newlyReadPages": [
-          148,
-          149,
-          150,
-          151,
-          172,
-          173,
-          174,
-          175
+          208,
+          209,
+          210,
+          212,
+          219,
+          220,
+          222,
+          223,
+          224,
+          225,
+          226,
+          230,
+          231,
+          232,
+          233,
+          235
         ],
         "reusedPages": [],
         "visuallyCheckedPages": [
-          173,
-          174,
-          175
+          219,
+          220,
+          221,
+          222,
+          224,
+          230,
+          231,
+          233,
+          234,
+          235
         ],
-        "metadataFrontispiecesViewed": [
-          1
+        "imageOnlyPagesReviewed": [
+          221,
+          234
+        ],
+        "imageOnlyPagesNotReviewed": [
+          211
         ],
         "allContentsRead": false
       },
       {
         "id": "FII",
-        "title": "Massimo Collino · sbobina Farmacologia II",
-        "editionOrYear": "Lezione5 del05/11/2025 dal testo PDF84; non intera lezione",
+        "title": "Massimo Collino · sbobine Farmacologia II",
+        "editionOrYear": "Lezione 4 del 04/11/2025: PDF82–83, interne16–17; lezione5 del05/11/2025: PDF84–86, interne1–3",
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
-        "fullExtractedTextRead": [
+        "automaticTextInspected": [
+          82,
+          83,
           84,
-          87,
-          88,
-          92,
-          93,
-          94
+          85,
+          86
+        ],
+        "fullExtractedTextRead": [
+          82,
+          83,
+          84,
+          85,
+          86
         ],
         "newlyReadPages": [
+          82,
+          83
+        ],
+        "reusedPages": [
           84,
-          87,
-          88,
-          92,
-          93,
-          94
+          85,
+          86
         ],
-        "reusedPages": [],
         "visuallyCheckedPages": [
-          88,
-          93,
-          94
+          82,
+          83
         ],
-        "metadataFrontispiecesViewed": [],
-        "allContentsRead": false,
-        "scopeNote": "PDF84 letto per metadati e orientamento: inizio lezione sulle aritmie fuori scope; pagine interne4–5 e9–11 per il nucleo selezionato."
+        "imageOnlyPagesReviewed": [],
+        "imageOnlyPagesNotReviewed": [],
+        "allContentsRead": false
       }
     ],
-    "newFullExtractedTextPages": 20,
-    "topicContentPages": 18,
-    "orientationOrOutOfScopePages": {
-      "R": [
-        402
-      ],
-      "FII": [
-        84
+    "fullExtractedTextPages": 38,
+    "newFullExtractedTextPages": 35,
+    "newTopicTextPages": 31,
+    "imageOnlyTopicPagesReviewed": 2,
+    "reusedTextPages": 3,
+    "visuallyCheckedPageCount": 20,
+    "metadataHeaderOnly": [
+      {
+        "source": "FII",
+        "pdfPage": 67,
+        "scope": "Prime650caratteri per data/docente; non pagina completa"
+      }
+    ],
+    "outOfScopePages": {
+      "C2": [
+        208,
+        209,
+        210,
+        211,
+        212
       ]
     },
-    "visuallyCheckedPageCount": 9,
-    "metadataFrontispiecesCount": 1,
     "deduplication": {
-      "manifestsChecked": 346,
-      "selected": {
-        "K": [
-          257,
-          258,
-          263,
-          264
-        ],
-        "R": [
-          401,
-          402
-        ],
-        "C2": [
-          148,
-          149,
-          150,
-          151,
-          172,
-          173,
-          174,
-          175
-        ],
-        "FII": [
-          84,
-          87,
-          88,
-          92,
-          93,
-          94
-        ]
+      "initial": {
+        "manifestsChecked": 511,
+        "selected": {
+          "K": [
+            272,
+            273,
+            274,
+            275,
+            278,
+            279,
+            280,
+            281,
+            288,
+            289,
+            292
+          ],
+          "R": [
+            390,
+            392,
+            408,
+            410,
+            411
+          ],
+          "C2": [
+            208,
+            209,
+            210,
+            211,
+            212,
+            220,
+            221,
+            222,
+            230,
+            231,
+            232
+          ],
+          "FII": [
+            82,
+            83,
+            84,
+            85,
+            86
+          ]
+        },
+        "priorEvidence": {
+          "K": [],
+          "R": [],
+          "C2": [],
+          "FII": [
+            {
+              "manifest": "work/ELIX-branding/data/natriuretic-balance-reading.json",
+              "field": "fullExtractedTextRead",
+              "pages": [
+                84
+              ]
+            },
+            {
+              "manifest": "work/ELIX-branding/data/natriuretic-balance-reading.json",
+              "field": "newlyReadPages",
+              "pages": [
+                84
+              ]
+            },
+            {
+              "manifest": "outputs/ELIX-natriuretic-balance-2026-12-03/checkpoint.json",
+              "field": "fullExtractedTextRead",
+              "pages": [
+                84
+              ]
+            },
+            {
+              "manifest": "outputs/ELIX-natriuretic-balance-2026-12-03/checkpoint.json",
+              "field": "newlyReadPages",
+              "pages": [
+                84
+              ]
+            }
+          ]
+        },
+        "limits": "Exact hash and structured numeric reading arrays; separate duplicate copies and historical prose intervals reviewed separately."
       },
-      "priorEvidence": {
-        "K": [],
-        "R": [],
-        "C2": [],
-        "FII": []
-      },
-      "limits": "Exact source hashes and numeric reading/view arrays; nonstructured historical intervals and figures need separate review."
+      "postReadUnionReport": "Private checkpoint: deduplication-union-review.json",
+      "mappedCopyReuse": [
+        {
+          "source": "FII",
+          "page": 85,
+          "priorSource": "CII5",
+          "priorPage": 2,
+          "normalizedSimilarity": 0.9897330595482546
+        },
+        {
+          "source": "FII",
+          "page": 86,
+          "priorSource": "CII5",
+          "priorPage": 3,
+          "normalizedSimilarity": 0.9928603302097277
+        }
+      ],
+      "mappedCopyNote": "FII85–86 corrispondono quasi integralmente a CII5PDF2–3 già letti e visti; similarità normalizzata0.9897/0.9929, trattati come riuso. Non deduplicazione pixel per pixel."
     },
     "officialSources": [
       {
-        "id": "natriuretic-smPC",
-        "url": "https://www.medicines.org.uk/emc/product/7751/smpc",
+        "id": "cardiac-flec",
+        "url": "https://www.medicines.org.uk/emc/product/3086/smpc",
+        "sourceVersion": "Testo12/06/2026;emc18/06/2026",
+        "scope": "4.1,4.3–4.5,5.1",
         "checkedAt": "2026-12-03",
-        "sourceVersion": "SmPC UK: revisione3marzo2026; emc29aprile2026",
-        "scope": "4.1;4.3–4.5;5.1 meccanismo e PARADIGM-HF/TITRATION;5.2 sola biotrasformazione",
         "fullDocumentRead": false
       },
       {
-        "id": "natriuretic-nice",
-        "url": "https://www.nice.org.uk/guidance/ng106/chapter/recommendations",
+        "id": "cardiac-ado",
+        "url": "https://www.medicines.org.uk/emc/product/3337/smpc",
+        "sourceVersion": "Testo18/02/2026;emc05/03/2026",
+        "scope": "4.1–4.5 e5.1; nessuna dose trasferita",
         "checkedAt": "2026-12-03",
-        "sourceVersion": "NG106, testo corrente con aggiornamenti2025 e rinvii2026",
-        "scope": "Sezioni1.4–1.7 delle raccomandazioni; non intera guida o evidence review",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "cardiac-amio",
+        "url": "https://www.medicines.org.uk/emc/product/101141/smpc",
+        "sourceVersion": "Testo07/10/2026;emc14/10/2026",
+        "scope": "4.3–4.4,5.1–5.2 selezionati",
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "cardiac-esc-svt",
+        "url": "https://doi.org/10.1093/eurheartj/ehz467",
+        "sourceVersion": "2019",
+        "scope": "Estratti9.1.2/11.3.10.1",
+        "checkedAt": "2026-12-03",
+        "fullDocumentRead": false
+      },
+      {
+        "id": "cardiac-esc-af",
+        "url": "https://academic.oup.com/eurheartj/article/45/36/3314/7738779",
+        "sourceVersion": "2024",
+        "scope": "Estratti cardioversione farmacologica e selezione del contesto",
+        "checkedAt": "2026-12-03",
         "fullDocumentRead": false
       }
     ],
     "conflicts": [
       {
-        "source": "K257",
-        "finding": "Soglie e raccomandazioni storiche",
-        "resolution": "Non trasferite come criteri correnti."
+        "source": "K279",
+        "finding": "Didascalia con blocco bidirezionale, corpo e schema con blocco unidirezionale",
+        "resolution": "Descritto il rientro con blocco unidirezionale; figura non riprodotta."
       },
       {
-        "source": "C2 149/151",
-        "finding": "HFpEF descritta come priva di terapie efficaci, ma seguito non coerente",
-        "resolution": "Distinte classi di frazione di eiezione e indicazioni correnti; nessuna affermazione assoluta."
+        "source": "K287",
+        "finding": "Flecainide descritta come priva di effetto sul QT",
+        "resolution": "SmPC corrente distingue QRS, QT e JT; evitata affermazione assoluta."
       },
       {
-        "source": "C2 174 e FII93",
-        "finding": "Percentuali di trial diversi sommate come raddoppio di protezione",
-        "resolution": "Confronti non additivi; PARADIGM-HF usa enalapril e un endpoint composito distinto dalla mortalità totale."
+        "source": "R392",
+        "finding": "Fase0 descritta come assente nelle cellule nodali",
+        "resolution": "Distinta la salita calcica dall’assenza di salita rapida sodica."
       },
       {
-        "source": "FII93",
-        "finding": "Comparatore PARADIGM descritto come sartano",
-        "resolution": "Corretto in enalapril secondo SmPC5.1."
+        "source": "R408",
+        "finding": "Ipercalcemia elencata in relazione a QT/TdP",
+        "resolution": "Non trasferita la lista; nessuna nuova regola elettrolitica derivata."
       },
       {
-        "source": "FII93",
-        "finding": "Valsartan impedirebbe aumento della concentrazione di AngII",
-        "resolution": "Blocca AT1; non equivale a bloccare la produzione di AngII."
+        "source": "FII83",
+        "finding": "Ivabradina descritta come interazione con cAMP",
+        "resolution": "HCN è il bersaglio del farmaco; cAMP modulatore fisiologico distinto."
       },
       {
-        "source": "FII93",
-        "finding": "Nesiritide non peptidico perché sintetico",
-        "resolution": "Ricombinante resta peptidico; nessuna nuova indicazione proposta."
+        "source": "C2 230/FII84",
+        "finding": "ClasseIc senza variazioni di refrattarietà, legame limitato allo stato inattivo",
+        "resolution": "Separati APD, recupero dal blocco e refrattarietà; evitati stato esclusivo e assenza assoluta di effetto."
       },
       {
-        "source": "FII94",
-        "finding": "REGN5381 descritto soltanto come miglioratore di affinità e meno aggressivo",
-        "resolution": "Ricerca di agonismo NPR1; nessuna deduzione di sicurezza o approvazione. Articolo completo non letto."
+        "source": "C2 231",
+        "finding": "cAMP fosforila PKA e tutte le azioni HCN passano per PKA",
+        "resolution": "cAMP attiva PKA; modulazione diretta HCN distinta."
       },
       {
-        "source": "FII94",
-        "finding": "Assenza del cuore in un diagramma scambiata per assenza di azioni cardiache RAAS",
-        "resolution": "Non dedurre assenza di effetti tissutali dalla selezione grafica."
+        "source": "C2 222/FII82",
+        "finding": "Sotalolo selettivo e scarso significato clinico della classificazione",
+        "resolution": "Riconosciuta attività beta-bloccante; classificazione utile ma insufficiente per prescrivere."
       },
       {
-        "source": "C2 151",
-        "finding": "Indicazione FDA estesa trasferibile a tutti i paesi",
-        "resolution": "Indicate giurisdizione e popolazione; documento UK adulto riferito a FE ridotta."
+        "source": "C2 234",
+        "finding": "Intervallo di emivita stampato15–14giorni con media58",
+        "resolution": "Errore materiale non corretto per intuito; nessun valore nuovo trasferito, PK precedente conservato."
       },
       {
-        "source": "R401 e C2 173",
-        "finding": "Rischio di confondere sorgenti e vie di rimozione del cGMP",
-        "resolution": "NPR1 di membrana distinto da sGC; neprilisina extracellulare distinta da PDE5 intracellulare."
+        "source": "C2 219/220",
+        "finding": "Diagramma cardiaco unico accostato all’ECG",
+        "resolution": "Cellula nodale separata dal miocita; curve originali non calibrate e non ECG."
+      },
+      {
+        "source": "C2 223",
+        "finding": "Indicazione ivabradina semplificata a un solo scenario",
+        "resolution": "Nessuna nuova indicazione clinica derivata dalla slide."
+      },
+      {
+        "source": "FII85–86",
+        "finding": "Beneficio/tossicità ricavati direttamente dal numero di canali; PK media assoluta",
+        "resolution": "Meccanismo, esito clinico e tossicità extracardiaca distinti; nessun nuovo valorePK."
+      },
+      {
+        "source": "FII82 e C2 220/222",
+        "finding": "Due diagrammi già ripetuti in slide e sbobina",
+        "resolution": "Riconosciuti come riuso grafico, non nuove figure lette o pubblicabili."
       }
     ],
     "gaps": [
-      "Nessuna lettura completa di libri, corsi o lezioni; nessuna revisione clinica indipendente.",
-      "FarmacoI Collino/Serpe: orientamento degli indici automatici, non nuova lettura completa; D’Avolio e sbobine Serpe non riletti.",
-      "PDF EMA aggiornato6novembre2026 non accessibile: non dichiarato letto né equivalente alla versione UK. Disponibilità e rimborsabilità italiane non verificate.",
-      "Nessun nuovo dato quantitativo PK, posologia o algoritmo terapeutico. Formulazioni e popolazioni speciali non riesaminate integralmente.",
-      "Figure originali non pubblicate; diagrammi ripetuti C2 174–175/FII93 riconosciuti, non nuove figure originali.",
-      "La simulazione qualitativa non calcola concentrazioni, pressione, prognosi o dimensione del beneficio."
+      "Nessuna lettura completa di libro, corso o lezione; nessuna revisione clinica indipendente.",
+      "FarmacoI Collino e Serpe: orientamento degli indici automatici già disponibili, non nuove letture complete. D’Avolio e sbobine Serpe non riletti in questo lotto.",
+      "OUP non accessibile integralmente: letti estratti indicizzati delle linee guida primarie, non intera guida o evidence review.",
+      "SmPC UK: non verifica di disponibilità o rimborsabilità italiane. Nessuna posologia, nuovo dato quantitativo PK o algoritmo terapeutico.",
+      "C2PDF208–212 fuori nucleo; PDF211 contiene solo numero nell’estrazione e non è stata controllata visivamente.",
+      "Deduplicazione iniziale511registri; pagine aggiuntive riconciliate dopo la lettura nel controllo dell’unione. Non deduplicazione semantica completa del corpus.",
+      "Curve schematiche senza calibrazione; SA e AV raggruppati soltanto per il contributo calcico nodale. Nessun ECG, modello atomico o previsione di proaritmia."
     ],
     "newIdentities": 0,
     "newDrugSummaries": [
-      "sacubitril"
+      "flecainide"
     ],
     "expandedDrugSummaries": [
-      "valsartan"
+      "adenosina",
+      "amiodarone"
     ],
     "newPKProfiles": 0,
     "newTargetProfiles": [
-      "MME",
-      "NPR1"
+      "ADORA1"
     ],
     "expandedChapters": [
-      "scompenso"
+      "antiaritmici"
     ],
     "newChapters": [],
     "newLabs": [
-      "natriuretic-balance"
+      "cardiac-excitability"
     ],
     "newNews": 0,
     "identityReview": {
-      "sacubitril": "ChEMBL3137301 online verified; no single-agent ATC assigned by ChEMBL.",
-      "valsartan": "Existing CHEMBL1069/C09CA03 identity preserved; current API500/timeout, no identity or PK change.",
-      "targets": "UniProt P16066 NPR1 and P08473 MME identities verified through official REST records.",
-      "fullTargetDocumentsRead": false
+      "flecainide": "Identità catalogo CHEMBL652/C01BC04 esistente; nessuna nuova identità aggiunta.",
+      "ADORA1": "UniProt P30542 umano; identità e accoppiamento G verificati nel record ufficiale, non intero record strutturale."
     }
   },
-  "updatedAt": "2026-12-03T15:39:55.315582+00:00",
+  "remaining": [
+    "CI sul candidato, merge, CI main e deploy",
+    "Verifiche online, aggiornamento pubblico e ricevuta finale"
+  ],
+  "weeklyNews": {
+    "lastReview": "2026-12-01",
+    "nextReview": "2026-12-08",
+    "count": 15,
+    "newNews": 0
+  },
+  "nextAction": "Complete this batch; do not start a second topic. Publication receipt remains verified0.167.",
+  "candidateVersion": "0.168.0",
+  "branch": "codex/cardiac-excitability",
+  "readingManifest": "data/cardiac-excitability-reading.json",
+  "reviewManifest": "data/cardiac-excitability-review.json",
   "plannedDelta": {
     "newIdentities": 0,
     "newDrugSummaries": 1,
-    "expandedDrugSummaries": 1,
+    "expandedDrugSummaries": 2,
     "newPKProfiles": 0,
-    "newTargetProfiles": 2,
+    "newTargetProfiles": 1,
     "expandedChapters": 1,
     "newChapters": 0,
     "newLabs": 1,
@@ -335,13 +540,13 @@
   },
   "counts": {
     "identities": 4226,
-    "summaries": 161,
+    "summaries": 162,
     "pkContexts": 92,
     "pkFields": 552,
-    "targets": 54,
+    "targets": 55,
     "chapters": 68,
-    "extendedChapters": 39,
-    "briefChapters": 29,
+    "extendedChapters": 40,
+    "briefChapters": 28,
     "cinemaScenarios": 19,
     "news": 15,
     "labelWithoutEditorial": 81
@@ -357,29 +562,10 @@
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade": false
+    "publicUpgrade": false,
+    "dataPrograms": 85,
+    "branding": true,
+    "previousLabRegression": true
   },
-  "readingManifest": "data/natriuretic-balance-reading.json",
-  "reviewManifest": "data/natriuretic-balance-review.json",
-  "nextInterval": {
-    "candidateTopic": "Antiaritmici: nodo, conduzione e ripolarizzazione",
-    "status": "not_started",
-    "action": "After completing current batch, inventory existing summaries and deduplicate bounded sources before choosing one coherent expansion. Weekly news next review2026-12-08."
-  },
-  "verificationEvidence": {
-    "dataScripts": 84,
-    "localBrowserStates": 320,
-    "drugConfigurations": 16,
-    "targetConfigurations": 16,
-    "brandingConfigurations": 16,
-    "sourceHashes": 6,
-    "localUpgrade": "0.166.0 → 0.167.0",
-    "priorChapterPreservation": "67 unchanged; scompenso expanded",
-    "artifacts": "../../outputs/ELIX-natriuretic-balance-2026-12-03/",
-    "testObservations": [
-      "First browser run had a fresh-context home-load timeout; repeat of complete suite passed. No app failure reproduced.",
-      "Previous nitrate test updated to open the home archive before following its link.",
-      "Reading total corrected from preparatory arithmetic22 to actual20 selected PDF pages; two orientation/out-of-scope pages distinguished."
-    ]
-  }
+  "updatedAt": "2026-12-03T17:40:49.466875+00:00"
 }

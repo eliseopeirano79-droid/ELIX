@@ -15,7 +15,7 @@ assert.equal(selectNews(n,{query:'pembrolizumab',kind:'Autorizzazione USA'}).len
 assert.equal(selectNews(n,{id:'jama-2026-18380',query:'zzz',kind:'Accesso in Italia',scope:'current'}).length,1,'Deep links ignore list filters');
 assert.equal(relatedNews(n,'ema-chmp-2026-10-daraxonrasib')[0].item.id,'aifa-2026-11-26-daraxonrasib-accesso');assert.equal(relatedNews(n,'aifa-2026-11-26-daraxonrasib-accesso')[0].item.id,'ema-chmp-2026-10-daraxonrasib');
 const pemb=n.items.find(x=>x.id==='fda-2026-10-22-pembrolizumab-tmb13');assert.equal(pemb.date,'2026-10-22');assert.equal(pemb.eventDate,'2026-10-16');assert.equal(pemb.reviewed,'2026-11-30');
-assert.equal(ELIX_CHAPTERS.find(x=>x.id===c.id),c);assert.equal(ELIX_CHAPTERS.length,68);assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,39);assert.ok(c.wordCount>1000);assert.equal(c.wordCount,c.sections.map(x=>x.text).join(' ').split(/\s+/).length);
+assert.equal(ELIX_CHAPTERS.find(x=>x.id===c.id),c);assert.equal(ELIX_CHAPTERS.length,68);assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,40);assert.ok(c.wordCount>1000);assert.equal(c.wordCount,c.sections.map(x=>x.text).join(' ').split(/\s+/).length);
 assert.equal(new Set(c.sections.map(x=>x.id)).size,c.sections.length);for(const s of c.sections)for(const r of s.refs)assert.ok(c.references.some(x=>x.id===r));
 const catalog=json('data/catalog.json').molecules;assert.equal(catalog.length,4226);for(const m of c.moleculeLinks)assert.ok(catalog.some(x=>x.id===m.id&&x.name===m.label));
 assert.equal(EVIDENCE_CASES.length,4);for(const x of EVIDENCE_CASES){assert.ok(x.options[x.correct]);assert.ok(n.items.some(y=>y.id===x.newsId));}
