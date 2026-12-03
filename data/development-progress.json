@@ -1,8 +1,8 @@
 {
   "batch": "cardiac-excitability",
-  "status": "locally_verified_pending_publication",
+  "status": "update_notice_fix_locally_verified_pending_ci",
   "startedAt": "2026-12-03T17:17:51.613492+00:00",
-  "baseCommit": "6b1cafd202be29c1ab7a39cf2aff53bb6e736045",
+  "baseCommit": "654a00ba35b002472e7147784cbed8265b21fb59",
   "lastVerifiedRelease": "0.167.0",
   "published": false,
   "batchComplete": false,
@@ -512,8 +512,8 @@
     }
   },
   "remaining": [
-    "CI sul candidato, merge, CI main e deploy",
-    "Verifiche online, aggiornamento pubblico e ricevuta finale"
+    "Verifica correzione avviso, CI e pubblicazione0.168.1",
+    "Verifica pubblica168→168.1 e ricevuta finale"
   ],
   "weeklyNews": {
     "lastReview": "2026-12-01",
@@ -522,8 +522,8 @@
     "newNews": 0
   },
   "nextAction": "Complete this batch; do not start a second topic. Publication receipt remains verified0.167.",
-  "candidateVersion": "0.168.0",
-  "branch": "codex/cardiac-excitability",
+  "candidateVersion": "0.168.1",
+  "branch": "codex/cardiac-update-notice",
   "readingManifest": "data/cardiac-excitability-reading.json",
   "reviewManifest": "data/cardiac-excitability-review.json",
   "plannedDelta": {
@@ -567,5 +567,22 @@
     "branding": true,
     "previousLabRegression": true
   },
-  "updatedAt": "2026-12-03T17:40:49.466875+00:00"
+  "updatedAt": "2026-12-03T18:20:49.919581+00:00",
+  "updateNoticeFix": {
+    "firstLongHeldPublicAttempt": "167→168: banner timeout180s, cause not established; error preserved",
+    "controlledPublicReplay": "Passed167→168 with verified old files seeded and current files fetched online; saved data and offline retained",
+    "reproducedDefect": "First installation without reloading ignored the next activated worker; fixed by remembering first controller acquisition",
+    "contentDelta": 0,
+    "firstSessionRegressionBefore": {
+      "secondWorkerActivated": true,
+      "bannerCount": 0
+    },
+    "firstSessionRegressionAfter": {
+      "secondWorkerActivated": true,
+      "bannerCount": 1
+    },
+    "bannerMatrixPassed": true,
+    "bannerConfigurations": 32,
+    "localUpgrade168To1681": true
+  }
 }

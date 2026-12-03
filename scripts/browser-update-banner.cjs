@@ -54,6 +54,22 @@ function valid(g,label,largeText=false){
  const browser=await chromium.launch({headless:true,...(process.env.ELIX_CHROMIUM?{executablePath:process.env.ELIX_CHROMIUM}:{} )});
  const errors=[],matrix=[],lifecycle=[];
  try{
+  // A first installation must not permanently suppress later update notices.
+  revision=10;
+  const firstContext=await browser.newContext(),firstPage=await firstContext.newPage();
+  firstPage.on('pageerror',error=>errors.push(error.message));
+  try{
+   await firstPage.goto(base+'#/home');await firstPage.waitForSelector('.eli-coverage dd');
+   await firstPage.waitForFunction(()=>navigator.serviceWorker.controller?.state==='activated');
+   assert.equal(await firstPage.locator('.elix-update-banner').count(),0,'First installation stays silent');
+   await firstPage.evaluate(()=>window.firstInstalledController=navigator.serviceWorker.controller);
+   revision=11;
+   await firstPage.evaluate(async()=>{await(await navigator.serviceWorker.getRegistration()).update();});
+   await firstPage.waitForFunction(()=>navigator.serviceWorker.controller!==window.firstInstalledController&&navigator.serviceWorker.controller?.state==='activated');
+   await firstPage.waitForSelector('.elix-update-banner');
+   assert.equal(await firstPage.locator('.elix-update-banner').count(),1,'Update in the same first-open page must be announced');
+   lifecycle.push({firstInstallSilent:true,sameSessionUpdateAnnounced:true,withoutReload:true});
+  }finally{await firstContext.close();}
   for(const scale of [1,2]){
    revision=1;
    const context=await browser.newContext({viewport:{width:1440,height:1000},deviceScaleFactor:scale,reducedMotion:'reduce'});

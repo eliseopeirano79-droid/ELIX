@@ -41,3 +41,11 @@ Prove private in ../../outputs/ELIX-cardiac-excitability-2026-12-03/. Verificati
 News: 15 conservate, ultima rassegna1dicembre, prossima8dicembre. Le novità dell’app restano separate dalla rassegna clinica. Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi /PHARMA/ e /eli/. Non modificare ISOELETTRICA.
 
 Dopo il completamento: scegliere un solo nucleo coerente ancora sintetico, previo inventario; nessun altro capitolo è già assegnato. La rassegna settimanale resta nel medesimo flusso.
+
+## Correzione nello stesso lotto: avviso aggiornamenti
+
+La0.168 è stata integrata con PR163 e pubblicata (654a00ba35b002472e7147784cbed8265b21fb59). Verificati472file online e laboratorio completo; nella prima sessione pubblica lasciata aperta167→168 il banner non è comparso entro180s. Causa di quel tentativo non stabilita. La riproduzione controllata con vecchi file verificati e nuovi file scaricati dal sito è riuscita, inclusi salvataggi e offline.
+
+Riprodotto separatamente un difetto certo: la prima installazione senza reload manteneva per sempre disabilitato il banner per quella pagina. La candidata0.168.1 ricorda la prima acquisizione del controller e annuncia gli aggiornamenti successivi; test dedicato nello stesso controllo browser. Nessun ulteriore contenuto, capitolo, farmaco o notizia. Lotto aperto fino a CI/deploy e verifica pubblica168→168.1. Ricevuta precedente conservata.
+
+Correzione verificata localmente: primo avvio0→1banner dopo il secondo worker;32configurazioni del banner, ingrandimento testo, tastiera e mancata duplicazione;85programmi dati; aggiornamento reale168→168.1 con cacheHTTP calda, salvataggi e offline conservati.
