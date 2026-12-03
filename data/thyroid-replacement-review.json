@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "befb41b632b51eaca001684c990b86cb4a3b6a5d82f727151338461da56cbb05",
+    "elix-targets.js": "4d936ab6fec2745b040f1dc238e88483bab27f7c7ddbf452a23fcad39271738b",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "1a81af0b695aad9947d7e26ab944c5cdd6f47e68daea4d155852932ec6c4c792"
+    "receptors.js": "1bd3648988a6042fbcff82216ee54fabf9d4c69716d470d206432190f9250b0d"
   },
   "validation": {
     "dataScripts": 69,
@@ -153,6 +153,7 @@
         }
       ]
     },
-    "0.161: added PTGS2 and linked COX cinema; existing thyroid content preserved."
+    "0.161: added PTGS2 and linked COX cinema; existing thyroid content preserved.",
+    "0.162: added fungal targets and routes; previous thyroid modules unchanged."
   ]
 }

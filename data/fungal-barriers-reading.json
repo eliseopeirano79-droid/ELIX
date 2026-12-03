@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "batch": "fungal-barriers",
+  "chapterId": "antifungini",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrYear": "IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        976,
+        977,
+        978,
+        979
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        977
+      ],
+      "figuresReviewed": [
+        977
+      ],
+      "metadataFrontispiecesViewed": [],
+      "metadataTextRead": [],
+      "printedPages": [
+        956,
+        957,
+        958,
+        959
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrYear": "VIII italiana2016 / originale2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        991,
+        992
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        991
+      ],
+      "figuresReviewed": [],
+      "metadataFrontispiecesViewed": [],
+      "metadataTextRead": [],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "DA",
+      "title": "Antonio D’Avolio · Farmaco II slide",
+      "editionOrYear": "2026–27 dal nome file; docente dal frontespizio",
+      "sha256": "2889541e24f9f3581b35430e625e23c02f9b4b3ff8c993afb25fc6fb70d16df3",
+      "fullExtractedTextRead": [
+        27,
+        45,
+        118,
+        123
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        27,
+        118,
+        123
+      ],
+      "figuresReviewed": [
+        27,
+        118
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "metadataTextRead": [],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "D16",
+      "title": "Antonio D’Avolio · lezione16,16/01/2026",
+      "editionOrYear": "2025–26; intestazione antimitotici incongruente, contenuto antimicotici",
+      "sha256": "8a0313564da242b7e871ad6f05b84d921256661f4f9f2ef2baa6d03ce6cf7c30",
+      "fullExtractedTextRead": [
+        6,
+        16,
+        20,
+        21
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        16,
+        21
+      ],
+      "figuresReviewed": [
+        16,
+        21
+      ],
+      "metadataFrontispiecesViewed": [],
+      "metadataTextRead": [
+        1
+      ],
+      "printedPages": [
+        6,
+        16,
+        20,
+        21
+      ],
+      "allContentsRead": false
+    }
+  ],
+  "newManualTextPages": 6,
+  "newSlideTextPages": 4,
+  "newTranscriptTextPages": 4,
+  "newReadingPagesTotal": 14,
+  "selectedPagesTotal": 14,
+  "visuallyCheckedPageCount": 7,
+  "metadataFrontispiecesCount": 1,
+  "deduplication": {
+    "method": "SHA256 source identity and structured page-array review; substring matches in hashes/ISBN rejected",
+    "manifestsChecked": 235,
+    "previousSelectedPages": {},
+    "identicalTranscriptCopies": 2,
+    "transcriptInventory": "ELIX-farmaco2-source-audit-2026-10-25/inventory.json",
+    "note": "Automated extraction of whole documents is indexing only. D16 duplicate D4 not counted twice. Earlier inventory only screened cover."
+  },
+  "officialSources": [
+    {
+      "product": "vfend",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/vfend-epar-product-information_en.pdf",
+      "sha256": "e91b23f050e51d641bef6be84ca7a49bb0e71d249b5c23f29243dda478d37eaf",
+      "checkedAt": "2026-12-03",
+      "jurisdiction": "EU",
+      "fullDocumentRead": false,
+      "readScope": "1–4.1;4.3–4.4; introduction4.5; mechanism5.1 beforeclinicalstudies; biotransformation/elimination5.2"
+    },
+    {
+      "product": "cancidas",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/cancidas-epar-product-information_en.pdf",
+      "sha256": "6dd11a424b362e655ce61e4c49586bb6e658af1133d504982e2602258f5f83f7",
+      "checkedAt": "2026-12-03",
+      "jurisdiction": "EU",
+      "fullDocumentRead": false,
+      "readScope": "1–4.1;4.3–4.5;5.1 beforeclinicalstudies"
+    },
+    {
+      "product": "fluconazole",
+      "url": "https://www.medicines.org.uk/emc/product/4438/smpc",
+      "sha256": "0a638d657a975d1383121c3e79f78fb8e17e5c24398a912f906e56e4d770bbaa",
+      "checkedAt": "2026-12-03",
+      "jurisdiction": "UK",
+      "fullDocumentRead": false,
+      "readScope": "CYP450paragraphs4.4–4.5;mechanism5.1"
+    }
+  ],
+  "guidelineComparison": [
+    {
+      "title": "ECMM/ISHAM/ASM candidiasis2025",
+      "url": "https://doi.org/10.1016/S1473-3099(24)00749-7",
+      "sha256": "7338825eb62c6236fe53508d1b28bf1f1bd1219767f91f3d06ead2f0be1cdbaa",
+      "readPages": [
+        7,
+        8
+      ],
+      "printedPages": [
+        "e286",
+        "e287"
+      ],
+      "figureReviewed": "Figure2 onPDF7",
+      "versionEvidence": "Frontispiece states corrections26Feb,23Apr,15Oct2025",
+      "fullGuidelineRead": false,
+      "appendixRead": false
+    },
+    {
+      "title": "CDC invasivecandidiasis",
+      "url": "https://www.cdc.gov/candidiasis/hcp/clinical-overview/",
+      "scope": "Diagnosis/Treatment; reviewed19Oct2026; consulted03Dec2026; webread, download403 not used"
+    },
+    {
+      "title": "IDSA aspergillosis2016",
+      "url": "https://www.idsociety.org/practice-guideline/aspergillosis/",
+      "scope": "Recommendations27–29 and nearbycontext; notfullguideline"
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "R991",
+      "finding": "CYP3A e precursore lanosina",
+      "resolution": "CYP51/14α-demetilasi fungina e lanosterolo; distinto da CYP umano."
+    },
+    {
+      "source": "R992",
+      "finding": "Fluconazolo usuale senza inibizione metabolismo",
+      "resolution": "RCP corrente: inibitore2C9/3A4 moderato e2C19 forte."
+    },
+    {
+      "source": "K979",
+      "finding": "Numero e disponibilità storica degli antifungini",
+      "resolution": "Non trasferiti al presente."
+    },
+    {
+      "source": "K979",
+      "finding": "Aggiustamento epatico solo grave per caspofungina",
+      "resolution": "RCP corrente distingue compromissione moderata e assenza dati nella grave."
+    },
+    {
+      "source": "DA45",
+      "finding": "Matrice spettro con simboli",
+      "resolution": "Non trasformata in sensibilità universale o graduatoria clinica."
+    },
+    {
+      "source": "DA123/D16p20",
+      "finding": "Assenza clearance renale e distribuzione in assoluto",
+      "resolution": "Nessun aggiustamento non equivale a zero eliminazione; sedi e circuiti distinti."
+    },
+    {
+      "source": "D16p6",
+      "finding": "Echinocandine prima scelta Candida e Aspergillus",
+      "resolution": "Candidemia distinta da aspergillosi; RCPUE eIDSA2016rec29."
+    },
+    {
+      "source": "D16p16",
+      "finding": "Genotipo e soglie TDM",
+      "resolution": "Nessun algoritmo di dose o soglia non verificata trasferito."
+    },
+    {
+      "source": "D16p21",
+      "finding": "Assenza CYP e rischi semplificati",
+      "resolution": "Interazioni, fegato e allergia nelRCP corrente."
+    },
+    {
+      "source": "DA27",
+      "finding": "Figura attribuita a Goodman nelle slide",
+      "resolution": "Vista come materiale della slide, non lettura del libro."
+    },
+    {
+      "source": "GLOBAL2025fig3",
+      "finding": "Unità voriconazolo nel testo estratto6mg/g",
+      "resolution": "Nessuna dose trasferita; figura3 non usata come algoritmo, né validata integralmente."
+    }
+  ],
+  "gaps": [
+    "No independent clinical review or full course/book reading.",
+    "Collino and Serpe FarmacoI not newly read in this batch.",
+    "No quantitative PK additions or dosing algorithm.",
+    "Italian availability and reimbursement not verified.",
+    "Original qualitative cinema, not molecular dynamics or prediction of isolate susceptibility."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": 2,
+  "expandedDrugSummaries": [
+    "fluconazolo"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [
+    "CYP51_FUNGAL",
+    "FKS_FUNGAL"
+  ],
+  "expandedChapters": [
+    "antifungini"
+  ],
+  "newCinema": [
+    "FUNGAL_BARRIERS"
+  ],
+  "newNews": 0
+}
