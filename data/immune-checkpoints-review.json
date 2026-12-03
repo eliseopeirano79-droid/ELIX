@@ -1,0 +1,87 @@
+{
+  "batch": "immune-checkpoints",
+  "checkedAt": "2026-12-03",
+  "editorialReview": true,
+  "independentClinicalReview": false,
+  "sources": {
+    "sources": [
+      {
+        "id": "ic-nivo",
+        "product": "Opdivo · EMA · informazioni di prodotto",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/opdivo-epar-product-information_en.pdf",
+        "section": "Passaggi selezionati 4.1 (PDF2–4), 4.4 (PDF15–16), 5.1 (PDF45); sintesi riferita alla formulazione per infusione",
+        "sourceVersion": "Documento corrente; EPAR aggiornato 29/10/2026",
+        "jurisdiction": "UE",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "ic-ipi",
+        "product": "Yervoy · EMA · informazioni di prodotto",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/yervoy-epar-product-information_en.pdf",
+        "section": "2 (PDF2),4.1 (PDF2–3),4.4 (PDF11),5.1 (PDF34): passaggi selezionati",
+        "sourceVersion": "Documento corrente consultato; data di revisione non accertata",
+        "jurisdiction": "UE",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "ic-eviq",
+        "product": "eviQ · gestione degli eventi immunocorrelati",
+        "url": "https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/immunological/1993-management-of-immune-related-adverse-events",
+        "section": "Introduzione e cronologia versione6; non tutte le tabelle di gestione",
+        "sourceVersion": "Revisione del comitato 23/09/2026",
+        "jurisdiction": "Australia · guida clinica",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "ic-hui",
+        "product": "Hui et al. · Science 2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28280247/",
+        "section": "Solo abstract originale: sistema biochimico ricostituito e sistema cellulare; non studio di efficacia clinica",
+        "sourceVersion": "2017 · DOI10.1126/science.aaf1292",
+        "jurisdiction": "Ricerca meccanicistica",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      },
+      {
+        "id": "ic-reading",
+        "product": "Checkpoint · letture e limiti",
+        "url": "./data/immune-checkpoints-reading.json",
+        "section": "Pagine, edizioni, docenti, figure e conflitti",
+        "sourceVersion": "03/12/2026",
+        "jurisdiction": "Didattica",
+        "checkedAt": "2026-12-03",
+        "language": "it"
+      },
+      {
+        "id": "ic-tmb",
+        "product": "NCI · tumor mutational burden",
+        "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/tumor-mutational-burden",
+        "section": "Definizione principale del dizionario; non criteri universali di prescrizione",
+        "sourceVersion": "Pagina consultata il 03/12/2026",
+        "jurisdiction": "USA · terminologia",
+        "checkedAt": "2026-12-03",
+        "language": "en"
+      }
+    ],
+    "limitations": [
+      "Rang: pagine PDF, non pagine stampate.",
+      "Fonti cliniche consultate per sezioni; nessuna revisione integrale delle linee guida o verifica di disponibilità italiana.",
+      "Solo elaborazioni originali pubblicate; PDF, estratti e figure restano privati."
+    ]
+  },
+  "moduleHashes": {
+    "elix-immune-batch.js": "16607969ac009360ef04592935f35fdfbb8eeed0dc0844f478a2588508275fcb",
+    "elix-theory-immune.js": "e0be5d8b2d977dad73442e5905c16b9765176f6012eb0ae50f3b5053128f8d87",
+    "elix-immune-checkpoints.js": "a5a20ab269b83cccf319bce7233f5d83bb8760b5149a08e7319ea84b1702c3f9",
+    "elix-immune-checkpoints.css": "cdd754f517bbe503aecd4411abc34548fa50c3c3fa332107d3205a46679f34f8",
+    "data/immune-checkpoints-reading.json": "f5943de2db0b4c1e886bc5cd448c1fc0d6a984109002d98735b6e56874fd64f1"
+  },
+  "limits": [
+    "No dosing, efficacy or individual risk simulation.",
+    "No complete guideline or course review.",
+    "Italian availability not checked; no new news, weekly review due8December."
+  ]
+}

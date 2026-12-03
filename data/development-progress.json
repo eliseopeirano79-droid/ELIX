@@ -1,23 +1,36 @@
 {
-  "batch": "microtubule-dynamics",
-  "status": "ready_for_candidate_ci",
-  "startedAt": "2026-12-03T21:22:09.769865+00:00",
-  "updatedAt": "2026-12-03T21:42:40.990351+00:00",
-  "baseCommit": "0481540c52576cb3a48c8130e0ef3303387502b9",
-  "lastVerifiedRelease": "0.169.1",
+  "batch": "immune-checkpoints",
+  "status": "candidate_ready_ci_pending",
+  "startedAt": "2026-12-03T22:49:57Z",
+  "updatedAt": "2026-12-03T23:12:51.991352+00:00",
+  "baseCommit": "d270757e74dea91a8985a96ed7d13685b9eaf983",
+  "lastVerifiedRelease": "0.170.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "Expand oncologia-citotossici with microtubule dynamics and tissue effects; add paclitaxel and vincristine summaries on existing identities, connected to an original comparison. Preserve other chapters and existing catalog.",
+  "scope": "Two checkpoint summaries, expanded immune-oncology chapter and original target/antigen comparison.",
   "countsBefore": {
     "identities": 4226,
-    "summaries": 163,
+    "summaries": 165,
     "pkContexts": 92,
     "pkFields": 552,
     "targets": 55,
     "chapters": 68,
-    "extendedChapters": 41,
-    "briefChapters": 27,
+    "extendedChapters": 42,
+    "briefChapters": 26,
+    "cinemaScenarios": 19,
+    "news": 15,
+    "labelWithoutEditorial": 81
+  },
+  "counts": {
+    "identities": 4226,
+    "summaries": 167,
+    "pkContexts": 92,
+    "pkFields": 552,
+    "targets": 55,
+    "chapters": 68,
+    "extendedChapters": 43,
+    "briefChapters": 25,
     "cinemaScenarios": 19,
     "news": 15,
     "labelWithoutEditorial": 81
@@ -32,301 +45,6 @@
     "newLabs": 1,
     "newNews": 0
   },
-  "reading": {
-    "schemaVersion": 1,
-    "batch": "microtubule-dynamics",
-    "chapterId": "oncologia-citotossici",
-    "status": "bounded_reading_and_reconciliation_completed",
-    "fullCorpusRead": false,
-    "clinicalValidation": false,
-    "sources": [
-      {
-        "id": "K",
-        "title": "Katzung",
-        "editionOrYear": "IX italiana 2014 / XII originale 2012",
-        "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
-        "automaticTextInspected": [
-          1085,
-          1086,
-          1087,
-          1088,
-          1093,
-          1094,
-          1095,
-          1096,
-          1097,
-          1098,
-          1099,
-          1100,
-          1101
-        ],
-        "fullExtractedTextRead": [
-          1085,
-          1086,
-          1087,
-          1088,
-          1093,
-          1094,
-          1095,
-          1096,
-          1097,
-          1098,
-          1099,
-          1100,
-          1101
-        ],
-        "newlyReadPages": [
-          1085,
-          1086,
-          1087,
-          1088,
-          1093,
-          1094,
-          1095,
-          1096,
-          1097,
-          1098,
-          1099,
-          1100,
-          1101
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          1085,
-          1086,
-          1100
-        ],
-        "printedPages": "1065–1068,1073–1081",
-        "allContentsRead": false
-      },
-      {
-        "id": "R",
-        "title": "Rang & Dale",
-        "editionOrYear": "VIII italiana 2016 / originale 2015",
-        "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
-        "automaticTextInspected": [
-          1025,
-          1026,
-          1027,
-          1031,
-          1032,
-          1033,
-          1034,
-          1035,
-          1036
-        ],
-        "fullExtractedTextRead": [
-          1025,
-          1026,
-          1027,
-          1031,
-          1032,
-          1033,
-          1034,
-          1035,
-          1036
-        ],
-        "newlyReadPages": [
-          1025,
-          1026,
-          1027,
-          1031,
-          1032,
-          1033,
-          1034,
-          1035,
-          1036
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          1032,
-          1035
-        ],
-        "printedPages": "Numerazione stampata non identificata nelle pagine selezionate",
-        "allContentsRead": false
-      },
-      {
-        "id": "FII",
-        "title": "Loredana Serpe · Farmacologia II",
-        "editionOrYear": "Lezione 2 del 29/10/2025; PDF34 riusa un paragrafo della sbobina 2024–25",
-        "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
-        "automaticTextInspected": [
-          28,
-          32,
-          33,
-          34,
-          35,
-          36,
-          37,
-          46,
-          47,
-          48
-        ],
-        "fullExtractedTextRead": [
-          28,
-          32,
-          33,
-          34,
-          35,
-          36,
-          37,
-          46,
-          47,
-          48
-        ],
-        "newlyReadPages": [
-          28,
-          32,
-          33,
-          34,
-          35,
-          36,
-          37,
-          46,
-          47,
-          48
-        ],
-        "reusedPages": [],
-        "visuallyCheckedPages": [
-          28,
-          33,
-          35,
-          36,
-          37,
-          47,
-          48
-        ],
-        "printedPages": "1,5–10,19–21",
-        "allContentsRead": false
-      }
-    ],
-    "inventoryOnly": [
-      {
-        "id": "C1",
-        "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
-        "fullTextRead": false,
-        "note": "Ricerca nel testo automatico senza corrispondenze centrali; non prova assenza di contenuto nelle figure."
-      },
-      {
-        "id": "S1",
-        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
-        "fullTextRead": false,
-        "note": "Ricerca nel testo automatico senza corrispondenze centrali; non prova assenza di contenuto nelle figure."
-      },
-      {
-        "id": "C2",
-        "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
-        "fullTextRead": false,
-        "note": "Ricerca nel testo automatico senza corrispondenze centrali; non prova assenza di contenuto nelle figure."
-      }
-    ],
-    "deduplication": {
-      "structuredManifestsChecked": 293,
-      "priorMatchingSelectedPages": [],
-      "limit": "Confronto identificatori/hash e campi pagina, non deduplicazione semantica integrale."
-    },
-    "counts": {
-      "selectedPages": 32,
-      "fullExtractedTextRead": 32,
-      "visuallyChecked": 12,
-      "wholeBooksOrCourses": 0
-    },
-    "conflicts": [
-      {
-        "source": "K1085;FII34–35",
-        "finding": "Il log-kill deriva da modelli storici; FII34 dichiara riuso della sbobina 2024–25.",
-        "resolution": "Spiegazione concettuale senza curve di guarigione, calendari universali o dosi; illustrazioni correlate non contate come prove indipendenti."
-      },
-      {
-        "source": "K1086",
-        "finding": "Percentuali delle fasi del ciclo illustrative.",
-        "resolution": "Nessuna durata o percentuale trasferita al paziente."
-      },
-      {
-        "source": "K1100;R1035–36",
-        "finding": "Tabelle di tossicità o frase solo durante mitosi possono suggerire sicurezza globale o assenza di effetti neuronali.",
-        "resolution": "Distinte tossicità midollare, neurologica e funzioni in interfase; avvertenza IV vincristina da SmPC corrente."
-      },
-      {
-        "source": "FII36",
-        "finding": "Grafico metotrexato con leucovorina; testo più generico.",
-        "resolution": "Non presentare metotrexato come universalmente poco mielotossico; escluse indicazioni generali a partire basso e aumentare."
-      },
-      {
-        "source": "FII37",
-        "finding": "MESNA accanto a necrosi da stravaso nella tabella.",
-        "resolution": "Tabella e protocolli di salvataggio non riprodotti; tema fuori dal nucleo verificato."
-      },
-      {
-        "source": "K1101;FII48;EMA Abraxane §4.4",
-        "finding": "Fonti didattiche suggeriscono assenza/eliminazione di ipersensibilità per nab-paclitaxel.",
-        "resolution": "Corretto: sono possibili reazioni gravi anche fatali; formulazioni non sostituibili automaticamente."
-      },
-      {
-        "source": "FII47;EMA §5.1",
-        "finding": "Schema gp60/SPARC può sembrare prova di selettività tumorale universale.",
-        "resolution": "Ipotesi di trasporto, non previsione di risposta individuale; figura originale non pubblicata."
-      },
-      {
-        "source": "FII48;K1094",
-        "finding": "Asparaginasi e timing di salvataggio con glucarpidasi: passaggi fuori dal nucleo e non riconciliati.",
-        "resolution": "Non integrati; nessuna raccomandazione tratta da questi passaggi."
-      },
-      {
-        "source": "S1 frontespizio;FII28",
-        "finding": "Identità docente Loredana Serpe.",
-        "resolution": "Usato nome verificato nel presente registro; vecchi registri che riportano Luigi richiedono correzione di metadati separata."
-      }
-    ],
-    "limits": [
-      "Nessun libro, corso o intera lezione dichiarato letto.",
-      "Collino e D’Avolio non riletti in questo lotto; altre slide solo inventario.",
-      "Nessun PDF, trascrizione o figura di fonte pubblicati.",
-      "Sintesi didattica originale, non revisione clinica indipendente."
-    ],
-    "newIdentities": [],
-    "newDrugSummaries": [
-      "paclitaxel",
-      "vincristina"
-    ],
-    "newPKProfiles": [],
-    "newTargetProfiles": [],
-    "newChapters": [],
-    "expandedChapters": [
-      "oncologia-citotossici"
-    ]
-  },
-  "weeklyNews": {
-    "lastReview": "2026-12-01",
-    "nextReview": "2026-12-08",
-    "count": 15,
-    "newNews": 0,
-    "backlog": "Existing candidates need reconciliation; none republished or assumed new."
-  },
-  "remaining": [
-    "Complete local browser/visual/source verification",
-    "Candidate and main CI",
-    "Completed deployment and online checks",
-    "Real public update and final receipt"
-  ],
-  "nextAction": "Commit candidate; verify candidate/main CI and deployment before updating publication receipt.",
-  "branch": "codex/microtubule-dynamics",
-  "candidateVersion": "0.170.0",
-  "readingManifest": "data/microtubule-dynamics-reading.json",
-  "reviewManifest": "data/microtubule-dynamics-review.json",
-  "counts": {
-    "identities": 4226,
-    "summaries": 165,
-    "pkContexts": 92,
-    "pkFields": 552,
-    "targets": 55,
-    "chapters": 68,
-    "extendedChapters": 42,
-    "briefChapters": 26,
-    "cinemaScenarios": 19,
-    "news": 15,
-    "labelWithoutEditorial": 81
-  },
   "changes": {
     "newIdentities": 0,
     "newDrugSummaries": 2,
@@ -337,20 +55,239 @@
     "newLabs": 1,
     "newNews": 0
   },
+  "reading": {
+    "batch": "immune-checkpoints",
+    "checkedAt": "2026-12-03",
+    "fullCorpusRead": false,
+    "clinicalValidation": false,
+    "independentClinicalReview": false,
+    "sources": [
+      {
+        "id": "K",
+        "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+        "pdfPages": 1579,
+        "inventory": true,
+        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "fullExtractedTextRead": [
+          1118,
+          1119,
+          1120,
+          1125,
+          1126,
+          1127,
+          1142,
+          1143,
+          1144
+        ],
+        "visuallyCheckedPages": [
+          1126,
+          1143
+        ],
+        "previouslyRecordedPages": [
+          1142,
+          1143,
+          1144
+        ],
+        "status": "bounded_text_and_selected_figures_reviewed"
+      },
+      {
+        "id": "R",
+        "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+        "pdfPages": 1102,
+        "inventory": true,
+        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "fullExtractedTextRead": [
+          125,
+          126,
+          127,
+          131,
+          134,
+          1037,
+          1038
+        ],
+        "visuallyCheckedPages": [
+          126,
+          127
+        ],
+        "previouslyRecordedPages": [],
+        "status": "bounded_text_and_selected_figures_reviewed"
+      },
+      {
+        "id": "C1",
+        "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+        "pdfPages": 935,
+        "inventory": true,
+        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "fullExtractedTextRead": [],
+        "visuallyCheckedPages": [],
+        "previouslyRecordedPages": [],
+        "status": "inventory_and_keyword_search_only"
+      },
+      {
+        "id": "S1",
+        "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+        "pdfPages": 567,
+        "inventory": true,
+        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "fullExtractedTextRead": [],
+        "visuallyCheckedPages": [],
+        "previouslyRecordedPages": [],
+        "status": "inventory_and_keyword_search_only"
+      },
+      {
+        "id": "C2",
+        "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+        "pdfPages": 560,
+        "inventory": true,
+        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "fullExtractedTextRead": [],
+        "visuallyCheckedPages": [],
+        "previouslyRecordedPages": [],
+        "status": "inventory_and_keyword_search_only"
+      },
+      {
+        "id": "FII",
+        "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+        "pdfPages": 328,
+        "inventory": true,
+        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "fullExtractedTextRead": [
+          2,
+          19,
+          20,
+          142,
+          158,
+          159,
+          160,
+          168,
+          175,
+          176,
+          177,
+          178,
+          179
+        ],
+        "visuallyCheckedPages": [
+          2,
+          19,
+          168,
+          177,
+          179
+        ],
+        "previouslyRecordedPages": [],
+        "status": "bounded_text_and_selected_figures_reviewed"
+      }
+    ],
+    "sourceMetadata": [
+      {
+        "id": "K-IC",
+        "title": "Katzung · IX italiana2014 / XII originale2012",
+        "detail": "PDF1118–1120,1125–1127,1142–1144; stampate1098–1100,1105–1107,1122–1124. Ultime3 pagine già registrate, riesaminate.",
+        "url": "./data/immune-checkpoints-reading.json"
+      },
+      {
+        "id": "R-IC",
+        "title": "Rang & Dale · VIII italiana2016 / originale2015",
+        "detail": "PDF125–127,131,134,1037–1038. Pagine stampate non identificate; conflitto PD-1/Fas corretto.",
+        "url": "./data/immune-checkpoints-reading.json"
+      },
+      {
+        "id": "F-IC",
+        "title": "Loredana Serpe · Farmacologia II · 2025–26",
+        "detail": "Lez.1 del27/10/2025:PDF2,19–20; lez.9 del17/11:PDF142,158–160; lez.10 del18/11:PDF168,175–179. Brani dell’anno precedente distinti.",
+        "url": "./data/immune-checkpoints-reading.json"
+      }
+    ],
+    "deduplication": {
+      "manifestsChecked": 227,
+      "method": "SHA256 esatto e array numerici di lettura/figure; non deduplicazione semantica universale",
+      "textPagesReviewed": 29,
+      "previouslyRecorded": 3,
+      "newlyRecordedWithinMatchedLedgers": 26,
+      "visualPagesReviewed": 9
+    },
+    "conflicts": [
+      {
+        "source": "K PDF1118/1126",
+        "finding": "Ipilimumab definito umanizzato",
+        "resolution": "EMA: anticorpo umano IgG1, distinto da umanizzato."
+      },
+      {
+        "source": "R PDF125/127",
+        "finding": "PD-1 incluso fra recettori della morte con dominio di morte",
+        "resolution": "Corretto: recettore coinibitorio, distinto da Fas/TNFR; EMA5.1 e abstract Hui2017."
+      },
+      {
+        "source": "FII PDF19–20",
+        "finding": "CD154 indicato nell’interazione CTLA-4 e nivolumab attribuito al ripristino via CTLA-4",
+        "resolution": "CD80/CD86 per CTLA-4; ipilimumab anti-CTLA-4, nivolumab anti-PD-1. Figura PDF19 e Katzung confermano coppie distinte."
+      },
+      {
+        "source": "FII PDF177–179",
+        "finding": "Indicazioni, premedicazioni e biomarcatori generalizzati; tumor molecular burden",
+        "resolution": "TMB mutational; nessun trasferimento automatico di indicazioni, dosi o premedicazioni. Hodgkin non attribuito a ipilimumab; nessuna indicazione pan-tumorale dedotta."
+      },
+      {
+        "source": "FII PDF176/160 e K PDF1142–44, R PDF126–127",
+        "finding": "Ulteriori errori o generalizzazioni fuori dal lotto: BCG chiamato micoplasma; bevacizumab associato al recettore; HER2 con ligando naturale; diagramma Fas/TNF e caspasi",
+        "resolution": "Non importati nella sintesi; revisione di quei temi fuori perimetro."
+      }
+    ],
+    "limitations": [
+      "Nessun libro o corso intero dichiarato letto.",
+      "Slide Collino I/II e Serpe I: inventario e ricerca automatica soltanto; nessuna nuova lettura completa. D’Avolio non riconciliato in questo intervallo.",
+      "FII: brani attribuiti all’anno precedente a PDF177/179 non riclassificati come nuova lezione; figure importate nelle sbobine non considerate slide originali autonome.",
+      "Tabella FII158 non controllata visivamente, segnalata illeggibile dalla sbobina; esclusa.",
+      "Rang: pagine PDF, non pagine stampate.",
+      "Fonti cliniche consultate per sezioni; nessuna revisione integrale delle linee guida o verifica di disponibilità italiana.",
+      "Solo elaborazioni originali pubblicate; PDF, estratti e figure restano privati."
+    ],
+    "newIdentities": [],
+    "newSummaries": [
+      "ipilimumab",
+      "nivolumab"
+    ],
+    "newPKProfiles": [],
+    "newTargetProfiles": [],
+    "expandedChapters": [
+      "oncologia-immunoterapia"
+    ],
+    "newLabs": [
+      "immune-checkpoints"
+    ],
+    "newsDelta": 0,
+    "nextInterval": "Completare verifiche dati, percorsi, grafica, offline e aggiornamento; nessun nuovo lotto prima della consegna di questo."
+  },
+  "weeklyNews": {
+    "lastReview": "2026-12-01",
+    "nextReview": "2026-12-08",
+    "count": 15,
+    "newNews": 0,
+    "backlog": "Existing candidates need reconciliation; none republished or assumed new."
+  },
+  "branch": "codex/immune-checkpoints",
+  "candidateVersion": "0.171.0",
+  "readingManifest": "data/immune-checkpoints-reading.json",
+  "reviewManifest": "data/immune-checkpoints-review.json",
   "validation": {
     "preservation": true,
     "localUpgrade": true,
     "dataPassed": true,
     "localBrowser": true,
     "sourceOriginalsUnchanged": true,
-    "visualInspection": true,
-    "previousBetaPreserved": true
+    "visualInspection": true
   },
+  "remaining": [
+    "Candidate and main CI on exact commits",
+    "Completed deployment, online assets/browser/visual checks",
+    "Real public upgrade and safe legacy paths"
+  ],
+  "nextAction": "Complete this batch; do not start another.",
   "verificationDetails": {
-    "browser": "240 states,16 drug configurations; both tissues, keyboard, reduced motion, actual motion, stable scene, controls, offline and delayed catalog passed.",
-    "preservation": "163 prior summaries,67 other chapters,92 PK contexts, catalog, target structures and15 news conserved.",
-    "reading": "32 selected full extracted texts and12 visual checks; six source PDF hashes unchanged.",
-    "upgrade": "Local169.1→170.0 passed for canonical and legacy entries, preserving saved data. Public169.1 baseline remains waiting for deployment.",
-    "issues": "Old aggregate test counts corrected. Double registry initialization test was invalid because duplicates are intentionally rejected. First browser attempt timed out; diagnostic and full retry passed, no cause assigned."
+    "browser": "480 states,16 drug configurations; search, navigation, keyboard, reduced motion, real animation, lifecycle and offline passed.",
+    "preservation": "165 previous summaries,67 other chapters,92 PK contexts, catalog, target structures and15 news conserved.",
+    "reading": "29 selected extracted page texts reviewed,3 reread,26 newly recorded within matched ledgers;9 visual page checks.",
+    "upgrade": "Local170→171 passed on canonical and legacy entries. Real public170 baseline loaded and waiting for deployment.",
+    "visual": "8 representative images inspected; identity header captures remain for online review.",
+    "issues": "Antibody orientation corrected so the Fab arm reaches the receptor; complete browser rerun passed. Aggregate count assertions updated; previous microtubule route moved to home archive."
   }
 }
