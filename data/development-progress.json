@@ -247,7 +247,7 @@
       {
         "source": "K484 OCR",
         "finding": "Protein binding misread as100% and escalation24weeks",
-        "resolution": "Visual page shows10% and2–4weeks; no dose or numeric PK imported."
+        "resolution": "Visual page states less than10% and2–4weeks; no dose or numeric PK imported."
       },
       {
         "source": "R849–850",
