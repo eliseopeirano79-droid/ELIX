@@ -1,13 +1,14 @@
 {
-  "batch": "thrombin-direct",
+  "batch": "cox-prostanoids",
   "status": "local_verified_publication_pending",
-  "baseCommit": "08e7cac12a49079b9963dfdb454528c753d413a0",
-  "candidateVersion": "0.160.0",
-  "lastVerifiedRelease": "0.159.0",
-  "startedAt": "2026-12-03T04:38:51.836526+00:00",
+  "baseCommit": "2ad6e5687e1745f4ddad821ef32d9e389db8dcb6",
+  "lastVerifiedRelease": "0.160.0",
+  "candidateVersion": "0.161.0",
   "published": false,
   "batchComplete": false,
-  "scope": "New argatroban and bivalirudin summaries; expand dabigatran and anticoagulanti; F2 target and original thrombin cinema linked to home. No new identity, numeric PK or news.",
+  "deliveryVerified": false,
+  "startedAt": "2026-12-03T05:49:41.468547+00:00",
+  "scope": "Naprossene e celecoxib: due nuove sintesi di identità esistenti; ampliamento ibuprofene e fansi-cox; bersaglio PTGS2 e cinema originale COX_PROSTANOIDS. Nessuna nuova identità, PK o notizia.",
   "plannedDelta": {
     "newIdentities": 0,
     "newDrugSummaries": 2,
@@ -18,23 +19,10 @@
     "newCinema": 1,
     "newNews": 0
   },
-  "nextAction": "Publish only after candidate CI; verify actual deployed assets and public upgrade before updating receipt.",
-  "weeklyNews": {
-    "count": 15,
-    "lastReview": "2026-12-01",
-    "nextReview": "2026-12-08"
-  },
-  "remaining": [
-    "candidate CI",
-    "merge and deploy",
-    "online checks and public update",
-    "main CI"
-  ],
-  "updatedAt": "2026-12-03T04:57:18.888750+00:00",
   "reading": {
     "schemaVersion": 1,
-    "batch": "thrombin-direct",
-    "chapterId": "anticoagulanti",
+    "batch": "cox-prostanoids",
+    "chapterId": "fansi-cox",
     "status": "bounded_reading_and_editorial_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
@@ -45,25 +33,35 @@
         "editionOrYear": "IX italiana 2014 / XII originale 2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "fullExtractedTextRead": [
-          696,
-          702,
-          703,
-          704
+          734,
+          739,
+          740,
+          741,
+          742,
+          743
+        ],
+        "reusedPages": [
+          743
         ],
         "renderedPageTextRead": [],
-        "figuresReviewed": [
-          696,
-          703
+        "visuallyCheckedPages": [
+          739,
+          741,
+          742
         ],
+        "figuresReviewed": [],
+        "metadataFrontispiecesViewed": [],
         "printedPages": [
-          676,
-          682,
-          683,
-          684
+          714,
+          719,
+          720,
+          721,
+          722,
+          723
         ],
+        "slideLabels": null,
         "allContentsRead": false,
-        "automaticExtractionOnly": false,
-        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+        "automaticExtractionOnly": false
       },
       {
         "id": "R",
@@ -71,207 +69,236 @@
         "editionOrYear": "VIII italiana 2016 / originale 2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "fullExtractedTextRead": [
-          471,
-          472,
-          473,
-          474,
-          475
+          503,
+          504,
+          505,
+          506,
+          507
         ],
+        "reusedPages": [],
         "renderedPageTextRead": [],
-        "figuresReviewed": [
-          472,
-          473
+        "visuallyCheckedPages": [
+          503
         ],
+        "figuresReviewed": [
+          503
+        ],
+        "metadataFrontispiecesViewed": [],
         "printedPages": null,
+        "slideLabels": null,
         "allContentsRead": false,
-        "automaticExtractionOnly": false,
-        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
-      },
-      {
-        "id": "C",
-        "title": "Massimo Collino, Farmacologia II, Definitivo - solo lezioni",
-        "editionOrYear": "2026-2027, docente e anno confermati nel frontespizio",
-        "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
-        "fullExtractedTextRead": [],
-        "renderedPageTextRead": [
-          395,
-          396,
-          397,
-          398,
-          399
-        ],
-        "figuresReviewed": [
-          395,
-          396,
-          397,
-          398,
-          399
-        ],
-        "printedPages": [
-          395,
-          396,
-          397,
-          398,
-          399
-        ],
-        "allContentsRead": false,
-        "automaticExtractionOnly": false,
-        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+        "automaticExtractionOnly": false
       },
       {
         "id": "SI",
-        "title": "Loredana Serpe, Farmaco I",
-        "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
+        "title": "Loredana Serpe, Farmacologia I",
+        "editionOrYear": "2025–2026 dal nome file; docente confermato nel frontespizio",
         "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
-        "fullExtractedTextRead": [],
-        "renderedPageTextRead": [],
-        "figuresReviewed": [],
+        "fullExtractedTextRead": [
+          309
+        ],
+        "reusedPages": [],
+        "renderedPageTextRead": [
+          309
+        ],
+        "visuallyCheckedPages": [
+          309
+        ],
+        "figuresReviewed": [
+          309
+        ],
+        "metadataFrontispiecesViewed": [
+          1
+        ],
         "printedPages": null,
+        "slideLabels": [
+          307
+        ],
         "allContentsRead": false,
-        "automaticExtractionOnly": true,
-        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+        "automaticExtractionOnly": false
       },
       {
         "id": "CI",
-        "title": "Massimo Collino, Farmaco I",
-        "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
+        "title": "Massimo Collino, Farmacologia I",
+        "editionOrYear": "2025–2026 dal nome file; docente confermato nel frontespizio",
         "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
-        "fullExtractedTextRead": [],
-        "renderedPageTextRead": [],
-        "figuresReviewed": [],
+        "fullExtractedTextRead": [
+          313
+        ],
+        "reusedPages": [],
+        "renderedPageTextRead": [
+          313
+        ],
+        "visuallyCheckedPages": [
+          313
+        ],
+        "figuresReviewed": [
+          313
+        ],
+        "metadataFrontispiecesViewed": [
+          1
+        ],
         "printedPages": null,
+        "slideLabels": [
+          311
+        ],
         "allContentsRead": false,
-        "automaticExtractionOnly": true,
-        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+        "automaticExtractionOnly": false
       }
     ],
-    "newExtractedTextPages": 9,
-    "renderedSlidePagesRead": 5,
-    "newReadingPagesTotal": 14,
-    "visuallyCheckedPageCount": 9,
+    "newManualTextPages": 10,
+    "reusedManualTextPages": 1,
+    "newSlideTextPages": 2,
+    "newReadingPagesTotal": 12,
+    "selectedPagesTotal": 13,
+    "visuallyCheckedPageCount": 6,
+    "metadataFrontispiecesCount": 2,
     "deduplication": {
       "method": "Original SHA-256 and explicit page arrays in earlier reading manifests; normalized text hashes retained privately",
-      "previousSelectedPages": [],
-      "note": "Whole-file automated extracts reused as index only; no duplicate source copies."
+      "manifestsChecked": 451,
+      "previousSelectedPages": {
+        "K": [
+          743
+        ]
+      },
+      "previousLedger": "data/artrite-reumatoide-reading.json",
+      "note": "Whole-file automated extracts reused as index only; no duplicate source copies. Extracted slide text and rendered view are the same pages, counted once."
     },
     "officialSources": [
       {
-        "product": "pradaxa",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/pradaxa-epar-product-information_en.pdf",
-        "sha256": "97eb500b7cc10df21603b78297141a9468702d97ae28ea7540713595858adc14",
-        "httpLastModified": "Wed, 28 Oct 2026 10:21:28 GMT",
+        "product": "naproxen",
+        "url": "https://www.medicines.org.uk/emc/product/530/smpc",
+        "sha256": "a9e5ca9547512367e99a75050ec19a605698152f27ed7bb871fc21a0bfbd44a7",
         "checkedAt": "2026-12-03",
+        "jurisdiction": "UK",
         "fullDocumentRead": false,
-        "readScope": "§4.3; selected4.4,5.1 mechanism,5.2 binding and elimination"
+        "readScope": "4.1,4.3; selected4.4; 4.5; mechanism5.1 (not full clinical trials section)",
+        "emcUpdated": "2026-03-20"
       },
       {
-        "product": "argatroban",
-        "url": "https://www.medicines.org.uk/emc/product/16026/smpc",
-        "sha256": "7dcc719fb6ea7b93182e85ee48758af1ab6eda48d1d4582f9052ad23ea4a1f07",
-        "httpLastModified": null,
+        "product": "celecoxib",
+        "url": "https://www.medicines.org.uk/emc/product/2945/smpc",
+        "sha256": "b2293f4c89830b65003d7e05aa6877e73e6a5757f7e8768ea55aeb212317da8c",
         "checkedAt": "2026-12-03",
+        "jurisdiction": "UK",
         "fullDocumentRead": false,
-        "readScope": "§§4.1,4.3–4.4,5.1 mechanism and5.2"
+        "readScope": "4.1,4.3; selected4.4; 4.5; mechanism5.1 (not full clinical trials section)",
+        "emcUpdated": "2026-01-28"
       },
       {
-        "product": "bivalirudin",
-        "url": "https://www.medicines.org.uk/emc/product/100183/smpc",
-        "sha256": "fd1172c3551557d7fe81a6f4f78634f3529bd7a69fece11db26ad5b90af351cc",
-        "httpLastModified": null,
+        "product": "ibuprofen",
+        "url": "https://www.medicines.org.uk/emc/product/6713/smpc",
+        "sha256": "8f738e0747421ef3969796b9266e655cbcef6a35b953f4950c7cb99a10ea41d6",
         "checkedAt": "2026-12-03",
+        "jurisdiction": "UK",
         "fullDocumentRead": false,
-        "readScope": "§§4.1,4.3–4.4,5.1 mechanism and5.2"
+        "readScope": "4.1,4.3; selected4.4; 4.5; mechanism5.1 (not full clinical trials section)",
+        "emcUpdated": "2026-04-17"
       }
     ],
     "guidelineComparison": [
       {
-        "title": "ASH HIT pocketguide, recommendations2018",
-        "url": "https://www.hematology.org/-/media/hematology/files/education/clinicians/guidelines-quality/documents/ash_vte_hit_pocketguide.pdf",
-        "scope": "Indexed official Treatment paragraph only; direct PDF inaccessible; full guideline not read"
-      },
-      {
-        "title": "Thrombosis Canada HIT guidance, version07April2026",
-        "url": "https://www.thrombosiscanada.ca/hcp/practice/clinical_guides?guideID=HEPARININDUCEDTHROMBOCYTOPENIA&language=en-ca",
-        "scope": "Indexed official Management paragraph only; direct page requires JavaScript. Not full guideline review."
+        "title": "NICE NG226, Osteoarthritis",
+        "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations",
+        "sha256": "e34c6fecdddf3ba69f935c8fc966431c7c7e403dc99ce05bf52562655142bd80",
+        "scope": "Recommendations1.4.1–1.4.4 read on03/12/2026; no full guideline or underlying systematic-review reading."
       }
     ],
     "conflicts": [
       {
-        "source": "C396",
-        "finding": "Dabigatran senza legame proteico",
-        "resolution": "RCP EMA: legame basso, non assente."
+        "source": "CI313",
+        "finding": "Due subunità assegnate a COX e perossidasi",
+        "resolution": "Due attività nella proteina; organizzazione dimerica distinta. Correzione con R503–504."
       },
       {
-        "source": "C397",
-        "finding": "Controindicazione per qualsiasi insufficienza renale, prima passaggio e fibrin → soluble fibrin sintetici",
-        "resolution": "Esterasi in plasma e fegato; criteri renali specifici per prodotto e popolazione; fibrinogeno → fibrina."
+        "source": "SI309",
+        "finding": "Separazione rigida fisiologia COX-1 e patologia COX-2",
+        "resolution": "COX-2 anche fisiologica, incluso rene: K739 e Celebrex5.1."
       },
       {
-        "source": "K703",
-        "finding": "Nessun antidoto disponibile; dosi e superiorità storiche",
-        "resolution": "Idarucizumab disponibile secondo RCP EMA; nessuna dose o superiorità universale trasferita."
+        "source": "K739",
+        "finding": "Cardioprotezione generalizzata ai FANS tradizionali",
+        "resolution": "Non trasferita; aspirina distinta e nessuna equivalenza preventiva."
       },
       {
-        "source": "R471",
-        "finding": "Fondaparinux raggruppato con EBPM; attività anti-IIa delle EBPM detta assente",
-        "resolution": "Pentasaccaride distinto; attività relativa anti-Xa/anti-IIa non ridotta ad assoluti."
+        "source": "R504",
+        "finding": "Inibizione COX-2 detta spesso irreversibile",
+        "resolution": "Non generalizzata ai coxib; aspirina covalente distinta dai farmaci selezionati."
       },
       {
-        "source": "R473–475",
-        "finding": "Assenza di monitoraggio generalizzata e regole prescrittive storiche",
-        "resolution": "Distinti INR, sorveglianza e test in casi selezionati; nessuna dose trasferita."
+        "source": "K742–743",
+        "finding": "Unico enantiomero disponibile e gerarchie/dosi storiche",
+        "resolution": "Non trasferiti al presente né usati come algoritmo terapeutico."
       },
       {
-        "source": "K702",
-        "finding": "Refusi IXa/Xa e bivalenza come sito catalitico più sito attivo",
-        "resolution": "Xa distinto da IXa; sito catalitico ed esosito distinti secondo RCP corrente."
+        "source": "R506–507",
+        "finding": "Assenza di broncospasmo con coxib e completa reversibilità renale",
+        "resolution": "Assoluti non adottati; ipersensibilità e compromissione renale richiedono il documento corrente."
       },
       {
-        "source": "C398",
-        "finding": "Grafico PPI presentato senza lettura diretta dello studio",
-        "resolution": "Non derivati numeri o raccomandazioni; studio citato non dichiarato letto."
+        "source": "Naproxen530§2/4.3",
+        "finding": "Acido in composizione ma naproxen sodium nel testo delle controindicazioni",
+        "resolution": "Identità acido conservata; nessun profilo quantitativo o sale inventato."
+      },
+      {
+        "source": "CI313",
+        "finding": "Freccia paracetamolo in schema biochimico",
+        "resolution": "Non prova un meccanismo unico completo; nessuna nuova monografia sul paracetamolo."
       }
     ],
     "gaps": [
-      "D’Avolio and narrative sbobine not newly read; Collino package is explicitly lectures.",
+      "D’Avolio, Farmaco II and narrative sbobine not newly read in this batch.",
       "Other authorized books and course years not newly read.",
-      "No independent clinical review or full guideline comparison; indications differ by jurisdiction.",
+      "No independent clinical review; selected UK product documents and bounded NICE recommendations.",
       "Italian availability and reimbursement not verified.",
-      "Bivalirudin peptide identity already present; no 2D structure or formula invented."
+      "Cinema is original qualitative teaching, not molecular dynamics, clinical risk or dose prediction."
     ],
     "newIdentities": 0,
     "newDrugSummaries": 2,
     "expandedDrugSummaries": [
-      "dabigatran"
+      "ibuprofene"
     ],
     "newPKProfiles": 0,
     "newTargetProfiles": [
-      "F2"
+      "PTGS2"
     ],
     "expandedChapters": [
-      "anticoagulanti"
+      "fansi-cox"
     ],
     "newCinema": [
-      "THROMBIN"
+      "COX_PROSTANOIDS"
     ],
     "newNews": 0
   },
-  "readingManifest": "data/thrombin-direct-reading.json",
-  "reviewManifest": "data/thrombin-direct-review.json",
+  "nextAction": "Candidate CI, deploy, online behavior and public160→161 upgrade before updating publication receipt.",
+  "remaining": [
+    "candidate CI",
+    "merge and deploy",
+    "online checks and public update",
+    "main CI"
+  ],
+  "weeklyNews": {
+    "lastReview": "2026-12-01",
+    "nextReview": "2026-12-08",
+    "count": 15
+  },
+  "readingManifest": "data/cox-prostanoids-reading.json",
+  "reviewManifest": "data/cox-prostanoids-review.json",
+  "branch": "codex/cox-prostanoids",
   "counts": {
     "identities": 4226,
-    "editorial": 148,
+    "editorial": 150,
     "productPKContexts": 92,
     "pkFields": 552,
-    "targetProfiles": 46,
+    "targetProfiles": 47,
     "chapters": 67,
-    "extendedChapters": 32,
-    "briefChapters": 35,
+    "extendedChapters": 33,
+    "briefChapters": 34,
     "news": 15,
-    "cinemaScenarios": 13,
+    "cinemaScenarios": 14,
     "importedLabelsWithoutEditorial": 83
   },
-  "branch": "codex/thrombin-direct",
+  "updatedAt": "2026-12-03T06:07:56.063005+00:00",
   "deliveryCounts": {
     "newIdentities": 0,
     "newDrugSummaries": 2,
@@ -282,35 +309,33 @@
     "newCinema": 1,
     "newNews": 0
   },
-  "nextInterval": "No additional sources assigned; finish thrombin-direct first.",
+  "nextInterval": "No additional sources assigned; finish cox-prostanoids first.",
   "validation": {
-    "dataScripts": 77,
+    "dataScripts": 78,
     "dataPassed": true,
     "localBrowser": true,
-    "plateletRegression": true,
+    "thrombinRegression": true,
     "brandConfigurations": 16,
-    "realUpgrade159To160": true,
+    "realUpgrade160To161": true,
     "preservation": true,
     "sourceOriginalsUnchanged": true,
     "visualInspection": true,
+    "theoryRegression": true,
     "candidateCI": false,
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade159To160": false
+    "publicUpgrade160To161": false
   },
   "localValidationFixes": [
-    "Separated animation root state classes from graphic classes.",
-    "Restored dabigatran link in F2 target atlas."
+    "Preserved reviewed name Naproxene and existing search aliases.",
+    "Separated dual enzyme activities from dimer organization in graphic.",
+    "Updated counts for33extended chapters,150summaries,47targets,14cinema."
   ],
   "transientFailures": [
     {
-      "check": "public baseline preparation",
-      "detail": "Initial worker activation timed out; clean isolated retry ready before deploy."
-    },
-    {
-      "check": "platelet offline entry",
-      "detail": "Initial home loading timed out; complete rerun passed, with all assertions retained."
+      "check": "fresh visual capture",
+      "detail": "Initial worker-enabled home loading timed out; worker-free visual capture passed. Dedicated offline and real upgrade checks passed."
     }
   ]
 }

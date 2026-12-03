@@ -8,32 +8,30 @@ Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news, coll
 
 ## Ultima pubblicazione verificata
 
-0.159.0, platelet-adp, commit 08e7cac12a49079b9963dfdb454528c753d413a0, PR154. Ricevuta post-deploy 03/12/2026: CI, deploy, 400 file online, desktop/mobile, aggiornamento pubblico 158→159, offline e accessi storici verificati.
+0.160.0, thrombin-direct, commit 2ad6e5687e1745f4ddad821ef32d9e389db8dcb6, PR155. Ricevuta post-deploy 03/12/2026: CI, deploy, 408 file online, desktop/mobile, aggiornamento pubblico 159→160, offline e accessi storici verificati.
 
-Totali pubblicati: 4.226 identità, 146 sintesi, 92 contesti PK, 552 campi, 45 bersagli, 67 capitoli (31 estesi/36 brevi), 15 notizie e 12 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
+Totali pubblicati: 4.226 identità, 148 sintesi, 92 contesti PK, 552 campi, 46 bersagli, 67 capitoli (32 estesi/35 brevi), 15 notizie e 13 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
 
-## Lotto in corso: thrombin-direct
+## Lotto in corso: cox-prostanoids
 
-Candidata 0.160.0, branch codex/thrombin-direct, base 0.159. Due nuove sintesi: argatroban CHEMBL1166 e bivalirudina CHEMBL5314348. Dabigatran etexilato CHEMBL539697 ampliato conservando sintesi e confronto quantitativo USA preesistenti. Nessuna nuova identità o contesto PK. Formula di argatroban anidro distinta dal monoidrato del prodotto; nessuna struttura inventata per il peptide bivalirudina.
+Candidata 0.161.0, branch codex/cox-prostanoids, base 0.160. Due nuove sintesi: naprossene/Naproxene CHEMBL154 e celecoxib CHEMBL118. Ibuprofene CHEMBL521 ampliato conservando sintesi, fonti e profilo PK preesistenti. Nessuna nuova identità o contesto PK. Naprossene acido distinto dal sale sodico; denominazione revisionata e sinonimi di ricerca conservati.
 
-Nuovo profilo F2/trombina. Cinema originale THROMBIN: sei passaggi, quattro contesti. Xa/Va e protrombina distinti da IIa; sito catalitico ed esosito; profarmaco e specie attiva; fibrina già presente conservata dopo il blocco. Nessun calcolo di dose, occupazione, tempi clinici, INR o aPTT. Dieci sezioni e sei autoverifiche ampliano anticoagulanti, conservando le quattro sezioni precedenti. Schede, bersagli, capitolo, cinema e home collegati; percorsi precedenti nell’archivio della home.
+Nuovo profilo PTGS2/COX-2. Cinema originale COX_PROSTANOIDS: sei passaggi, quattro contesti. Substrato, due isoforme e due attività catalitiche, PGH₂ comune e prodotti nei tessuti; confronto qualitativo fra ibuprofene, naprossene e celecoxib. Nessun calcolo di dose, selettività numerica o rischio. Dieci sezioni e sei autoverifiche ampliano fansi-cox, conservando le quattro sezioni precedenti. Schede, bersagli, capitolo, cinema e home collegati; percorsi precedenti nell’archivio della home. Corretto anche il conteggio visibile dei cinema e completati i loro accessi dalla home.
 
-Totali candidati: 148 sintesi, 46 bersagli, 13 scenari, 32 capitoli estesi/35 brevi. Identità, 92 PK, 67 capitoli e 15 notizie invariati. Nessun secondo lotto nel ciclo.
+Totali candidati: 150 sintesi, 47 bersagli, 14 scenari, 33 capitoli estesi/34 brevi. Identità, 92 PK, 67 capitoli e 15 notizie invariati. Nessun secondo lotto nel ciclo.
 
 ## Fonti e limiti
 
-Registri data/thrombin-direct-reading.json e data/thrombin-direct-review.json. Originali verificati con SHA-256 e deduplicati sui registri precedenti. Nuova lettura completa del testo estratto: Katzung PDF 696, 702–704 (stampa 676,682–684); Rang & Dale PDF 471–475 (stampa non mappata). Nove pagine dei manuali. Collino II 2026–27 PDF/slide 395–399: cinque pagine lette nel rendering, con estrazione automatica di supporto. Nove pagine controllate visivamente: Katzung 696/703, Rang 472/473, Collino 395–399. Nessuna lettura integrale di libri o corsi.
+Registri data/cox-prostanoids-reading.json e data/cox-prostanoids-review.json. Originali verificati con SHA-256 e deduplicati sui registri precedenti. Testo estratto letto: Katzung PDF 734,739–743 (stampa714,719–723), di cui743 già registrata e riutilizzata; Rang & Dale PDF503–507; Collino I PDF313 (etichetta311) e Serpe I PDF309 (etichetta307). Dodici nuove pagine: dieci dei manuali e due slide; una ulteriore pagina di manuale riutilizzata. Rendering controllati: Katzung739/741/742, Rang503 con figura26.2, Collino313 e Serpe309; due frontespizi verificati separatamente per il docente. Anno2025–26 dei pacchetti slide derivato dal nome file, non attestato dal frontespizio. Nessuna lettura integrale di libri o corsi, nessuna nuova lettura di Farmaco II, D’Avolio o sbobine narrative.
 
-Collino è il pacchetto “Definitivo – solo lezioni”, distinto dalle sbobine narrative. Nessuna nuova lettura attribuita a Serpe, D’Avolio o altri libri. Le fonti citate nelle slide non sono dichiarate lette direttamente. Nessuna figura, PDF o trascrizione originale pubblicata.
+Documenti correnti consultati 03/12/2026: Naproxen Tablets BP250mg UK (emc20/03/2026), Celebrex200mg UK (28/01/2026), Brufen400mg UK (17/04/2026), sezioni delimitate nei registri; NICE NG226 raccomandazioni1.4.1–1.4.4 per l’artrosi. Nessuna revisione integrale delle linee guida o clinica indipendente; disponibilità italiana non verificata. Nessuna fonte, trascrizione o figura originale pubblicata.
 
-Documenti correnti consultati 03/12/2026: Pradaxa EMA (HTTP 28/10/2026), Exembol 1 mg/ml UK (emc 14/11/2024), Bivalirudin 250 mg UK (emc 22/08/2025). Sezioni selezionate tracciate. Confronto limitato al testo ufficiale indicizzato ASH HIT Treatment e Thrombosis Canada 07/04/2026: accessi diretti incompleti, linee guida integrali non lette. Nessuna revisione clinica indipendente o verifica della disponibilità italiana.
-
-Conflitti esplicitati: legame proteico del dabigatran, criteri renali, assenza storica di antidoti, fondaparinux/EBPM, attività anti-IIa delle EBPM, monitoraggio, sito catalitico/esosito e refusi Xa/IXa. Le raccomandazioni e dosi storiche non vengono trasferite.
+Conflitti esplicitati: subunità e attività, fisiologia di COX-2, generalizzazione della cardioprotezione, reversibilità del legame, gerarchie storiche di sicurezza, broncospasmo e rischio renale, naprossene acido/sodico e limiti dello schema sul paracetamolo. Dosi e raccomandazioni storiche non trasferite.
 
 ## Verifica e prosecuzione
 
-Prove private in ../../outputs/ELIX-thrombin-direct-2026-12-03/. Distinguere controlli eseguiti e pendenti nel checkpoint. Prima della pubblicazione: dati, conservazione strutturale, ricerca, navigazione, desktop/mobile chiaro/scuro, tastiera, movimento effettivo, riduzione delle animazioni, pausa e arresto in uscita, offline e aggiornamento reale 159→160. Poi commit, CI sul commit esatto, deploy concluso, file e comportamento online, aggiornamento pubblico 159→160 e accessi storici. Ricevuta invariata 0.159 fino alla verifica completa; se incompleto riprendere questo lotto.
+Prove private in ../../outputs/ELIX-cox-prostanoids-2026-12-03/. Distinguere controlli eseguiti e pendenti nel checkpoint. Prima della pubblicazione: dati, conservazione strutturale, ricerca, navigazione, desktop/mobile chiaro/scuro, tastiera, movimento effettivo, riduzione delle animazioni, pausa e arresto in uscita, offline e aggiornamento reale160→161. Poi commit, CI sul commit esatto, deploy concluso, file e comportamento online, aggiornamento pubblico160→161 e accessi storici. Ricevuta invariata0.160 fino alla verifica completa; se incompleto riprendere questo lotto.
 
-News: 15 conservate, rassegna 1 dicembre, prossima 8 dicembre. I candidati 27 ottobre già integrati 0.140 non si ricontano. Le novità dell’app restano separate dalla rassegna clinica.
+News: 15 conservate, rassegna1 dicembre, prossima8 dicembre. I candidati27 ottobre già integrati0.140 non si ricontano. Le novità dell’app restano separate dalla rassegna clinica.
 
 Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi sicuri /PHARMA/ e /eli/. Non modificare ISOELETTRICA. Al ciclo successivo scegliere un solo percorso ancora sintetico, delimitando prima le fonti e deduplicando file e pagine.

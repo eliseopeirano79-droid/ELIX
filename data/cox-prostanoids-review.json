@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "batch": "cox-prostanoids",
+  "version": "0.161.0",
+  "reviewedAt": "2026-12-03T06:01:11.542759+00:00",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-cox-batch.js": "f068cb39f0252bfd8c8a56d9c3649ce4723a3f259b42c213e10bdb768a723db2",
+    "elix-theory-cox.js": "e1e6b1b4ba04457cfedec83c540a6c6834641d5d76dc658da57ea5d415f1a899",
+    "elix-cox-cinema.js": "909bd1c705f94c704501f8ff1cb623bb0004e7d19fb06dd5fce4252de28c68d2",
+    "elix-cox-cinema.css": "a37d74e00f05817a5e5aa8cc70d2d8c8ef6fac700ce13f66ca11d5ba55d49241"
+  },
+  "limits": [
+    "D’Avolio, Farmaco II and narrative sbobine not newly read in this batch.",
+    "Other authorized books and course years not newly read.",
+    "No independent clinical review; selected UK product documents and bounded NICE recommendations.",
+    "Italian availability and reimbursement not verified.",
+    "Cinema is original qualitative teaching, not molecular dynamics, clinical risk or dose prediction."
+  ],
+  "runtimeEvidence": {
+    "localConfigurations": 8,
+    "states": 192,
+    "drugConfigurations": 24,
+    "offline": true,
+    "realReleaseUpgrade": "160 to161 passed; public upgrade pending",
+    "visualInspection": "Desktop/mobile screenshots inspected; source images remain private",
+    "checkedAt": "2026-12-03T06:07:56.063005+00:00"
+  }
+}

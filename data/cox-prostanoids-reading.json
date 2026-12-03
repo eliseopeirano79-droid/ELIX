@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "batch": "cox-prostanoids",
+  "chapterId": "fansi-cox",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung, Farmacologia generale e clinica",
+      "editionOrYear": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        734,
+        739,
+        740,
+        741,
+        742,
+        743
+      ],
+      "reusedPages": [
+        743
+      ],
+      "renderedPageTextRead": [],
+      "visuallyCheckedPages": [
+        739,
+        741,
+        742
+      ],
+      "figuresReviewed": [],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": [
+        714,
+        719,
+        720,
+        721,
+        722,
+        723
+      ],
+      "slideLabels": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": false
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale, Farmacologia",
+      "editionOrYear": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        503,
+        504,
+        505,
+        506,
+        507
+      ],
+      "reusedPages": [],
+      "renderedPageTextRead": [],
+      "visuallyCheckedPages": [
+        503
+      ],
+      "figuresReviewed": [
+        503
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": null,
+      "slideLabels": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": false
+    },
+    {
+      "id": "SI",
+      "title": "Loredana Serpe, Farmacologia I",
+      "editionOrYear": "2025–2026 dal nome file; docente confermato nel frontespizio",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "fullExtractedTextRead": [
+        309
+      ],
+      "reusedPages": [],
+      "renderedPageTextRead": [
+        309
+      ],
+      "visuallyCheckedPages": [
+        309
+      ],
+      "figuresReviewed": [
+        309
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": null,
+      "slideLabels": [
+        307
+      ],
+      "allContentsRead": false,
+      "automaticExtractionOnly": false
+    },
+    {
+      "id": "CI",
+      "title": "Massimo Collino, Farmacologia I",
+      "editionOrYear": "2025–2026 dal nome file; docente confermato nel frontespizio",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "fullExtractedTextRead": [
+        313
+      ],
+      "reusedPages": [],
+      "renderedPageTextRead": [
+        313
+      ],
+      "visuallyCheckedPages": [
+        313
+      ],
+      "figuresReviewed": [
+        313
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": null,
+      "slideLabels": [
+        311
+      ],
+      "allContentsRead": false,
+      "automaticExtractionOnly": false
+    }
+  ],
+  "newManualTextPages": 10,
+  "reusedManualTextPages": 1,
+  "newSlideTextPages": 2,
+  "newReadingPagesTotal": 12,
+  "selectedPagesTotal": 13,
+  "visuallyCheckedPageCount": 6,
+  "metadataFrontispiecesCount": 2,
+  "deduplication": {
+    "method": "Original SHA-256 and explicit page arrays in earlier reading manifests; normalized text hashes retained privately",
+    "manifestsChecked": 451,
+    "previousSelectedPages": {
+      "K": [
+        743
+      ]
+    },
+    "previousLedger": "data/artrite-reumatoide-reading.json",
+    "note": "Whole-file automated extracts reused as index only; no duplicate source copies. Extracted slide text and rendered view are the same pages, counted once."
+  },
+  "officialSources": [
+    {
+      "product": "naproxen",
+      "url": "https://www.medicines.org.uk/emc/product/530/smpc",
+      "sha256": "a9e5ca9547512367e99a75050ec19a605698152f27ed7bb871fc21a0bfbd44a7",
+      "checkedAt": "2026-12-03",
+      "jurisdiction": "UK",
+      "fullDocumentRead": false,
+      "readScope": "4.1,4.3; selected4.4; 4.5; mechanism5.1 (not full clinical trials section)",
+      "emcUpdated": "2026-03-20"
+    },
+    {
+      "product": "celecoxib",
+      "url": "https://www.medicines.org.uk/emc/product/2945/smpc",
+      "sha256": "b2293f4c89830b65003d7e05aa6877e73e6a5757f7e8768ea55aeb212317da8c",
+      "checkedAt": "2026-12-03",
+      "jurisdiction": "UK",
+      "fullDocumentRead": false,
+      "readScope": "4.1,4.3; selected4.4; 4.5; mechanism5.1 (not full clinical trials section)",
+      "emcUpdated": "2026-01-28"
+    },
+    {
+      "product": "ibuprofen",
+      "url": "https://www.medicines.org.uk/emc/product/6713/smpc",
+      "sha256": "8f738e0747421ef3969796b9266e655cbcef6a35b953f4950c7cb99a10ea41d6",
+      "checkedAt": "2026-12-03",
+      "jurisdiction": "UK",
+      "fullDocumentRead": false,
+      "readScope": "4.1,4.3; selected4.4; 4.5; mechanism5.1 (not full clinical trials section)",
+      "emcUpdated": "2026-04-17"
+    }
+  ],
+  "guidelineComparison": [
+    {
+      "title": "NICE NG226, Osteoarthritis",
+      "url": "https://www.nice.org.uk/guidance/ng226/chapter/Recommendations",
+      "sha256": "e34c6fecdddf3ba69f935c8fc966431c7c7e403dc99ce05bf52562655142bd80",
+      "scope": "Recommendations1.4.1–1.4.4 read on03/12/2026; no full guideline or underlying systematic-review reading."
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "CI313",
+      "finding": "Due subunità assegnate a COX e perossidasi",
+      "resolution": "Due attività nella proteina; organizzazione dimerica distinta. Correzione con R503–504."
+    },
+    {
+      "source": "SI309",
+      "finding": "Separazione rigida fisiologia COX-1 e patologia COX-2",
+      "resolution": "COX-2 anche fisiologica, incluso rene: K739 e Celebrex5.1."
+    },
+    {
+      "source": "K739",
+      "finding": "Cardioprotezione generalizzata ai FANS tradizionali",
+      "resolution": "Non trasferita; aspirina distinta e nessuna equivalenza preventiva."
+    },
+    {
+      "source": "R504",
+      "finding": "Inibizione COX-2 detta spesso irreversibile",
+      "resolution": "Non generalizzata ai coxib; aspirina covalente distinta dai farmaci selezionati."
+    },
+    {
+      "source": "K742–743",
+      "finding": "Unico enantiomero disponibile e gerarchie/dosi storiche",
+      "resolution": "Non trasferiti al presente né usati come algoritmo terapeutico."
+    },
+    {
+      "source": "R506–507",
+      "finding": "Assenza di broncospasmo con coxib e completa reversibilità renale",
+      "resolution": "Assoluti non adottati; ipersensibilità e compromissione renale richiedono il documento corrente."
+    },
+    {
+      "source": "Naproxen530§2/4.3",
+      "finding": "Acido in composizione ma naproxen sodium nel testo delle controindicazioni",
+      "resolution": "Identità acido conservata; nessun profilo quantitativo o sale inventato."
+    },
+    {
+      "source": "CI313",
+      "finding": "Freccia paracetamolo in schema biochimico",
+      "resolution": "Non prova un meccanismo unico completo; nessuna nuova monografia sul paracetamolo."
+    }
+  ],
+  "gaps": [
+    "D’Avolio, Farmaco II and narrative sbobine not newly read in this batch.",
+    "Other authorized books and course years not newly read.",
+    "No independent clinical review; selected UK product documents and bounded NICE recommendations.",
+    "Italian availability and reimbursement not verified.",
+    "Cinema is original qualitative teaching, not molecular dynamics, clinical risk or dose prediction."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": 2,
+  "expandedDrugSummaries": [
+    "ibuprofene"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [
+    "PTGS2"
+  ],
+  "expandedChapters": [
+    "fansi-cox"
+  ],
+  "newCinema": [
+    "COX_PROSTANOIDS"
+  ],
+  "newNews": 0
+}

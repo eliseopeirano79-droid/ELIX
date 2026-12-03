@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "9bb39d85b5c75f4a0b42841a4ec4c78a695f4696cfa7310645fd829ba06a6ef9",
+    "elix-targets.js": "befb41b632b51eaca001684c990b86cb4a3b6a5d82f727151338461da56cbb05",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "a2224647635f732b2c2385d333b18dd2654440186096ab247582137636521dfd"
+    "receptors.js": "1a81af0b695aad9947d7e26ab944c5cdd6f47e68daea4d155852932ec6c4c792"
   },
   "runtimeVerified": true,
   "validation": {
@@ -154,6 +154,7 @@
           "current": "a2224647635f732b2c2385d333b18dd2654440186096ab247582137636521dfd"
         }
       ]
-    }
+    },
+    "0.161: PTGS2 target and COX cinema added; thyroid modules unchanged."
   ]
 }

@@ -1,3 +1,4 @@
+import {renderCoxCinema} from './elix-cox-cinema.js';
 import {renderThrombinCinema} from './elix-thrombin-cinema.js';
 import {renderPlateletCinema} from './elix-platelet-cinema.js';
 import {renderGastricCinema} from './elix-gastric-cinema.js';
@@ -44,6 +45,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "COX_PROSTANOIDS": {name:"COX · prostanoidi e tessuti",kind:"cox"},
   "THROMBIN": {name:"Trombina · inibitori diretti e fibrina",kind:"thrombin"},
   "PLATELET_ADP": {name:"ADP · piastrine e antiaggreganti",kind:"platelet"},
   "GASTRIC_ACID": {name:"Acidità gastrica · H₂ e pompa protonica",kind:"gastric"},
@@ -244,6 +246,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='cox')return renderCoxCinema(cinemaModels);
     if(model.kind==='thrombin')return renderThrombinCinema(cinemaModels);
     if(model.kind==='platelet')return renderPlateletCinema(cinemaModels);
     if(model.kind==='gastric')return renderGastricCinema(cinemaModels);
