@@ -13,3 +13,5 @@ const review=read('data/cox-prostanoids-review.json');assert.equal(review.indepe
 console.log('COX_PASS: 24 contexts, 2 new summaries, ibuprofene preserved, 4 earlier sections preserved.');
 
 assert.ok(dabi.targets.includes('PTGS1')&&dabi.targets.includes('PTGS2'));assert.deepEqual(dabi.comparison,old.comparison);
+
+for(const id of ['ibuprofene','naprossene','celecoxib'])assert.ok(chapter.drugs.includes(id));

@@ -207,4 +207,4 @@ export const THEORY_COX={...prior,...extra,sections:[...[
     ],
     "coxCinema": false
   }
-],...prior.sections],drugs:[...new Set([...prior.drugs,'naprossene','celecoxib'])],targets:[...new Set([...prior.targets,'PTGS2'])]};
+],...prior.sections],drugs:[...new Set([...prior.drugs,'ibuprofene','naprossene','celecoxib'])],targets:[...new Set([...prior.targets,'PTGS2'])]};
