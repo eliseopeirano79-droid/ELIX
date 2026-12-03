@@ -7,7 +7,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
  const context=await browser.newContext({reducedMotion:'reduce'}),p=await context.newPage();p.on('pageerror',e=>errors.push(e.message));
  for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
   await p.setViewportSize({width,height:1000});await p.goto(base+'#/cinema/NACHR_MUSCLE');await p.waitForLoadState('networkidle');await p.waitForSelector('elix-nicotinic-cinema');if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act="theme"]').click();
-  assert.equal(await p.locator('#ex-cinema-target option').count(),15);
+  assert.equal(await p.locator('#ex-cinema-target option').count(),16);
   for(const path of ['ach','block']){
    await p.locator('[data-nc-path="'+path+'"]').focus();await p.keyboard.press('Enter');
    for(let i=0;i<6;i++){

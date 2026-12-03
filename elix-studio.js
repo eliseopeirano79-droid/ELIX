@@ -1,3 +1,4 @@
+import {renderHerpesCinema} from './elix-herpes-cinema.js';
 import {renderFungalCinema} from './elix-fungal-cinema.js';
 import {renderCoxCinema} from './elix-cox-cinema.js';
 import {renderThrombinCinema} from './elix-thrombin-cinema.js';
@@ -46,6 +47,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "HERPES_ACTIVATION": {name:"Herpes · attivazione e DNA",kind:"herpes"},
   "FUNGAL_BARRIERS": {name:"Antifungini · membrana e parete",kind:"fungal"},
   "COX_PROSTANOIDS": {name:"COX · prostanoidi e tessuti",kind:"cox"},
   "THROMBIN": {name:"Trombina · inibitori diretti e fibrina",kind:"thrombin"},
@@ -248,6 +250,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='herpes')return renderHerpesCinema(cinemaModels);
     if(model.kind==='fungal')return renderFungalCinema(cinemaModels);
     if(model.kind==='cox')return renderCoxCinema(cinemaModels);
     if(model.kind==='thrombin')return renderThrombinCinema(cinemaModels);

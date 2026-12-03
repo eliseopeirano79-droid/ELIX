@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "4d936ab6fec2745b040f1dc238e88483bab27f7c7ddbf452a23fcad39271738b",
+    "elix-targets.js": "40a537d2205834bd1ce62a33316451ce592bda2c01be7a1cb2afcd618c4c0f40",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "1bd3648988a6042fbcff82216ee54fabf9d4c69716d470d206432190f9250b0d"
+    "receptors.js": "e92bc3116aa2040dea19fcfd7e54f38c7a0218137139595e67099b898cab5578"
   },
   "runtimeVerified": true,
   "validation": {
@@ -156,6 +156,7 @@
       ]
     },
     "0.161: PTGS2 target and COX cinema added; thyroid modules unchanged.",
-    "0.162: added fungal targets and routes; previous thyroid modules unchanged."
+    "0.162: added fungal targets and routes; previous thyroid modules unchanged.",
+    "0.163: added HSV pathway, retained prior modules. Current hash updates: elix-targets.js, receptors.js"
   ]
 }

@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "batch": "herpes-activation",
+  "chapterId": "antivirali",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrYear": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        984,
+        985,
+        986,
+        987,
+        991
+      ],
+      "visuallyReadImageOnlyPages": [],
+      "usedForScopePages": [
+        984,
+        985,
+        986,
+        987,
+        991
+      ],
+      "readOutsideScopePages": [],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        985,
+        986
+      ],
+      "figuresReviewed": [
+        985,
+        986
+      ],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": [
+        964,
+        965,
+        966,
+        967,
+        971
+      ],
+      "allContentsRead": false
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrYear": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        980,
+        981,
+        982
+      ],
+      "visuallyReadImageOnlyPages": [],
+      "usedForScopePages": [
+        982
+      ],
+      "readOutsideScopePages": [
+        980,
+        981
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        982
+      ],
+      "figuresReviewed": [],
+      "metadataFrontispiecesViewed": [],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "DA",
+      "title": "Antonio D’Avolio · Farmaco II slide",
+      "editionOrYear": "2026–27 dal nome file; docente dal frontespizio",
+      "sha256": "5bcf1690acad9a4fd9f404939a1bc4804b77fe5697382f400242f7637f814cd5",
+      "fullExtractedTextRead": [
+        180,
+        181,
+        182,
+        191
+      ],
+      "visuallyReadImageOnlyPages": [
+        183
+      ],
+      "usedForScopePages": [
+        180,
+        181,
+        191
+      ],
+      "readOutsideScopePages": [
+        182,
+        183
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        180,
+        181,
+        182,
+        183,
+        191
+      ],
+      "figuresReviewed": [
+        180,
+        181,
+        191
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": null,
+      "allContentsRead": false
+    },
+    {
+      "id": "D15",
+      "title": "Antonio D’Avolio · lezione 15 del 15/01/2026",
+      "editionOrYear": "2025–26; docente, numero e data verificati nel frontespizio",
+      "sha256": "16c847198f3166af3b0c477f6c57ade56f1662f0d75c711a63451b47244bdeae",
+      "fullExtractedTextRead": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "visuallyReadImageOnlyPages": [],
+      "usedForScopePages": [
+        15,
+        16
+      ],
+      "readOutsideScopePages": [
+        17,
+        18
+      ],
+      "reusedPages": [],
+      "visuallyCheckedPages": [
+        15,
+        16
+      ],
+      "figuresReviewed": [
+        15
+      ],
+      "metadataFrontispiecesViewed": [
+        1
+      ],
+      "printedPages": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "allContentsRead": false
+    }
+  ],
+  "newFullExtractedTextPages": 16,
+  "imageOnlyPagesRead": 1,
+  "usedForScopeTextPages": 11,
+  "visuallyCheckedPageCount": 10,
+  "metadataFrontispiecesCount": 2,
+  "deduplication": {
+    "method": "Exact source SHA256 with structured read arrays; normalized NFKC page text for mapped copies",
+    "manifestsChecked": 462,
+    "previousSelectedPages": {},
+    "slideMapping": {
+      "180": [
+        168
+      ],
+      "181": [
+        169
+      ],
+      "182": [
+        170
+      ]
+    },
+    "compiledTranscriptMapping": {
+      "15": 298,
+      "16": 299,
+      "17": 300,
+      "18": 301
+    },
+    "priorReadOverlapForMappedPages": [],
+    "identicalTranscriptCopy": "D3.pdf not counted again",
+    "limitations": "Text equivalence does not prove image equivalence. Image-only slide183 not claimed as new unique artwork. Automatic extraction is not reading."
+  },
+  "officialSources": [
+    {
+      "id": "valtrex",
+      "url": "https://www.medicines.org.uk/emc/product/5467/smpc",
+      "checkedAt": "2026-12-03",
+      "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
+      "fullDocumentRead": false,
+      "scope": "4.1,4.3–4.4, meccanismo e resistenza5.1; composizione; 4.5 non integralmente letta"
+    },
+    {
+      "id": "foscavir",
+      "url": "https://www.medicines.org.uk/emc/product/874/smpc",
+      "checkedAt": "2026-12-03",
+      "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
+      "fullDocumentRead": false,
+      "scope": "1–4.1,4.3–4.5,5.1; nessun trasferimento IC50 o posologia"
+    },
+    {
+      "id": "zovirax-iv",
+      "url": "https://www.medicines.org.uk/emc/product/5472/smpc",
+      "checkedAt": "2026-12-03",
+      "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
+      "fullDocumentRead": false,
+      "scope": "4.1,4.3–4.5,meccanismo5.1"
+    },
+    {
+      "id": "nih-hsv",
+      "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/herpes-simplex",
+      "checkedAt": "2026-12-03",
+      "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
+      "fullDocumentRead": false,
+      "scope": "Managing Treatment Failure in Mucocutaneous Disease e monitoraggio adiacente; data pagina"
+    },
+    {
+      "id": "cdc-hsv",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/herpes.htm",
+      "checkedAt": "2026-12-03",
+      "access": "web tool page text; local curl unavailable due DNS, no local source hash claimed",
+      "fullDocumentRead": false,
+      "scope": "Episodica/soppressiva, trasmissione, malattia grave e resistenza; non intera linea guida"
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "D15p16",
+      "finding": "Tutti i farmaci antiherpes presentati come profarmaci da fosforilare",
+      "resolution": "Separati conversione del valaciclovir, fosforilazione dell’aciclovir e foscarnet diretto."
+    },
+    {
+      "source": "K985/R982",
+      "finding": "Attivazione solo nelle cellule infette",
+      "resolution": "Descritta preferenza selettiva senza inferire assenza di tossicità."
+    },
+    {
+      "source": "D15p16",
+      "finding": "Finestra generale 48–72 ore",
+      "resolution": "Distinta dalla terapia episodica HSV-2 del CDC; nessuna finestra applicata a tutte le sedi."
+    },
+    {
+      "source": "K987",
+      "finding": "Confronti di esposizione orale ed EV",
+      "resolution": "Nessuna equivalenza di dose o sostituzione di formulazione dedotta."
+    },
+    {
+      "source": "CDC2021/NIH2026",
+      "finding": "Indisponibilità assoluta vs limitata dei test genotipici",
+      "resolution": "Mantenuti anno, popolazione e limiti di disponibilità; nessuna promessa di test locale."
+    },
+    {
+      "source": "DA191",
+      "finding": "Elenco CMV con farmaci storici",
+      "resolution": "Usato solo meccanismo foscarnet; nessuna affermazione di disponibilità corrente del fomivirsen."
+    },
+    {
+      "source": "D15p17-18",
+      "finding": "Contenuti su CMV/COVID e classificazioni non riconciliate",
+      "resolution": "Fuori dal perimetro HSV; non integrati e non presentati come aggiornati."
+    },
+    {
+      "source": "DA183",
+      "finding": "Nota AIFA 2012 solo in immagine",
+      "resolution": "Letta visivamente come contesto storico su brivudina, non adottata come revisione corrente né nuovo articolo news."
+    }
+  ],
+  "gaps": [
+    "No independent clinical review or full course/book reading.",
+    "Collino and Serpe FarmacoI not newly read in this batch.",
+    "No quantitative PK additions or dosing algorithm.",
+    "Italian availability and reimbursement not verified.",
+    "Cinema assumes sensitive polymerase; not isolate susceptibility or molecular dynamics.",
+    "HIV, influenza, hepatitis, CMV and COVID content adjacent to selected pages not independently reconciled in this batch."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": [
+    "valaciclovir",
+    "foscarnet"
+  ],
+  "expandedDrugSummaries": [
+    "aciclovir"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [
+    "HSV_DNA_POL"
+  ],
+  "expandedChapters": [
+    "antivirali"
+  ],
+  "newCinema": [
+    "HERPES_ACTIVATION"
+  ],
+  "newNews": 0
+}
