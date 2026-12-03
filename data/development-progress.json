@@ -1,48 +1,40 @@
 {
-  "schemaVersion": 1,
-  "batch": "platelet-adp",
-  "status": "candidate_ready_ci_pending",
-  "baseCommit": "a1c3403348a1e3c3124ad0aaaa65292d19205a7d",
-  "lastVerifiedRelease": "0.158.0",
-  "candidateVersion": "0.159.0",
-  "startedAt": "2026-12-03T03:27:21.080326+00:00",
-  "updatedAt": "2026-12-03T03:45:49.483124+00:00",
+  "batch": "thrombin-direct",
+  "status": "local_verified_publication_pending",
+  "baseCommit": "08e7cac12a49079b9963dfdb454528c753d413a0",
+  "candidateVersion": "0.160.0",
+  "lastVerifiedRelease": "0.159.0",
+  "startedAt": "2026-12-03T04:38:51.836526+00:00",
   "published": false,
   "batchComplete": false,
-  "deliveryVerified": false,
-  "scope": "Expand antiaggreganti; new summaries ticagrelor and prasugrel, preserve and extend clopidogrel; causal ADP cinema, existing P2Y12 target expansion and P2Y1 profile, home navigation. No new identity or numeric PK.",
+  "scope": "New argatroban and bivalirudin summaries; expand dabigatran and anticoagulanti; F2 target and original thrombin cinema linked to home. No new identity, numeric PK or news.",
   "plannedDelta": {
     "newIdentities": 0,
     "newDrugSummaries": 2,
     "expandedDrugSummaries": 1,
     "newPKProfiles": 0,
     "newTargetProfiles": 1,
-    "expandedTargetProfiles": 1,
     "expandedChapters": 1,
     "newCinema": 1,
     "newNews": 0
   },
-  "nextInterval": "Finish platelet-adp; next news review 2026-12-08. No second mechanism in this cycle.",
-  "remaining": [
-    "Complete bounded source text and figures",
-    "Check current official product information and guideline scope",
-    "Integrate and verify app locally",
-    "Exact commit CI, deploy, online and public update checks"
-  ],
-  "nextAction": "Commit candidate; complete sequential previous-gastric regression and exact-head CI before publication.",
+  "nextAction": "Publish only after candidate CI; verify actual deployed assets and public upgrade before updating receipt.",
   "weeklyNews": {
     "count": 15,
     "lastReview": "2026-12-01",
-    "nextReview": "2026-12-08",
-    "newNews": 0
+    "nextReview": "2026-12-08"
   },
-  "branch": "codex/platelet-adp",
-  "readingManifest": "data/platelet-adp-reading.json",
-  "reviewManifest": "data/platelet-adp-review.json",
+  "remaining": [
+    "candidate CI",
+    "merge and deploy",
+    "online checks and public update",
+    "main CI"
+  ],
+  "updatedAt": "2026-12-03T04:57:18.888750+00:00",
   "reading": {
     "schemaVersion": 1,
-    "batch": "platelet-adp",
-    "chapterId": "antiaggreganti",
+    "batch": "thrombin-direct",
+    "chapterId": "anticoagulanti",
     "status": "bounded_reading_and_editorial_reconciliation_completed",
     "fullCorpusRead": false,
     "clinicalValidation": false,
@@ -53,24 +45,25 @@
         "editionOrYear": "IX italiana 2014 / XII originale 2012",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "fullExtractedTextRead": [
-          694,
-          695,
-          708,
-          709
+          696,
+          702,
+          703,
+          704
         ],
         "renderedPageTextRead": [],
         "figuresReviewed": [
-          695
+          696,
+          703
         ],
         "printedPages": [
-          674,
-          675,
-          688,
-          689
+          676,
+          682,
+          683,
+          684
         ],
         "allContentsRead": false,
         "automaticExtractionOnly": false,
-        "note": "Intervalli delimitati; nessuna lettura integrale."
+        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
       },
       {
         "id": "R",
@@ -78,21 +71,21 @@
         "editionOrYear": "VIII italiana 2016 / originale 2015",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "fullExtractedTextRead": [
-          477,
-          478,
-          479,
-          480,
-          481
+          471,
+          472,
+          473,
+          474,
+          475
         ],
         "renderedPageTextRead": [],
         "figuresReviewed": [
-          478,
-          480
+          472,
+          473
         ],
         "printedPages": null,
         "allContentsRead": false,
         "automaticExtractionOnly": false,
-        "note": "Intervalli delimitati; nessuna lettura integrale."
+        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
       },
       {
         "id": "C",
@@ -101,29 +94,29 @@
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
         "fullExtractedTextRead": [],
         "renderedPageTextRead": [
-          358,
-          359,
-          360,
-          361,
-          362
+          395,
+          396,
+          397,
+          398,
+          399
         ],
         "figuresReviewed": [
-          358,
-          359,
-          360,
-          361,
-          362
+          395,
+          396,
+          397,
+          398,
+          399
         ],
         "printedPages": [
-          358,
-          359,
-          360,
-          361,
-          362
+          395,
+          396,
+          397,
+          398,
+          399
         ],
         "allContentsRead": false,
         "automaticExtractionOnly": false,
-        "note": "Collino 358-362 quasi prive di testo estraibile: lettura effettuata sulle immagini complete. Le fonti citate al loro interno non sono dichiarate lette direttamente."
+        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
       },
       {
         "id": "SI",
@@ -136,7 +129,7 @@
         "printedPages": null,
         "allContentsRead": false,
         "automaticExtractionOnly": true,
-        "note": "Intervalli delimitati; nessuna lettura integrale."
+        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
       },
       {
         "id": "CI",
@@ -149,167 +142,175 @@
         "printedPages": null,
         "allContentsRead": false,
         "automaticExtractionOnly": true,
-        "note": "Intervalli delimitati; nessuna lettura integrale."
+        "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
       }
     ],
     "newExtractedTextPages": 9,
     "renderedSlidePagesRead": 5,
     "newReadingPagesTotal": 14,
-    "visuallyCheckedPageCount": 8,
+    "visuallyCheckedPageCount": 9,
     "deduplication": {
-      "method": "Original SHA-256 and explicit page arrays across previous reading manifests; normalized text hashes for selected pages",
+      "method": "Original SHA-256 and explicit page arrays in earlier reading manifests; normalized text hashes retained privately",
       "previousSelectedPages": [],
-      "note": "Automatic whole-file extraction is only an index, not reading. Sources with matching SHA reused rather than copied."
+      "note": "Whole-file automated extracts reused as index only; no duplicate source copies."
     },
     "officialSources": [
       {
-        "product": "brilique",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/brilique-epar-product-information_en.pdf",
-        "sha256": "f815638059a70571d33a6ddc4107523f2ae567aafc2b20551ad4a9b0fb2f2aca",
-        "httpLastModified": "Thu, 08 Oct 2026 09:52:15 GMT",
-        "pages": 110,
+        "product": "pradaxa",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/pradaxa-epar-product-information_en.pdf",
+        "sha256": "97eb500b7cc10df21603b78297141a9468702d97ae28ea7540713595858adc14",
+        "httpLastModified": "Wed, 28 Oct 2026 10:21:28 GMT",
         "checkedAt": "2026-12-03",
         "fullDocumentRead": false,
-        "readScope": "§4.1; §4.3; PDF4-6; §5.1 meccanismo e §5.2 metabolismo selezionati"
+        "readScope": "§4.3; selected4.4,5.1 mechanism,5.2 binding and elimination"
       },
       {
-        "product": "efient",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/efient-epar-product-information_en.pdf",
-        "sha256": "bf0eaa99dea4480cd15ea241fb41ce985dc8e97851472df117f97dc0c795a95e",
-        "httpLastModified": "Thu, 08 Oct 2026 09:35:21 GMT",
-        "pages": 37,
+        "product": "argatroban",
+        "url": "https://www.medicines.org.uk/emc/product/16026/smpc",
+        "sha256": "7dcc719fb6ea7b93182e85ee48758af1ab6eda48d1d4582f9052ad23ea4a1f07",
+        "httpLastModified": null,
         "checkedAt": "2026-12-03",
         "fullDocumentRead": false,
-        "readScope": "PDF2-4 completi; §5.1 primo paragrafo e passaggi farmacodinamici selezionati"
+        "readScope": "§§4.1,4.3–4.4,5.1 mechanism and5.2"
       },
       {
-        "product": "plavix",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/plavix-epar-product-information_en.pdf",
-        "sha256": "1e6a9d1e2861882ccf51f6506686a24b3c88e112fad66a7a9333c6e88547592c",
-        "httpLastModified": "Thu, 08 Oct 2026 09:35:14 GMT",
-        "pages": 52,
+        "product": "bivalirudin",
+        "url": "https://www.medicines.org.uk/emc/product/100183/smpc",
+        "sha256": "fd1172c3551557d7fe81a6f4f78634f3529bd7a69fece11db26ad5b90af351cc",
+        "httpLastModified": null,
         "checkedAt": "2026-12-03",
         "fullDocumentRead": false,
-        "readScope": "§4.3; PDF5 e8 completi"
+        "readScope": "§§4.1,4.3–4.4,5.1 mechanism and5.2"
       }
     ],
     "guidelineComparison": [
       {
-        "title": "ESC ACS Essential Messages 2023",
-        "scope": "Point 5 antithrombotic therapy from indexed official text; direct PDF403, full guideline not read",
-        "url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Slide%20sets/2023%20Gls/Essential%20Messages_2023%20ACS.pdf"
+        "title": "ASH HIT pocketguide, recommendations2018",
+        "url": "https://www.hematology.org/-/media/hematology/files/education/clinicians/guidelines-quality/documents/ash_vte_hit_pocketguide.pdf",
+        "scope": "Indexed official Treatment paragraph only; direct PDF inaccessible; full guideline not read"
       },
       {
-        "title": "ACC/AHA ACS official communication",
-        "date": "2025-02-28",
-        "scope": "Official summary paragraph on DAPT and bleeding risk; full guideline not read",
-        "url": "https://www.acc.org/about-acc/press-releases/2025/02/28/17/51/acc-aha-issue-new-acute-coronary-syndromes-guideline"
+        "title": "Thrombosis Canada HIT guidance, version07April2026",
+        "url": "https://www.thrombosiscanada.ca/hcp/practice/clinical_guides?guideID=HEPARININDUCEDTHROMBOCYTOPENIA&language=en-ca",
+        "scope": "Indexed official Management paragraph only; direct page requires JavaScript. Not full guideline review."
       }
     ],
     "conflicts": [
       {
-        "source": "R PDF479",
-        "finding": "Titolo: recettore per adenosina; include ticagrelor fra le tienopiridine.",
-        "resolution": "P2Y12 è recettore ADP; ticagrelor distinto dalle tienopiridine."
+        "source": "C396",
+        "finding": "Dabigatran senza legame proteico",
+        "resolution": "RCP EMA: legame basso, non assente."
       },
       {
-        "source": "R PDF480",
-        "finding": "Sconsiglia collettivamente gli inibitori di pompa; raccomandazioni e durate storiche.",
-        "resolution": "RCP Plavix corrente distingue omeprazolo/esomeprazolo; nessuna durata storica trasferita."
+        "source": "C397",
+        "finding": "Controindicazione per qualsiasi insufficienza renale, prima passaggio e fibrin → soluble fibrin sintetici",
+        "resolution": "Esterasi in plasma e fegato; criteri renali specifici per prodotto e popolazione; fibrinogeno → fibrina."
       },
       {
-        "source": "K PDF709",
-        "finding": "Indicazione generalizzata di genotipizzazione FDA e assenza assoluta di influenza genetica per prasugrel.",
-        "resolution": "Non trasferite come raccomandazioni universali. Nessun algoritmo genetico aggiunto."
+        "source": "K703",
+        "finding": "Nessun antidoto disponibile; dosi e superiorità storiche",
+        "resolution": "Idarucizumab disponibile secondo RCP EMA; nessuna dose o superiorità universale trasferita."
       },
       {
-        "source": "C PDF359",
-        "finding": "Tabella chiama ticlopidina Active Drug.",
-        "resolution": "Non adottato; ticlopidina fuori dal confronto e senza nuova scheda."
+        "source": "R471",
+        "finding": "Fondaparinux raggruppato con EBPM; attività anti-IIa delle EBPM detta assente",
+        "resolution": "Pentasaccaride distinto; attività relativa anti-Xa/anti-IIa non ridotta ad assoluti."
       },
       {
-        "source": "C PDF358 e360",
-        "finding": "Etichetta irreversibile e schema P2Y1,2 sintetico; frecce e porzioni grafiche parziali.",
-        "resolution": "Due recettori distinti; ticagrelor reversibile; simboli causali originali, non replica della figura."
+        "source": "R473–475",
+        "finding": "Assenza di monitoraggio generalizzata e regole prescrittive storiche",
+        "resolution": "Distinti INR, sorveglianza e test in casi selezionati; nessuna dose trasferita."
       },
       {
-        "source": "C PDF361-362",
-        "finding": "Percentuali metaboliche e semplificazioni di flusso.",
-        "resolution": "Non trasformate in particelle quantitative, curve o nuovi PK."
+        "source": "K702",
+        "finding": "Refusi IXa/Xa e bivalenza come sito catalitico più sito attivo",
+        "resolution": "Xa distinto da IXa; sito catalitico ed esosito distinti secondo RCP corrente."
       },
       {
-        "source": "R PDF478",
-        "finding": "Affermazione assoluta che le piastrine non sintetizzino proteine.",
-        "resolution": "Non trasferita; descritto il ricambio piastrinico senza inferenze assolute sulla traduzione."
-      },
-      {
-        "source": "R PDF480",
-        "finding": "Riferimento alla riduzione di mortalità per cause ignote con ticagrelor.",
-        "resolution": "Non utilizzato; nessun confronto quantitativo di efficacia né ricostruzione di trial."
+        "source": "C398",
+        "finding": "Grafico PPI presentato senza lettura diretta dello studio",
+        "resolution": "Non derivati numeri o raccomandazioni; studio citato non dichiarato letto."
       }
     ],
     "gaps": [
-      "D’Avolio and narrative sbobine not read in this batch; Collino file is explicitly a lecture package.",
+      "D’Avolio and narrative sbobine not newly read; Collino package is explicitly lectures.",
       "Other authorized books and course years not newly read.",
-      "IUPHAR direct P2Y1/P2Y12 pages redirect to login; identifiers only checked in indexed results, mechanism based on delimited course/manual reading.",
-      "ACC scientific statement 2026 identified but inaccessible: no claim to full current clinical evidence review.",
-      "Italian availability and reimbursement not verified."
+      "No independent clinical review or full guideline comparison; indications differ by jurisdiction.",
+      "Italian availability and reimbursement not verified.",
+      "Bivalirudin peptide identity already present; no 2D structure or formula invented."
     ],
     "newIdentities": 0,
     "newDrugSummaries": 2,
     "expandedDrugSummaries": [
-      "clopidogrel"
+      "dabigatran"
     ],
     "newPKProfiles": 0,
     "newTargetProfiles": [
-      "P2RY1"
-    ],
-    "expandedTargetProfiles": [
-      "P2RY12"
+      "F2"
     ],
     "expandedChapters": [
-      "antiaggreganti"
+      "anticoagulanti"
     ],
     "newCinema": [
-      "PLATELET_ADP"
+      "THROMBIN"
     ],
-    "newNews": 0,
-    "reviewLimits": "Editorial and conceptual check of bounded synthesis only, not independent clinical review."
+    "newNews": 0
   },
+  "readingManifest": "data/thrombin-direct-reading.json",
+  "reviewManifest": "data/thrombin-direct-review.json",
   "counts": {
     "identities": 4226,
-    "editorial": 146,
+    "editorial": 148,
     "productPKContexts": 92,
     "pkFields": 552,
-    "targetProfiles": 45,
+    "targetProfiles": 46,
     "chapters": 67,
-    "extendedChapters": 31,
-    "briefChapters": 36,
+    "extendedChapters": 32,
+    "briefChapters": 35,
     "news": 15,
-    "cinemaScenarios": 12,
+    "cinemaScenarios": 13,
     "importedLabelsWithoutEditorial": 83
   },
+  "branch": "codex/thrombin-direct",
+  "deliveryCounts": {
+    "newIdentities": 0,
+    "newDrugSummaries": 2,
+    "expandedDrugSummaries": 1,
+    "newPKProfiles": 0,
+    "newTargetProfiles": 1,
+    "expandedChapters": 1,
+    "newCinema": 1,
+    "newNews": 0
+  },
+  "nextInterval": "No additional sources assigned; finish thrombin-direct first.",
   "validation": {
-    "dataValidators": 76,
-    "dataPass": true,
-    "preservation": true,
+    "dataScripts": 77,
+    "dataPassed": true,
     "localBrowser": true,
-    "localConfigurations": 8,
-    "localStates": 192,
-    "localDrugConfigurations": 24,
-    "localOffline": true,
-    "localUpgrade158To159": true,
-    "branding16Configurations": true,
-    "visualInspected": true,
+    "plateletRegression": true,
+    "brandConfigurations": 16,
+    "realUpgrade159To160": true,
+    "preservation": true,
     "sourceOriginalsUnchanged": true,
-    "gastricRegression": false,
+    "visualInspection": true,
     "candidateCI": false,
     "mainCI": false,
     "deployed": false,
     "onlineBrowser": false,
-    "publicUpgrade158To159": false
+    "publicUpgrade159To160": false
   },
-  "localTestNotes": [
-    "Previous gastric regression first attempt timed out on a fresh home load while tests were running concurrently. Cause not established; sequential rerun required. New platelet matrix and isolated real upgrade passed."
+  "localValidationFixes": [
+    "Separated animation root state classes from graphic classes.",
+    "Restored dabigatran link in F2 target atlas."
+  ],
+  "transientFailures": [
+    {
+      "check": "public baseline preparation",
+      "detail": "Initial worker activation timed out; clean isolated retry ready before deploy."
+    },
+    {
+      "check": "platelet offline entry",
+      "detail": "Initial home loading timed out; complete rerun passed, with all assertions retained."
+    }
   ]
 }

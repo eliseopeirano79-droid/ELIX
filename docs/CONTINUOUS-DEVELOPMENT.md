@@ -1,41 +1,39 @@
 # Sviluppo continuativo ELIX
 
-Un solo integratore e pubblicatore: questa chat. Nessun incarico ad altre chat, vecchio checkout riattivato o nuova automazione. Sorgenti e file sincronizzati sono sola lettura.
+Questa chat è l’unico integratore e pubblicatore. Nessun incarico ad altre chat, nuovo aggiornamento automatico o riattivazione di vecchi checkout. Fonti originali, sources/ e sincronizzati sono sola lettura.
 
-## Priorità dell’utente
+## Priorità
 
-Aggiornamenti sostanziali nell’app intera: farmaci, animazioni, teoria e news in consegne utilizzabili. Nessuna versione per piccoli intervalli di lettura. Home con novità comprensibili e accessi diretti. Distinguere identità, nuove sintesi, ampliamenti di sintesi, profili PK, bersagli, capitoli e strumenti. L’unico flusso continuativo è `segui-lo-sviluppo-di-pharma`; l’aggiornatore separato delle news resta sospeso.
+Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news, collegate dalla home. Nessuna versione per soli inventari o piccoli intervalli di lettura. Distinguere nuove identità, sintesi, ampliamenti, profili PK, bersagli, capitoli e strumenti. L’aggiornatore separato delle news resta sospeso; unico flusso segui-lo-sviluppo-di-pharma.
 
 ## Ultima pubblicazione verificata
 
-0.158.0, lotto `gastric-secretion`, commit a1c3403348a1e3c3124ad0aaaa65292d19205a7d, PR153. Ricevuta post-deploy del 3 dicembre 2026: CI, deploy, 392 file online, desktop/mobile, aggiornamento pubblico 157→158, offline e accessi storici verificati. La ricevuta `../../outputs/ELIX-latest-verification.json` prevale sui documenti preparatori del medesimo lotto/versione.
+0.159.0, platelet-adp, commit 08e7cac12a49079b9963dfdb454528c753d413a0, PR154. Ricevuta post-deploy 03/12/2026: CI, deploy, 400 file online, desktop/mobile, aggiornamento pubblico 158→159, offline e accessi storici verificati.
 
-Totali pubblicati: 4.226 identità, 144 sintesi, 92 contesti PK, 552 campi, 44 bersagli, 67 capitoli (30 estesi/37 brevi), 15 notizie e 11 scenari cinema.
+Totali pubblicati: 4.226 identità, 146 sintesi, 92 contesti PK, 552 campi, 45 bersagli, 67 capitoli (31 estesi/36 brevi), 15 notizie e 12 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
 
-## Lotto in corso: platelet-adp
+## Lotto in corso: thrombin-direct
 
-Candidata 0.159.0, branch `codex/platelet-adp`, base 0.158. Due nuove sintesi per prasugrel CHEMBL1201772 e ticagrelor CHEMBL398435. Ampliamento di clopidogrel CHEMBL1771 con sintesi e PK precedenti conservati. Nessuna nuova identità o contesto PK.
+Candidata 0.160.0, branch codex/thrombin-direct, base 0.159. Due nuove sintesi: argatroban CHEMBL1166 e bivalirudina CHEMBL5314348. Dabigatran etexilato CHEMBL539697 ampliato conservando sintesi e confronto quantitativo USA preesistenti. Nessuna nuova identità o contesto PK. Formula di argatroban anidro distinta dal monoidrato del prodotto; nessuna struttura inventata per il peptide bivalirudina.
 
-Un nuovo profilo P2RY1 e un addendum a P2RY12. Cinema originale con sei fasi e quattro contesti: circuito senza blocco, clopidogrel, prasugrel, ticagrelor. Gq/calcio distinto da Gi/adenilato ciclasi/cAMP; fibrinogeno e integrina distinti da ADP. Attivazione dei profarmaci descritta nel percorso scritto; il legame reversibile non simula cessazione immediata dell’effetto. Il blocco lascia visibili gli altri rami e il potenziale residuo di aggregazione. Nessuna dose, occupazione, efficacia relativa o tempo clinico simulato.
+Nuovo profilo F2/trombina. Cinema originale THROMBIN: sei passaggi, quattro contesti. Xa/Va e protrombina distinti da IIa; sito catalitico ed esosito; profarmaco e specie attiva; fibrina già presente conservata dopo il blocco. Nessun calcolo di dose, occupazione, tempi clinici, INR o aPTT. Dieci sezioni e sei autoverifiche ampliano anticoagulanti, conservando le quattro sezioni precedenti. Schede, bersagli, capitolo, cinema e home collegati; percorsi precedenti nell’archivio della home.
 
-Dieci sezioni originali e sei autoverifiche ampliano `antiaggreganti`; le quattro sezioni precedenti restano. Schede, cinema, bersagli, teoria e home collegati. Totali candidati: 146 sintesi, 45 bersagli, 12 scenari, 31 capitoli estesi/36 brevi. Identità, 92 PK, 67 capitoli e 15 notizie invariati; 83 documenti importati ancora senza sintesi. Nessun secondo lotto nel ciclo.
+Totali candidati: 148 sintesi, 46 bersagli, 13 scenari, 32 capitoli estesi/35 brevi. Identità, 92 PK, 67 capitoli e 15 notizie invariati. Nessun secondo lotto nel ciclo.
 
 ## Fonti e limiti
 
-Registri `data/platelet-adp-reading.json` e `data/platelet-adp-review.json`. Originali verificati con SHA-256 e invariati. Nuova lettura completa del testo estratto di Katzung PDF694–695,708–709 (stampa674–675,688–689), Rang & Dale PDF477–481 (stampa non mappata): nove pagine. Cinque slide Collino II PDF358–362 lette nel rendering, perché prive quasi interamente di testo estraibile. Otto pagine controllate visivamente: Katzung695, Rang478/480, Collino358–362. Deduplicazione tramite SHA originali e registri precedenti; nessuna pagina selezionata già conteggiata. Nessuna lettura di libri o corsi interi.
+Registri data/thrombin-direct-reading.json e data/thrombin-direct-review.json. Originali verificati con SHA-256 e deduplicati sui registri precedenti. Nuova lettura completa del testo estratto: Katzung PDF 696, 702–704 (stampa 676,682–684); Rang & Dale PDF 471–475 (stampa non mappata). Nove pagine dei manuali. Collino II 2026–27 PDF/slide 395–399: cinque pagine lette nel rendering, con estrazione automatica di supporto. Nove pagine controllate visivamente: Katzung 696/703, Rang 472/473, Collino 395–399. Nessuna lettura integrale di libri o corsi.
 
-Collino II: frontespizio conferma docente, A.A.2026–27 e pacchetto “Definitivo – solo lezioni”; distinto dalle sbobine narrative. Serpe I e Collino I: inventario automatico mirato senza nuova pagina letta. Nessuna nuova lettura attribuita a D’Avolio o altri libri. Figure delle slide non equivalgono a lettura diretta dei lavori citati.
+Collino è il pacchetto “Definitivo – solo lezioni”, distinto dalle sbobine narrative. Nessuna nuova lettura attribuita a Serpe, D’Avolio o altri libri. Le fonti citate nelle slide non sono dichiarate lette direttamente. Nessuna figura, PDF o trascrizione originale pubblicata.
 
-RCP EMA correnti Brilique, Efient e Plavix: download del 3 dicembre, sezioni selezionate tracciate. Data HTTP distinta dalla revisione clinica del testo. Confronto limitato: testo ufficiale indicizzato del punto5 delle Essential Messages ESC2023 (PDF diretto403) e comunicato ACC/AHA2025 sulla linea guida ACS. Linee guida integrali e scientific statement ACC2026 non letti. Pagine dirette IUPHAR richiedono login. Disponibilità italiana non verificata; nessuna revisione clinica indipendente.
+Documenti correnti consultati 03/12/2026: Pradaxa EMA (HTTP 28/10/2026), Exembol 1 mg/ml UK (emc 14/11/2024), Bivalirudin 250 mg UK (emc 22/08/2025). Sezioni selezionate tracciate. Confronto limitato al testo ufficiale indicizzato ASH HIT Treatment e Thrombosis Canada 07/04/2026: accessi diretti incompleti, linee guida integrali non lette. Nessuna revisione clinica indipendente o verifica della disponibilità italiana.
 
-Conflitti esplicitati: ADP/adenosina, ticagrelor/tienopiridine, clopidogrel e generalizzazioni sui PPI, genetica, irreversibilità, sintesi proteica delle piastrine e tabella ticlopidina. Nessun PDF, figura o trascrizione originale pubblicato.
+Conflitti esplicitati: legame proteico del dabigatran, criteri renali, assenza storica di antidoti, fondaparinux/EBPM, attività anti-IIa delle EBPM, monitoraggio, sito catalitico/esosito e refusi Xa/IXa. Le raccomandazioni e dosi storiche non vengono trasferite.
 
 ## Verifica e prosecuzione
 
-Prove private in `../../outputs/ELIX-platelet-adp-2026-12-03/`. Controlli dati, conservazione strutturale, desktop/mobile, ricerca, collegamenti, tastiera, movimento effettivo, riduzione delle animazioni, arresto in pausa/cambio contesto/uscita, offline e aggiornamento reale 158→159. Le verifiche eseguite e quelle ancora pendenti sono distinte nel checkpoint.
+Prove private in ../../outputs/ELIX-thrombin-direct-2026-12-03/. Distinguere controlli eseguiti e pendenti nel checkpoint. Prima della pubblicazione: dati, conservazione strutturale, ricerca, navigazione, desktop/mobile chiaro/scuro, tastiera, movimento effettivo, riduzione delle animazioni, pausa e arresto in uscita, offline e aggiornamento reale 159→160. Poi commit, CI sul commit esatto, deploy concluso, file e comportamento online, aggiornamento pubblico 159→160 e accessi storici. Ricevuta invariata 0.159 fino alla verifica completa; se incompleto riprendere questo lotto.
 
-Prima di dichiarare la pubblicazione: commit, CI sul commit esatto, deploy concluso, file e comportamento online e aggiornamento pubblico 158→159. Ricevuta ancora 0.158 fino alla verifica completa. Se incompleto riprendere questo lotto. Nel ciclo successivo scegliere un solo percorso ancora sintetico, delimitando e deduplicando prima l’intervallo di lettura. News: 15 conservate, ultima rassegna 1 dicembre 2026, prossima 8 dicembre. La home distingue consegna dell’app e rassegna delle notizie.
+News: 15 conservate, rassegna 1 dicembre, prossima 8 dicembre. I candidati 27 ottobre già integrati 0.140 non si ricontano. Le novità dell’app restano separate dalla rassegna clinica.
 
-## Vincoli
-
-Conservare ELIX, stile Isoelettrica, testata centrata, logo trasparente, firma, dati locali e accessi /PHARMA/ e /eli/. Non modificare ISOELETTRICA, sources/, originali o sincronizzati. Separare inventario, estrazione, lettura, figure e revisione. Pubblicare solo sintesi e visualizzazioni originali. Fonti ufficiali aggiornate per affermazioni cliniche; lacune e conflitti espliciti. Ricevuta soltanto dopo deploy verificato.
+Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi sicuri /PHARMA/ e /eli/. Non modificare ISOELETTRICA. Al ciclo successivo scegliere un solo percorso ancora sintetico, delimitando prima le fonti e deduplicando file e pagine.
