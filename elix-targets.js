@@ -1,5 +1,40 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"CYP51_FUNGAL":{
+  "name": "14α-demetilasi degli steroli · fungo",
+  "kind": "Enzima · famiglia CYP51",
+  "tissue": "Via biosintetica degli steroli fungini; isoforme e geni dipendono dalla specie",
+  "signal": [
+    "Lanosterolo",
+    "14α-demetilazione",
+    "Ulteriori tappe biosintetiche",
+    "Ergosterolo e composizione sterolica",
+    "Funzione della membrana"
+  ],
+  "mechanism": "Gli azoli ostacolano una tappa della biosintesi: diminuzione dell’ergosterolo e accumulo di steroli alterati modificano la membrana. Non è un recettore umano né un legame diretto allo sterolo già formato.",
+  "insight": "Fluconazolo e voriconazolo condividono il bersaglio di classe ma non uno spettro universale. I CYP umani delle interazioni appartengono a una mappa distinta.",
+  "id": "CYP51_FUNGAL",
+  "chapter": "antifungini",
+  "source": "./data/fungal-barriers-reading.json",
+  "reference": "Katzung, Rang & Dale, D’Avolio; intervalli e documenti correnti consultati03/12/2026"
+},"FKS_FUNGAL":{
+  "name": "β-(1,3)-D-glucano-sintasi · fungo",
+  "kind": "Complesso enzimatico di membrana",
+  "tissue": "Membrana fungina; il glucano prodotto contribuisce alla parete esterna",
+  "signal": [
+    "Precursori glucidici",
+    "Complesso glucano-sintasi",
+    "Polimerizzazione del β-(1,3)-D-glucano",
+    "Rete della parete",
+    "Integrità strutturale"
+  ],
+  "mechanism": "Caspofungina inibisce la sintesi di una componente della parete assente nei mammiferi. Il complesso contiene componenti FKS; nomenclatura, resistenza e conseguenze dipendono dalla specie.",
+  "insight": "La parete fungina non è il peptidoglicano batterico. L’attività su Candida e sulle ife di Aspergillus non dimostra indicazioni cliniche identiche.",
+  "id": "FKS_FUNGAL",
+  "chapter": "antifungini",
+  "source": "./data/fungal-barriers-reading.json",
+  "reference": "Katzung, Rang & Dale, D’Avolio; intervalli e documenti correnti consultati03/12/2026"
+},
 "PTGS2":{
   "id": "PTGS2",
   "name": "COX-2 · prostaglandina-endoperossido sintasi 2",

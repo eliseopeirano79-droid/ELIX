@@ -1,3 +1,4 @@
+import {renderFungalCinema} from './elix-fungal-cinema.js';
 import {renderCoxCinema} from './elix-cox-cinema.js';
 import {renderThrombinCinema} from './elix-thrombin-cinema.js';
 import {renderPlateletCinema} from './elix-platelet-cinema.js';
@@ -45,6 +46,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "FUNGAL_BARRIERS": {name:"Antifungini · membrana e parete",kind:"fungal"},
   "COX_PROSTANOIDS": {name:"COX · prostanoidi e tessuti",kind:"cox"},
   "THROMBIN": {name:"Trombina · inibitori diretti e fibrina",kind:"thrombin"},
   "PLATELET_ADP": {name:"ADP · piastrine e antiaggreganti",kind:"platelet"},
@@ -246,6 +248,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='fungal')return renderFungalCinema(cinemaModels);
     if(model.kind==='cox')return renderCoxCinema(cinemaModels);
     if(model.kind==='thrombin')return renderThrombinCinema(cinemaModels);
     if(model.kind==='platelet')return renderPlateletCinema(cinemaModels);

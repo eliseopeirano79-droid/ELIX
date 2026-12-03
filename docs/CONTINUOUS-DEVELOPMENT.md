@@ -8,30 +8,30 @@ Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news, coll
 
 ## Ultima pubblicazione verificata
 
-0.160.0, thrombin-direct, commit 2ad6e5687e1745f4ddad821ef32d9e389db8dcb6, PR155. Ricevuta post-deploy 03/12/2026: CI, deploy, 408 file online, desktop/mobile, aggiornamento pubblico 159→160, offline e accessi storici verificati.
+0.161.0, cox-prostanoids, commit6e93b7f16aa0f5977ad762cf2d71435975894f98, PR156. Ricevuta post-deploy03/12/2026: CI, deploy,416file online, desktop/mobile, aggiornamento pubblico160→161, offline e accessi storici verificati.
 
-Totali pubblicati: 4.226 identità, 148 sintesi, 92 contesti PK, 552 campi, 46 bersagli, 67 capitoli (32 estesi/35 brevi), 15 notizie e 13 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
+Totali pubblicati:4.226identità,150sintesi,92contestiPK,552campi,47bersagli,67capitoli(33estesi/34brevi),15notizie e14scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
 
-## Lotto in corso: cox-prostanoids
+## Lotto in corso: fungal-barriers
 
-Candidata 0.161.0, branch codex/cox-prostanoids, base 0.160. Due nuove sintesi: naprossene/Naproxene CHEMBL154 e celecoxib CHEMBL118. Ibuprofene CHEMBL521 ampliato conservando sintesi, fonti e profilo PK preesistenti. Nessuna nuova identità o contesto PK. Naprossene acido distinto dal sale sodico; denominazione revisionata e sinonimi di ricerca conservati.
+Candidata0.162.0, branch codex/fungal-barriers, base0.161. Due nuove sintesi di identità esistenti: voriconazolo CHEMBL638 e caspofungina CHEMBL1630575. Fluconazolo CHEMBL106 ampliato conservando informazioni, fonti e profilo PK. Nessuna nuova identità o contesto PK; caspofungina madre distinta dal sale acetato già presente.
 
-Nuovo profilo PTGS2/COX-2. Cinema originale COX_PROSTANOIDS: sei passaggi, quattro contesti. Substrato, due isoforme e due attività catalitiche, PGH₂ comune e prodotti nei tessuti; confronto qualitativo fra ibuprofene, naprossene e celecoxib. Nessun calcolo di dose, selettività numerica o rischio. Dieci sezioni e sei autoverifiche ampliano fansi-cox, conservando le quattro sezioni precedenti. Schede, bersagli, capitolo, cinema e home collegati; percorsi precedenti nell’archivio della home. Corretto anche il conteggio visibile dei cinema e completati i loro accessi dalla home.
+Due profili di bersaglio: CYP51_FUNGAL e FKS_FUNGAL. Cinema originale FUNGAL_BARRIERS: sei passaggi, quattro contesti. Confronta biosintesi degli steroli e sintesi del glucano, membrana e parete. Non rappresenta una specie, una dose, una MIC, una combinazione o una probabilità di guarigione. Otto sezioni e sei autoverifiche ampliano antifungini, conservando le quattro sezioni precedenti. Schede, bersagli, capitolo, cinema e home collegati; percorsi precedenti conservati nell’archivio della home.
 
-Totali candidati: 150 sintesi, 47 bersagli, 14 scenari, 33 capitoli estesi/34 brevi. Identità, 92 PK, 67 capitoli e 15 notizie invariati. Nessun secondo lotto nel ciclo.
+Totali candidati:152sintesi,49bersagli,15scenari,34capitoli estesi/33brevi. Identità,92PK,67capitoli e15notizie invariati. Nessun secondo lotto nel ciclo.
 
 ## Fonti e limiti
 
-Registri data/cox-prostanoids-reading.json e data/cox-prostanoids-review.json. Originali verificati con SHA-256 e deduplicati sui registri precedenti. Testo estratto letto: Katzung PDF 734,739–743 (stampa714,719–723), di cui743 già registrata e riutilizzata; Rang & Dale PDF503–507; Collino I PDF313 (etichetta311) e Serpe I PDF309 (etichetta307). Dodici nuove pagine: dieci dei manuali e due slide; una ulteriore pagina di manuale riutilizzata. Rendering controllati: Katzung739/741/742, Rang503 con figura26.2, Collino313 e Serpe309; due frontespizi verificati separatamente per il docente. Anno2025–26 dei pacchetti slide derivato dal nome file, non attestato dal frontespizio. Nessuna lettura integrale di libri o corsi, nessuna nuova lettura di Farmaco II, D’Avolio o sbobine narrative.
+Registri data/fungal-barriers-reading.json e data/fungal-barriers-review.json. Originali verificati con SHA256; corrispondenze spurie in hash/ISBN escluse dalla deduplicazione delle pagine. Testo letto: Katzung PDF976–979(stampa956–959), Rang & Dale PDF991–992, D’Avolio slide2026–27 PDF27,45,118,123 e sbobina lezione16 del16/01/2026 PDF6,16,20,21. Quattordici pagine selezionate:6manuali,4slide,4sbobina. Sette rendering sostanziali controllati, più un frontespizio per il docente; registro con pagine e figure distinte. Copia D4 identica non ricontata; estrazione automatica integrale usata solo come indice. Anno slide dal nomefile; intestazione della sbobina incoerente con il contenuto antimicotico. Nessuna lettura integrale dei corsi, nessuna nuova lettura di Collino o Serpe in questo lotto.
 
-Documenti correnti consultati 03/12/2026: Naproxen Tablets BP250mg UK (emc20/03/2026), Celebrex200mg UK (28/01/2026), Brufen400mg UK (17/04/2026), sezioni delimitate nei registri; NICE NG226 raccomandazioni1.4.1–1.4.4 per l’artrosi. Nessuna revisione integrale delle linee guida o clinica indipendente; disponibilità italiana non verificata. Nessuna fonte, trascrizione o figura originale pubblicata.
+Documenti correnti consultati03/12/2026: EMA VFEND e CANCIDAS, sezioni specificate nei registri; passaggi sul CYP e sul bersaglio nel RCPUK del fluconazolo(emc28/10/2026). ECMM/ISHAM/ASM candidiasi2025, versione con correzioni fino15/10/2025 dichiarate nel frontespizio: PDF7–8/e286–287 lette, figura2 controllata. CDC Diagnosis/Treatment, pagina revisionata19/10/2026; IDSA aspergillosi2016, raccomandazioni27–29 e contesto. Date e ambiti distinti; nessuna lettura integrale delle linee guida o revisione clinica indipendente. Disponibilità italiana non verificata. Nessun PDF, trascrizione o figura originale pubblicati.
 
-Conflitti esplicitati: subunità e attività, fisiologia di COX-2, generalizzazione della cardioprotezione, reversibilità del legame, gerarchie storiche di sicurezza, broncospasmo e rischio renale, naprossene acido/sodico e limiti dello schema sul paracetamolo. Dosi e raccomandazioni storiche non trasferite.
+Conflitti riconciliati: CYP fungino e umano, lanosterolo, interazioni del fluconazolo, spettro non universale, Candida distinta da Aspergillus, genotipo non convertito in dose, clearance renale distinta da adsorbimento extracorporeo. Dosi storiche e numeri non verificati non trasferiti.
 
 ## Verifica e prosecuzione
 
-Prove private in ../../outputs/ELIX-cox-prostanoids-2026-12-03/. Distinguere controlli eseguiti e pendenti nel checkpoint. Prima della pubblicazione: dati, conservazione strutturale, ricerca, navigazione, desktop/mobile chiaro/scuro, tastiera, movimento effettivo, riduzione delle animazioni, pausa e arresto in uscita, offline e aggiornamento reale160→161. Poi commit, CI sul commit esatto, deploy concluso, file e comportamento online, aggiornamento pubblico160→161 e accessi storici. Ricevuta invariata0.160 fino alla verifica completa; se incompleto riprendere questo lotto.
+Prove private in ../../outputs/ELIX-fungal-barriers-2026-12-03/. Prima della pubblicazione: dati, conservazione strutturale, ricerca, navigazione, desktop/mobile chiaro/scuro, tastiera, movimento effettivo, riduzione delle animazioni, pausa/arresto, offline e aggiornamento reale161→162. Poi commit, CI sul commit esatto, deploy concluso, file e comportamento online, aggiornamento pubblico161→162 e accessi storici. Ricevuta invariata0.161 fino alla verifica completa; se incompleto riprendere questo lotto.
 
-News: 15 conservate, rassegna1 dicembre, prossima8 dicembre. I candidati27 ottobre già integrati0.140 non si ricontano. Le novità dell’app restano separate dalla rassegna clinica.
+News:15conservate, rassegna1dicembre, prossima8dicembre. Candidati27ottobre già integrati0.140 non ricontati. Le novità dell’app restano separate dalla rassegna clinica.
 
 Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi sicuri /PHARMA/ e /eli/. Non modificare ISOELETTRICA. Al ciclo successivo scegliere un solo percorso ancora sintetico, delimitando prima le fonti e deduplicando file e pagine.

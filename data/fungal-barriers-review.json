@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "batch": "fungal-barriers",
+  "version": "0.162.0",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": false,
+  "moduleHashes": {
+    "elix-fungal-batch.js": "c7b4528fab6b2dcefef2d5be8e1eea3df7cca67a782b3acae77c99ac9ce21232",
+    "elix-theory-fungal.js": "a59d4cd7477040a8087f19296c7e1b0e0669cd638b5850e381db5c050db6a148",
+    "elix-fungal-cinema.js": "c9d9546db7c791b6013e389de51ed2d9b34ccb38ef6ddc3027df0c761f3747fb",
+    "elix-fungal-cinema.css": "9771e6cdbfcaaed94c838f97cf9cc1b73bfd6b23dafc61ada877cf3272aabc47"
+  },
+  "limits": [
+    "No independent clinical review or full course/book reading.",
+    "Collino and Serpe FarmacoI not newly read in this batch.",
+    "No quantitative PK additions or dosing algorithm.",
+    "Italian availability and reimbursement not verified.",
+    "Original qualitative cinema, not molecular dynamics or prediction of isolate susceptibility."
+  ]
+}

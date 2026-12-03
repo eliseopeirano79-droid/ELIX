@@ -16,7 +16,7 @@ for(const d of batch.drugs){
 }
 assert.match(batch.drugs.find(d=>d.id==='meropenem').interactions,/valproato.*evitata/);
 const report=buildCatalogCoverage({catalog,editorial:ed,pk,index:read('data/verified/index.json')});
-assert.deepEqual([report.counts.records,report.counts.editorial,report.counts.profileContexts,report.counts.pkFields],[4226,150,92,552]);
+assert.deepEqual([report.counts.records,report.counts.editorial,report.counts.profileContexts,report.counts.pkFields],[4226,152,92,552]);
 assert.ok(ELIX_CHAPTERS.some(c=>c.id===ADDITIONAL_TARGETS.PBP_BACTERIAL.chapter));
 for(const mode of Object.keys(WALL_SCENARIOS))for(let step=0;step<4;step++){
  const s=wallState(mode,step);assert.equal(s.crosslink,step===3&&mode!=='blockade');assert.equal(s.bound,mode==='blockade'&&step>=2);
