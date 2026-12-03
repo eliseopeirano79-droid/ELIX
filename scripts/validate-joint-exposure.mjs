@@ -3,7 +3,7 @@ import {jointExposure,jointCohort,jointGraph} from '../elix-joint-exposure.js';
 import {appendAllContentBatches} from '../elix-batch-registry.js';
 import {JOINT_BATCH,expandJointContexts} from '../elix-joint-exposure-batch.js';
 const json=f=>JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url)));const e=json('data/editorial.json'),p=json('data/pk-reviewed.json');appendAllContentBatches(e,p);
-assert.deepEqual([e.drugs.length,p.profiles.length],[144,92]);const before=JSON.stringify([e,p]);expandJointContexts(e);assert.equal(JSON.stringify([e,p]),before);
+assert.deepEqual([e.drugs.length,p.profiles.length],[146,92]);const before=JSON.stringify([e,p]);expandJointContexts(e);assert.equal(JSON.stringify([e,p]),before);
 assert.equal(e.drugs.filter(d=>d.chembl==='CHEMBL2103872').length,1);assert.equal(JOINT_BATCH.drugs.length,1);
 assert.ok(p.profiles.some(x=>x.id==='mono-avibactam-emblaveo-uk'));assert.ok(p.profiles.some(x=>x.id==='joint-avibactam-zavicefta-uk'));
 for(const key of ['balanced','fastA','fastB']){

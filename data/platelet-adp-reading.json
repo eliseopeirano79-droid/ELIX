@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "batch": "platelet-adp",
+  "chapterId": "antiaggreganti",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung, Farmacologia generale e clinica",
+      "editionOrYear": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        694,
+        695,
+        708,
+        709
+      ],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [
+        695
+      ],
+      "printedPages": [
+        674,
+        675,
+        688,
+        689
+      ],
+      "allContentsRead": false,
+      "automaticExtractionOnly": false,
+      "note": "Intervalli delimitati; nessuna lettura integrale."
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale, Farmacologia",
+      "editionOrYear": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        477,
+        478,
+        479,
+        480,
+        481
+      ],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [
+        478,
+        480
+      ],
+      "printedPages": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": false,
+      "note": "Intervalli delimitati; nessuna lettura integrale."
+    },
+    {
+      "id": "C",
+      "title": "Massimo Collino, Farmacologia II, Definitivo - solo lezioni",
+      "editionOrYear": "2026-2027, docente e anno confermati nel frontespizio",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "fullExtractedTextRead": [],
+      "renderedPageTextRead": [
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "figuresReviewed": [
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "printedPages": [
+        358,
+        359,
+        360,
+        361,
+        362
+      ],
+      "allContentsRead": false,
+      "automaticExtractionOnly": false,
+      "note": "Collino 358-362 quasi prive di testo estraibile: lettura effettuata sulle immagini complete. Le fonti citate al loro interno non sono dichiarate lette direttamente."
+    },
+    {
+      "id": "SI",
+      "title": "Loredana Serpe, Farmaco I",
+      "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "fullExtractedTextRead": [],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [],
+      "printedPages": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": true,
+      "note": "Intervalli delimitati; nessuna lettura integrale."
+    },
+    {
+      "id": "CI",
+      "title": "Massimo Collino, Farmaco I",
+      "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "fullExtractedTextRead": [],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [],
+      "printedPages": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": true,
+      "note": "Intervalli delimitati; nessuna lettura integrale."
+    }
+  ],
+  "newExtractedTextPages": 9,
+  "renderedSlidePagesRead": 5,
+  "newReadingPagesTotal": 14,
+  "visuallyCheckedPageCount": 8,
+  "deduplication": {
+    "method": "Original SHA-256 and explicit page arrays across previous reading manifests; normalized text hashes for selected pages",
+    "previousSelectedPages": [],
+    "note": "Automatic whole-file extraction is only an index, not reading. Sources with matching SHA reused rather than copied."
+  },
+  "officialSources": [
+    {
+      "product": "brilique",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/brilique-epar-product-information_en.pdf",
+      "sha256": "f815638059a70571d33a6ddc4107523f2ae567aafc2b20551ad4a9b0fb2f2aca",
+      "httpLastModified": "Thu, 08 Oct 2026 09:52:15 GMT",
+      "pages": 110,
+      "checkedAt": "2026-12-03",
+      "fullDocumentRead": false,
+      "readScope": "§4.1; §4.3; PDF4-6; §5.1 meccanismo e §5.2 metabolismo selezionati"
+    },
+    {
+      "product": "efient",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/efient-epar-product-information_en.pdf",
+      "sha256": "bf0eaa99dea4480cd15ea241fb41ce985dc8e97851472df117f97dc0c795a95e",
+      "httpLastModified": "Thu, 08 Oct 2026 09:35:21 GMT",
+      "pages": 37,
+      "checkedAt": "2026-12-03",
+      "fullDocumentRead": false,
+      "readScope": "PDF2-4 completi; §5.1 primo paragrafo e passaggi farmacodinamici selezionati"
+    },
+    {
+      "product": "plavix",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/plavix-epar-product-information_en.pdf",
+      "sha256": "1e6a9d1e2861882ccf51f6506686a24b3c88e112fad66a7a9333c6e88547592c",
+      "httpLastModified": "Thu, 08 Oct 2026 09:35:14 GMT",
+      "pages": 52,
+      "checkedAt": "2026-12-03",
+      "fullDocumentRead": false,
+      "readScope": "§4.3; PDF5 e8 completi"
+    }
+  ],
+  "guidelineComparison": [
+    {
+      "title": "ESC ACS Essential Messages 2023",
+      "scope": "Point 5 antithrombotic therapy from indexed official text; direct PDF403, full guideline not read",
+      "url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Slide%20sets/2023%20Gls/Essential%20Messages_2023%20ACS.pdf"
+    },
+    {
+      "title": "ACC/AHA ACS official communication",
+      "date": "2025-02-28",
+      "scope": "Official summary paragraph on DAPT and bleeding risk; full guideline not read",
+      "url": "https://www.acc.org/about-acc/press-releases/2025/02/28/17/51/acc-aha-issue-new-acute-coronary-syndromes-guideline"
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "R PDF479",
+      "finding": "Titolo: recettore per adenosina; include ticagrelor fra le tienopiridine.",
+      "resolution": "P2Y12 è recettore ADP; ticagrelor distinto dalle tienopiridine."
+    },
+    {
+      "source": "R PDF480",
+      "finding": "Sconsiglia collettivamente gli inibitori di pompa; raccomandazioni e durate storiche.",
+      "resolution": "RCP Plavix corrente distingue omeprazolo/esomeprazolo; nessuna durata storica trasferita."
+    },
+    {
+      "source": "K PDF709",
+      "finding": "Indicazione generalizzata di genotipizzazione FDA e assenza assoluta di influenza genetica per prasugrel.",
+      "resolution": "Non trasferite come raccomandazioni universali. Nessun algoritmo genetico aggiunto."
+    },
+    {
+      "source": "C PDF359",
+      "finding": "Tabella chiama ticlopidina Active Drug.",
+      "resolution": "Non adottato; ticlopidina fuori dal confronto e senza nuova scheda."
+    },
+    {
+      "source": "C PDF358 e360",
+      "finding": "Etichetta irreversibile e schema P2Y1,2 sintetico; frecce e porzioni grafiche parziali.",
+      "resolution": "Due recettori distinti; ticagrelor reversibile; simboli causali originali, non replica della figura."
+    },
+    {
+      "source": "C PDF361-362",
+      "finding": "Percentuali metaboliche e semplificazioni di flusso.",
+      "resolution": "Non trasformate in particelle quantitative, curve o nuovi PK."
+    },
+    {
+      "source": "R PDF478",
+      "finding": "Affermazione assoluta che le piastrine non sintetizzino proteine.",
+      "resolution": "Non trasferita; descritto il ricambio piastrinico senza inferenze assolute sulla traduzione."
+    },
+    {
+      "source": "R PDF480",
+      "finding": "Riferimento alla riduzione di mortalità per cause ignote con ticagrelor.",
+      "resolution": "Non utilizzato; nessun confronto quantitativo di efficacia né ricostruzione di trial."
+    }
+  ],
+  "gaps": [
+    "D’Avolio and narrative sbobine not read in this batch; Collino file is explicitly a lecture package.",
+    "Other authorized books and course years not newly read.",
+    "IUPHAR direct P2Y1/P2Y12 pages redirect to login; identifiers only checked in indexed results, mechanism based on delimited course/manual reading.",
+    "ACC scientific statement 2026 identified but inaccessible: no claim to full current clinical evidence review.",
+    "Italian availability and reimbursement not verified."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": 2,
+  "expandedDrugSummaries": [
+    "clopidogrel"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [
+    "P2RY1"
+  ],
+  "expandedTargetProfiles": [
+    "P2RY12"
+  ],
+  "expandedChapters": [
+    "antiaggreganti"
+  ],
+  "newCinema": [
+    "PLATELET_ADP"
+  ],
+  "newNews": 0,
+  "reviewLimits": "Editorial and conceptual check of bounded synthesis only, not independent clinical review."
+}

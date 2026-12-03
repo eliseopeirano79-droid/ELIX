@@ -1,0 +1,31 @@
+{
+  "batch": "platelet-adp",
+  "reviewedAt": "2026-12-03",
+  "outcome": "editorial_self_review_and_local_runtime_verified",
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "runtimeVerified": true,
+  "checks": [
+    "ADP distinto da adenosina; P2Y1/Gq/calcio distinto da P2Y12/Gi/cAMP e altre vie.",
+    "Fibrinogeno e integrina distinti da ADP; blocco non equivale a emostasi abolita.",
+    "Prodrug activation explained without quantitative kinetics; reversible binding not immediate clinical offset.",
+    "Two new summaries, clopidogrel expansion with existing PK preserved.",
+    "Four earlier chapter sections retained."
+  ],
+  "moduleHashes": {
+    "elix-platelet-batch.js": "fc3ee386cd09bd97cf111d6e5550a50479f8e4966d47c3934a7112192780e310",
+    "elix-theory-platelet.js": "1494b5e1c1e2c3c69f66ce3053e2e80f1dc90a876f5fb9f09b5dbe731925452e",
+    "elix-platelet-cinema.js": "38614f38192ad7c02cb6db73499e0281e43ba49bdf589d2f8c30991af742bf0f",
+    "elix-platelet-cinema.css": "da883801b72a2b5b1cff9ab0e43ce654451758d354efd0617c2b2a13b7ac59f8"
+  },
+  "runtimeEvidence": {
+    "configurations": 8,
+    "narrativeStates": 192,
+    "drugConfigurations": 24,
+    "dataValidators": 76,
+    "offline": true,
+    "upgrade158To159": true,
+    "brandingConfigurations": 16,
+    "onlineDeploymentVerified": false
+  }
+}
