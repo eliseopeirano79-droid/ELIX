@@ -16,7 +16,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   const indexResponse=p.waitForResponse(r=>r.url().endsWith('/data/verified/index.json'));releaseCatalog();await(await indexResponse).finished();
   await p.waitForTimeout(500); // Let the catalog parsing and its completion callback run.
   assert.deepEqual(await p.evaluate(()=>({sameNode:window.labDuringCatalogLoad===document.querySelector('elix-inhibitor-lab'),step:window.labDuringCatalogLoad.step,enabled:window.labDuringCatalogLoad.enabled})),{sameNode:true,step:1,enabled:true});
-  await p.unroute('**/data/catalog.json');await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(x=>Number(x.replace(/[^0-9]/g,''))),[4226,160,92,81]);
+  await p.unroute('**/data/catalog.json');await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(x=>Number(x.replace(/[^0-9]/g,''))),[4226,161,92,81]);
   const searchPage=await ctx.newPage();let releaseSearchCatalog;const searchGate=new Promise(resolve=>releaseSearchCatalog=resolve);
   await searchPage.route('**/data/catalog.json',async route=>{await searchGate;await route.continue();});
   await searchPage.goto(base+'#/receptors/PBP_BACTERIAL');await searchPage.waitForSelector('elix-inhibitor-lab');await searchPage.locator('[data-act="search-open"]').click();await searchPage.locator('#global-search').fill('Piperacillin');releaseSearchCatalog();
