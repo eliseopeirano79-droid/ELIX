@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "batch": "thrombin-direct",
+  "version": "0.160.0",
+  "reviewedAt": "2026-12-03T04:46:09.518913+00:00",
+  "independentClinicalReview": false,
+  "editorialReview": true,
+  "sourceReconciliation": true,
+  "runtimeVerified": true,
+  "moduleHashes": {
+    "elix-thrombin-batch.js": "2a5ef8fc72c57df5f75f626fa5a7a90c95477b72cd62f706bb263c5bcb478aa9",
+    "elix-theory-thrombin.js": "f69ae171e60e1dd933560e1fb5cd92040851391090d2070e73dfa08a99a0014d",
+    "elix-thrombin-cinema.js": "69f1f8a5c9e8c4888f880bbf04a5171c9c530c3c4619e566743c35495b72edc9",
+    "elix-thrombin-cinema.css": "550d92b0c49b43cd89301c9caef2f465ec9aa0b4db49cf3ce80629253234449f"
+  },
+  "limits": [
+    "D’Avolio and narrative sbobine not newly read; Collino package is explicitly lectures.",
+    "Other authorized books and course years not newly read.",
+    "No independent clinical review or full guideline comparison; indications differ by jurisdiction.",
+    "Italian availability and reimbursement not verified.",
+    "Bivalirudin peptide identity already present; no 2D structure or formula invented."
+  ],
+  "runtimeEvidence": {
+    "localConfigurations": 8,
+    "states": 192,
+    "drugConfigurations": 24,
+    "offline": true,
+    "realReleaseUpgrade": "159 to 160 passed; public upgrade pending",
+    "visualInspection": "Desktop/mobile screenshots inspected; source images remain private",
+    "checkedAt": "2026-12-03T04:55:43.248071+00:00"
+  }
+}

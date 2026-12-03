@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "b7e7909b020000e1ad087d39d2fc04284efe92f9831c37682a43f65a82f4ca2d",
+    "elix-targets.js": "9bb39d85b5c75f4a0b42841a4ec4c78a695f4696cfa7310645fd829ba06a6ef9",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "acf0b1a6b77aa5eeaf52451eb83150eb91a00ae679dd4482c463e36fc7402554"
+    "receptors.js": "a2224647635f732b2c2385d333b18dd2654440186096ab247582137636521dfd"
   },
   "runtimeVerified": true,
   "validation": {
@@ -136,5 +136,24 @@
         "current": "b7e7909b020000e1ad087d39d2fc04284efe92f9831c37682a43f65a82f4ca2d"
       }
     }
-  }
+  },
+  "integrationNotes": [
+    {
+      "date": "2026-12-03",
+      "batch": "thrombin-direct",
+      "note": "Added F2 and links; existing target and drug content preserved. Integration check, not new clinical review.",
+      "hashUpdates": [
+        {
+          "file": "elix-targets.js",
+          "previous": "b7e7909b020000e1ad087d39d2fc04284efe92f9831c37682a43f65a82f4ca2d",
+          "current": "9bb39d85b5c75f4a0b42841a4ec4c78a695f4696cfa7310645fd829ba06a6ef9"
+        },
+        {
+          "file": "receptors.js",
+          "previous": "acf0b1a6b77aa5eeaf52451eb83150eb91a00ae679dd4482c463e36fc7402554",
+          "current": "a2224647635f732b2c2385d333b18dd2654440186096ab247582137636521dfd"
+        }
+      ]
+    }
+  ]
 }

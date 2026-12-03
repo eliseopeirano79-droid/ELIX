@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "batch": "thrombin-direct",
+  "chapterId": "anticoagulanti",
+  "status": "bounded_reading_and_editorial_reconciliation_completed",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung, Farmacologia generale e clinica",
+      "editionOrYear": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullExtractedTextRead": [
+        696,
+        702,
+        703,
+        704
+      ],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [
+        696,
+        703
+      ],
+      "printedPages": [
+        676,
+        682,
+        683,
+        684
+      ],
+      "allContentsRead": false,
+      "automaticExtractionOnly": false,
+      "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale, Farmacologia",
+      "editionOrYear": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullExtractedTextRead": [
+        471,
+        472,
+        473,
+        474,
+        475
+      ],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [
+        472,
+        473
+      ],
+      "printedPages": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": false,
+      "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+    },
+    {
+      "id": "C",
+      "title": "Massimo Collino, Farmacologia II, Definitivo - solo lezioni",
+      "editionOrYear": "2026-2027, docente e anno confermati nel frontespizio",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "fullExtractedTextRead": [],
+      "renderedPageTextRead": [
+        395,
+        396,
+        397,
+        398,
+        399
+      ],
+      "figuresReviewed": [
+        395,
+        396,
+        397,
+        398,
+        399
+      ],
+      "printedPages": [
+        395,
+        396,
+        397,
+        398,
+        399
+      ],
+      "allContentsRead": false,
+      "automaticExtractionOnly": false,
+      "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+    },
+    {
+      "id": "SI",
+      "title": "Loredana Serpe, Farmaco I",
+      "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "fullExtractedTextRead": [],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [],
+      "printedPages": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": true,
+      "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+    },
+    {
+      "id": "CI",
+      "title": "Massimo Collino, Farmaco I",
+      "editionOrYear": "2025-2026, dal nome file; nessuna nuova lettura",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "fullExtractedTextRead": [],
+      "renderedPageTextRead": [],
+      "figuresReviewed": [],
+      "printedPages": null,
+      "allContentsRead": false,
+      "automaticExtractionOnly": true,
+      "note": "Intervallo delimitato; C letto nel rendering, estrazione solo di supporto. Nessuna lettura integrale."
+    }
+  ],
+  "newExtractedTextPages": 9,
+  "renderedSlidePagesRead": 5,
+  "newReadingPagesTotal": 14,
+  "visuallyCheckedPageCount": 9,
+  "deduplication": {
+    "method": "Original SHA-256 and explicit page arrays in earlier reading manifests; normalized text hashes retained privately",
+    "previousSelectedPages": [],
+    "note": "Whole-file automated extracts reused as index only; no duplicate source copies."
+  },
+  "officialSources": [
+    {
+      "product": "pradaxa",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/pradaxa-epar-product-information_en.pdf",
+      "sha256": "97eb500b7cc10df21603b78297141a9468702d97ae28ea7540713595858adc14",
+      "httpLastModified": "Wed, 28 Oct 2026 10:21:28 GMT",
+      "checkedAt": "2026-12-03",
+      "fullDocumentRead": false,
+      "readScope": "§4.3; selected4.4,5.1 mechanism,5.2 binding and elimination"
+    },
+    {
+      "product": "argatroban",
+      "url": "https://www.medicines.org.uk/emc/product/16026/smpc",
+      "sha256": "7dcc719fb6ea7b93182e85ee48758af1ab6eda48d1d4582f9052ad23ea4a1f07",
+      "httpLastModified": null,
+      "checkedAt": "2026-12-03",
+      "fullDocumentRead": false,
+      "readScope": "§§4.1,4.3–4.4,5.1 mechanism and5.2"
+    },
+    {
+      "product": "bivalirudin",
+      "url": "https://www.medicines.org.uk/emc/product/100183/smpc",
+      "sha256": "fd1172c3551557d7fe81a6f4f78634f3529bd7a69fece11db26ad5b90af351cc",
+      "httpLastModified": null,
+      "checkedAt": "2026-12-03",
+      "fullDocumentRead": false,
+      "readScope": "§§4.1,4.3–4.4,5.1 mechanism and5.2"
+    }
+  ],
+  "guidelineComparison": [
+    {
+      "title": "ASH HIT pocketguide, recommendations2018",
+      "url": "https://www.hematology.org/-/media/hematology/files/education/clinicians/guidelines-quality/documents/ash_vte_hit_pocketguide.pdf",
+      "scope": "Indexed official Treatment paragraph only; direct PDF inaccessible; full guideline not read"
+    },
+    {
+      "title": "Thrombosis Canada HIT guidance, version07April2026",
+      "url": "https://www.thrombosiscanada.ca/hcp/practice/clinical_guides?guideID=HEPARININDUCEDTHROMBOCYTOPENIA&language=en-ca",
+      "scope": "Indexed official Management paragraph only; direct page requires JavaScript. Not full guideline review."
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "C396",
+      "finding": "Dabigatran senza legame proteico",
+      "resolution": "RCP EMA: legame basso, non assente."
+    },
+    {
+      "source": "C397",
+      "finding": "Controindicazione per qualsiasi insufficienza renale, prima passaggio e fibrin → soluble fibrin sintetici",
+      "resolution": "Esterasi in plasma e fegato; criteri renali specifici per prodotto e popolazione; fibrinogeno → fibrina."
+    },
+    {
+      "source": "K703",
+      "finding": "Nessun antidoto disponibile; dosi e superiorità storiche",
+      "resolution": "Idarucizumab disponibile secondo RCP EMA; nessuna dose o superiorità universale trasferita."
+    },
+    {
+      "source": "R471",
+      "finding": "Fondaparinux raggruppato con EBPM; attività anti-IIa delle EBPM detta assente",
+      "resolution": "Pentasaccaride distinto; attività relativa anti-Xa/anti-IIa non ridotta ad assoluti."
+    },
+    {
+      "source": "R473–475",
+      "finding": "Assenza di monitoraggio generalizzata e regole prescrittive storiche",
+      "resolution": "Distinti INR, sorveglianza e test in casi selezionati; nessuna dose trasferita."
+    },
+    {
+      "source": "K702",
+      "finding": "Refusi IXa/Xa e bivalenza come sito catalitico più sito attivo",
+      "resolution": "Xa distinto da IXa; sito catalitico ed esosito distinti secondo RCP corrente."
+    },
+    {
+      "source": "C398",
+      "finding": "Grafico PPI presentato senza lettura diretta dello studio",
+      "resolution": "Non derivati numeri o raccomandazioni; studio citato non dichiarato letto."
+    }
+  ],
+  "gaps": [
+    "D’Avolio and narrative sbobine not newly read; Collino package is explicitly lectures.",
+    "Other authorized books and course years not newly read.",
+    "No independent clinical review or full guideline comparison; indications differ by jurisdiction.",
+    "Italian availability and reimbursement not verified.",
+    "Bivalirudin peptide identity already present; no 2D structure or formula invented."
+  ],
+  "newIdentities": 0,
+  "newDrugSummaries": 2,
+  "expandedDrugSummaries": [
+    "dabigatran"
+  ],
+  "newPKProfiles": 0,
+  "newTargetProfiles": [
+    "F2"
+  ],
+  "expandedChapters": [
+    "anticoagulanti"
+  ],
+  "newCinema": [
+    "THROMBIN"
+  ],
+  "newNews": 0
+}

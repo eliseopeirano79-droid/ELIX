@@ -8,7 +8,7 @@ import {reviewedProfiles} from '../elix-pk-reviewed.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const read=f=>JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url)));
 const catalog=read('data/catalog.json'),ed=read('data/editorial.json'),pk=read('data/pk-reviewed.json');appendAllContentBatches(ed,pk);
-assert.equal(catalog.molecules.length,4226);assert.equal(ed.drugs.length,146);assert.equal(pk.profiles.length,92);
+assert.equal(catalog.molecules.length,4226);assert.equal(ed.drugs.length,148);assert.equal(pk.profiles.length,92);
 const flu=catalog.molecules.find(m=>m.id==='CHEMBL222645');
 assert.equal(flu.inchiKey,'UIOFUWFRIANQPC-JKIFEVAISA-N');assert.equal(flu.parent,flu.id);assert.equal(flu.formula,'C19H17ClFN3O5S');assert.equal(flu.provenance.curatedAddition,true);assert.equal(flu.provenance.maxPhaseReported,'3.0');
 assert.equal(catalog.molecules.filter(m=>m.inchiKey===flu.inchiKey).length,1);

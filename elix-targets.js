@@ -1,5 +1,23 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"F2":{
+  "id": "F2",
+  "name": "Trombina · fattore IIa",
+  "kind": "Serin-proteasi della coagulazione",
+  "tissue": "Plasma e superfici coinvolte nell’emostasi; enzima libero o associato al coagulo",
+  "signal": [
+    "Protrombina · II",
+    "Protrombinasi con Xa e Va",
+    "Trombina · IIa",
+    "Fibrinogeno → fibrina",
+    "Inibizione diretta distinta dalla fibrinolisi"
+  ],
+  "mechanism": "La trombina deriva dall’attivazione della protrombina. Il sito catalitico taglia substrati, fra cui il fibrinogeno; esositi distinti partecipano al riconoscimento. La rete include amplificazione, piastrine e regolazione anticoagulante.",
+  "insight": "Dabigatran, argatroban e bivalirudina agiscono senza mediazione dell’antitrombina. Bivalirudina interagisce anche con un esosito. Bloccare IIa non significa trasformare Xa né dissolvere la fibrina già presente.",
+  "chapter": "anticoagulanti",
+  "source": "./data/thrombin-direct-reading.json",
+  "reference": "Manuali e Collino II: intervalli delimitati; RCP EMA e UK consultati il03/12/2026"
+},
 "P2RY1": {
   "id": "P2RY1",
   "name": "P2Y₁ · recettore ADP e calcio",

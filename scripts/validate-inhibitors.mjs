@@ -7,7 +7,7 @@ import {appendAllContentBatches} from '../elix-batch-registry.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(read(f));
 const ed=json('data/editorial.json'),pk=json('data/pk-reviewed.json'),catalog=json('data/catalog.json');appendAllContentBatches(ed,pk);
-assert.deepEqual([catalog.molecules.length,ed.drugs.length,pk.profiles.length],[4226,146,92]);
+assert.deepEqual([catalog.molecules.length,ed.drugs.length,pk.profiles.length],[4226,148,92]);
 assert.deepEqual(batch.drugs.map(d=>d.chembl),['CHEMBL702','CHEMBL404','CHEMBL777']);assert.equal(batch.profiles.length,0);
 for(const d of batch.drugs){assert.equal(ed.drugs.filter(x=>x.chembl===d.chembl).length,1);assert.ok(catalog.molecules.some(x=>x.id===d.chembl));for(const ref of d.references)assert.ok(batch.sources.some(s=>s.id===ref.id));assert.ok(d.learningLinks.some(x=>x.target==='PBP_BACTERIAL'));}
 for(const d of batch.drugs.slice(1))assert.deepEqual(d.targets,[],'Inhibitors must not be presented as PBP ligands');
