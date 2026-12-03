@@ -1,5 +1,23 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
 export const ADDITIONAL_TARGETS = {
+"PTGS2":{
+  "id": "PTGS2",
+  "name": "COX-2 · prostaglandina-endoperossido sintasi 2",
+  "kind": "Enzima bifunzionale",
+  "tissue": "Tessuti infiammati e sedi fisiologiche, fra cui il rene; distribuzione e regolazione dipendono dal contesto",
+  "signal": [
+    "Acido arachidonico",
+    "Attività cicloossigenasica → PGG₂",
+    "Attività perossidasica → PGH₂",
+    "Enzimi terminali del tessuto",
+    "Prostanoidi e recettori distinti"
+  ],
+  "mechanism": "Ogni isoforma COX catalizza due passaggi successivi. PGH₂ è un intermedio comune; il prodotto finale e la risposta dipendono dagli enzimi terminali, dal tessuto e dai recettori. COX-2 può essere indotta, ma non è confinata alla patologia.",
+  "insight": "Celecoxib mostra preferenza per COX-2 nel contesto terapeutico. Ibuprofene e naprossene intervengono su entrambe le isoforme: il confronto è qualitativo e non dimostra equivalenza di potenza o sicurezza.",
+  "chapter": "fansi-cox",
+  "source": "./data/cox-prostanoids-reading.json",
+  "reference": "Katzung, Rang & Dale, Collino e Serpe: intervalli delimitati; documenti di prodotto UK consultati 03/12/2026"
+},
 "F2":{
   "id": "F2",
   "name": "Trombina · fattore IIa",

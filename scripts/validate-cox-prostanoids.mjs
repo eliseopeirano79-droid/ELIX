@@ -1,0 +1,17 @@
+import {ESSENTIAL_BATCH} from '../elix-essential-batch.js';
+import assert from 'node:assert/strict';import fs from 'node:fs';import{createHash}from'node:crypto';
+import{coxState}from'../elix-cox-cinema.js';import{COX_BATCH,expandCoxSummary}from'../elix-cox-batch.js';import{THEORY_COX as chapter}from'../elix-theory-cox.js';import{EXPANDED_CHAPTERS}from'../elix-expanded-chapters.js';import{ELIX_CHAPTERS}from'../elix-content.js';import{appendAllContentBatches}from'../elix-batch-registry.js';
+const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>JSON.parse(text(f));
+for(const mode of ['control','ibuprofene','naprossene','celecoxib'])for(let step=0;step<6;step++){const s=coxState(step,mode);assert.equal(s.cox1,step>=4&&['ibuprofene','naprossene'].includes(mode));assert.equal(s.cox2,step>=4&&mode!=='control');assert.equal(s.products,step>=3);if(step===5)assert.equal(s.outcome,'selectivity-not-organ-safety');}
+for(const args of [[-1],[6],[.5],[NaN],['2'],[2,'invalid']])assert.throws(()=>coxState(...args),RangeError);
+assert.deepEqual(chapter.sections.slice(10),EXPANDED_CHAPTERS.find(c=>c.id===chapter.id).sections);assert.equal(ELIX_CHAPTERS.find(c=>c.id===chapter.id),chapter);assert.equal(chapter.checks.length,6);for(const s of chapter.sections.slice(0,10))for(const id of s.refs)assert.ok(chapter.references.some(r=>r.id===id));
+const e=read('data/editorial.json'),p=read('data/pk-reviewed.json'),cat=read('data/catalog.json');const old=structuredClone(ESSENTIAL_BATCH.drugs.find(d=>d.id==='ibuprofene'));appendAllContentBatches(e,p);assert.equal(e.drugs.length,150);assert.equal(p.profiles.length,92);assert.equal(cat.molecules.length,4226);assert.equal(COX_BATCH.drugs.length,2);assert.equal(COX_BATCH.profiles.length,0);
+for(const id of ['CHEMBL521','CHEMBL154','CHEMBL118'])assert.equal(e.drugs.filter(d=>d.chembl===id).length,1);
+const dabi=e.drugs.find(d=>d.id==='ibuprofene');for(const k of Object.keys(old))if(!['references','learning','learningLinks','learningCinema','checkedAt','targets'].includes(k))assert.deepEqual(dabi[k],old[k]);assert.deepEqual(dabi.references.slice(0,old.references?.length||0),old.references||[]);const frozen=JSON.stringify(e);expandCoxSummary(e);assert.equal(JSON.stringify(e),frozen);
+const ledger=read('data/cox-prostanoids-reading.json');assert.equal(ledger.fullCorpusRead,false);assert.equal(ledger.clinicalValidation,false);assert.equal(ledger.sources.reduce((n,s)=>n+s.fullExtractedTextRead.length,0),13);assert.equal(ledger.newReadingPagesTotal,12);assert.equal(ledger.sources.reduce((n,s)=>n+s.visuallyCheckedPages.length,0),6);assert.deepEqual(ledger.deduplication.previousSelectedPages,{K:[743]});
+const review=read('data/cox-prostanoids-review.json');assert.equal(review.independentClinicalReview,false);for(const[f,h]of Object.entries(review.moduleHashes))assert.equal(createHash('sha256').update(text(f)).digest('hex'),h);for(const f of [...Object.keys(review.moduleHashes),'data/cox-prostanoids-reading.json','data/cox-prostanoids-review.json'])assert.ok(text('sw.js').includes('./'+f));
+console.log('COX_PASS: 24 contexts, 2 new summaries, ibuprofene preserved, 4 earlier sections preserved.');
+
+assert.ok(dabi.targets.includes('PTGS1')&&dabi.targets.includes('PTGS2'));assert.deepEqual(dabi.comparison,old.comparison);
+
+for(const id of ['ibuprofene','naprossene','celecoxib'])assert.ok(chapter.drugs.includes(id));
