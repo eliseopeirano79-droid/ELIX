@@ -21,7 +21,7 @@ assert.deepEqual(chapter.sections.slice(10),EXPANDED_CHAPTERS.find(c=>c.id===cha
 assert.equal(ELIX_CHAPTERS.find(c=>c.id===chapter.id),chapter);assert.equal(chapter.checks.length,6);
 for(const s of chapter.sections.slice(0,10))for(const id of s.refs)assert.ok(chapter.references.some(r=>r.id===id));
 const e=read('data/editorial.json'),p=read('data/pk-reviewed.json'),cat=read('data/catalog.json');appendAllContentBatches(e,p);
-assert.equal(e.drugs.length,143);assert.equal(p.profiles.length,92);assert.equal(cat.molecules.length,4226);
+assert.equal(e.drugs.length,144);assert.equal(p.profiles.length,92);assert.equal(cat.molecules.length,4226);
 for(const d of RENAL_LOOP_BATCH.drugs){assert.equal(e.drugs.filter(m=>m.chembl===d.chembl).length,1);assert.ok(cat.molecules.some(m=>m.id===d.chembl));assert.deepEqual(d.targets,['SLC12A1']);assert.equal(p.profiles.filter(m=>m.applicableMoleculeIds.includes(d.chembl)).length,0);}
 assert.equal(cat.molecules.find(m=>m.id==='CHEMBL1148').veterinary,true);
 const ledger=read('data/renal-loop-reading.json');assert.equal(ledger.fullCorpusRead,false);assert.equal(ledger.clinicalValidation,false);assert.equal(ledger.sources.reduce((n,s)=>n+s.fullExtractedTextRead.length,0),15);assert.equal(ledger.sources.reduce((n,s)=>n+s.figuresReviewed.length,0),6);

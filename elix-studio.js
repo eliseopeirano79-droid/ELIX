@@ -1,3 +1,4 @@
+import {renderGastricCinema} from './elix-gastric-cinema.js';
 import {renderRenalCinema} from './elix-renal-cinema.js';
 import {renderKatpCinema} from './elix-katp-cinema.js';
 import {renderIncretinCinema} from './elix-incretin-cinema.js';
@@ -41,6 +42,7 @@ export function createElixStudio({refresh}) {
     {name:"Risposta del tessuto",zone:"Effetto fisiologico"}
   ];
   const cinemaModels = {
+  "GASTRIC_ACID": {name:"Acidità gastrica · H₂ e pompa protonica",kind:"gastric"},
   "SLC12A1": {name:"NKCC2 · sale, acqua e diuretici",kind:"renal"},
   "KATP_BETA": {name:"KATP · potassio, calcio e insulina",kind:"katp"},
   "GLP1R": {name:"GLP-1 · glucosio e secrezione",kind:"incretin"},
@@ -238,6 +240,7 @@ export function createElixStudio({refresh}) {
   ];
   function cinema() {
     const model=cinemaModels[state.cinemaTarget],step=state.cinemaStep;
+    if(model.kind==='gastric')return renderGastricCinema(cinemaModels);
     if(model.kind==='renal')return renderRenalCinema(cinemaModels);
     if(model.kind==='katp')return renderKatpCinema(cinemaModels);
     if(model.kind==='incretin')return renderIncretinCinema(cinemaModels);
