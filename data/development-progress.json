@@ -1,8 +1,8 @@
 {
   "batch": "gaba-hypnotics",
-  "status": "local_verified_publication_pending",
+  "status": "candidate_ci_pending",
   "startedAt": "2026-12-04T00:25:58.859Z",
-  "updatedAt": "2026-12-04T00:50:10.287647+00:00",
+  "updatedAt": "2026-12-04T00:58:09.836652+00:00",
   "baseCommit": "b248b6a63b301393324a4e42aba371ed2cd8899c",
   "lastVerifiedRelease": "0.171.0",
   "published": false,
@@ -324,7 +324,7 @@
     "Verify online assets, browser, historical paths and real public update",
     "Only then update publication receipt"
   ],
-  "nextAction": "Publish this verified candidate and complete online gates; do not start another batch.",
+  "nextAction": "Wait for exact candidate CI, merge, then verify main CI, deployment and online checks.",
   "publicationReceiptUnchanged": "outputs/ELIX-latest-verification.json",
   "branch": "codex/gaba-hypnotics",
   "candidateVersion": "0.172.0",
@@ -362,6 +362,30 @@
     "branding": true,
     "localUpdate": true,
     "visual": true,
-    "npmTest": true
-  }
+    "npmTest": true,
+    "nmjRegression": true
+  },
+  "candidateCommit": "2c22b687df800e7eb98aaaf5ce30b3729095727e",
+  "pullRequest": 169,
+  "pullRequestURL": "https://github.com/eliseopeirano79-droid/ELIX/pull/169",
+  "candidateCI": {
+    "event": "workflow_dispatch",
+    "runIds": [
+      47239117633,
+      47239121503
+    ],
+    "status": "queued",
+    "reason": "No pull_request runs appeared after PR creation; explicitly dispatched existing workflows on the exact candidate branch."
+  },
+  "ciHistory": [
+    {
+      "commit": "2c22b687df800e7eb98aaaf5ce30b3729095727e",
+      "codeValidation": 47239117633,
+      "audit": 47239121503,
+      "codeConclusion": "success",
+      "auditConclusion": "failure",
+      "cause": "NMJ pause test detected newly shared animation-name state; the stable-pause CSS is now scoped to elix-neuro-lab, preserving NMJ behavior.",
+      "fix": "Scoped CSS; final local GABA, NMDA, NMJ and npm checks passed."
+    }
+  ]
 }
