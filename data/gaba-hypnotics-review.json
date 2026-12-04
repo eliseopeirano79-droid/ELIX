@@ -1,0 +1,22 @@
+{
+  "batch": "gaba-hypnotics",
+  "version": "0.172.0",
+  "reviewedAt": "2026-12-04",
+  "reviewStatus": "editorial_review_scoped_not_independent_clinical_validation",
+  "newIdentities": 0,
+  "newSummaries": 1,
+  "newPKProfiles": 1,
+  "expandedChapters": 1,
+  "newLabs": 0,
+  "expandedLabs": 1,
+  "newNews": 0,
+  "moduleHashes": {
+    "elix-gaba-batch.js": "87782e9647c39958bad95a4b89c3ba80d5f1a753548c7bf0c29ca3e3d9bb1f99",
+    "elix-theory-gaba.js": "2b69279ca099e300f2789279abe850169dbeed6a10d2c5b23e3b6d9f18b6479a",
+    "elix-neuro-visuals.js": "a6988edd271b46eff580981ece703d99a61bc27985c348214573bba0332b0e56",
+    "elix-neuro.css": "fedcdaede1252bd48d9802d451ccc5dc2591917eeb9a9d291debcf927e92ed8e"
+  },
+  "clinicalSources": "Selected current official sections; jurisdiction/product limits retained.",
+  "figureReview": "14 rendered pages including cover; duplicate figures recognized.",
+  "publicationStatus": "candidate_unpublished"
+}
