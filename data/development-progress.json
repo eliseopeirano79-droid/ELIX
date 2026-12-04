@@ -1,28 +1,15 @@
 {
-  "batch": "immune-checkpoints",
-  "status": "candidate_ready_ci_pending",
-  "startedAt": "2026-12-03T22:49:57Z",
-  "updatedAt": "2026-12-03T23:12:51.991352+00:00",
-  "baseCommit": "d270757e74dea91a8985a96ed7d13685b9eaf983",
-  "lastVerifiedRelease": "0.170.0",
+  "batch": "gaba-hypnotics",
+  "status": "candidate_ci_pending",
+  "startedAt": "2026-12-04T00:25:58.859Z",
+  "updatedAt": "2026-12-04T00:58:09.836652+00:00",
+  "baseCommit": "b248b6a63b301393324a4e42aba371ed2cd8899c",
+  "lastVerifiedRelease": "0.171.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "Two checkpoint summaries, expanded immune-oncology chapter and original target/antigen comparison.",
+  "scope": "New zolpidem summary on existing identity, one UK oral PK context, expanded GABA chapter, extension of existing GABAA laboratory. No new laboratory or identity.",
   "countsBefore": {
-    "identities": 4226,
-    "summaries": 165,
-    "pkContexts": 92,
-    "pkFields": 552,
-    "targets": 55,
-    "chapters": 68,
-    "extendedChapters": 42,
-    "briefChapters": 26,
-    "cinemaScenarios": 19,
-    "news": 15,
-    "labelWithoutEditorial": 81
-  },
-  "counts": {
     "identities": 4226,
     "summaries": 167,
     "pkContexts": 92,
@@ -37,27 +24,18 @@
   },
   "plannedDelta": {
     "newIdentities": 0,
-    "newDrugSummaries": 2,
+    "newDrugSummaries": 1,
     "expandedDrugSummaries": 0,
-    "newPKProfiles": 0,
+    "newPKProfiles": 1,
     "newTargetProfiles": 0,
     "expandedChapters": 1,
-    "newLabs": 1,
-    "newNews": 0
-  },
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 2,
-    "expandedDrugSummaries": 0,
-    "newPKProfiles": 0,
-    "newTargetProfiles": 0,
-    "expandedChapters": 1,
-    "newLabs": 1,
+    "newLabs": 0,
+    "expandedLabs": 1,
     "newNews": 0
   },
   "reading": {
-    "batch": "immune-checkpoints",
-    "checkedAt": "2026-12-03",
+    "batch": "gaba-hypnotics",
+    "checkedAt": "2026-12-04",
     "fullCorpusRead": false,
     "clinicalValidation": false,
     "independentClinicalReview": false,
@@ -67,27 +45,22 @@
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "pdfPages": 1579,
         "inventory": true,
-        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [
-          1118,
-          1119,
-          1120,
-          1125,
-          1126,
-          1127,
-          1142,
-          1143,
-          1144
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449
         ],
         "visuallyCheckedPages": [
-          1126,
-          1143
+          444,
+          445
         ],
-        "previouslyRecordedPages": [
-          1142,
-          1143,
-          1144
-        ],
+        "previouslyRecordedPages": [],
+        "orientationTextRead": [],
         "status": "bounded_text_and_selected_figures_reviewed"
       },
       {
@@ -95,21 +68,33 @@
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "pdfPages": 1102,
         "inventory": true,
-        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [
-          125,
-          126,
-          127,
-          131,
-          134,
-          1037,
-          1038
+          825,
+          826,
+          827,
+          828,
+          829,
+          830,
+          831,
+          832,
+          833,
+          834,
+          835
         ],
         "visuallyCheckedPages": [
-          126,
-          127
+          826,
+          828,
+          830,
+          835
         ],
-        "previouslyRecordedPages": [],
+        "previouslyRecordedPages": [
+          826,
+          827,
+          828,
+          829
+        ],
+        "orientationTextRead": [],
         "status": "bounded_text_and_selected_figures_reviewed"
       },
       {
@@ -117,177 +102,290 @@
         "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
         "pdfPages": 935,
         "inventory": true,
-        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "status": "inventory_and_keyword_search_only"
+        "orientationTextRead": [
+          1,
+          120
+        ],
+        "status": "inventory_or_orientation_only"
       },
       {
         "id": "S1",
         "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
         "pdfPages": 567,
         "inventory": true,
-        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
-        "fullExtractedTextRead": [],
-        "visuallyCheckedPages": [],
+        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
+        "fullExtractedTextRead": [
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          444,
+          445,
+          446,
+          456,
+          457,
+          458,
+          459,
+          460
+        ],
+        "visuallyCheckedPages": [
+          1,
+          428,
+          430,
+          432,
+          433,
+          458,
+          459,
+          460
+        ],
         "previouslyRecordedPages": [],
-        "status": "inventory_and_keyword_search_only"
+        "orientationTextRead": [],
+        "status": "bounded_text_and_selected_figures_reviewed"
       },
       {
         "id": "C2",
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
         "pdfPages": 560,
         "inventory": true,
-        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
+        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "status": "inventory_and_keyword_search_only"
+        "orientationTextRead": [],
+        "status": "inventory_or_orientation_only"
       },
       {
         "id": "FII",
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "pdfPages": 328,
         "inventory": true,
-        "automaticExtraction": "Indice automatico preesistente riusato; estrazione per pagina dei soli intervalli selezionati.",
-        "fullExtractedTextRead": [
-          2,
-          19,
-          20,
-          142,
-          158,
-          159,
-          160,
-          168,
-          175,
-          176,
-          177,
-          178,
-          179
-        ],
-        "visuallyCheckedPages": [
-          2,
-          19,
-          168,
-          177,
-          179
-        ],
+        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
+        "fullExtractedTextRead": [],
+        "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "status": "bounded_text_and_selected_figures_reviewed"
-      }
-    ],
-    "sourceMetadata": [
-      {
-        "id": "K-IC",
-        "title": "Katzung · IX italiana2014 / XII originale2012",
-        "detail": "PDF1118–1120,1125–1127,1142–1144; stampate1098–1100,1105–1107,1122–1124. Ultime3 pagine già registrate, riesaminate.",
-        "url": "./data/immune-checkpoints-reading.json"
-      },
-      {
-        "id": "R-IC",
-        "title": "Rang & Dale · VIII italiana2016 / originale2015",
-        "detail": "PDF125–127,131,134,1037–1038. Pagine stampate non identificate; conflitto PD-1/Fas corretto.",
-        "url": "./data/immune-checkpoints-reading.json"
-      },
-      {
-        "id": "F-IC",
-        "title": "Loredana Serpe · Farmacologia II · 2025–26",
-        "detail": "Lez.1 del27/10/2025:PDF2,19–20; lez.9 del17/11:PDF142,158–160; lez.10 del18/11:PDF168,175–179. Brani dell’anno precedente distinti.",
-        "url": "./data/immune-checkpoints-reading.json"
+        "orientationTextRead": [],
+        "status": "inventory_or_orientation_only"
       }
     ],
     "deduplication": {
-      "manifestsChecked": 227,
-      "method": "SHA256 esatto e array numerici di lettura/figure; non deduplicazione semantica universale",
-      "textPagesReviewed": 29,
-      "previouslyRecorded": 3,
-      "newlyRecordedWithinMatchedLedgers": 26,
-      "visualPagesReviewed": 9
+      "selected": {
+        "K": [
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449
+        ],
+        "R": [
+          825,
+          826,
+          827,
+          828,
+          829,
+          830,
+          831,
+          832,
+          833,
+          834,
+          835
+        ],
+        "S1": [
+          427,
+          428,
+          429,
+          430,
+          431,
+          432,
+          433,
+          444,
+          445,
+          446,
+          456,
+          457,
+          458,
+          459,
+          460
+        ]
+      },
+      "manifestsChecked": 309,
+      "scope": "Exact file SHA256 and numeric page arrays in309 structured manifests; not universal semantic deduplication.",
+      "textPagesReviewed": 33,
+      "previouslyRecorded": 4,
+      "newlyRecordedWithinMatchedLedgers": 29,
+      "visualPageChecks": 14,
+      "duplicateFiguresRecognized": [
+        {
+          "pages": [
+            "R830",
+            "S1-433"
+          ],
+          "figure": "diazepam/nordazepam concentration curves"
+        },
+        {
+          "pages": [
+            "R835",
+            "S1-459"
+          ],
+          "figure": "sleep score after treatment and withdrawal"
+        }
+      ],
+      "identityDeduplication": {
+        "parent": "CHEMBL911",
+        "salt": "CHEMBL3989820",
+        "sharedParent": "CHEMBL911",
+        "atc": "N05CF02",
+        "existingSummary": false,
+        "plannedSummary": "zolpidem",
+        "newIdentities": 0,
+        "profileScope": "Zentiva UK5mg conventional oral tablet; no extension to CR, sublingual or spray products."
+      }
     },
     "conflicts": [
       {
-        "source": "K PDF1118/1126",
-        "finding": "Ipilimumab definito umanizzato",
-        "resolution": "EMA: anticorpo umano IgG1, distinto da umanizzato."
+        "source": "K444–445 / R828",
+        "finding": "Exclusive α1 action generalized to Z-drugs; table includes α4/α6 among classical benzodiazepine-sensitive subunits.",
+        "resolution": "Zolpidem preference, not exclusivity; no extension to every Z-drug. Classical subtype explanation follows surrounding text and current Ambien12.1–12.2."
       },
       {
-        "source": "R PDF125/127",
-        "finding": "PD-1 incluso fra recettori della morte con dominio di morte",
-        "resolution": "Corretto: recettore coinibitorio, distinto da Fas/TNFR; EMA5.1 e abstract Hui2017."
+        "source": "S1-458/460",
+        "finding": "Short action presented as avoiding residual impairment; zolpidem said to have no hangover or rebound.",
+        "resolution": "Current labels and FDA warnings contradict the absolute assurances. Corrected; no general safety ranking."
       },
       {
-        "source": "FII PDF19–20",
-        "finding": "CD154 indicato nell’interazione CTLA-4 e nivolumab attribuito al ripristino via CTLA-4",
-        "resolution": "CD80/CD86 per CTLA-4; ipilimumab anti-CTLA-4, nivolumab anti-PD-1. Figura PDF19 e Katzung confermano coppie distinte."
+        "source": "S1-431/432",
+        "finding": "Broad CYP statement versus conjugation diagram.",
+        "resolution": "Distinguish oxidative pathways from lorazepam conjugation; retain existing product-specific summaries."
       },
       {
-        "source": "FII PDF177–179",
-        "finding": "Indicazioni, premedicazioni e biomarcatori generalizzati; tumor molecular burden",
-        "resolution": "TMB mutational; nessun trasferimento automatico di indicazioni, dosi o premedicazioni. Hodgkin non attribuito a ipilimumab; nessuna indicazione pan-tumorale dedotta."
+        "source": "S1-445/446; R831/832",
+        "finding": "Dependence reduced to down-regulation or overly reassuring class claims; fixed withdrawal timetable.",
+        "resolution": "Separate tolerance, physical dependence and addiction. FDA2020: risk even as prescribed, individualized taper, respiratory interactions; no timetable imported."
       },
       {
-        "source": "FII PDF176/160 e K PDF1142–44, R PDF126–127",
-        "finding": "Ulteriori errori o generalizzazioni fuori dal lotto: BCG chiamato micoplasma; bevacizumab associato al recettore; HER2 con ligando naturale; diagramma Fas/TNF e caspasi",
-        "resolution": "Non importati nella sintesi; revisione di quei temi fuori perimetro."
+        "source": "R826",
+        "finding": "GABA produces depolarization in shown experiment.",
+        "resolution": "Caption: chloride-loaded cultured mouse neurons at−90mV. Do not equate trace direction with universal adult physiology; distinguish shunting."
+      },
+      {
+        "source": "R830/S1-433 and R835/S1-459",
+        "finding": "Same historical figures reappear in slides.",
+        "resolution": "Recognized as reused evidence; not independent studies, not copied.32-week observation includes24-week active treatment; no long-term prescribing endorsement."
+      },
+      {
+        "source": "S1-460; R833/834; C1-120",
+        "finding": "Other hypnotics, buspirone, orexin drugs and neurosteroids outside bounded scope; outdated statements.",
+        "resolution": "Not integrated or claimed reconciled. C1-120 orientation only; no new summary or course-level completion."
       }
     ],
     "limitations": [
-      "Nessun libro o corso intero dichiarato letto.",
-      "Slide Collino I/II e Serpe I: inventario e ricerca automatica soltanto; nessuna nuova lettura completa. D’Avolio non riconciliato in questo intervallo.",
-      "FII: brani attribuiti all’anno precedente a PDF177/179 non riclassificati come nuova lezione; figure importate nelle sbobine non considerate slide originali autonome.",
-      "Tabella FII158 non controllata visivamente, segnalata illeggibile dalla sbobina; esclusa.",
-      "Rang: pagine PDF, non pagine stampate.",
-      "Fonti cliniche consultate per sezioni; nessuna revisione integrale delle linee guida o verifica di disponibilità italiana.",
-      "Solo elaborazioni originali pubblicate; PDF, estratti e figure restano privati."
+      "33 selected extracted page texts read;4 previously recorded pages reread.14 visual page checks include the Serpe cover.",
+      "Year2025–26 from slide filename, lecturer Loredana Serpe verified on cover; no dated lesson inferred.",
+      "C1 page120 orientation only; C2 and FII inventory/keyword searches only. No new D’Avolio reading.",
+      "NICE TA922 section3.2 read from official indexed content; direct HTML/PDF unavailable. Labels reviewed by selected sections, not in full.",
+      "One product context, not a check of Italian availability or reimbursement.",
+      "Original synthesis and vector diagrams only; no PDF, extraction or source figure published."
     ],
     "newIdentities": [],
     "newSummaries": [
-      "ipilimumab",
-      "nivolumab"
+      "zolpidem"
     ],
-    "newPKProfiles": [],
+    "newPKProfiles": [
+      "zolpidem-tablets-uk"
+    ],
     "newTargetProfiles": [],
     "expandedChapters": [
-      "oncologia-immunoterapia"
+      "benzodiazepine"
     ],
-    "newLabs": [
-      "immune-checkpoints"
+    "newLabs": [],
+    "expandedLabs": [
+      "GABAA"
     ],
     "newsDelta": 0,
-    "nextInterval": "Completare verifiche dati, percorsi, grafica, offline e aggiornamento; nessun nuovo lotto prima della consegna di questo."
+    "nextInterval": "Finish this batch’s publication checks before another source interval."
   },
   "weeklyNews": {
     "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
     "count": 15,
-    "newNews": 0,
-    "backlog": "Existing candidates need reconciliation; none republished or assumed new."
-  },
-  "branch": "codex/immune-checkpoints",
-  "candidateVersion": "0.171.0",
-  "readingManifest": "data/immune-checkpoints-reading.json",
-  "reviewManifest": "data/immune-checkpoints-review.json",
-  "validation": {
-    "preservation": true,
-    "localUpgrade": true,
-    "dataPassed": true,
-    "localBrowser": true,
-    "sourceOriginalsUnchanged": true,
-    "visualInspection": true
+    "newNews": 0
   },
   "remaining": [
-    "Candidate and main CI on exact commits",
-    "Completed deployment, online assets/browser/visual checks",
-    "Real public upgrade and safe legacy paths"
+    "Commit candidate and verify exact candidate CI",
+    "Merge and verify exact main CI and completed deploy",
+    "Verify online assets, browser, historical paths and real public update",
+    "Only then update publication receipt"
   ],
-  "nextAction": "Complete this batch; do not start another.",
-  "verificationDetails": {
-    "browser": "480 states,16 drug configurations; search, navigation, keyboard, reduced motion, real animation, lifecycle and offline passed.",
-    "preservation": "165 previous summaries,67 other chapters,92 PK contexts, catalog, target structures and15 news conserved.",
-    "reading": "29 selected extracted page texts reviewed,3 reread,26 newly recorded within matched ledgers;9 visual page checks.",
-    "upgrade": "Local170→171 passed on canonical and legacy entries. Real public170 baseline loaded and waiting for deployment.",
-    "visual": "8 representative images inspected; identity header captures remain for online review.",
-    "issues": "Antibody orientation corrected so the Fab arm reaches the receptor; complete browser rerun passed. Aggregate count assertions updated; previous microtubule route moved to home archive."
-  }
+  "nextAction": "Wait for exact candidate CI, merge, then verify main CI, deployment and online checks.",
+  "publicationReceiptUnchanged": "outputs/ELIX-latest-verification.json",
+  "branch": "codex/gaba-hypnotics",
+  "candidateVersion": "0.172.0",
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 0,
+    "newPKProfiles": 1,
+    "newTargetProfiles": 0,
+    "expandedChapters": 1,
+    "newLabs": 0,
+    "expandedLabs": 1,
+    "newNews": 0
+  },
+  "readingManifest": "data/gaba-hypnotics-reading.json",
+  "reviewManifest": "data/gaba-hypnotics-review.json",
+  "counts": {
+    "identities": 4226,
+    "summaries": 168,
+    "pkContexts": 93,
+    "pkFields": 558,
+    "targets": 55,
+    "chapters": 68,
+    "extendedChapters": 44,
+    "briefChapters": 24,
+    "cinemaScenarios": 19,
+    "news": 15,
+    "labelWithoutEditorial": 80
+  },
+  "localChecks": {
+    "browser": true,
+    "neuroRegression": true,
+    "preservation": true,
+    "sourcesUnchanged": true,
+    "branding": true,
+    "localUpdate": true,
+    "visual": true,
+    "npmTest": true,
+    "nmjRegression": true
+  },
+  "candidateCommit": "2c22b687df800e7eb98aaaf5ce30b3729095727e",
+  "pullRequest": 169,
+  "pullRequestURL": "https://github.com/eliseopeirano79-droid/ELIX/pull/169",
+  "candidateCI": {
+    "event": "workflow_dispatch",
+    "runIds": [
+      47239117633,
+      47239121503
+    ],
+    "status": "queued",
+    "reason": "No pull_request runs appeared after PR creation; explicitly dispatched existing workflows on the exact candidate branch."
+  },
+  "ciHistory": [
+    {
+      "commit": "2c22b687df800e7eb98aaaf5ce30b3729095727e",
+      "codeValidation": 47239117633,
+      "audit": 47239121503,
+      "codeConclusion": "success",
+      "auditConclusion": "failure",
+      "cause": "NMJ pause test detected newly shared animation-name state; the stable-pause CSS is now scoped to elix-neuro-lab, preserving NMJ behavior.",
+      "fix": "Scoped CSS; final local GABA, NMDA, NMJ and npm checks passed."
+    }
+  ]
 }

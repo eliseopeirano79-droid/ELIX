@@ -8,9 +8,9 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   const slow=await browser.newContext({serviceWorkers:'block',reducedMotion:'reduce'}),slowPage=await slow.newPage();slowPage.on('pageerror',e=>errors.push(e.message));
   let releaseCatalog;const gate=new Promise(r=>releaseCatalog=r);
   await slowPage.route('**/data/catalog.json',async route=>{const response=await route.fetch();await gate;await route.fulfill({response});});
-  await slowPage.goto(base+'#/receptors/GABAA');await slowPage.waitForSelector('.nl-lab');await slowPage.locator('[data-nl-preset="2"]').click();await slowPage.locator('[data-nl-motion]').click();
-  const catalogReady=slowPage.waitForResponse(r=>r.url().endsWith('/data/verified/index.json'));releaseCatalog();await(await catalogReady).finished();await slowPage.waitForLoadState('networkidle');assert.equal(await slowPage.locator('elix-neuro-lab').getAttribute('data-state'),'potentiated');assert.equal(await slowPage.locator('[data-nl-motion]').getAttribute('aria-pressed'),'true');
-  assert.equal(await slowPage.locator('[data-nl-motion]').evaluate(e=>document.activeElement===e),true,'Focus survives delayed catalog refresh');
+  await slowPage.goto(base+'#/receptors/GABAA');await slowPage.waitForSelector('.nl-lab');await slowPage.locator('[data-nl-preset="2"]').click();assert.ok(await slowPage.locator('[data-nl-motion]').isDisabled());
+  const catalogReady=slowPage.waitForResponse(r=>r.url().endsWith('/data/verified/index.json'));releaseCatalog();await(await catalogReady).finished();await slowPage.waitForLoadState('networkidle');assert.equal(await slowPage.locator('elix-neuro-lab').getAttribute('data-state'),'potentiated');assert.equal(await slowPage.locator('[data-nl-motion]').getAttribute('aria-pressed'),'false');
+  assert.equal(await slowPage.locator('[data-nl-preset="2"]').evaluate(e=>document.activeElement===e),true,'Focus survives delayed catalog refresh');
   await slowPage.locator('[data-act="theme"]').click();assert.equal(await slowPage.locator('elix-neuro-lab').getAttribute('data-state'),'potentiated');await slow.close();
   const context=await browser.newContext({serviceWorkers:'block',reducedMotion:'reduce'}),page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',r=>r.request().url().startsWith(new URL(base).origin)?r.continue():r.abort());
@@ -37,7 +37,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
     await lab.locator('[data-nl-toggle="coagonist"]').click();await lab.locator('[data-nl-toggle="depolarized"]').click();assert.equal(await lab.getAttribute('data-state'),'magnesium');
     await lab.locator('[data-nl-toggle="depolarized"]').click();
    }
-   await lab.locator('[data-nl-motion]').click();assert.equal(await lab.locator('[data-nl-motion]').getAttribute('aria-pressed'),'true');assert.equal(await lab.locator('.nl-ion').first().evaluate(e=>getComputedStyle(e).animationName),'none','Reduced motion respected');
+   assert.ok(await lab.locator('[data-nl-motion]').isDisabled());assert.equal(await lab.locator('[data-nl-motion]').getAttribute('aria-pressed'),'false');assert.equal(await lab.locator('.nl-ion').first().evaluate(e=>getComputedStyle(e).animationName),'none','Reduced motion respected');
    for(const selector of ['.nl-presets','.nl-controls','.nl-transport'])assert.ok(await lab.locator(selector).evaluate(e=>{const r=e.getBoundingClientRect(),p=e.closest('.nl-lab').getBoundingClientRect();return Math.abs((r.left+r.right-p.left-p.right)/2)<2}),selector+' centered');
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`Page overflow ${width}/${theme}/${id}`);
    for(const b of await lab.locator('button').all())assert.ok(await b.evaluate(e=>e.scrollWidth<=e.clientWidth+1),`Button label overflow ${width}/${theme}/${id}: ${await b.innerText()}`);
@@ -46,7 +46,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    await lab.locator('[data-nl-reset]').click();assert.equal(await lab.getAttribute('data-state'),'closed');assert.equal(await lab.locator('[data-nl-motion]').getAttribute('aria-pressed'),'false');
    matrix.push({width,theme,id});
   }
-  await page.emulateMedia({reducedMotion:'no-preference'});await page.locator('[data-nl-preset="2"]').click();await page.locator('[data-nl-motion]').click();assert.equal(await page.locator('.nl-ion').first().evaluate(e=>getComputedStyle(e).animationName),'nl-stream');await page.locator('[data-nl-motion]').click();assert.equal(await page.locator('.nl-ion').first().evaluate(e=>getComputedStyle(e).animationName),'none');
+  await page.emulateMedia({reducedMotion:'no-preference'});await page.locator('[data-nl-preset="2"]').click();await page.locator('[data-nl-motion]').click();assert.equal(await page.locator('.nl-ion').first().evaluate(e=>getComputedStyle(e).animationName),'nl-stream');await page.locator('[data-nl-motion]').click();assert.equal(await page.locator('.nl-ion').first().evaluate(e=>getComputedStyle(e).animationPlayState),'paused');
   await page.goto(base+'#/receptors');await page.waitForSelector('.nl-gallery');await page.locator('#rx-search').fill('GABA-A');assert.deepEqual((await page.locator('#rx-results .rx-result').evaluateAll(es=>es.map(e=>e.getAttribute('href')))).sort(),['#/receptors/GABAA','#/receptors/SV2A']);await page.locator('#rx-results .rx-result[href="#/receptors/GABAA"]').click();await page.waitForSelector('elix-neuro-lab[target="GABAA"]');
   for(const [drug,id,target] of [['diazepam','CHEMBL12','GABAA'],['lorazepam','CHEMBL580','GABAA'],['midazolam','CHEMBL655','GABAA'],['ketamina','CHEMBL742','NMDAR'],['flumazenil','CHEMBL407','GABAA'],['memantina','CHEMBL807','NMDAR']]){
    await page.goto(base+'#/receptors/'+target);await page.waitForSelector('.nl-lab');await page.locator(`.rx-drugs a[href="#/drug/${drug}"]`).click();await page.waitForSelector('[data-ev-section]');assert.match(await page.locator('.content h1').innerText(),new RegExp(drug,'i'));
