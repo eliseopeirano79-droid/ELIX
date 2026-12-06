@@ -1,0 +1,204 @@
+{
+  "batch": "renal-excretion",
+  "checkedAt": "2026-12-06",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "independentClinicalReview": false,
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "fullExtractedTextRead": [
+        74,
+        755,
+        756
+      ],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "status": "bounded_reading"
+    },
+    {
+      "id": "R",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "fullExtractedTextRead": [
+        199,
+        200,
+        201
+      ],
+      "visuallyCheckedPages": [
+        200
+      ],
+      "previouslyRecordedPages": [
+        199
+      ],
+      "status": "bounded_reading"
+    },
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPages": 935,
+      "fullExtractedTextRead": [
+        337
+      ],
+      "visuallyCheckedPages": [
+        337
+      ],
+      "previouslyRecordedPages": [],
+      "status": "bounded_reading"
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "pdfPages": 567,
+      "fullExtractedTextRead": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        245
+      ],
+      "visuallyCheckedPages": [
+        77,
+        78,
+        79,
+        80
+      ],
+      "previouslyRecordedPages": [
+        245
+      ],
+      "status": "bounded_reading"
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "status": "index_orientation_only"
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "status": "index_orientation_only"
+    }
+  ],
+  "deduplication": {
+    "manifestsChecked": 189,
+    "method": "Exact source hash plus named numeric reading arrays; no universal semantic deduplication",
+    "textPages": 14,
+    "previouslyRecorded": 2,
+    "notFoundInMatchedLedgers": 12,
+    "visualPageChecks": 6
+  },
+  "reusedReadingRecords": [
+    "renal-loop",
+    "penicillins-comparison",
+    "theory-metabolismo-trasportatori"
+  ],
+  "officialSources": [
+    {
+      "id": "renal-probenecid-us",
+      "product": "Probenecid 500 mg · Rising / RemedyRepack · USA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65b4888c-d49a-433f-9bfd-17880ae40069",
+      "section": "Clinical Pharmacology; Indications; Contraindications; Warnings; Precautions e Adverse Reactions; confronto selettivo Dosage",
+      "sourceVersion": "DailyMed aggiornato 06/11/2026; etichetta riconfezionata, non data di nuova autorizzazione",
+      "jurisdiction": "USA",
+      "checkedAt": "2026-12-06",
+      "language": "en"
+    },
+    {
+      "id": "renal-acr-gout",
+      "product": "ACR · gotta · linea guida 2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/",
+      "section": "Scelta ULT, CKD e uricosurici; raccomandazioni selezionate",
+      "sourceVersion": "2020; tuttora elencata dalla pagina ACR consultata il 06/12/2026",
+      "jurisdiction": "USA · linea guida",
+      "checkedAt": "2026-12-06",
+      "language": "en"
+    },
+    {
+      "id": "renal-fda-transport",
+      "product": "FDA · esempi di interazioni con trasportatori",
+      "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+      "section": "Riga probenecid: OAT1/OAT3",
+      "sourceVersion": "Pagina consultata il 06/12/2026; elenco di esempi, non monografia clinica",
+      "jurisdiction": "USA",
+      "checkedAt": "2026-12-06",
+      "language": "en"
+    },
+    {
+      "id": "renal-kdigo-2024",
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf",
+      "section": "Table5;4.1.2,4.2.1–4.2.5",
+      "checkedAt": "2026-12-06"
+    },
+    {
+      "id": "acr-current-index",
+      "url": "https://rheumatology.org/gout-guideline",
+      "section": "2020GoutGuideline; status final",
+      "checkedAt": "2026-12-06"
+    }
+  ],
+  "newIdentities": [],
+  "newSummaries": [
+    "probenecid"
+  ],
+  "newPKProfiles": [],
+  "expandedChapters": [
+    "clearance-biliare-renale"
+  ],
+  "newLabs": [
+    "renal-excretion"
+  ],
+  "newsDelta": 0,
+  "conflicts": [
+    {
+      "source": "Serpe PDF79",
+      "finding": "CL belowGFR is presented as proof of reabsorption without reiterating free-fraction assumptions.",
+      "resolution": "Explicit fu×GFR reference; low CL alone does not establish reabsorption."
+    },
+    {
+      "source": "Katzung756 / USA label / ACR2020",
+      "finding": "Alkalinization and timing of ULT differ between historical text, label and guideline.",
+      "resolution": "No practical regimen copied; show conditional ACR recommendation against routine alkalinization and very low evidence."
+    },
+    {
+      "source": "Probenecid USA label",
+      "finding": "Updated2026 packaging retains gonorrhea regimens referencingCDC1985.",
+      "resolution": "Excluded from therapeutic recommendations; date of webpage is not currency of every embedded regimen."
+    },
+    {
+      "source": "Rang200 and Collino337",
+      "finding": "Simplified transport and protein-binding schematics can be read as a single protein or albumin complex crossing.",
+      "resolution": "Net pathways and sequential membranes distinguished; only free molecule transported."
+    },
+    {
+      "source": "Katzung755",
+      "finding": "Historical colchicine dosing and broad claims outside current scope.",
+      "resolution": "No imported doses or independent clinical validation."
+    },
+    {
+      "source": "KDIGO2027 search result",
+      "finding": "Index mentions focused update under revision; direct page fetch unavailable.",
+      "resolution": "No finalized2027recommendation assumed;2024selectedexecutivesummaryused."
+    }
+  ],
+  "limitations": [
+    "14 selected extracted texts read, including3slides with little text; figures checked separately on6pages.",
+    "2pagesalreadyrecorded;12notfoundinnumerichashmatchedledgers,notuniversalnovelty.",
+    "No whole book/course/lecture read. CollinoII and FII automatic-index orientation only; FII14/69/234 snippets not full readings.",
+    "No new D’Avolio reading; prior penicillin and transporter records reused without recounting.",
+    "Rang201 continues into a table not reviewed here; no table-based new claims.",
+    "No product-specific PKprofile inferred from historical textbook values.",
+    "USA indications do not verify Italian availability or reimbursement. Selected official sections only; no independent clinical review."
+  ]
+}
