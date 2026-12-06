@@ -1,0 +1,194 @@
+{
+  "batch": "prodrug-pathways",
+  "checkedAt": "2026-12-04",
+  "fullCorpusRead": false,
+  "clinicalValidation": false,
+  "independentClinicalReview": false,
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "fullExtractedTextRead": [
+        30,
+        70,
+        78,
+        79,
+        227
+      ],
+      "visuallyCheckedPages": [
+        70,
+        79,
+        227
+      ],
+      "previouslyRecordedPages": [
+        79,
+        227
+      ],
+      "orientationPartialPages": [],
+      "status": "bounded_reading_and_selected_figures"
+    },
+    {
+      "id": "R",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "fullExtractedTextRead": [
+        187,
+        195,
+        198
+      ],
+      "visuallyCheckedPages": [
+        187,
+        195
+      ],
+      "previouslyRecordedPages": [
+        198
+      ],
+      "orientationPartialPages": [],
+      "status": "bounded_reading_and_selected_figures"
+    },
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPages": 935,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "orientationPartialPages": [],
+      "status": "inventory_or_partial_orientation_only"
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "pdfPages": 567,
+      "fullExtractedTextRead": [
+        64,
+        65,
+        66
+      ],
+      "visuallyCheckedPages": [
+        64,
+        65,
+        66
+      ],
+      "previouslyRecordedPages": [],
+      "orientationPartialPages": [],
+      "status": "bounded_reading_and_selected_figures"
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "orientationPartialPages": [],
+      "status": "inventory_or_partial_orientation_only"
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "orientationPartialPages": [
+        121,
+        125
+      ],
+      "status": "inventory_or_partial_orientation_only"
+    }
+  ],
+  "deduplication": {
+    "manifestsChecked": 293,
+    "method": "Exact source hash plus numeric text-reading page arrays; no universal semantic deduplication",
+    "textPages": 11,
+    "previouslyRecorded": 3,
+    "notFoundInMatchedLedgers": 8,
+    "visualPageChecks": 8
+  },
+  "reusedReadingRecords": [
+    "raas-kinins",
+    "gaba-hypnotics",
+    "platelet-adp"
+  ],
+  "officialSources": [
+    {
+      "id": "prodrug-enalapril-uk",
+      "product": "Enalapril maleato 5 mg · Dexcel Pharma · compresse UK",
+      "url": "https://www.medicines.org.uk/emc/product/2671/smpc",
+      "section": "1–3,4.1,4.3; passaggi4.4;5.2 e10",
+      "sourceVersion": "SmPC27/01/2026; emc05/02/2026; consultazione selettiva04/12/2026",
+      "jurisdiction": "Regno Unito",
+      "checkedAt": "2026-12-04",
+      "language": "en"
+    },
+    {
+      "id": "prodrug-enalaprilat-us",
+      "product": "Enalaprilat injection · Dr. Reddys · USA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d398da1-020c-ccb1-a775-ce8e0b29d621",
+      "section": "Description, Clinical Pharmacology, Indications, Contraindications; boxed warning e passaggi hypotension/angioedema",
+      "sourceVersion": "DailyMed aggiornato07/06/2024; consultazione selettiva04/12/2026",
+      "jurisdiction": "USA",
+      "checkedAt": "2026-12-04",
+      "language": "en"
+    },
+    {
+      "id": "prodrug-lisinopril-uk",
+      "product": "Lisinopril20mg Milpharm UK",
+      "url": "https://www.medicines.org.uk/emc/product/7144/smpc",
+      "section": "5.2 general absorption and elimination;10 revision date",
+      "sourceVersion": "SmPC06/11/2026",
+      "checkedAt": "2026-12-04",
+      "scope": "Fresh targeted check of unchanged renal excretion and no metabolism; no new summary or PK profile."
+    }
+  ],
+  "newIdentities": [],
+  "newSummaries": [
+    "enalaprilato"
+  ],
+  "expandedSummaries": [
+    "enalapril"
+  ],
+  "newPKProfiles": [
+    "enalapril-tablets-uk"
+  ],
+  "expandedChapters": [
+    "pro-farmaci-metaboliti-attivi"
+  ],
+  "newLabs": [
+    "prodrug-pathways"
+  ],
+  "newsDelta": 0,
+  "conflicts": [
+    {
+      "source": "K70",
+      "finding": "Historical illustrative curve calls the concentration enalapril and gives3h; species and kinetic context unsuitable for direct import.",
+      "resolution": "Retain only general PK/PD distinction. Do not copy graph, curve or parameter as enalaprilat data."
+    },
+    {
+      "source": "K227",
+      "finding": "Historical suggestion of IV use mainly for hypertensive emergencies.",
+      "resolution": "Current USA indication is hypertension when oral therapy is impractical. No emergency preference or guideline recommendation inferred."
+    },
+    {
+      "source": "R187 / S1-66",
+      "finding": "Compressed and sometimes misleading pathways: zidovudine activation tied to reverse-transcriptase cells, serial cytotoxic byproducts, diazepam/oxazepam classification.",
+      "resolution": "Do not import table wholesale. Only enalapril route and general distinctions used; antiviral/cytotoxic assertions outside scope remain unreconciled."
+    },
+    {
+      "source": "Dexcel5.2 / enalaprilat Clinical Pharmacology",
+      "finding": "60% absorption can be confused with F;11h in injectable label actually attributed to repeated oral enalapril.",
+      "resolution": "Separate absorption from absolute F and keep11h in oral context. No IV PK context synthesized."
+    }
+  ],
+  "limitations": [
+    "11 selected extracted pages read; S1-66 extract contains only caption and its table was reviewed visually.",
+    "3 previously recorded pages reread;8 not found within matched numeric-page ledgers, not a universal deduplication claim.",
+    "8 rendered pages inspected. No whole book, course or lecture read.",
+    "CollinoI/II index search only; no hits in available extraction does not prove topic absent. FII121/125 partial orientation only; no new lecturer or date inferred.",
+    "No new D’Avolio reading. Previous connected chapters reused without recounting their sources.",
+    "UK oral and USA injectable product contexts are distinct; Italian availability and reimbursement not verified.",
+    "Official documents checked in selected sections only. No independent clinical review."
+  ]
+}
