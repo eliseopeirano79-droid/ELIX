@@ -1,0 +1,20 @@
+{
+  "batch": "renal-excretion",
+  "checkedAt": "2026-12-06",
+  "independentClinicalReview": false,
+  "moduleHashes": {
+    "elix-renal-excretion-batch.js": "cc81ef676036a0be7300ae1ca2ed0c4299f38953d8a35117065a14793eaf4371",
+    "elix-theory-renal-excretion.js": "835c10c2c69968b3ef71b07b978eff45ac9aa5cef88f9645cbe32ac5d789cbc4",
+    "elix-renal-excretion.js": "a48599a4b0c35e8b930e3ff07eca5f86ab4e342ddbb84b9528adcdfc78683678",
+    "elix-renal-excretion.css": "a6a37e9a119f201773dd12b8003219bfc59c1b1c96a80412a55b3e9fb9d63bb0"
+  },
+  "limitations": [
+    "14 selected extracted texts read, including3slides with little text; figures checked separately on6pages.",
+    "2pagesalreadyrecorded;12notfoundinnumerichashmatchedledgers,notuniversalnovelty.",
+    "No whole book/course/lecture read. CollinoII and FII automatic-index orientation only; FII14/69/234 snippets not full readings.",
+    "No new D’Avolio reading; prior penicillin and transporter records reused without recounting.",
+    "Rang201 continues into a table not reviewed here; no table-based new claims.",
+    "No product-specific PKprofile inferred from historical textbook values.",
+    "USA indications do not verify Italian availability or reimbursement. Selected official sections only; no independent clinical review."
+  ]
+}

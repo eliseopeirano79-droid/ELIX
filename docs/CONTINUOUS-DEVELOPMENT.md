@@ -8,36 +8,30 @@ Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news colle
 
 ## Ultima pubblicazione verificata
 
-0.172.0, gaba-hypnotics, commit ad26cfef8e8590a66c9ffa830050a6449f104ae1, PR169. Ricevuta post-deploy del 4 dicembre: CI candidato/main e Pages conclusi; file, browser desktop/mobile, offline, aggiornamento pubblico reale171→172 e percorsi storici verificati.
+0.173.0, prodrug-pathways, commit a3fa85a1b2b97b62cee3427e310249de9781fb6b, PR 170. Ricevuta del 6 dicembre dopo CI candidato/main, Pages, verifica online e aggiornamento pubblico 172→173. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
 
-Totali pubblicati: 4.226 identità, 168 sintesi, 93 contesti PK/558 campi, 55 bersagli, 68 capitoli (44 estesi/24 brevi), 15 notizie e 19 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
+Totali pubblicati: 4.226 identità, 169 sintesi, 94 contesti PK / 564 campi, 55 bersagli, 68 capitoli (45 estesi / 23 brevi), 19 scenari cinema, 15 notizie. Laboratori distinti dagli scenari cinema.
 
-## Lotto in corso: prodrug-pathways
+## Lotto in corso: renal-excretion
 
-Candidata0.173.0, branch codex/prodrug-pathways; ripresa e verifica il6dicembre. Una nuova sintesi enalaprilato su identità già presente CHEMBL577, collegata anche all’idrato CHEMBL3989406. Una sintesi enalapril ampliata e un nuovo profilo PK delle compresse Dexcel UK, collegato a enalapril e maleato. Non attribuire questo profilo all’enalaprilato endovenoso. Nessuna nuova identità o bersaglio.
+Candidata 0.174.0, branch codex/renal-excretion. Nuova sintesi di probenecid su CHEMBL897 già presente; nessuna nuova identità, profilo PK o bersaglio. Due schede esistenti, benzilpenicillina e amoxicillina, ricevono collegamenti senza riscrittura scientifica.
 
-Nuovo laboratorio con tre percorsi e cinque tappe: enalapril orale con idrolisi, enalaprilato endovenoso già attivo, lisinopril orale senza bioattivazione. Distinguere la formazione del metabolita dalla conversione angiotensinaI→II catalizzata da ACE. Movimento su richiesta, pausa stabile, arresto finale, tastiera, movimento ridotto, arresto su cambio contesto/visibilità/navigazione. Nessuna conversione di dose o previsione numerica di pressione.
+Nuovo laboratorio: penicillina e urato, ciascuno con riferimento/con probenecid e 5 tappe. Distingue filtrazione, secrezione verso il lume, riassorbimento verso il sangue ed escrezione netta. Modello qualitativo con ipotesi esplicite; vie secretorie e riassorbitive non ridotte a una sola proteina; nessun calcolo di dose, pH o effetto individuale. Animazione su richiesta, pausa e arresto su contesto/visibilità/navigazione, tastiera e movimento ridotto.
 
-Capitolo profarmaci e metaboliti ampliato da4 a9sezioni e8autoverifiche. Home, schede, PK, laboratorio, capitolo e cinema ACE collegati. GABA e le consegne precedenti restano nell’archivio della home.
+Capitolo clearance-biliare-renale ampliato da 4 a 9 sezioni e 8 autoverifiche. Introduce fu×GFR, distingue flusso urinario e clearance e rende visibili i conflitti tra label e linee guida. Home, schede, teoria, laboratorio e trasporto renale già presente sono collegati. Le consegne precedenti restano nell’archivio della home.
 
-Totali candidati:169 sintesi,94 contesti PK/564 campi,45 capitoli estesi/23 brevi; altri totali invariati. Nuovo laboratorio distinto dai19 scenari cinema esistenti.
+## Letture, riscontri e limiti
 
-## Letture e limiti
+Registro data/renal-excretion-reading.json: 14 testi estratti letti; 2 pagine già registrate riesaminate, 12 non trovate nei registri numerici confrontati; 6 pagine controllate visivamente. Deduplicazione tramite hash e array di lettura, non semantica universale.
 
-Registro data/prodrug-pathways-reading.json:11 testi estratti letti,3 pagine già registrate riesaminate,8 non trovate nei registri numerici confrontati;8 pagine controllate visivamente. Deduplicazione su293 registri tramite hash e array di pagine, non semantica universale.
+Katzung IX italiana 2014 / XII originale 2012: PDF 74, 755–756; stampate 54, 735–736. Rang VIII italiana 2016 / originale 2015: PDF 199–201; 199 riletta, 200 controllata visivamente, pagine stampate non identificate. Serpe Farmaco I: PDF 75–80 e 245; slide 73–78 e 243; figure 77–80 controllate; 245 già registrata. Docente dal frontespizio già verificato nel lotto GABA, anno 2025–26 dal file. Collino I: PDF 337 / slide 335; testo e figure controllati; attribuzione e anno 2025–26 dal file, data lezione non accertata. Collino II/FII: solo indice e frammenti di orientamento, nessuna nuova lettura completa. D’Avolio: riuso dichiarato del percorso penicilline, senza nuove pagine contate.
 
-Katzung IX italiana2014/XII originale2012: PDF30,70,78–79,227; stampate10,50,58–59,207; figure70,79,227. Rang VIII italiana2016/originale2015: PDF187,195,198; pagine a stampa non identificate; figure187,195. Serpe FarmacoI: PDF64–66, slide62–64; tutte controllate visivamente, inclusa tabella66 quasi priva di testo estraibile. Anno2025–26 dal file, docente Loredana Serpe dal frontespizio già verificato nel lottoGABA. Nessuna nuova lettura del frontespizio.
+Riscontri selettivi del 6 dicembre:label USA probenecid Rising/RemedyRepack aggiornata 06/11/2026, FDA OAT1/OAT3, ACR 2020 ancora elencata dalla pagina ufficiale, KDIGO 2024 sintesi esecutiva tabella 5. Nessuna revisione integrale di RCP o linee guida, disponibilità italiana non verificata. Indicazione di una bozza KDIGO 2027 nell’indice di ricerca non trasformata in raccomandazione definitiva.
 
-Collino I/II: ricerca nell’indice estratto; l’assenza di risultati non prova l’assenza del tema. Sbobine FII121/125: solo orientamento parziale. Nessuna nuova lettura D’Avolio; i percorsi RAAS, GABA e piastrinico sono riusati senza ricontare letture. Nessun libro, corso o lezione intera dichiarato letto.
-
-Riscontri ufficiali selettivi del4dicembre: Dexcel enalapril UK revisione27/01/2026; Dr.Reddys enalaprilato USA, DailyMed07/06/2024; lisinopril Milpharm UK §5.2 e data di revisione06/11/2026. Non sono revisioni integrali di RCP o linee guida, né verifiche di disponibilità italiana.
-
-Conflitti:60% di assorbimento non trasformato in F assoluta;11ore riferite all’accumulo dopo enalapril orale ripetuto, non a una singola iniezione. Curva storica e suggerimento di uso preferenziale nelle emergenze non importati. Tabelle storiche su altri antivirali/citotossici non copiate né dichiarate integralmente riconciliate. Sintesi didattica originale, non revisione clinica indipendente.
+Conflitti registrati: CL<GFR non dimostra da sola riassorbimento; necessario riferimento alla quota libera. Alcalinizzazione routinaria:label/testo storico e raccomandazione condizionale ACR divergono. Esclusi regimi gonorrea CDC 1985 ancora citati dalla label e posologie storiche della colchicina. Valori PK del manuale non convertiti in profilo di prodotto. Nessun libro/corso/lezione intera dichiarato letto, nessuna revisione clinica indipendente.
 
 ## Verifica e prosecuzione
 
-Prove private in ../../outputs/ELIX-prodrug-pathways-2026-12-04/. Dati e preservazione verificati:167 altre sintesi,93 profili,67 altri capitoli e6 fonti invariati; solo enalapril ampliato e enalaprilato aggiunto. Controlli del nuovo laboratorio a4larghezze e2temi, ricerca, collegamenti, tastiera, movimento reale/pausa, riduzione movimento, offline. Regressioni GABA e RAAS e identità visiva superate. Aggiornamento locale172→173 provato su /ELIX/, /PHARMA/ e /eli/ con preferiti, progressi e tema conservati. Risultati locali non equivalgono a pubblicazione.
+Prove private in ../../outputs/ELIX-renal-excretion-2026-12-06/. Totali candidati: 170 sintesi, 46 capitoli estesi / 22 brevi; altri totali invariati. Controlli locali superati: dati, preservazione di fonti e contenuti, grafica desktop/mobile, ricerca, offline, regressioni dei profarmaci e trasportatori, aggiornamento 173→174 sui tre percorsi locali. Client pubblico 173 installato in un contesto di prova isolato. Restano CI candidato/main, deploy, contenuti online e aggiornamento del client pubblico. Ricevuta resta 0.173.0 fino alla verifica post-deploy. Se incompleto riprendere solo questo lotto.
 
-Restano commit esatto, CI candidato/main, deploy concluso, file/browser online e aggiornamento pubblico reale. Ricevuta resta0.172.0 fino alla verifica post-deploy. Se incompleto riprendere solo questo lotto.
-
-News: ultima rassegna1dicembre, prossima8dicembre;15 notizie conservate,0 nuove in questo lotto. Non ricontare i cinque candidati di ottobre. Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi storici. Non modificare ISOELETTRICA.
+News: ultima rassegna 1 dicembre, prossima 8 dicembre; 15 notizie conservate, 0 nuove in questo lotto. Non ricontare i cinque candidati di ottobre. Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi /PHARMA/ e /eli/. Non modificare ISOELETTRICA.

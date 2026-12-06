@@ -1,28 +1,17 @@
 {
-  "batch": "prodrug-pathways",
-  "status": "candidate_ready_local_checks_passed",
-  "startedAt": "2026-12-04T02:07:59.371Z",
-  "updatedAt": "2026-12-06T20:48:50.452400+00:00",
-  "baseCommit": "ad26cfef8e8590a66c9ffa830050a6449f104ae1",
-  "lastVerifiedRelease": "0.172.0",
-  "branch": "codex/prodrug-pathways",
+  "batch": "renal-excretion",
+  "status": "candidate_ready_for_ci",
+  "startedAt": "2026-12-06T22:02:09.669312+00:00",
+  "updatedAt": "2026-12-06T22:18:08.499721+00:00",
+  "baseCommit": "a3fa85a1b2b97b62cee3427e310249de9781fb6b",
+  "lastVerifiedRelease": "0.173.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "Profarmaci: enalapril oral expansion, enalaprilat USA summary on existing identity, one oral PK context, expanded chapter and connected interactive comparison.",
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 1,
-    "expandedDrugSummaries": 1,
-    "newPKProfiles": 1,
-    "newTargetProfiles": 0,
-    "expandedChapters": 1,
-    "newLabs": 1,
-    "newNews": 0
-  },
+  "scope": "New probenecid summary on existing CHEMBL897; expand renal/biliary clearance chapter and connected interactive comparison of secretion versus reabsorption. No new identity or PK profile planned.",
   "reading": {
-    "batch": "prodrug-pathways",
-    "checkedAt": "2026-12-04",
+    "batch": "renal-excretion",
+    "checkedAt": "2026-12-06",
     "fullCorpusRead": false,
     "clinicalValidation": false,
     "independentClinicalReview": false,
@@ -32,70 +21,67 @@
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "pdfPages": 1579,
         "fullExtractedTextRead": [
-          30,
-          70,
-          78,
-          79,
-          227
+          74,
+          755,
+          756
         ],
-        "visuallyCheckedPages": [
-          70,
-          79,
-          227
-        ],
-        "previouslyRecordedPages": [
-          79,
-          227
-        ],
-        "orientationPartialPages": [],
-        "status": "bounded_reading_and_selected_figures"
+        "visuallyCheckedPages": [],
+        "previouslyRecordedPages": [],
+        "status": "bounded_reading"
       },
       {
         "id": "R",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "pdfPages": 1102,
         "fullExtractedTextRead": [
-          187,
-          195,
-          198
+          199,
+          200,
+          201
         ],
         "visuallyCheckedPages": [
-          187,
-          195
+          200
         ],
         "previouslyRecordedPages": [
-          198
+          199
         ],
-        "orientationPartialPages": [],
-        "status": "bounded_reading_and_selected_figures"
+        "status": "bounded_reading"
       },
       {
         "id": "C1",
         "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
         "pdfPages": 935,
-        "fullExtractedTextRead": [],
-        "visuallyCheckedPages": [],
+        "fullExtractedTextRead": [
+          337
+        ],
+        "visuallyCheckedPages": [
+          337
+        ],
         "previouslyRecordedPages": [],
-        "orientationPartialPages": [],
-        "status": "inventory_or_partial_orientation_only"
+        "status": "bounded_reading"
       },
       {
         "id": "S1",
         "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
         "pdfPages": 567,
         "fullExtractedTextRead": [
-          64,
-          65,
-          66
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          245
         ],
         "visuallyCheckedPages": [
-          64,
-          65,
-          66
+          77,
+          78,
+          79,
+          80
         ],
-        "previouslyRecordedPages": [],
-        "orientationPartialPages": [],
-        "status": "bounded_reading_and_selected_figures"
+        "previouslyRecordedPages": [
+          245
+        ],
+        "status": "bounded_reading"
       },
       {
         "id": "C2",
@@ -104,8 +90,7 @@
         "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "orientationPartialPages": [],
-        "status": "inventory_or_partial_orientation_only"
+        "status": "index_orientation_only"
       },
       {
         "id": "FII",
@@ -114,134 +99,135 @@
         "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "orientationPartialPages": [
-          121,
-          125
-        ],
-        "status": "inventory_or_partial_orientation_only"
+        "status": "index_orientation_only"
       }
     ],
     "deduplication": {
-      "manifestsChecked": 293,
-      "method": "Exact source hash plus numeric text-reading page arrays; no universal semantic deduplication",
-      "textPages": 11,
-      "previouslyRecorded": 3,
-      "notFoundInMatchedLedgers": 8,
-      "visualPageChecks": 8
+      "manifestsChecked": 189,
+      "method": "Exact source hash plus named numeric reading arrays; no universal semantic deduplication",
+      "textPages": 14,
+      "previouslyRecorded": 2,
+      "notFoundInMatchedLedgers": 12,
+      "visualPageChecks": 6
     },
     "reusedReadingRecords": [
-      "raas-kinins",
-      "gaba-hypnotics",
-      "platelet-adp"
+      "renal-loop",
+      "penicillins-comparison",
+      "theory-metabolismo-trasportatori"
     ],
     "officialSources": [
       {
-        "id": "prodrug-enalapril-uk",
-        "product": "Enalapril maleato 5 mg · Dexcel Pharma · compresse UK",
-        "url": "https://www.medicines.org.uk/emc/product/2671/smpc",
-        "section": "1–3,4.1,4.3; passaggi4.4;5.2 e10",
-        "sourceVersion": "SmPC27/01/2026; emc05/02/2026; consultazione selettiva04/12/2026",
-        "jurisdiction": "Regno Unito",
-        "checkedAt": "2026-12-04",
-        "language": "en"
-      },
-      {
-        "id": "prodrug-enalaprilat-us",
-        "product": "Enalaprilat injection · Dr. Reddys · USA",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d398da1-020c-ccb1-a775-ce8e0b29d621",
-        "section": "Description, Clinical Pharmacology, Indications, Contraindications; boxed warning e passaggi hypotension/angioedema",
-        "sourceVersion": "DailyMed aggiornato07/06/2024; consultazione selettiva04/12/2026",
+        "id": "renal-probenecid-us",
+        "product": "Probenecid 500 mg · Rising / RemedyRepack · USA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65b4888c-d49a-433f-9bfd-17880ae40069",
+        "section": "Clinical Pharmacology; Indications; Contraindications; Warnings; Precautions e Adverse Reactions; confronto selettivo Dosage",
+        "sourceVersion": "DailyMed aggiornato 06/11/2026; etichetta riconfezionata, non data di nuova autorizzazione",
         "jurisdiction": "USA",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-06",
         "language": "en"
       },
       {
-        "id": "prodrug-lisinopril-uk",
-        "product": "Lisinopril20mg Milpharm UK",
-        "url": "https://www.medicines.org.uk/emc/product/7144/smpc",
-        "section": "5.2 general absorption and elimination;10 revision date",
-        "sourceVersion": "SmPC06/11/2026",
-        "checkedAt": "2026-12-04",
-        "scope": "Fresh targeted check of unchanged renal excretion and no metabolism; no new summary or PK profile."
+        "id": "renal-acr-gout",
+        "product": "ACR · gotta · linea guida 2020",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/",
+        "section": "Scelta ULT, CKD e uricosurici; raccomandazioni selezionate",
+        "sourceVersion": "2020; tuttora elencata dalla pagina ACR consultata il 06/12/2026",
+        "jurisdiction": "USA · linea guida",
+        "checkedAt": "2026-12-06",
+        "language": "en"
+      },
+      {
+        "id": "renal-fda-transport",
+        "product": "FDA · esempi di interazioni con trasportatori",
+        "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+        "section": "Riga probenecid: OAT1/OAT3",
+        "sourceVersion": "Pagina consultata il 06/12/2026; elenco di esempi, non monografia clinica",
+        "jurisdiction": "USA",
+        "checkedAt": "2026-12-06",
+        "language": "en"
+      },
+      {
+        "id": "renal-kdigo-2024",
+        "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf",
+        "section": "Table5;4.1.2,4.2.1–4.2.5",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "id": "acr-current-index",
+        "url": "https://rheumatology.org/gout-guideline",
+        "section": "2020GoutGuideline; status final",
+        "checkedAt": "2026-12-06"
       }
     ],
     "newIdentities": [],
     "newSummaries": [
-      "enalaprilato"
+      "probenecid"
     ],
-    "expandedSummaries": [
-      "enalapril"
-    ],
-    "newPKProfiles": [
-      "enalapril-tablets-uk"
-    ],
+    "newPKProfiles": [],
     "expandedChapters": [
-      "pro-farmaci-metaboliti-attivi"
+      "clearance-biliare-renale"
     ],
     "newLabs": [
-      "prodrug-pathways"
+      "renal-excretion"
     ],
     "newsDelta": 0,
     "conflicts": [
       {
-        "source": "K70",
-        "finding": "Historical illustrative curve calls the concentration enalapril and gives3h; species and kinetic context unsuitable for direct import.",
-        "resolution": "Retain only general PK/PD distinction. Do not copy graph, curve or parameter as enalaprilat data."
+        "source": "Serpe PDF79",
+        "finding": "CL belowGFR is presented as proof of reabsorption without reiterating free-fraction assumptions.",
+        "resolution": "Explicit fu×GFR reference; low CL alone does not establish reabsorption."
       },
       {
-        "source": "K227",
-        "finding": "Historical suggestion of IV use mainly for hypertensive emergencies.",
-        "resolution": "Current USA indication is hypertension when oral therapy is impractical. No emergency preference or guideline recommendation inferred."
+        "source": "Katzung756 / USA label / ACR2020",
+        "finding": "Alkalinization and timing of ULT differ between historical text, label and guideline.",
+        "resolution": "No practical regimen copied; show conditional ACR recommendation against routine alkalinization and very low evidence."
       },
       {
-        "source": "R187 / S1-66",
-        "finding": "Compressed and sometimes misleading pathways: zidovudine activation tied to reverse-transcriptase cells, serial cytotoxic byproducts, diazepam/oxazepam classification.",
-        "resolution": "Do not import table wholesale. Only enalapril route and general distinctions used; antiviral/cytotoxic assertions outside scope remain unreconciled."
+        "source": "Probenecid USA label",
+        "finding": "Updated2026 packaging retains gonorrhea regimens referencingCDC1985.",
+        "resolution": "Excluded from therapeutic recommendations; date of webpage is not currency of every embedded regimen."
       },
       {
-        "source": "Dexcel5.2 / enalaprilat Clinical Pharmacology",
-        "finding": "60% absorption can be confused with F;11h in injectable label actually attributed to repeated oral enalapril.",
-        "resolution": "Separate absorption from absolute F and keep11h in oral context. No IV PK context synthesized."
+        "source": "Rang200 and Collino337",
+        "finding": "Simplified transport and protein-binding schematics can be read as a single protein or albumin complex crossing.",
+        "resolution": "Net pathways and sequential membranes distinguished; only free molecule transported."
+      },
+      {
+        "source": "Katzung755",
+        "finding": "Historical colchicine dosing and broad claims outside current scope.",
+        "resolution": "No imported doses or independent clinical validation."
+      },
+      {
+        "source": "KDIGO2027 search result",
+        "finding": "Index mentions focused update under revision; direct page fetch unavailable.",
+        "resolution": "No finalized2027recommendation assumed;2024selectedexecutivesummaryused."
       }
     ],
     "limitations": [
-      "11 selected extracted pages read; S1-66 extract contains only caption and its table was reviewed visually.",
-      "3 previously recorded pages reread;8 not found within matched numeric-page ledgers, not a universal deduplication claim.",
-      "8 rendered pages inspected. No whole book, course or lecture read.",
-      "CollinoI/II index search only; no hits in available extraction does not prove topic absent. FII121/125 partial orientation only; no new lecturer or date inferred.",
-      "No new D’Avolio reading. Previous connected chapters reused without recounting their sources.",
-      "UK oral and USA injectable product contexts are distinct; Italian availability and reimbursement not verified.",
-      "Official documents checked in selected sections only. No independent clinical review."
+      "14 selected extracted texts read, including3slides with little text; figures checked separately on6pages.",
+      "2pagesalreadyrecorded;12notfoundinnumerichashmatchedledgers,notuniversalnovelty.",
+      "No whole book/course/lecture read. CollinoII and FII automatic-index orientation only; FII14/69/234 snippets not full readings.",
+      "No new D’Avolio reading; prior penicillin and transporter records reused without recounting.",
+      "Rang201 continues into a table not reviewed here; no table-based new claims.",
+      "No product-specific PKprofile inferred from historical textbook values.",
+      "USA indications do not verify Italian availability or reimbursement. Selected official sections only; no independent clinical review."
     ]
   },
+  "remaining": [
+    "Candidate CI at exact commit",
+    "Main CI and GitHub Pages deployment",
+    "Online checks, public installed-client update and receipt"
+  ],
+  "nextAction": "Push this candidate, verify both candidate workflows, merge only when green, then verify main CI, deployment, online and installed update. No new batch.",
   "weeklyNews": {
     "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
-    "count": 15,
-    "newNews": 0
+    "count": 15
   },
-  "remaining": [
-    "Candidate and main CI, deployment and online checks",
-    "Public installed-client update check",
-    "Update receipt only after verified deployment"
-  ],
-  "nextAction": "Complete publication checks for this same prodrug-pathways batch; no new source interval.",
-  "publicationReceiptUnchanged": "outputs/ELIX-latest-verification.json",
-  "candidateVersion": "0.173.0",
+  "publicationReceiptUnchanged": "0.173.0",
+  "branch": "codex/renal-excretion",
+  "candidateVersion": "0.174.0",
   "countsBefore": {
-    "identities": 4226,
-    "summaries": 168,
-    "pkContexts": 93,
-    "pkFields": 558,
-    "targets": 55,
-    "chapters": 68,
-    "extendedChapters": 44,
-    "briefChapters": 24,
-    "cinemaScenarios": 19,
-    "news": 15,
-    "labelWithoutEditorial": 80
-  },
-  "counts": {
     "identities": 4226,
     "summaries": 169,
     "pkContexts": 94,
@@ -254,15 +240,46 @@
     "news": 15,
     "labelWithoutEditorial": 80
   },
-  "localChecks": {
-    "browser": true,
-    "gabaRegression": true,
-    "raasRegression": true,
-    "branding": true,
-    "localUpdate": true,
-    "preservation": true,
-    "sourcePreservation": true,
-    "visual": true,
-    "npmTest": true
+  "counts": {
+    "identities": 4226,
+    "summaries": 170,
+    "pkContexts": 94,
+    "pkFields": 564,
+    "targets": 55,
+    "chapters": 68,
+    "extendedChapters": 46,
+    "briefChapters": 22,
+    "cinemaScenarios": 19,
+    "news": 15,
+    "labelWithoutEditorial": 80
+  },
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 1,
+    "newPKProfiles": 0,
+    "expandedChapters": 1,
+    "newLabs": 1,
+    "newNews": 0,
+    "linkedExistingSummaries": 2
+  },
+  "localVerification": {
+    "passed": true,
+    "npmTest": true,
+    "reports": [
+      "preservation.json",
+      "source-preservation.json",
+      "local-upgrade-report.json",
+      "browser-local/report.json",
+      "regression-prodrug/report.json",
+      "visual-local-review.json",
+      "branding-local.log",
+      "regression-interactions.log"
+    ],
+    "installedClientLocalPaths": [
+      "ELIX",
+      "PHARMA",
+      "eli"
+    ],
+    "publicBaseline": "0.173.0 installed in isolated test context; waiting for deployment"
   }
 }

@@ -14,7 +14,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
    if(await page.locator('body').getAttribute('data-theme')!==theme)await page.locator('[data-act="theme"]').click();
    assert.equal(await page.locator('.topnav-link').count(),7);const nav=await page.locator('.topnav-link').evaluateAll(es=>es.map(e=>{const r=e.getBoundingClientRect();return {left:r.left,right:r.right};}));assert.ok(nav.every(r=>r.left>=0&&r.right<=width+1));
    for(const path of ['#/cinema/ADRB2','#/news','#/pk','#/dose','#/evidence'])assert.ok(await page.locator('.eli-home a[href="'+path+'"]').count());
-   assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(v=>Number(v.replace(/[^0-9]/g,''))),[4226,169,94,80]);
+   assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(v=>Number(v.replace(/[^0-9]/g,''))),[4226,170,94,80]);
    assert.equal(await page.locator('.eli-news-preview article').count(),3);await noOverflow('home '+width+'/'+theme);
    await page.screenshot({path:out+'/eli-home-'+width+'-'+theme+'.png',fullPage:true});
    for(const drug of batch.drugs){
