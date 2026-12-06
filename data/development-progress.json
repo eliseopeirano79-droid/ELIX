@@ -1,216 +1,229 @@
 {
-  "batch": "renal-excretion",
+  "batch": "absorption-bioavailability",
   "status": "candidate_ready_for_ci",
-  "startedAt": "2026-12-06T22:02:09.669312+00:00",
-  "updatedAt": "2026-12-06T22:18:08.499721+00:00",
-  "baseCommit": "a3fa85a1b2b97b62cee3427e310249de9781fb6b",
-  "lastVerifiedRelease": "0.173.0",
+  "baseCommit": "720add52256cf23ce4e76058e0e45bd5e5e3d617",
+  "branch": "codex/absorption-bioavailability",
+  "startedAt": "2026-12-06T23:44:41.166923+00:00",
+  "updatedAt": "2026-12-06T23:59:11.437949+00:00",
+  "lastVerifiedRelease": "0.174.0",
   "published": false,
   "batchComplete": false,
-  "deliveryVerified": false,
-  "scope": "New probenecid summary on existing CHEMBL897; expand renal/biliary clearance chapter and connected interactive comparison of secretion versus reabsorption. No new identity or PK profile planned.",
+  "scope": "Expand absorption/distribution chapter; existing rivaroxaban summary with one product-specific PK profile and connected meal/bioavailability lab; preserve existing identities and PK contexts.",
   "reading": {
-    "batch": "renal-excretion",
-    "checkedAt": "2026-12-06",
+    "batch": "absorption-bioavailability",
+    "checkedAt": "2026-12-07",
     "fullCorpusRead": false,
-    "clinicalValidation": false,
     "independentClinicalReview": false,
+    "clinicalValidation": false,
     "sources": [
       {
         "id": "K",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "pdfPages": 1579,
         "fullExtractedTextRead": [
-          74,
-          755,
-          756
+          66,
+          67,
+          68
         ],
-        "visuallyCheckedPages": [],
+        "visuallyCheckedPages": [
+          66,
+          68
+        ],
         "previouslyRecordedPages": [],
-        "status": "bounded_reading"
+        "status": "bounded_reading_not_whole_lecture"
       },
       {
         "id": "R",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "pdfPages": 1102,
         "fullExtractedTextRead": [
-          199,
-          200,
-          201
+          180,
+          183,
+          184,
+          185
         ],
         "visuallyCheckedPages": [
-          200
+          185
         ],
         "previouslyRecordedPages": [
-          199
+          180,
+          183,
+          184
         ],
-        "status": "bounded_reading"
+        "status": "bounded_reading_not_whole_lecture"
       },
       {
         "id": "C1",
         "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
         "pdfPages": 935,
         "fullExtractedTextRead": [
-          337
+          153
         ],
-        "visuallyCheckedPages": [
-          337
-        ],
+        "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "status": "bounded_reading"
+        "status": "bounded_reading_not_whole_lecture"
       },
       {
         "id": "S1",
         "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
         "pdfPages": 567,
         "fullExtractedTextRead": [
-          75,
-          76,
-          77,
-          78,
-          79,
-          80,
-          245
+          41,
+          43,
+          48,
+          49,
+          50,
+          57
         ],
         "visuallyCheckedPages": [
-          77,
-          78,
-          79,
-          80
+          48,
+          49,
+          57
         ],
-        "previouslyRecordedPages": [
-          245
-        ],
-        "status": "bounded_reading"
+        "previouslyRecordedPages": [],
+        "status": "bounded_reading_not_whole_lecture"
       },
       {
         "id": "C2",
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
         "pdfPages": 560,
-        "fullExtractedTextRead": [],
-        "visuallyCheckedPages": [],
+        "fullExtractedTextRead": [
+          483
+        ],
+        "visuallyCheckedPages": [
+          483
+        ],
         "previouslyRecordedPages": [],
-        "status": "index_orientation_only"
+        "status": "bounded_reading_not_whole_lecture"
       },
       {
         "id": "FII",
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "pdfPages": 328,
-        "fullExtractedTextRead": [],
-        "visuallyCheckedPages": [],
+        "fullExtractedTextRead": [
+          125,
+          126
+        ],
+        "visuallyCheckedPages": [
+          126
+        ],
         "previouslyRecordedPages": [],
-        "status": "index_orientation_only"
+        "status": "bounded_reading_not_whole_lecture"
       }
     ],
     "deduplication": {
-      "manifestsChecked": 189,
-      "method": "Exact source hash plus named numeric reading arrays; no universal semantic deduplication",
-      "textPages": 14,
-      "previouslyRecorded": 2,
-      "notFoundInMatchedLedgers": 12,
-      "visualPageChecks": 6
+      "manifestsChecked": 192,
+      "method": "Exact source hash plus named numeric page arrays; not universal semantic deduplication",
+      "textPages": 17,
+      "previouslyRecorded": 3,
+      "visualPageChecks": 8
     },
-    "reusedReadingRecords": [
-      "renal-loop",
-      "penicillins-comparison",
-      "theory-metabolismo-trasportatori"
-    ],
     "officialSources": [
       {
-        "id": "renal-probenecid-us",
-        "product": "Probenecid 500 mg · Rising / RemedyRepack · USA",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65b4888c-d49a-433f-9bfd-17880ae40069",
-        "section": "Clinical Pharmacology; Indications; Contraindications; Warnings; Precautions e Adverse Reactions; confronto selettivo Dosage",
-        "sourceVersion": "DailyMed aggiornato 06/11/2026; etichetta riconfezionata, non data di nuova autorizzazione",
-        "jurisdiction": "USA",
-        "checkedAt": "2026-12-06",
+        "id": "abs-rivaroxaban-eu",
+        "product": "Xarelto · compresse · EMA / UE",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/xarelto-epar-product-information_en.pdf",
+        "section": "5.2 adulti PDF112–113; confronto selettivo dei dati di assorbimento",
+        "sourceVersion": "Informazioni di prodotto aggiornate 22/09/2026 secondo EPAR; consultazione selettiva 07/12/2026",
+        "checkedAt": "2026-12-07",
         "language": "en"
       },
       {
-        "id": "renal-acr-gout",
-        "product": "ACR · gotta · linea guida 2020",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/",
-        "section": "Scelta ULT, CKD e uricosurici; raccomandazioni selezionate",
-        "sourceVersion": "2020; tuttora elencata dalla pagina ACR consultata il 06/12/2026",
-        "jurisdiction": "USA · linea guida",
-        "checkedAt": "2026-12-06",
+        "id": "abs-rivaroxaban-uk",
+        "product": "Xarelto 20 mg · Bayer · UK",
+        "url": "https://www.medicines.org.uk/emc/product/2793/smpc",
+        "section": "4.1,4.3; passaggi4.2/4.4;5.2 adulti;10",
+        "sourceVersion": "SmPC14/11/2024; emc27/11/2024; confronto con EMA07/12/2026",
+        "checkedAt": "2026-12-07",
         "language": "en"
       },
       {
-        "id": "renal-fda-transport",
-        "product": "FDA · esempi di interazioni con trasportatori",
-        "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
-        "section": "Riga probenecid: OAT1/OAT3",
-        "sourceVersion": "Pagina consultata il 06/12/2026; elenco di esempi, non monografia clinica",
-        "jurisdiction": "USA",
-        "checkedAt": "2026-12-06",
+        "id": "abs-amlodipine-uk",
+        "product": "Amlodipina 10 mg · Sandoz · UK",
+        "url": "https://www.medicines.org.uk/emc/product/4582/smpc",
+        "section": "5.2 e10",
+        "sourceVersion": "Testo27/07/2026; emc06/10/2026; riscontro07/12/2026",
+        "checkedAt": "2026-12-07",
         "language": "en"
       },
       {
-        "id": "renal-kdigo-2024",
-        "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf",
-        "section": "Table5;4.1.2,4.2.1–4.2.5",
-        "checkedAt": "2026-12-06"
+        "id": "abs-ich-m13a",
+        "product": "ICH M13A · EMA",
+        "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/ich-m13a-guideline-bioequivalence-immediate-release-solid-oral-dosage-forms_step-5_en.pdf",
+        "section": "2.2.2.2;2.2.3.1;2.2.4",
+        "sourceVersion": "Step5; in vigore UE25/01/2025; riscontro07/12/2026",
+        "checkedAt": "2026-12-07",
+        "language": "en"
       },
       {
-        "id": "acr-current-index",
-        "url": "https://rheumatology.org/gout-guideline",
-        "section": "2020GoutGuideline; status final",
-        "checkedAt": "2026-12-06"
+        "id": "abs-esc-af",
+        "product": "ESC2024 · fibrillazione atriale",
+        "url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Essential%20Messages/2024%20EM/Essential%20Messages_2024%20AFib.pdf",
+        "section": "Essential Messages, punto12",
+        "sourceVersion": "Sintesi ufficiale ESC2024; confronto selettivo07/12/2026",
+        "checkedAt": "2026-12-07",
+        "language": "en"
       }
     ],
-    "newIdentities": [],
-    "newSummaries": [
-      "probenecid"
-    ],
-    "newPKProfiles": [],
-    "expandedChapters": [
-      "clearance-biliare-renale"
-    ],
-    "newLabs": [
-      "renal-excretion"
-    ],
-    "newsDelta": 0,
     "conflicts": [
       {
-        "source": "Serpe PDF79",
-        "finding": "CL belowGFR is presented as proof of reabsorption without reiterating free-fraction assumptions.",
-        "resolution": "Explicit fu×GFR reference; low CL alone does not establish reabsorption."
+        "source": "Serpe PDF49 / Rang180",
+        "finding": "Simple AUC ratio omits explicit dose normalization; Rang describes80–125% as applying to all single parameters includingTmax.",
+        "resolution": "Add dose-normalized formula and its assumptions; use ICH M13A selected criteria, not tablet-content tolerance."
       },
       {
-        "source": "Katzung756 / USA label / ACR2020",
-        "finding": "Alkalinization and timing of ULT differ between historical text, label and guideline.",
-        "resolution": "No practical regimen copied; show conditional ACR recommendation against routine alkalinization and very low evidence."
+        "source": "Serpe PDF57",
+        "finding": "Vd numerator written as dose.",
+        "resolution": "Use amount present; distinguish oral dose and Vd/F."
       },
       {
-        "source": "Probenecid USA label",
-        "finding": "Updated2026 packaging retains gonorrhea regimens referencingCDC1985.",
-        "resolution": "Excluded from therapeutic recommendations; date of webpage is not currency of every embedded regimen."
+        "source": "Katzung PDF66",
+        "finding": "OCR says10% digoxin; rendered page says70%.",
+        "resolution": "Visual correction recorded; no historical digoxin value imported."
       },
       {
-        "source": "Rang200 and Collino337",
-        "finding": "Simplified transport and protein-binding schematics can be read as a single protein or albumin complex crossing.",
-        "resolution": "Net pathways and sequential membranes distinguished; only free molecule transported."
+        "source": "FII PDF125–126 Collino11/11/2025",
+        "finding": "Prose generalizes bioavailability50–60%, once-daily use, weakCYP involvement and misattributes andexanet to dabigatran; table differs.",
+        "resolution": "No class-wide values or reversal advice copied. Rivaroxaban dose/food/age and CYP context follows selected product sources."
       },
       {
-        "source": "Katzung755",
-        "finding": "Historical colchicine dosing and broad claims outside current scope.",
-        "resolution": "No imported doses or independent clinical validation."
+        "source": "Amlodipine UK versus existing USA PK",
+        "finding": "UK64–80%,97.5%in vitro,35–50h differ from existingUSA64–90%,93%ex vivo,30–50h.",
+        "resolution": "Keep originalUSAprofile unchanged; use qualitative food finding only in comparison."
       },
       {
-        "source": "KDIGO2027 search result",
-        "finding": "Index mentions focused update under revision; direct page fetch unavailable.",
-        "resolution": "No finalized2027recommendation assumed;2024selectedexecutivesummaryused."
+        "source": "C1 PDF153 / C2 PDF483",
+        "finding": "C1uses bioavailability of dopamine as a broad mechanistic term;C2describes a formulation switch.",
+        "resolution": "C1not used as systemicF definition; no semaglutide dose-conversion or new availability claim integrated."
       }
     ],
     "limitations": [
-      "14 selected extracted texts read, including3slides with little text; figures checked separately on6pages.",
-      "2pagesalreadyrecorded;12notfoundinnumerichashmatchedledgers,notuniversalnovelty.",
-      "No whole book/course/lecture read. CollinoII and FII automatic-index orientation only; FII14/69/234 snippets not full readings.",
-      "No new D’Avolio reading; prior penicillin and transporter records reused without recounting.",
-      "Rang201 continues into a table not reviewed here; no table-based new claims.",
-      "No product-specific PKprofile inferred from historical textbook values.",
-      "USA indications do not verify Italian availability or reimbursement. Selected official sections only; no independent clinical review."
+      "17 selected extracted page texts read; 8 selected rendered pages inspected. No whole book, course or lecture read.",
+      "FII teacher/date from header atPDF116 only, not a full reading of that page. C1PDF153 and C2PDF483 read but not used to recommend therapies.",
+      "No new D’Avolio reading; prior connected nitrate/prodrug/transport chapters reused without recount.",
+      "EMAadultPK andUKclinical sections selected; no completeSmPC or guideline review. Italian availability/reimbursement not checked.",
+      "AUCbars compare conditions only within a fixed product/dose. Amlodipine100 is illustrative normalization of no reportedfood effect.",
+      "No new identities, summaries, targets or news; existingUSAamlodipinePK retained."
+    ],
+    "newIdentities": [],
+    "newSummaries": [],
+    "expandedSummaries": [
+      "rivaroxaban"
+    ],
+    "newPKProfiles": [
+      "rivaroxaban-tablets-eu"
+    ],
+    "expandedChapters": [
+      "assorbimento-distribuzione"
+    ],
+    "newLabs": [
+      "absorption-bioavailability"
+    ],
+    "newsDelta": 0,
+    "reusedReadingRecords": [
+      "nitrate-cgmp",
+      "prodrug-pathways",
+      "theory-metabolismo-trasportatori"
     ]
   },
   "remaining": [
@@ -218,29 +231,15 @@
     "Main CI and GitHub Pages deployment",
     "Online checks, public installed-client update and receipt"
   ],
-  "nextAction": "Push this candidate, verify both candidate workflows, merge only when green, then verify main CI, deployment, online and installed update. No new batch.",
   "weeklyNews": {
-    "lastReview": "2026-12-01",
     "nextReview": "2026-12-08",
-    "count": 15
+    "count": 15,
+    "newItems": 0
   },
-  "publicationReceiptUnchanged": "0.173.0",
-  "branch": "codex/renal-excretion",
-  "candidateVersion": "0.174.0",
+  "nextAction": "Push this candidate, verify both candidate workflows, merge only when green, then verify main CI, deployment, online and installed update. No new batch.",
+  "candidateVersion": "0.175.0",
+  "deliveryVerified": false,
   "countsBefore": {
-    "identities": 4226,
-    "summaries": 169,
-    "pkContexts": 94,
-    "pkFields": 564,
-    "targets": 55,
-    "chapters": 68,
-    "extendedChapters": 45,
-    "briefChapters": 23,
-    "cinemaScenarios": 19,
-    "news": 15,
-    "labelWithoutEditorial": 80
-  },
-  "counts": {
     "identities": 4226,
     "summaries": 170,
     "pkContexts": 94,
@@ -253,15 +252,30 @@
     "news": 15,
     "labelWithoutEditorial": 80
   },
+  "counts": {
+    "identities": 4226,
+    "summaries": 170,
+    "pkContexts": 95,
+    "pkFields": 570,
+    "targets": 55,
+    "chapters": 68,
+    "extendedChapters": 47,
+    "briefChapters": 21,
+    "cinemaScenarios": 19,
+    "news": 15,
+    "labelWithoutEditorial": 80
+  },
   "changes": {
     "newIdentities": 0,
-    "newDrugSummaries": 1,
-    "newPKProfiles": 0,
+    "newDrugSummaries": 0,
+    "expandedDrugSummaries": 1,
+    "newPKProfiles": 1,
     "expandedChapters": 1,
     "newLabs": 1,
     "newNews": 0,
     "linkedExistingSummaries": 2
   },
+  "publicationReceiptUnchanged": "0.174.0",
   "localVerification": {
     "passed": true,
     "npmTest": true,
@@ -270,16 +284,16 @@
       "source-preservation.json",
       "local-upgrade-report.json",
       "browser-local/report.json",
-      "regression-prodrug/report.json",
+      "regression-renal/report.json",
       "visual-local-review.json",
-      "branding-local.log",
-      "regression-interactions.log"
+      "branding-local/report.json",
+      "eli-release-browser.json"
     ],
     "installedClientLocalPaths": [
       "ELIX",
       "PHARMA",
       "eli"
     ],
-    "publicBaseline": "0.173.0 installed in isolated test context; waiting for deployment"
+    "publicBaseline": "0.174.0 installed in isolated test context; waiting for deployment"
   }
 }

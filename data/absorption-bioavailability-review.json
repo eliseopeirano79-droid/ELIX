@@ -1,0 +1,19 @@
+{
+  "batch": "absorption-bioavailability",
+  "checkedAt": "2026-12-07",
+  "independentClinicalReview": false,
+  "moduleHashes": {
+    "elix-absorption-batch.js": "ad50ed09a8405d6cdd3d4a95e3d87818ce506c8ca58945db8d5a66a85a1a83fa",
+    "elix-theory-absorption.js": "f7dd4e82f9f1afd12ef4b32d4fc5e8f697f80a27fa4ab0a7bf1f600859366c1c",
+    "elix-absorption.js": "460bb949f813c929a717592a69d8adf51b7405b08f6595bd261d53d6c85210f6",
+    "elix-absorption.css": "e6098b3cef892667047c782cc90042a10a3da5064daf52493f1aaef96acf551e"
+  },
+  "limitations": [
+    "17 selected extracted page texts read; 8 selected rendered pages inspected. No whole book, course or lecture read.",
+    "FII teacher/date from header atPDF116 only, not a full reading of that page. C1PDF153 and C2PDF483 read but not used to recommend therapies.",
+    "No new D’Avolio reading; prior connected nitrate/prodrug/transport chapters reused without recount.",
+    "EMAadultPK andUKclinical sections selected; no completeSmPC or guideline review. Italian availability/reimbursement not checked.",
+    "AUCbars compare conditions only within a fixed product/dose. Amlodipine100 is illustrative normalization of no reportedfood effect.",
+    "No new identities, summaries, targets or news; existingUSAamlodipinePK retained."
+  ]
+}
