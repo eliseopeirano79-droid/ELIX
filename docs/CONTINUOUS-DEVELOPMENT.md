@@ -4,40 +4,40 @@ Questa chat è l’unico integratore e pubblicatore. Nessun incarico ad altre ch
 
 ## Priorità
 
-Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news collegate dalla home. Nessuna versione per soli inventari. Distinguere identità, sintesi, profili PK, bersagli, capitoli e strumenti nuovi o ampliati.
+Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news collegate dalla home. Accumulare i passi nello stesso lotto; nessuna versione per soli inventari. Distinguere identità, sintesi, profili PK, bersagli, capitoli e strumenti nuovi o ampliati.
 
 ## Ultima pubblicazione verificata
 
-0.171.0, immune-checkpoints, commit b248b6a63b301393324a4e42aba371ed2cd8899c, PR168. Ricevuta post-deploy04/12/2026: CI candidato/main e deploy conclusi,498 file online,desktop/mobile,offline,aggiornamento pubblico reale170→171 e accessi storici verificati. Primo tentativo CI main scaduto durante installazione dipendenze Ubuntu; retry sullo stesso commit concluso con successo.
+0.172.0, gaba-hypnotics, commit ad26cfef8e8590a66c9ffa830050a6449f104ae1, PR169. Ricevuta post-deploy del 4 dicembre: CI candidato/main e Pages conclusi; file, browser desktop/mobile, offline, aggiornamento pubblico reale171→172 e percorsi storici verificati.
 
-Totali pubblicati:4.226 identità,167 sintesi,92 contesti PK,552 campi,55 bersagli,68 capitoli (43 estesi/25 brevi),15 notizie,19 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
+Totali pubblicati: 4.226 identità, 168 sintesi, 93 contesti PK/558 campi, 55 bersagli, 68 capitoli (44 estesi/24 brevi), 15 notizie e 19 scenari cinema. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
 
-## Lotto in corso: gaba-hypnotics
+## Lotto in corso: prodrug-pathways
 
-Candidata0.172.0,branch codex/gaba-hypnotics. Una nuova sintesi zolpidem su CHEMBL911 già presente; il tartrato CHEMBL3989820 è collegato allo stesso parent. Un solo nuovo profilo PK di compresse convenzionali Zentiva UK, visibile da entrambe le identità; nessuna estensione a CR,spray o sublinguale. Nessuna nuova identità o bersaglio.
+Candidata0.173.0, branch codex/prodrug-pathways; ripresa e verifica il6dicembre. Una nuova sintesi enalaprilato su identità già presente CHEMBL577, collegata anche all’idrato CHEMBL3989406. Una sintesi enalapril ampliata e un nuovo profilo PK delle compresse Dexcel UK, collegato a enalapril e maleato. Non attribuire questo profilo all’enalaprilato endovenoso. Nessuna nuova identità o bersaglio.
 
-Capitolo benzodiazepine ampliato:9 sezioni,7 autoverifiche. GABA-A,subunità,probabilità di apertura,shunt,zolpidem,metaboliti,sonno,dependenza e flumazenil. Conservare le altre67 unità e le167 sintesi precedenti, con i loro specifici prodotti.
+Nuovo laboratorio con tre percorsi e cinque tappe: enalapril orale con idrolisi, enalaprilato endovenoso già attivo, lisinopril orale senza bioattivazione. Distinguere la formazione del metabolita dalla conversione angiotensinaI→II catalizzata da ACE. Movimento su richiesta, pausa stabile, arresto finale, tastiera, movimento ridotto, arresto su cambio contesto/visibilità/navigazione. Nessuna conversione di dose o previsione numerica di pressione.
 
-Laboratorio GABAA esistente ampliato, non contato come nuovo:zolpidem alternativo alla benzodiazepina,7 scenari,4 controlli. Flumazenil non tappa il poro; senza GABA i modulatori non aprono il canale. Movimento su richiesta,pausa senza ricreare SVG,fine dopo8secondi,cambio contesto,visibilità e movimento ridotto. La gestione del ciclo è condivisa con NMDAR: ripetere anche quel controllo. Nessuna simulazione di dosi o di potenza relativa.
+Capitolo profarmaci e metaboliti ampliato da4 a9sezioni e8autoverifiche. Home, schede, PK, laboratorio, capitolo e cinema ACE collegati. GABA e le consegne precedenti restano nell’archivio della home.
 
-Totali candidati:168 sintesi,93 contesti PK/558 campi,44 capitoli estesi/24 brevi; altri totali invariati. Home,sintesi,profilo,recettore e capitolo collegati. Checkpoint immunitari conservati nell’archivio home.
+Totali candidati:169 sintesi,94 contesti PK/564 campi,45 capitoli estesi/23 brevi; altri totali invariati. Nuovo laboratorio distinto dai19 scenari cinema esistenti.
 
 ## Letture e limiti
 
-Registri data/gaba-hypnotics-reading.json e review.json.33 testi estratti letti integralmente,4 già registrati riesaminati,29 nuovi nei registri confrontati;14 pagine controllate visivamente,compreso il frontespizio Serpe. Deduplicazione su309 registri strutturati tramite hash e array di pagine,non semantica universale.
+Registro data/prodrug-pathways-reading.json:11 testi estratti letti,3 pagine già registrate riesaminate,8 non trovate nei registri numerici confrontati;8 pagine controllate visivamente. Deduplicazione su293 registri tramite hash e array di pagine, non semantica universale.
 
-Katzung IX italiana2014/XII originale2012:PDF443–449,stampate423–429;figure444–445. Rang VIII italiana2016/originale2015:PDF825–835,pagine stampate non identificate;826–829 già registrate;figure826,828,830,835. Serpe FarmacoI:PDF427–433,444–446,456–460;figure428,430,432,433,458–460 e copertina1. Loredana Serpe confermata sulla copertina;anno2025–26 dal nome del file,nessuna data di lezione inferita. Figure di libri incorporate nelle slide non sono letture autonome delle edizioni originali; due grafici di Rang riutilizzati nelle slide riconosciuti come duplicati.
+Katzung IX italiana2014/XII originale2012: PDF30,70,78–79,227; stampate10,50,58–59,207; figure70,79,227. Rang VIII italiana2016/originale2015: PDF187,195,198; pagine a stampa non identificate; figure187,195. Serpe FarmacoI: PDF64–66, slide62–64; tutte controllate visivamente, inclusa tabella66 quasi priva di testo estraibile. Anno2025–26 dal file, docente Loredana Serpe dal frontespizio già verificato nel lottoGABA. Nessuna nuova lettura del frontespizio.
 
-Collino I:PDF120 letto per orientamento sui neurosteroidi,non integrato;copertina per metadati. CollinoII e sbobine FII inventario/ricerca automatica soltanto;nessuna nuova lettura D’Avolio. Nessun libro,corso o lezione intera dichiarato letto.
+Collino I/II: ricerca nell’indice estratto; l’assenza di risultati non prova l’assenza del tema. Sbobine FII121/125: solo orientamento parziale. Nessuna nuova lettura D’Avolio; i percorsi RAAS, GABA e piastrinico sono riusati senza ricontare letture. Nessun libro, corso o lezione intera dichiarato letto.
 
-Fonti ufficiali:Zentiva UK SmPC21/11/2025,sezioni selezionate e5.2;Ambien USA08/2024,sezioni selezionate incluso12.1–12.2;FDA2019 comportamenti nel sonno e2020 benzodiazepine;flumazenil SmPC2022 ricontrollato;NICE TA922§3.2 tramite contenuto ufficiale indicizzato,accesso diretto HTML/PDF non riuscito. Nessuna revisione integrale di RCP o linee guida,nessuna verifica di disponibilità italiana.
+Riscontri ufficiali selettivi del4dicembre: Dexcel enalapril UK revisione27/01/2026; Dr.Reddys enalaprilato USA, DailyMed07/06/2024; lisinopril Milpharm UK §5.2 e data di revisione06/11/2026. Non sono revisioni integrali di RCP o linee guida, né verifiche di disponibilità italiana.
 
-Conflitti corretti:α1 preferenza non esclusività;nessuna matrice universale ricavata dalla tabella Rang828;breve emivita non esclude hangover o rebound;CYP non universale per benzodiazepine;dipendenza non ridotta a sola down-regulation;flumazenil non antidoto universale. Altri ipnotici/neurosteroidi fuori dal lotto non dichiarati riconciliati. Sintesi didattica originale,non revisione clinica indipendente.
+Conflitti:60% di assorbimento non trasformato in F assoluta;11ore riferite all’accumulo dopo enalapril orale ripetuto, non a una singola iniezione. Curva storica e suggerimento di uso preferenziale nelle emergenze non importati. Tabelle storiche su altri antivirali/citotossici non copiate né dichiarate integralmente riconciliate. Sintesi didattica originale, non revisione clinica indipendente.
 
 ## Verifica e prosecuzione
 
-Prove private in ../../outputs/ELIX-gaba-hypnotics-2026-12-04/. Verifiche locali superate: npm test, preservazione di167 sintesi/92 profili/67 altri capitoli e6 fonti, browser GABA a4 larghezze e2 temi, regressione GABAA/NMDAR, identità visiva, ricerca, navigazione, tastiera, movimento e pausa, riduzione movimento, offline. Aggiornamento171→172 verificato localmente su /ELIX/, /PHARMA/ e /eli/ con preferiti, progressi e tema conservati. Acquisita sessione pubblica isolata171 in attesa del deploy. Restano commit esatto, CI candidato/main, deploy concluso, file/browser online e aggiornamento pubblico reale. Ricevuta resta0.171.0 fino alla verifica post-deploy. Se incompleto riprendere solo questo lotto.
+Prove private in ../../outputs/ELIX-prodrug-pathways-2026-12-04/. Dati e preservazione verificati:167 altre sintesi,93 profili,67 altri capitoli e6 fonti invariati; solo enalapril ampliato e enalaprilato aggiunto. Controlli del nuovo laboratorio a4larghezze e2temi, ricerca, collegamenti, tastiera, movimento reale/pausa, riduzione movimento, offline. Regressioni GABA e RAAS e identità visiva superate. Aggiornamento locale172→173 provato su /ELIX/, /PHARMA/ e /eli/ con preferiti, progressi e tema conservati. Risultati locali non equivalgono a pubblicazione.
 
-News:ultima rassegna1dicembre,prossima8dicembre;15 notizie conservate,0 nuove in questo lotto. Vecchi avvisi FDA sono fonti del capitolo,non nuove notizie. Conservare ELIX,stile Isoelettrica,logo trasparente,testata centrata,firma,dati locali,/PHARMA/ e /eli/. Non modificare ISOELETTRICA.
+Restano commit esatto, CI candidato/main, deploy concluso, file/browser online e aggiornamento pubblico reale. Ricevuta resta0.172.0 fino alla verifica post-deploy. Se incompleto riprendere solo questo lotto.
 
-Il primo audit candidato ha rilevato uno stile condiviso che cambiava lo stato CSS della pausa nel laboratorio neuromuscolare. La pausa stabile è stata limitata a GABA/NMDA; verifiche locali GABA, NMDA e giunzione neuromuscolare superate. Ripetere CI sul candidato corretto prima di integrare.
+News: ultima rassegna1dicembre, prossima8dicembre;15 notizie conservate,0 nuove in questo lotto. Non ricontare i cinque candidati di ottobre. Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi storici. Non modificare ISOELETTRICA.

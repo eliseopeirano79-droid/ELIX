@@ -1,40 +1,27 @@
 {
-  "batch": "gaba-hypnotics",
-  "status": "candidate_ci_pending",
-  "startedAt": "2026-12-04T00:25:58.859Z",
-  "updatedAt": "2026-12-04T00:58:09.836652+00:00",
-  "baseCommit": "b248b6a63b301393324a4e42aba371ed2cd8899c",
-  "lastVerifiedRelease": "0.171.0",
+  "batch": "prodrug-pathways",
+  "status": "candidate_ready_local_checks_passed",
+  "startedAt": "2026-12-04T02:07:59.371Z",
+  "updatedAt": "2026-12-06T20:48:50.452400+00:00",
+  "baseCommit": "ad26cfef8e8590a66c9ffa830050a6449f104ae1",
+  "lastVerifiedRelease": "0.172.0",
+  "branch": "codex/prodrug-pathways",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "New zolpidem summary on existing identity, one UK oral PK context, expanded GABA chapter, extension of existing GABAA laboratory. No new laboratory or identity.",
-  "countsBefore": {
-    "identities": 4226,
-    "summaries": 167,
-    "pkContexts": 92,
-    "pkFields": 552,
-    "targets": 55,
-    "chapters": 68,
-    "extendedChapters": 43,
-    "briefChapters": 25,
-    "cinemaScenarios": 19,
-    "news": 15,
-    "labelWithoutEditorial": 81
-  },
-  "plannedDelta": {
+  "scope": "Profarmaci: enalapril oral expansion, enalaprilat USA summary on existing identity, one oral PK context, expanded chapter and connected interactive comparison.",
+  "changes": {
     "newIdentities": 0,
     "newDrugSummaries": 1,
-    "expandedDrugSummaries": 0,
+    "expandedDrugSummaries": 1,
     "newPKProfiles": 1,
     "newTargetProfiles": 0,
     "expandedChapters": 1,
-    "newLabs": 0,
-    "expandedLabs": 1,
+    "newLabs": 1,
     "newNews": 0
   },
   "reading": {
-    "batch": "gaba-hypnotics",
+    "batch": "prodrug-pathways",
     "checkedAt": "2026-12-04",
     "fullCorpusRead": false,
     "clinicalValidation": false,
@@ -44,273 +31,188 @@
         "id": "K",
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "pdfPages": 1579,
-        "inventory": true,
-        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [
-          443,
-          444,
-          445,
-          446,
-          447,
-          448,
-          449
+          30,
+          70,
+          78,
+          79,
+          227
         ],
         "visuallyCheckedPages": [
-          444,
-          445
+          70,
+          79,
+          227
         ],
-        "previouslyRecordedPages": [],
-        "orientationTextRead": [],
-        "status": "bounded_text_and_selected_figures_reviewed"
+        "previouslyRecordedPages": [
+          79,
+          227
+        ],
+        "orientationPartialPages": [],
+        "status": "bounded_reading_and_selected_figures"
       },
       {
         "id": "R",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "pdfPages": 1102,
-        "inventory": true,
-        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [
-          825,
-          826,
-          827,
-          828,
-          829,
-          830,
-          831,
-          832,
-          833,
-          834,
-          835
+          187,
+          195,
+          198
         ],
         "visuallyCheckedPages": [
-          826,
-          828,
-          830,
-          835
+          187,
+          195
         ],
         "previouslyRecordedPages": [
-          826,
-          827,
-          828,
-          829
+          198
         ],
-        "orientationTextRead": [],
-        "status": "bounded_text_and_selected_figures_reviewed"
+        "orientationPartialPages": [],
+        "status": "bounded_reading_and_selected_figures"
       },
       {
         "id": "C1",
         "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
         "pdfPages": 935,
-        "inventory": true,
-        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "orientationTextRead": [
-          1,
-          120
-        ],
-        "status": "inventory_or_orientation_only"
+        "orientationPartialPages": [],
+        "status": "inventory_or_partial_orientation_only"
       },
       {
         "id": "S1",
         "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
         "pdfPages": 567,
-        "inventory": true,
-        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [
-          427,
-          428,
-          429,
-          430,
-          431,
-          432,
-          433,
-          444,
-          445,
-          446,
-          456,
-          457,
-          458,
-          459,
-          460
+          64,
+          65,
+          66
         ],
         "visuallyCheckedPages": [
-          1,
-          428,
-          430,
-          432,
-          433,
-          458,
-          459,
-          460
+          64,
+          65,
+          66
         ],
         "previouslyRecordedPages": [],
-        "orientationTextRead": [],
-        "status": "bounded_text_and_selected_figures_reviewed"
+        "orientationPartialPages": [],
+        "status": "bounded_reading_and_selected_figures"
       },
       {
         "id": "C2",
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
         "pdfPages": 560,
-        "inventory": true,
-        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "orientationTextRead": [],
-        "status": "inventory_or_orientation_only"
+        "orientationPartialPages": [],
+        "status": "inventory_or_partial_orientation_only"
       },
       {
         "id": "FII",
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "pdfPages": 328,
-        "inventory": true,
-        "automaticExtraction": "Pre-existing automatic index reused; selected page text extracted.",
         "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
         "previouslyRecordedPages": [],
-        "orientationTextRead": [],
-        "status": "inventory_or_orientation_only"
+        "orientationPartialPages": [
+          121,
+          125
+        ],
+        "status": "inventory_or_partial_orientation_only"
       }
     ],
     "deduplication": {
-      "selected": {
-        "K": [
-          443,
-          444,
-          445,
-          446,
-          447,
-          448,
-          449
-        ],
-        "R": [
-          825,
-          826,
-          827,
-          828,
-          829,
-          830,
-          831,
-          832,
-          833,
-          834,
-          835
-        ],
-        "S1": [
-          427,
-          428,
-          429,
-          430,
-          431,
-          432,
-          433,
-          444,
-          445,
-          446,
-          456,
-          457,
-          458,
-          459,
-          460
-        ]
-      },
-      "manifestsChecked": 309,
-      "scope": "Exact file SHA256 and numeric page arrays in309 structured manifests; not universal semantic deduplication.",
-      "textPagesReviewed": 33,
-      "previouslyRecorded": 4,
-      "newlyRecordedWithinMatchedLedgers": 29,
-      "visualPageChecks": 14,
-      "duplicateFiguresRecognized": [
-        {
-          "pages": [
-            "R830",
-            "S1-433"
-          ],
-          "figure": "diazepam/nordazepam concentration curves"
-        },
-        {
-          "pages": [
-            "R835",
-            "S1-459"
-          ],
-          "figure": "sleep score after treatment and withdrawal"
-        }
-      ],
-      "identityDeduplication": {
-        "parent": "CHEMBL911",
-        "salt": "CHEMBL3989820",
-        "sharedParent": "CHEMBL911",
-        "atc": "N05CF02",
-        "existingSummary": false,
-        "plannedSummary": "zolpidem",
-        "newIdentities": 0,
-        "profileScope": "Zentiva UK5mg conventional oral tablet; no extension to CR, sublingual or spray products."
-      }
+      "manifestsChecked": 293,
+      "method": "Exact source hash plus numeric text-reading page arrays; no universal semantic deduplication",
+      "textPages": 11,
+      "previouslyRecorded": 3,
+      "notFoundInMatchedLedgers": 8,
+      "visualPageChecks": 8
     },
-    "conflicts": [
-      {
-        "source": "K444–445 / R828",
-        "finding": "Exclusive α1 action generalized to Z-drugs; table includes α4/α6 among classical benzodiazepine-sensitive subunits.",
-        "resolution": "Zolpidem preference, not exclusivity; no extension to every Z-drug. Classical subtype explanation follows surrounding text and current Ambien12.1–12.2."
-      },
-      {
-        "source": "S1-458/460",
-        "finding": "Short action presented as avoiding residual impairment; zolpidem said to have no hangover or rebound.",
-        "resolution": "Current labels and FDA warnings contradict the absolute assurances. Corrected; no general safety ranking."
-      },
-      {
-        "source": "S1-431/432",
-        "finding": "Broad CYP statement versus conjugation diagram.",
-        "resolution": "Distinguish oxidative pathways from lorazepam conjugation; retain existing product-specific summaries."
-      },
-      {
-        "source": "S1-445/446; R831/832",
-        "finding": "Dependence reduced to down-regulation or overly reassuring class claims; fixed withdrawal timetable.",
-        "resolution": "Separate tolerance, physical dependence and addiction. FDA2020: risk even as prescribed, individualized taper, respiratory interactions; no timetable imported."
-      },
-      {
-        "source": "R826",
-        "finding": "GABA produces depolarization in shown experiment.",
-        "resolution": "Caption: chloride-loaded cultured mouse neurons at−90mV. Do not equate trace direction with universal adult physiology; distinguish shunting."
-      },
-      {
-        "source": "R830/S1-433 and R835/S1-459",
-        "finding": "Same historical figures reappear in slides.",
-        "resolution": "Recognized as reused evidence; not independent studies, not copied.32-week observation includes24-week active treatment; no long-term prescribing endorsement."
-      },
-      {
-        "source": "S1-460; R833/834; C1-120",
-        "finding": "Other hypnotics, buspirone, orexin drugs and neurosteroids outside bounded scope; outdated statements.",
-        "resolution": "Not integrated or claimed reconciled. C1-120 orientation only; no new summary or course-level completion."
-      }
+    "reusedReadingRecords": [
+      "raas-kinins",
+      "gaba-hypnotics",
+      "platelet-adp"
     ],
-    "limitations": [
-      "33 selected extracted page texts read;4 previously recorded pages reread.14 visual page checks include the Serpe cover.",
-      "Year2025–26 from slide filename, lecturer Loredana Serpe verified on cover; no dated lesson inferred.",
-      "C1 page120 orientation only; C2 and FII inventory/keyword searches only. No new D’Avolio reading.",
-      "NICE TA922 section3.2 read from official indexed content; direct HTML/PDF unavailable. Labels reviewed by selected sections, not in full.",
-      "One product context, not a check of Italian availability or reimbursement.",
-      "Original synthesis and vector diagrams only; no PDF, extraction or source figure published."
+    "officialSources": [
+      {
+        "id": "prodrug-enalapril-uk",
+        "product": "Enalapril maleato 5 mg · Dexcel Pharma · compresse UK",
+        "url": "https://www.medicines.org.uk/emc/product/2671/smpc",
+        "section": "1–3,4.1,4.3; passaggi4.4;5.2 e10",
+        "sourceVersion": "SmPC27/01/2026; emc05/02/2026; consultazione selettiva04/12/2026",
+        "jurisdiction": "Regno Unito",
+        "checkedAt": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": "prodrug-enalaprilat-us",
+        "product": "Enalaprilat injection · Dr. Reddys · USA",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d398da1-020c-ccb1-a775-ce8e0b29d621",
+        "section": "Description, Clinical Pharmacology, Indications, Contraindications; boxed warning e passaggi hypotension/angioedema",
+        "sourceVersion": "DailyMed aggiornato07/06/2024; consultazione selettiva04/12/2026",
+        "jurisdiction": "USA",
+        "checkedAt": "2026-12-04",
+        "language": "en"
+      },
+      {
+        "id": "prodrug-lisinopril-uk",
+        "product": "Lisinopril20mg Milpharm UK",
+        "url": "https://www.medicines.org.uk/emc/product/7144/smpc",
+        "section": "5.2 general absorption and elimination;10 revision date",
+        "sourceVersion": "SmPC06/11/2026",
+        "checkedAt": "2026-12-04",
+        "scope": "Fresh targeted check of unchanged renal excretion and no metabolism; no new summary or PK profile."
+      }
     ],
     "newIdentities": [],
     "newSummaries": [
-      "zolpidem"
+      "enalaprilato"
+    ],
+    "expandedSummaries": [
+      "enalapril"
     ],
     "newPKProfiles": [
-      "zolpidem-tablets-uk"
+      "enalapril-tablets-uk"
     ],
-    "newTargetProfiles": [],
     "expandedChapters": [
-      "benzodiazepine"
+      "pro-farmaci-metaboliti-attivi"
     ],
-    "newLabs": [],
-    "expandedLabs": [
-      "GABAA"
+    "newLabs": [
+      "prodrug-pathways"
     ],
     "newsDelta": 0,
-    "nextInterval": "Finish this batch’s publication checks before another source interval."
+    "conflicts": [
+      {
+        "source": "K70",
+        "finding": "Historical illustrative curve calls the concentration enalapril and gives3h; species and kinetic context unsuitable for direct import.",
+        "resolution": "Retain only general PK/PD distinction. Do not copy graph, curve or parameter as enalaprilat data."
+      },
+      {
+        "source": "K227",
+        "finding": "Historical suggestion of IV use mainly for hypertensive emergencies.",
+        "resolution": "Current USA indication is hypertension when oral therapy is impractical. No emergency preference or guideline recommendation inferred."
+      },
+      {
+        "source": "R187 / S1-66",
+        "finding": "Compressed and sometimes misleading pathways: zidovudine activation tied to reverse-transcriptase cells, serial cytotoxic byproducts, diazepam/oxazepam classification.",
+        "resolution": "Do not import table wholesale. Only enalapril route and general distinctions used; antiviral/cytotoxic assertions outside scope remain unreconciled."
+      },
+      {
+        "source": "Dexcel5.2 / enalaprilat Clinical Pharmacology",
+        "finding": "60% absorption can be confused with F;11h in injectable label actually attributed to repeated oral enalapril.",
+        "resolution": "Separate absorption from absolute F and keep11h in oral context. No IV PK context synthesized."
+      }
+    ],
+    "limitations": [
+      "11 selected extracted pages read; S1-66 extract contains only caption and its table was reviewed visually.",
+      "3 previously recorded pages reread;8 not found within matched numeric-page ledgers, not a universal deduplication claim.",
+      "8 rendered pages inspected. No whole book, course or lecture read.",
+      "CollinoI/II index search only; no hits in available extraction does not prove topic absent. FII121/125 partial orientation only; no new lecturer or date inferred.",
+      "No new D’Avolio reading. Previous connected chapters reused without recounting their sources.",
+      "UK oral and USA injectable product contexts are distinct; Italian availability and reimbursement not verified.",
+      "Official documents checked in selected sections only. No independent clinical review."
+    ]
   },
   "weeklyNews": {
     "lastReview": "2026-12-01",
@@ -319,29 +221,14 @@
     "newNews": 0
   },
   "remaining": [
-    "Commit candidate and verify exact candidate CI",
-    "Merge and verify exact main CI and completed deploy",
-    "Verify online assets, browser, historical paths and real public update",
-    "Only then update publication receipt"
+    "Candidate and main CI, deployment and online checks",
+    "Public installed-client update check",
+    "Update receipt only after verified deployment"
   ],
-  "nextAction": "Wait for exact candidate CI, merge, then verify main CI, deployment and online checks.",
+  "nextAction": "Complete publication checks for this same prodrug-pathways batch; no new source interval.",
   "publicationReceiptUnchanged": "outputs/ELIX-latest-verification.json",
-  "branch": "codex/gaba-hypnotics",
-  "candidateVersion": "0.172.0",
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 1,
-    "expandedDrugSummaries": 0,
-    "newPKProfiles": 1,
-    "newTargetProfiles": 0,
-    "expandedChapters": 1,
-    "newLabs": 0,
-    "expandedLabs": 1,
-    "newNews": 0
-  },
-  "readingManifest": "data/gaba-hypnotics-reading.json",
-  "reviewManifest": "data/gaba-hypnotics-review.json",
-  "counts": {
+  "candidateVersion": "0.173.0",
+  "countsBefore": {
     "identities": 4226,
     "summaries": 168,
     "pkContexts": 93,
@@ -354,38 +241,28 @@
     "news": 15,
     "labelWithoutEditorial": 80
   },
+  "counts": {
+    "identities": 4226,
+    "summaries": 169,
+    "pkContexts": 94,
+    "pkFields": 564,
+    "targets": 55,
+    "chapters": 68,
+    "extendedChapters": 45,
+    "briefChapters": 23,
+    "cinemaScenarios": 19,
+    "news": 15,
+    "labelWithoutEditorial": 80
+  },
   "localChecks": {
     "browser": true,
-    "neuroRegression": true,
-    "preservation": true,
-    "sourcesUnchanged": true,
+    "gabaRegression": true,
+    "raasRegression": true,
     "branding": true,
     "localUpdate": true,
+    "preservation": true,
+    "sourcePreservation": true,
     "visual": true,
-    "npmTest": true,
-    "nmjRegression": true
-  },
-  "candidateCommit": "2c22b687df800e7eb98aaaf5ce30b3729095727e",
-  "pullRequest": 169,
-  "pullRequestURL": "https://github.com/eliseopeirano79-droid/ELIX/pull/169",
-  "candidateCI": {
-    "event": "workflow_dispatch",
-    "runIds": [
-      47239117633,
-      47239121503
-    ],
-    "status": "queued",
-    "reason": "No pull_request runs appeared after PR creation; explicitly dispatched existing workflows on the exact candidate branch."
-  },
-  "ciHistory": [
-    {
-      "commit": "2c22b687df800e7eb98aaaf5ce30b3729095727e",
-      "codeValidation": 47239117633,
-      "audit": 47239121503,
-      "codeConclusion": "success",
-      "auditConclusion": "failure",
-      "cause": "NMJ pause test detected newly shared animation-name state; the stable-pause CSS is now scoped to elix-neuro-lab, preserving NMJ behavior.",
-      "fix": "Scoped CSS; final local GABA, NMDA, NMJ and npm checks passed."
-    }
-  ]
+    "npmTest": true
+  }
 }
