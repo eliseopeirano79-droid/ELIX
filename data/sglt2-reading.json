@@ -1,0 +1,194 @@
+{
+  "batch": "sglt2-transport",
+  "checkedAt": "2026-12-07",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung",
+      "editionOrCourse": "IX italiana 2014 / XII originale 2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "selectedPages": [
+        301,
+        874,
+        882
+      ],
+      "fullExtractedTextRead": [
+        874,
+        882
+      ],
+      "reusedPreviouslyReadPages": [
+        301
+      ],
+      "visuallyCheckedPages": [],
+      "provenance": "PDF874,882 = stampa854,862; PDF301/stampa281 riusata"
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale",
+      "editionOrCourse": "VIII italiana 2016 / originale 2015",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "selectedPages": [
+        559,
+        560,
+        561
+      ],
+      "fullExtractedTextRead": [],
+      "reusedPreviouslyReadPages": [
+        559,
+        560,
+        561
+      ],
+      "visuallyCheckedPages": [],
+      "provenance": "PDF559–561 riusate; stampa non mappata"
+    },
+    {
+      "id": "C2",
+      "title": "Massimo Collino · Farmaco II",
+      "editionOrCourse": "pacchetto2026–27",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "selectedPages": [
+        196,
+        197,
+        198,
+        199,
+        496,
+        497,
+        498
+      ],
+      "fullExtractedTextRead": [
+        196,
+        197,
+        198,
+        199,
+        496,
+        497,
+        498
+      ],
+      "reusedPreviouslyReadPages": [],
+      "visuallyCheckedPages": [
+        196,
+        198,
+        199,
+        496,
+        497,
+        498
+      ],
+      "provenance": "PDF196–199,496–498; numerazione slide coincidente"
+    },
+    {
+      "id": "FII",
+      "title": "Massimo Collino · sbobine Farmaco II",
+      "editionOrCourse": "raccolta2025–26",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "selectedPages": [
+        97,
+        98,
+        99,
+        250,
+        251
+      ],
+      "fullExtractedTextRead": [
+        97,
+        98,
+        99,
+        250,
+        251
+      ],
+      "reusedPreviouslyReadPages": [],
+      "visuallyCheckedPages": [],
+      "provenance": "PDF97–99/stampa14–16: lezione5 del05/11/2025, intestazionePDF84. PDF250–251/stampa11–12: lezione13; intestazionePDF240 riporta09/01/2025, incongruenza conservata."
+    }
+  ],
+  "officialSources": [
+    {
+      "product": "forxiga",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/forxiga-epar-product-information_en.pdf",
+      "sha256": "a32f3f48ad3ffeffd85467179c7cd7d2f4f8e65c471ebf5e9fcd92a61c71299a",
+      "fullExtractedTextRead": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        14,
+        35,
+        36
+      ],
+      "visuallyCheckedPages": []
+    },
+    {
+      "product": "jardiance",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/jardiance-epar-product-information_en.pdf",
+      "sha256": "f37c74965875bc30af14d3ba5d83b1b42ac6fd25afb84a91b92b136082ff0802",
+      "fullExtractedTextRead": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        32,
+        33,
+        34
+      ],
+      "visuallyCheckedPages": []
+    }
+  ],
+  "guideline": {
+    "url": "https://kdigo.org/wp-content/uploads/2026/05/KDIGO-2024-CKD-Guideline-Summary-Recommendations-and-Practice-Points.pdf",
+    "section": "3.7",
+    "pdfPage": 12,
+    "printedPage": "S159",
+    "readMethod": "browser extracted text; section only",
+    "draft2027NotAdopted": true
+  },
+  "deduplication": "Original file hashes and explicit numeric read-page arrays in prior top-level data JSON; not universal semantic deduplication. Reused pages excluded from new reading count.",
+  "newTextPages": 14,
+  "reusedTextPages": 4,
+  "visualPages": 6,
+  "imageOnlyExtraction": [
+    "C2 PDF497 extracted page number only; table inspected visually."
+  ],
+  "conflicts": [
+    "Katzung PDF874 confonde SGLT2 con GLUT2: separati cotrasporto apicale e trasporto facilitativo basolaterale; stato autorizzativo storico non attuale.",
+    "Katzung PDF882: timori cardiovascolari/tumorigenesi storici non trasformati in un rischio uniforme attuale o in confutazione dei benefici.",
+    "Collino PDF196 attribuisce65% del riassorbimento di sodio a SGLT2: è una quota del segmento prossimale, non del singolo trasportatore; confronto con Rang559/Katzung301.",
+    "Collino PDF198 chiama SGLT2 recettore e generalizza le risposte delle arteriole: trattato come trasportatore e feedback dipendente dal contesto.",
+    "Collino PDF199/498 e sbobina98: NHE1 e benefici cardiaci trattati come ipotesi aggiuntive, non catena universale dimostrata.",
+    "Collino PDF497: tabella con interruzione sotto30 generalizzata non adottata; distinti inizio, prosecuzione, effetto glicemico e RCP per prodotto.",
+    "Sbobina97: il riassorbimento residuo viaSGLT1 non è descritto come garanzia nutrizionale per le cellule renali.",
+    "Sbobina99: rimborsabilità non è sinonimo di efficacia né attestazione aggiornata di disponibilità italiana.",
+    "Sbobina250–251: generalizzazioni su dose renale e sequenza dopo farmaci economici non trasferite in una regola terapeutica.",
+    "Sbobina13: data09/01/2025 in raccolta2025–26 conservata come incongruenza, non corretta per inferenza.",
+    "Empagliflozin: dato UE legame86% distinto dalla precedente sintesiUSA86,2%; profilo esplicito per giurisdizione.",
+    "KDIGO2027 resta bozza pubblica; letta la sezione3.7 della sintesi finale2024, non intera linea guida."
+  ],
+  "newIdentities": [],
+  "newSummaries": [],
+  "expandedSummaries": [
+    "dapagliflozin",
+    "empagliflozin"
+  ],
+  "newPKContexts": 2,
+  "newTargets": [],
+  "expandedChapters": [
+    "trasportatori-renali"
+  ],
+  "newLabs": [
+    "sglt2-transport"
+  ],
+  "newsDelta": 0,
+  "gaps": [
+    "No new CollinoI, Serpe or D’Avolio pages; no complete course reconciliation.",
+    "No independent clinical review, exhaustive contraindication list, dose calculator or Italian access verification.",
+    "No new weekly news review: next full review08December;16items retained."
+  ]
+}

@@ -719,7 +719,7 @@ export const ADDITIONAL_TARGETS = {"PCSK9": {"id": "PCSK9", "name": "PCSK9 · pr
     ],
     "mechanism": "SGLT2 recupera glucosio e sodio nel tubulo prossimale. Gli inibitori riducono questo processo, modificando anche segnali emodinamici renali che contribuiscono agli effetti cardiometabolici documentati.",
     "insight": "DAPA-CKD ed EMPA-KIDNEY collegano un trasportatore tubulare a esiti clinici renali in popolazioni selezionate, anche senza diabete.",
-    "chapter": "metabolismo-diabetico"
+    "chapter": "trasportatori-renali"
   },
   "CYP2C19": {
     "id": "CYP2C19",

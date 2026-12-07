@@ -1,27 +1,26 @@
 {
-  "batch": "pcsk9-recycling",
-  "status": "candidate_ready_for_ci",
-  "baseCommit": "0b78dbe8096556e1424d4243b4b03bda1d102855",
-  "lastVerifiedRelease": "0.177.0",
+  "batch": "sglt2-transport",
+  "status": "local_verified_candidate_preparation",
+  "baseCommit": "e1c2c5e7bfa282d60a599638c54a7e37a3e1c995",
+  "lastVerifiedRelease": "0.178.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "updatedAt": "2026-12-07T05:35:04.358448+00:00",
-  "scope": "One connected extension: LDL receptor recycling, evolocumab versus inclisiran, two source-bounded product PK profiles, distinct PCSK9 protein/RNA targets and an original interactive route in the existing cholesterol chapter. Existing catalog identities only.",
+  "updatedAt": "2026-12-07T07:59:19.248159+00:00",
+  "scope": "Expand brief nephron chapter through proximal sodium/glucose transport; expand existing dapagliflozin/empagliflozin summaries, add two product-scoped PK profiles and an original SGLT2 transport lab. No new identities, summaries or targets assumed.",
   "catalogDeduplication": {
-    "evolocumab": "CHEMBL2364655",
-    "inclisiranSodium": "CHEMBL5095052",
-    "existingSummaries": false,
-    "existingPK": false,
-    "newIdentities": 0,
-    "neutralInclisiranNotCreated": true
+    "existingDrugs": {
+      "dapagliflozin": "CHEMBL429910",
+      "empagliflozin": "CHEMBL2107830"
+    },
+    "dapagliflozinPropanediol": "CHEMBL2103802",
+    "existingPKContexts": 0,
+    "existingTarget": "SLC5A2",
+    "empagliflozinTargetsCurrentlyEmpty": true,
+    "existingChapter": "trasportatori-renali",
+    "existingChapterSections": 3
   },
-  "remaining": [
-    "Candidate CI",
-    "Merge and main CI",
-    "Deploy, public byte/readback, browser and installed-client177→178 checks"
-  ],
-  "nextAction": "Complete candidate CI, merge and verify public release178. If incomplete, resume this batch only. After verified delivery, next scheduled task: weekly news review8December, with existing archive and candidates deduplicated; no new source interval preassigned.",
+  "sourceInventory": "/Users/eliseopeirano/.codex/.chatgpt-projects/g-p-6ad7cacc404c819192a95c0aea344d60/outputs/ELIX-sglt2-transport-2026-12-07/source-inventory.json",
   "news": {
     "lastFullReview": "2026-12-01",
     "nextFullReview": "2026-12-08",
@@ -30,58 +29,43 @@
   },
   "fullCorpusRead": false,
   "independentClinicalReview": false,
-  "branch": "codex/pcsk9-recycling",
-  "readingManifest": "./data/pcsk9-reading.json",
-  "candidateVersion": "0.178.0",
+  "nextAction": "Commit candidate, run PR CI; install current public178 baseline before merge; verify main CI, deployment and public178→179 update. Do not start another batch.",
+  "branch": "codex/sglt2-transport",
+  "candidateVersion": "0.179.0",
+  "readingManifest": "./data/sglt2-reading.json",
+  "counts": {
+    "identities": 4226,
+    "summaries": 174,
+    "pkContexts": 103,
+    "pkFields": 618,
+    "targets": 58,
+    "chapters": 69,
+    "extendedChapters": 49,
+    "briefChapters": 20,
+    "cinemaScenarios": 19,
+    "news": 16
+  },
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 0,
+    "expandedDrugSummaries": 2,
+    "newPKProfiles": 2,
+    "newTargets": 0,
+    "newLabs": 1,
+    "newChapters": 0,
+    "expandedChapters": 1,
+    "newSections": 6,
+    "newSelfChecks": 6,
+    "newNews": 0
+  },
   "localChecks": {
-    "pcsk9Browser": true,
-    "cholesterolRegression": true,
+    "sglt2Browser": true,
+    "pcsk9Regression": true,
     "branding": true,
     "upgrade": true,
     "preservation": true,
     "sourcePreservation": true,
     "npmTest": true,
     "visualInspection": true
-  },
-  "privateEvidence": "../../outputs/ELIX-pcsk9-recycling-2026-12-07/",
-  "limitations": [
-    "Testi estratti e controlli delle figure distinti. Figure originali non pubblicate.",
-    "Nessuna nuova lettura di D’Avolio; nessun libro/corso letto interamente.",
-    "Nessuna revisione clinica indipendente o disponibilità/rimborsabilità italiana attestata.",
-    "Deduplicazione per hash e intervalli numerici nei154JSONtop-level, non confronto semantico universale.",
-    "Catalogo inclisiran sodico riusato esplicitamente; non creata identità neutra.",
-    "News16conservate; prossima rassegna generale8dicembre."
-  ],
-  "counts": {
-    "identities": 4226,
-    "summaries": 174,
-    "pkContexts": 101,
-    "pkFields": 606,
-    "targets": 58,
-    "chapters": 69,
-    "extendedChapters": 48,
-    "briefChapters": 21,
-    "cinemaScenarios": 19,
-    "news": 16
-  },
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 2,
-    "newPKProfiles": 2,
-    "newTargets": 2,
-    "newLabs": 1,
-    "newChapters": 0,
-    "expandedChapters": 1,
-    "newSections": 5,
-    "newSelfChecks": 4,
-    "newNews": 0
-  },
-  "ciCorrection": {
-    "failedCommit": "32cce0af44cd0cda808edc06e6e3a4ff390c4f09",
-    "cause": "Final checkpoint renamed counts to totals after local tests; existing chapter validators require counts. Restored established counts/changes schema before rerunning the full suite.",
-    "runs": [
-      47756062774,
-      47756062749
-    ]
   }
 }

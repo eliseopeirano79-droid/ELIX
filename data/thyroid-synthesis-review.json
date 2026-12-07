@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "5a9935f9e1292eb29c2dfd8fa5f59477810322d8d5741ab53cd70c375a64ba71",
+    "elix-targets.js": "00595d83366745c12896a703a0c148d00f228dff84bcc5384846b9a0007c0fa8",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "d73a517e0058a18f8631aa149fd8654f1d7d14b96b67ff5204969397dfa9effd"
+    "receptors.js": "8ac23aa657796305bf532bd1fd5b700c7fa13d03b691f92dea1ba5e7af4dc532"
   },
   "runtimeVerified": true,
   "validation": {
@@ -262,6 +262,23 @@
         }
       ],
       "note": "Add PCSK9 protein and RNA targets, drug links and embedded lab only. Previous target definitions and thyroid modules preserved; no renewed scientific review of all targets."
+    },
+    {
+      "batch": "sglt2-transport",
+      "checkedAt": "2026-12-07",
+      "changes": [
+        {
+          "file": "elix-targets.js",
+          "previous": "5a9935f9e1292eb29c2dfd8fa5f59477810322d8d5741ab53cd70c375a64ba71",
+          "current": "00595d83366745c12896a703a0c148d00f228dff84bcc5384846b9a0007c0fa8"
+        },
+        {
+          "file": "receptors.js",
+          "previous": "d73a517e0058a18f8631aa149fd8654f1d7d14b96b67ff5204969397dfa9effd",
+          "current": "8ac23aa657796305bf532bd1fd5b700c7fa13d03b691f92dea1ba5e7af4dc532"
+        }
+      ],
+      "note": "SLC5A2 chapter link and two existing drug links plus embedded SGLT2 lab. Thyroid content and other target definitions unchanged; this is not a renewed scientific review of prior targets."
     }
   ],
   "sharedTargetModuleUpdate": {

@@ -127,6 +127,7 @@ jobs:
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/renal-excretion PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-renal-excretion.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/absorption PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-absorption.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/factor-xa PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-factor-xa.cjs
+          ELIX_SCREENSHOT_DIR=/tmp/elix-audit/sglt2 PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-sglt2.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/pcsk9 PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-pcsk9.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/cholesterol PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-cholesterol.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-nicotinic-cinema.cjs

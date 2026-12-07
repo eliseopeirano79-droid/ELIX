@@ -9,7 +9,7 @@ import {ADDITIONAL_TARGETS} from '../elix-targets.js';
 import {THEORY_THYROID as t} from '../elix-theory-thyroid.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>JSON.parse(text(f));
 const e=read('data/editorial.json'),p=read('data/pk-reviewed.json'),cat=read('data/catalog.json');appendAllContentBatches(e,p);
-assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4226,174,101]);
+assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4226,174,103]);
 assert.equal(new Set(e.drugs.map(d=>d.chembl)).size,174);
 assert.deepEqual(b.drugs.map(d=>d.chembl),['CHEMBL1515','CHEMBL1518','CHEMBL508102']);
 assert.equal(b.profiles.length,1);const pk=b.profiles[0];assert.deepEqual(pk.applicableMoleculeIds,['CHEMBL1518']);
