@@ -1,0 +1,217 @@
+{
+  "batch": "absorption-bioavailability",
+  "checkedAt": "2026-12-07",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "fullExtractedTextRead": [
+        66,
+        67,
+        68
+      ],
+      "visuallyCheckedPages": [
+        66,
+        68
+      ],
+      "previouslyRecordedPages": [],
+      "status": "bounded_reading_not_whole_lecture"
+    },
+    {
+      "id": "R",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "fullExtractedTextRead": [
+        180,
+        183,
+        184,
+        185
+      ],
+      "visuallyCheckedPages": [
+        185
+      ],
+      "previouslyRecordedPages": [
+        180,
+        183,
+        184
+      ],
+      "status": "bounded_reading_not_whole_lecture"
+    },
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPages": 935,
+      "fullExtractedTextRead": [
+        153
+      ],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": [],
+      "status": "bounded_reading_not_whole_lecture"
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "pdfPages": 567,
+      "fullExtractedTextRead": [
+        41,
+        43,
+        48,
+        49,
+        50,
+        57
+      ],
+      "visuallyCheckedPages": [
+        48,
+        49,
+        57
+      ],
+      "previouslyRecordedPages": [],
+      "status": "bounded_reading_not_whole_lecture"
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "fullExtractedTextRead": [
+        483
+      ],
+      "visuallyCheckedPages": [
+        483
+      ],
+      "previouslyRecordedPages": [],
+      "status": "bounded_reading_not_whole_lecture"
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "fullExtractedTextRead": [
+        125,
+        126
+      ],
+      "visuallyCheckedPages": [
+        126
+      ],
+      "previouslyRecordedPages": [],
+      "status": "bounded_reading_not_whole_lecture"
+    }
+  ],
+  "deduplication": {
+    "manifestsChecked": 192,
+    "method": "Exact source hash plus named numeric page arrays; not universal semantic deduplication",
+    "textPages": 17,
+    "previouslyRecorded": 3,
+    "visualPageChecks": 8
+  },
+  "officialSources": [
+    {
+      "id": "abs-rivaroxaban-eu",
+      "product": "Xarelto · compresse · EMA / UE",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/xarelto-epar-product-information_en.pdf",
+      "section": "5.2 adulti PDF112–113; confronto selettivo dei dati di assorbimento",
+      "sourceVersion": "Informazioni di prodotto aggiornate 22/09/2026 secondo EPAR; consultazione selettiva 07/12/2026",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    },
+    {
+      "id": "abs-rivaroxaban-uk",
+      "product": "Xarelto 20 mg · Bayer · UK",
+      "url": "https://www.medicines.org.uk/emc/product/2793/smpc",
+      "section": "4.1,4.3; passaggi4.2/4.4;5.2 adulti;10",
+      "sourceVersion": "SmPC14/11/2024; emc27/11/2024; confronto con EMA07/12/2026",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    },
+    {
+      "id": "abs-amlodipine-uk",
+      "product": "Amlodipina 10 mg · Sandoz · UK",
+      "url": "https://www.medicines.org.uk/emc/product/4582/smpc",
+      "section": "5.2 e10",
+      "sourceVersion": "Testo27/07/2026; emc06/10/2026; riscontro07/12/2026",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    },
+    {
+      "id": "abs-ich-m13a",
+      "product": "ICH M13A · EMA",
+      "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/ich-m13a-guideline-bioequivalence-immediate-release-solid-oral-dosage-forms_step-5_en.pdf",
+      "section": "2.2.2.2;2.2.3.1;2.2.4",
+      "sourceVersion": "Step5; in vigore UE25/01/2025; riscontro07/12/2026",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    },
+    {
+      "id": "abs-esc-af",
+      "product": "ESC2024 · fibrillazione atriale",
+      "url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Essential%20Messages/2024%20EM/Essential%20Messages_2024%20AFib.pdf",
+      "section": "Essential Messages, punto12",
+      "sourceVersion": "Sintesi ufficiale ESC2024; confronto selettivo07/12/2026",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "Serpe PDF49 / Rang180",
+      "finding": "Simple AUC ratio omits explicit dose normalization; Rang describes80–125% as applying to all single parameters includingTmax.",
+      "resolution": "Add dose-normalized formula and its assumptions; use ICH M13A selected criteria, not tablet-content tolerance."
+    },
+    {
+      "source": "Serpe PDF57",
+      "finding": "Vd numerator written as dose.",
+      "resolution": "Use amount present; distinguish oral dose and Vd/F."
+    },
+    {
+      "source": "Katzung PDF66",
+      "finding": "OCR says10% digoxin; rendered page says70%.",
+      "resolution": "Visual correction recorded; no historical digoxin value imported."
+    },
+    {
+      "source": "FII PDF125–126 Collino11/11/2025",
+      "finding": "Prose generalizes bioavailability50–60%, once-daily use, weakCYP involvement and misattributes andexanet to dabigatran; table differs.",
+      "resolution": "No class-wide values or reversal advice copied. Rivaroxaban dose/food/age and CYP context follows selected product sources."
+    },
+    {
+      "source": "Amlodipine UK versus existing USA PK",
+      "finding": "UK64–80%,97.5%in vitro,35–50h differ from existingUSA64–90%,93%ex vivo,30–50h.",
+      "resolution": "Keep originalUSAprofile unchanged; use qualitative food finding only in comparison."
+    },
+    {
+      "source": "C1 PDF153 / C2 PDF483",
+      "finding": "C1uses bioavailability of dopamine as a broad mechanistic term;C2describes a formulation switch.",
+      "resolution": "C1not used as systemicF definition; no semaglutide dose-conversion or new availability claim integrated."
+    }
+  ],
+  "limitations": [
+    "17 selected extracted page texts read; 8 selected rendered pages inspected. No whole book, course or lecture read.",
+    "FII teacher/date from header atPDF116 only, not a full reading of that page. C1PDF153 and C2PDF483 read but not used to recommend therapies.",
+    "No new D’Avolio reading; prior connected nitrate/prodrug/transport chapters reused without recount.",
+    "EMAadultPK andUKclinical sections selected; no completeSmPC or guideline review. Italian availability/reimbursement not checked.",
+    "AUCbars compare conditions only within a fixed product/dose. Amlodipine100 is illustrative normalization of no reportedfood effect.",
+    "No new identities, summaries, targets or news; existingUSAamlodipinePK retained."
+  ],
+  "newIdentities": [],
+  "newSummaries": [],
+  "expandedSummaries": [
+    "rivaroxaban"
+  ],
+  "newPKProfiles": [
+    "rivaroxaban-tablets-eu"
+  ],
+  "expandedChapters": [
+    "assorbimento-distribuzione"
+  ],
+  "newLabs": [
+    "absorption-bioavailability"
+  ],
+  "newsDelta": 0,
+  "reusedReadingRecords": [
+    "nitrate-cgmp",
+    "prodrug-pathways",
+    "theory-metabolismo-trasportatori"
+  ]
+}
