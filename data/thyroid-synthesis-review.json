@@ -48,7 +48,7 @@
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
     "elix-targets.js": "6952517dc626ef18932db343d9acdc464e8d65159bce5235c546372d67eeab93",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "ec21fd16235fd603354a73b6d288ae585cd440056cf78eb0de7eb11e9c0ccf3f"
+    "receptors.js": "c33979403f7b5311a86320e7c826ac2a1cd3ccbcb9de53ce6514caf34a9bba1a"
   },
   "runtimeVerified": true,
   "validation": {
@@ -231,6 +231,20 @@
         }
       ],
       "note": "Added beta1/beta2 explanatory navigation only. Existing receptor definitions/PDB structures, thyroid content, PK and source readings unchanged; structural preservation audit passed."
+    }
+  ],
+  "subsequentIntegrations": [
+    {
+      "batch": "factor-xa-pathways",
+      "checkedAt": "2026-12-07",
+      "changes": [
+        {
+          "file": "receptors.js",
+          "previous": "ec21fd16235fd603354a73b6d288ae585cd440056cf78eb0de7eb11e9c0ccf3f",
+          "current": "c33979403f7b5311a86320e7c826ac2a1cd3ccbcb9de53ce6514caf34a9bba1a"
+        }
+      ],
+      "note": "F10 embeds the Xa lab and three existing drug links. Receptor definitions, atomic structures and thyroid content unchanged; structural preservation audit passed."
     }
   ]
 }

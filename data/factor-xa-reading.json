@@ -1,0 +1,205 @@
+{
+  "batch": "factor-xa-pathways",
+  "checkedAt": "2026-12-07",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "fullExtractedTextRead": [
+        699,
+        700,
+        701,
+        702
+      ],
+      "visuallyCheckedPages": [
+        699
+      ],
+      "previouslyRecordedPages": [
+        702
+      ]
+    },
+    {
+      "id": "R",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "fullExtractedTextRead": [
+        471,
+        472,
+        474
+      ],
+      "visuallyCheckedPages": [
+        471
+      ],
+      "previouslyRecordedPages": [
+        471,
+        472,
+        474
+      ]
+    },
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPages": 935,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "pdfPages": 567,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "fullExtractedTextRead": [
+        400,
+        401,
+        402,
+        403,
+        404
+      ],
+      "visuallyCheckedPages": [
+        400,
+        401,
+        404
+      ],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "fullExtractedTextRead": [
+        120,
+        121,
+        122,
+        123,
+        125,
+        126
+      ],
+      "visuallyCheckedPages": [
+        120,
+        126
+      ],
+      "previouslyRecordedPages": [
+        125,
+        126
+      ]
+    }
+  ],
+  "officialSources": [
+    {
+      "id": "xa-apixaban-eu",
+      "product": "Eliquis · EMA / UE",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/eliquis-epar-product-information_en.pdf",
+      "section": "5.1 PDF19; 5.2 adulti PDF31–32",
+      "sourceVersion": "Informazioni di prodotto EMA aggiornate 10/04/2026 secondo EPAR",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    },
+    {
+      "id": "xa-apixaban-uk",
+      "product": "Eliquis 2.5 mg · UK",
+      "url": "https://www.medicines.org.uk/emc/product/4756/smpc",
+      "section": "4.1; passaggi4.2;4.3;4.4–4.5 selezionati",
+      "sourceVersion": "Testo consultato 07/12/2026; non RCP italiano",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    },
+    {
+      "id": "xa-fondaparinux-eu",
+      "product": "Arixtra 2.5 mg · EMA / UE",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/arixtra-epar-product-information_en.pdf",
+      "section": "PDF14,16,19,21,26–27: indicazioni e rischi selezionati;5.2",
+      "sourceVersion": "Documento corrente consultato 07/12/2026; data revisione non attribuita",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    },
+    {
+      "id": "xa-fondaparinux-uk",
+      "product": "Arixtra 2.5 mg · UK",
+      "url": "https://www.medicines.org.uk/emc/product/3335/smpc",
+      "section": "5.1 meccanismo e4.9",
+      "sourceVersion": "Testo consultato 07/12/2026; non RCP italiano",
+      "checkedAt": "2026-12-07",
+      "language": "en"
+    }
+  ],
+  "deduplication": {
+    "manifestsChecked": 195,
+    "textPages": 18,
+    "previouslyRecorded": 6,
+    "newlyRecorded": 12,
+    "visualPageChecks": 7,
+    "method": "Exact source hash plus explicit text-reading arrays; no universal semantic deduplication"
+  },
+  "sourceIdentity": {
+    "K": "Katzung IX italiana2014 / XII originale2012; PDF699–702, stampa679–682",
+    "R": "Rang VIII italiana2016 / originale2015; PDF471,472,474; stampa non mappata",
+    "C2": "Collino FarmacoII2026–27 dal pacchetto lezioni; PDF/slide400–404",
+    "FII": "Sbobina Massimo Collino, lezione7,11/11/2025: identità da intestazionePDF116 già verificata; PDF120–123,125–126/stampa5–8,10–11"
+  },
+  "conflicts": [
+    {
+      "source": "K699/R471/FII120",
+      "finding": "EBPM raggruppate con fondaparinux e attività anti-IIa semplificata; FII120 dichiara rischio HIT nullo.",
+      "resolution": "Pentasaccaride distinto da EBPM; nessun azzeramento del rischio HIT; riscontro EMA selezionato."
+    },
+    {
+      "source": "C2 401/FII126/K701–702",
+      "finding": "Monitoraggio negato in modo assoluto; emivite e dosi generalizzate; vecchie affermazioni su antidoti.",
+      "resolution": "Controlli clinici distinti da INR routinario. PK specifica di prodotto; nessuna tabella di dosi o algoritmo di neutralizzazione importati."
+    },
+    {
+      "source": "FII120–123",
+      "finding": "Iperaldosteronismo nel testo contro ipoaldosteronismo nella tabella; semplificazioni di warfarin e INR.",
+      "resolution": "Pagine lette ma contenuti clinici su warfarin/eparina non integrati in questo lotto."
+    },
+    {
+      "source": "C2 400/404",
+      "finding": "Diagramma con betrixaban e dabigatran etexilato al bersaglio; semafori di vie enterali senza tutte le condizioni.",
+      "resolution": "Nessuna nuova identità o raccomandazione di somministrazione derivata dalla figura."
+    },
+    {
+      "source": "Eliquis EMA vs UK",
+      "finding": "Popolazione pediatrica differente nei testi consultati.",
+      "resolution": "Profilo limitato agli adulti; non affermata assenza universale di indicazioni pediatriche."
+    }
+  ],
+  "limitations": [
+    "Diciotto testi selezionati letti: sei già registrati riutilizzati, dodici non trovati nei registri confrontati. Sette pagine controllate visivamente; nessun corso completo.",
+    "Nessuna nuova lettura FarmacoI o D’Avolio; riuso dei percorsi di assorbimento/trasporto già consegnati, senza ricontare.",
+    "Non completata una revisione clinica indipendente o di linee guida integrali. Fonte ESC non riaccessibile nel browser: nessuna nuova raccomandazione derivata.",
+    "Notizia mirata dell’arretrato; ultima rassegna generale1dicembre, prossima8dicembre. Nessun atto successivo UE o disponibilità italiana attestati.",
+    "Esperimento qualitativo: rimozione di antitrombina dal modello isolato, non simulazione di deficit nel paziente."
+  ],
+  "newIdentities": [],
+  "newSummaries": [],
+  "expandedSummaries": [
+    "apixaban",
+    "fondaparinux"
+  ],
+  "newPKProfiles": [
+    "apixaban-tablets-eu",
+    "fondaparinux-sc-25-eu"
+  ],
+  "expandedChapters": [
+    "anticoagulanti"
+  ],
+  "expandedTargets": [
+    "F10"
+  ],
+  "newLabs": [
+    "factor-xa-pathways"
+  ],
+  "newsDelta": 1
+}

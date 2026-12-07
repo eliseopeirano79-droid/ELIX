@@ -126,6 +126,7 @@ jobs:
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-prodrug-pathways.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/renal-excretion PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-renal-excretion.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/absorption PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-absorption.cjs
+          ELIX_SCREENSHOT_DIR=/tmp/elix-audit/factor-xa PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-factor-xa.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-nicotinic-cinema.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-thyroid-replacement.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-thyroid-synthesis.cjs
