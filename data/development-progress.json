@@ -6,7 +6,7 @@
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "updatedAt": "2026-12-07T05:23:52.104081+00:00",
+  "updatedAt": "2026-12-07T05:35:04.358448+00:00",
   "scope": "One connected extension: LDL receptor recycling, evolocumab versus inclisiran, two source-bounded product PK profiles, distinct PCSK9 protein/RNA targets and an original interactive route in the existing cholesterol chapter. Existing catalog identities only.",
   "catalogDeduplication": {
     "evolocumab": "CHEMBL2364655",
@@ -43,7 +43,16 @@
     "npmTest": true,
     "visualInspection": true
   },
-  "totals": {
+  "privateEvidence": "../../outputs/ELIX-pcsk9-recycling-2026-12-07/",
+  "limitations": [
+    "Testi estratti e controlli delle figure distinti. Figure originali non pubblicate.",
+    "Nessuna nuova lettura di D’Avolio; nessun libro/corso letto interamente.",
+    "Nessuna revisione clinica indipendente o disponibilità/rimborsabilità italiana attestata.",
+    "Deduplicazione per hash e intervalli numerici nei154JSONtop-level, non confronto semantico universale.",
+    "Catalogo inclisiran sodico riusato esplicitamente; non creata identità neutra.",
+    "News16conservate; prossima rassegna generale8dicembre."
+  ],
+  "counts": {
     "identities": 4226,
     "summaries": 174,
     "pkContexts": 101,
@@ -55,25 +64,24 @@
     "cinemaScenarios": 19,
     "news": 16
   },
-  "delta": {
+  "changes": {
     "newIdentities": 0,
-    "newSummaries": 2,
-    "newPKContexts": 2,
+    "newDrugSummaries": 2,
+    "newPKProfiles": 2,
     "newTargets": 2,
     "newLabs": 1,
     "newChapters": 0,
     "expandedChapters": 1,
-    "addedSections": 5,
-    "addedSelfChecks": 4,
-    "news": 0
+    "newSections": 5,
+    "newSelfChecks": 4,
+    "newNews": 0
   },
-  "privateEvidence": "../../outputs/ELIX-pcsk9-recycling-2026-12-07/",
-  "limitations": [
-    "Testi estratti e controlli delle figure distinti. Figure originali non pubblicate.",
-    "Nessuna nuova lettura di D’Avolio; nessun libro/corso letto interamente.",
-    "Nessuna revisione clinica indipendente o disponibilità/rimborsabilità italiana attestata.",
-    "Deduplicazione per hash e intervalli numerici nei154JSONtop-level, non confronto semantico universale.",
-    "Catalogo inclisiran sodico riusato esplicitamente; non creata identità neutra.",
-    "News16conservate; prossima rassegna generale8dicembre."
-  ]
+  "ciCorrection": {
+    "failedCommit": "32cce0af44cd0cda808edc06e6e3a4ff390c4f09",
+    "cause": "Final checkpoint renamed counts to totals after local tests; existing chapter validators require counts. Restored established counts/changes schema before rerunning the full suite.",
+    "runs": [
+      47756062774,
+      47756062749
+    ]
+  }
 }
