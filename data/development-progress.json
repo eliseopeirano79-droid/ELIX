@@ -1,40 +1,29 @@
 {
-  "batch": "sglt2-transport",
+  "batch": "oncology-news-recovery",
   "status": "local_verified_candidate_preparation",
-  "baseCommit": "e1c2c5e7bfa282d60a599638c54a7e37a3e1c995",
-  "lastVerifiedRelease": "0.178.0",
+  "baseCommit": "e03634860d65709ec18601a793a89f132719bda0",
+  "lastVerifiedRelease": "0.179.0",
+  "candidateVersion": "0.180.0",
+  "branch": "codex/oncology-news-recovery",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "updatedAt": "2026-12-07T07:59:19.248159+00:00",
-  "scope": "Expand brief nephron chapter through proximal sodium/glucose transport; expand existing dapagliflozin/empagliflozin summaries, add two product-scoped PK profiles and an original SGLT2 transport lab. No new identities, summaries or targets assumed.",
-  "catalogDeduplication": {
-    "existingDrugs": {
-      "dapagliflozin": "CHEMBL429910",
-      "empagliflozin": "CHEMBL2107830"
-    },
-    "dapagliflozinPropanediol": "CHEMBL2103802",
-    "existingPKContexts": 0,
-    "existingTarget": "SLC5A2",
-    "empagliflozinTargetsCurrentlyEmpty": true,
-    "existingChapter": "trasportatori-renali",
-    "existingChapterSections": 3
+  "updatedAt": "2026-12-07T13:14:51.286881+00:00",
+  "scope": "Recupero selettivo di sette comunicazioni FDA e I-SPY2.2, quattro identità parentali deduplicate e collegamenti home/catalogo/news/teoria. Nessuna nuova monografia, PK, animazione o lettura di libri conteggiata.",
+  "reviewManifest": "./data/oncology-news-review.json",
+  "sourceReview": "/Users/eliseopeirano/.codex/.chatgpt-projects/g-p-6ad7cacc404c819192a95c0aea344d60/outputs/ELIX-weekly-news-2026-12-08/source-review-2026-12-07.json",
+  "changes": {
+    "newIdentities": 4,
+    "newNews": 8,
+    "newDrugSummaries": 0,
+    "expandedDrugSummaries": 0,
+    "newPKProfiles": 0,
+    "newChapters": 0,
+    "expandedChapters": 0,
+    "newLabs": 0
   },
-  "sourceInventory": "/Users/eliseopeirano/.codex/.chatgpt-projects/g-p-6ad7cacc404c819192a95c0aea344d60/outputs/ELIX-sglt2-transport-2026-12-07/source-inventory.json",
-  "news": {
-    "lastFullReview": "2026-12-01",
-    "nextFullReview": "2026-12-08",
-    "preservedCount": 16,
-    "newItems": 0
-  },
-  "fullCorpusRead": false,
-  "independentClinicalReview": false,
-  "nextAction": "Commit candidate, run PR CI; install current public178 baseline before merge; verify main CI, deployment and public178→179 update. Do not start another batch.",
-  "branch": "codex/sglt2-transport",
-  "candidateVersion": "0.179.0",
-  "readingManifest": "./data/sglt2-reading.json",
   "counts": {
-    "identities": 4226,
+    "identities": 4230,
     "summaries": 174,
     "pkContexts": 103,
     "pkFields": 618,
@@ -43,29 +32,47 @@
     "extendedChapters": 49,
     "briefChapters": 20,
     "cinemaScenarios": 19,
-    "news": 16
+    "news": 24
   },
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 0,
-    "expandedDrugSummaries": 2,
-    "newPKProfiles": 2,
-    "newTargets": 0,
-    "newLabs": 1,
-    "newChapters": 0,
-    "expandedChapters": 1,
-    "newSections": 6,
-    "newSelfChecks": 6,
-    "newNews": 0
+  "readingCounts": {
+    "fdaCompleteCommunications": 7,
+    "journalCompleteAbstracts": 1,
+    "journalFullArticles": 0,
+    "journalPartialFullTexts": 1,
+    "aifaPdfFullReads": 0,
+    "newBookPages": 0,
+    "figuresChecked": 0
   },
+  "readingLimits": [
+    "Sette comunicati FDA letti nel testo principale completo, non i dossier, RCP completi o articoli dei trial.",
+    "Abstract PubMed completo; PMC metodi, trattamento, popolazione, risultati dei blocchi A–C e tabelle 1–3, parti della sicurezza, limiti e conclusioni. Articolo parzialmente letto; figure e supplementi non controllati.",
+    "AIFA: reperiti pagina della riunione e allegati di ottobre nei risultati del motore; allegati non letti integralmente.",
+    "Nessun nuovo libro, slide o sbobina letto. Nessuna revisione clinica indipendente.",
+    "Stato UE, disponibilità e rimborsabilità italiane non verificati per queste indicazioni FDA."
+  ],
+  "news": {
+    "lastFullReview": "2026-12-01",
+    "nextFullReview": "2026-12-08",
+    "preservedCount": 16,
+    "newItems": 8,
+    "generalReviewCompleted": false
+  },
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "nextAction": "Commit e CI candidato; merge solo con controlli superati, quindi CI main, deploy, contenuti online e aggiornamento pubblico179→180. Ricevuta resta179 fino alla verifica conclusa.",
+  "remaining": [
+    "CI candidato/main",
+    "Deploy e contenuti online",
+    "Aggiornamento pubblico179→180",
+    "Ricevuta dopo verifica"
+  ],
   "localChecks": {
-    "sglt2Browser": true,
-    "pcsk9Regression": true,
-    "branding": true,
-    "upgrade": true,
-    "preservation": true,
-    "sourcePreservation": true,
     "npmTest": true,
-    "visualInspection": true
+    "oncologyBrowser": true,
+    "newsRegression": true,
+    "branding": true,
+    "localUpgrade": true,
+    "visualInspection": true,
+    "preservation": true
   }
 }

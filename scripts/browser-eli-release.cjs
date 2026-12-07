@@ -14,7 +14,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
    if(await page.locator('body').getAttribute('data-theme')!==theme)await page.locator('[data-act="theme"]').click();
    assert.equal(await page.locator('.topnav-link').count(),7);const nav=await page.locator('.topnav-link').evaluateAll(es=>es.map(e=>{const r=e.getBoundingClientRect();return {left:r.left,right:r.right};}));assert.ok(nav.every(r=>r.left>=0&&r.right<=width+1));
    for(const path of ['#/cinema/ADRB2','#/news','#/pk','#/dose','#/evidence'])assert.ok(await page.locator('.eli-home a[href="'+path+'"]').count());
-   assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(v=>Number(v.replace(/[^0-9]/g,''))),[4226,174,103,79]);
+   assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(v=>Number(v.replace(/[^0-9]/g,''))),[4230,174,103,79]);
    assert.equal(await page.locator('.eli-news-preview article').count(),3);await noOverflow('home '+width+'/'+theme);
    await page.screenshot({path:out+'/eli-home-'+width+'-'+theme+'.png',fullPage:true});
    for(const drug of batch.drugs){
@@ -37,7 +37,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
    if(target==='ADRB2')await page.screenshot({path:out+'/eli-cinema-desktop.png',fullPage:true});
    await page.locator('[data-elix="cinema-mode"][data-mode="3d"]').click();assert.match(await page.locator('.ex-cinema-atom-viewer').getAttribute('src'),/^https:\/\/molstar.org\/viewer\//);
   }
-  await page.goto(base+'#/news');await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),16);
+  await page.goto(base+'#/news');await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),24);
   await page.goto(base+'#/home');await page.waitForSelector('.eli-news-preview article');await page.locator('.eli-news-preview h3 a').first().click();await page.waitForSelector('.ev-news-card');assert.equal(await page.locator('.ev-news-card').count(),1,'A story link must show that story');
   await page.setViewportSize({width:390,height:1000});await page.goto(base+'#/cinema/ADRA2A');await page.waitForSelector('.ex-cell-canvas');await noOverflow('mobile cinema');await page.screenshot({path:out+'/eli-cinema-mobile.png',fullPage:true});
   await context.close();

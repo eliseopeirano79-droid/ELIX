@@ -8,7 +8,7 @@
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni.",
   "screened": [
     {
       "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
@@ -49,6 +49,46 @@
       "name": "FDA · Bezuclastinib più sunitinib nel GIST",
       "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
       "outcome": "Comunicato completo letto; una nuova notizia, non una nuova identità di catalogo."
+    },
+    {
+      "name": "FDA · Tirabrutinib: autorizzazione accelerata FDA nel linfoma primitivo del SNC pretrattato",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma",
+      "outcome": "Comunicato completo, testo principale righe 60–80."
+    },
+    {
+      "name": "FDA · Giredestrant adiuvante: sopravvivenza libera da malattia invasiva e sopravvivenza globale restano distinte",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-positive-her2-negative-stage-i-ii-and-iii-breast",
+      "outcome": "Comunicato completo, testo principale righe 60–78."
+    },
+    {
+      "name": "FDA · Giredestrant con everolimus: l’indicazione metastatica richiede la mutazione ESR1",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally",
+      "outcome": "Comunicato completo, testo principale righe 60–82."
+    },
+    {
+      "name": "FDA · Neladalkib: due popolazioni pretrattate nell’NSCLC ALK positivo",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk",
+      "outcome": "Comunicato completo, testo principale righe 60–80."
+    },
+    {
+      "name": "FDA · Durvalumab ed enfortumab: una sequenza perioperatoria nel carcinoma vescicale muscolo-invasivo",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer",
+      "outcome": "Comunicato completo, testo principale righe 60–82."
+    },
+    {
+      "name": "FDA · Pimicotinib nel tumore tenosinoviale a cellule giganti: risposta, dolore e funzione",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pimicotinib-symptomatic-tenosynovial-giant-cell-tumor",
+      "outcome": "Comunicato completo, testo principale righe 60–82."
+    },
+    {
+      "name": "FDA · Amivantamab sottocutaneo nei tumori testa-collo: criteri ed esclusione HPV espliciti",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and",
+      "outcome": "Comunicato completo, testo principale righe 60–78."
+    },
+    {
+      "name": "JAMA Oncology · I-SPY2.2: il segnale di risposta non dimostra il contributo separato di rilvegostomig",
+      "url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2855652",
+      "outcome": "Abstract PubMed completo; PMC metodi, trattamento, popolazione, risultati dei blocchi A–C e tabelle 1–3, parti della sicurezza, limiti e conclusioni. Articolo parzialmente letto; figure e supplementi non controllati."
     }
   ],
   "items": [
@@ -344,21 +384,193 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fondaparinux-sodium-evumed",
       "access": "Pagina EMA del parere letta; ricerca mirata di duplicati e date, non rassegna settimanale completa",
       "reviewed": "2026-12-07"
+    },
+    {
+      "id": "fda-2026-12-03-tirabrutinib-pcnsl",
+      "date": "2026-12-03",
+      "kind": "Autorizzazione accelerata USA",
+      "publisher": "FDA",
+      "title": "Tirabrutinib: autorizzazione accelerata FDA nel linfoma primitivo del SNC pretrattato",
+      "molecules": [
+        "TIRABRUTINIB"
+      ],
+      "summary": "FDA autorizza tirabrutinib negli adulti con linfoma primitivo del sistema nervoso centrale già trattato con almeno una linea comprendente metotrexato ad alte dosi. PROSPECT, parte A, è uno studio aperto senza braccio di confronto.",
+      "result": "Nei 47 pazienti valutati: risposta globale 68% (IC 95% 53–81); durata della risposta riportata 9,3 mesi (4,6–14,6).",
+      "limitations": "Risposta e durata non dimostrano un vantaggio comparativo di sopravvivenza. Il comunicato segnala rischi infettivi, cutanei gravi, ematologici, emorragici ed epatici. Autorizzazione accelerata statunitense; nessuna disponibilità italiana attestata.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-tirabrutinib-primary-central-nervous-system-lymphoma",
+      "trial": "NCT04947319",
+      "reviewed": "2026-12-07",
+      "access": "Comunicato completo, testo principale righe 60–80. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-23-giredestrant-adjuvant",
+      "date": "2026-11-23",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Giredestrant adiuvante: sopravvivenza libera da malattia invasiva e sopravvivenza globale restano distinte",
+      "molecules": [
+        "GIREDESTRANT"
+      ],
+      "summary": "Autorizzazione FDA come monoterapia adiuvante negli adulti con tumore mammario ER positivo, HER2 negativo, stadio I–III e rischio di recidiva intermedio-alto. lidERA ha confrontato giredestrant con endocrinoterapia standard in 4.170 partecipanti.",
+      "result": "IDFS a 36 mesi: 92,4% contro 89,6%; HR 0,70 (IC 95% 0,57–0,87), all’analisi intermedia prevista.",
+      "limitations": "Dati di sopravvivenza globale ancora immaturi; non attribuire una riduzione dimostrata della mortalità. Studio aperto. Avvertenze per bradicardia e tossicità embrio-fetale. Indicazione FDA distinta da accesso e rimborso italiani.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-adjuvant-treatment-er-positive-her2-negative-stage-i-ii-and-iii-breast",
+      "trial": "NCT04961996",
+      "reviewed": "2026-12-07",
+      "access": "Comunicato completo, testo principale righe 60–78. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-16-giredestrant-everolimus",
+      "date": "2026-11-16",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Giredestrant con everolimus: l’indicazione metastatica richiede la mutazione ESR1",
+      "molecules": [
+        "GIREDESTRANT",
+        "EVEROLIMUS"
+      ],
+      "summary": "FDA autorizza l’associazione nel carcinoma mammario ER positivo/HER2 negativo localmente avanzato o metastatico con mutazione ESR1 rilevata da test autorizzato, dopo recidiva o progressione secondo i criteri del comunicato. In evERA entrambi i gruppi ricevevano everolimus.",
+      "result": "Nella popolazione ESR1 mutata: PFS mediana 10 contro 5,5 mesi; HR 0,38 (IC 95% 0,27–0,54).",
+      "limitations": "Sopravvivenza globale immatura; non estendere il risultato a tutti i tumori ER positivi. Tossicità dell’associazione comprendono stomatite e pneumonite; avvertenze di giredestrant per bradicardia e tossicità embrio-fetale. Distinta dall’indicazione adiuvante del 23 novembre. Stato italiano non verificato.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-giredestrant-combination-everolimus-er-positive-her2-negative-esr1-mutated-locally",
+      "trial": "NCT05306340",
+      "reviewed": "2026-12-07",
+      "access": "Comunicato completo, testo principale righe 60–82. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-17-neladalkib-alk",
+      "date": "2026-11-17",
+      "kind": "Autorizzazione accelerata USA",
+      "publisher": "FDA",
+      "title": "Neladalkib: due popolazioni pretrattate nell’NSCLC ALK positivo",
+      "molecules": [
+        "NELADALKIB"
+      ],
+      "summary": "Autorizzazione accelerata FDA nell’NSCLC ALK positivo avanzato/metastatico dopo alectinib come unico precedente ALK-TKI, oppure dopo almeno due ALK-TKI e chemioterapia al platino. ALKOVE-1 è aperto e senza controllo.",
+      "result": "Risposta globale: 49% (IC 95% 37–62) nei 67 pazienti dopo alectinib; 32% (24–40) nei 155 maggiormente pretrattati.",
+      "limitations": "Coorti diverse: le percentuali non costituiscono un confronto randomizzato. Avvertenze per tossicità epatica, renale, oculare, aumento della CPK e tossicità embrio-fetale. Non dimostrato qui un vantaggio di sopravvivenza; autorizzazione USA distinta dallo stato italiano.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-neladalkib-previously-treated-locally-advanced-or-metastatic-alk",
+      "trial": "NCT05384626",
+      "reviewed": "2026-12-07",
+      "access": "Comunicato completo, testo principale righe 60–80. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-13-durvalumab-enfortumab-mibc",
+      "date": "2026-11-13",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Durvalumab ed enfortumab: una sequenza perioperatoria nel carcinoma vescicale muscolo-invasivo",
+      "molecules": [
+        "DURVALUMAB",
+        "ENFORTUMAB VEDOTIN"
+      ],
+      "summary": "FDA autorizza durvalumab con enfortumab vedotin prima della cistectomia e durvalumab da solo dopo l’intervento, negli adulti non eleggibili al cisplatino o che lo rifiutano. VOLGA ha randomizzato 695 persone su tre bracci.",
+      "result": "Rispetto alla sola cistectomia: HR per eventi 0,51 (IC 95% 0,38–0,67); HR per mortalità 0,58 (0,40–0,83).",
+      "limitations": "Risultato dell’intera sequenza, non del singolo farmaco isolato né di un confronto con ogni trattamento perioperatorio. Studio aperto. Rischi immunomediati, reazioni cutanee e neuropatia richiedono attenzione; RCP completi non riesaminati. Stato italiano non verificato.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-enfortumab-vedotin-ejfv-muscle-invasive-bladder-cancer",
+      "trial": "NCT04960709",
+      "reviewed": "2026-12-07",
+      "access": "Comunicato completo, testo principale righe 60–82. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-10-pimicotinib-tgct",
+      "date": "2026-11-10",
+      "kind": "Autorizzazione USA",
+      "publisher": "FDA",
+      "title": "Pimicotinib nel tumore tenosinoviale a cellule giganti: risposta, dolore e funzione",
+      "molecules": [
+        "PIMICOTINIB"
+      ],
+      "summary": "FDA autorizza pimicotinib negli adulti con tumore tenosinoviale a cellule giganti sintomatico quando la resezione potrebbe peggiorare la funzione o causare grave morbilità. MANEUVER è randomizzato, in doppio cieco e controllato con placebo.",
+      "result": "Risposta alla settimana 25: 56% (IC 95% 42–68) contro 3,2% (0,1–17); migliorati anche esiti funzionali e riferiti dai pazienti predefiniti.",
+      "limitations": "Non è un confronto diretto con chirurgia o altri farmaci. Avvertenze per epatotossicità, tossicità embrio-fetale e incremento della creatinina senza effetto sulla funzione renale. Il ruolo EMA di osservatore della procedura non equivale ad autorizzazione UE. Accesso italiano non verificato.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-pimicotinib-symptomatic-tenosynovial-giant-cell-tumor",
+      "trial": "NCT05804045",
+      "reviewed": "2026-12-07",
+      "access": "Comunicato completo, testo principale righe 60–82. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-11-05-amivantamab-hnscc",
+      "date": "2026-11-05",
+      "kind": "Autorizzazione accelerata USA",
+      "publisher": "FDA",
+      "title": "Amivantamab sottocutaneo nei tumori testa-collo: criteri ed esclusione HPV espliciti",
+      "molecules": [
+        "AMIVANTAMAB"
+      ],
+      "summary": "FDA autorizza in via accelerata amivantamab con ialuronidasi-lpuj nell’HNSCC recidivato o metastatico dopo platino e anti-PD-(L)1. L’indicazione esclude il carcinoma orofaringeo associato a HPV.",
+      "result": "OrigAMI-4: popolazione primaria di 102 pazienti, risposta globale 42% (IC 95% 32–52); il 56% dei responder aveva risposta di almeno sei mesi.",
+      "limitations": "Studio aperto multicohorte; queste risposte non provano un vantaggio comparativo di sopravvivenza. Rischi di ipersensibilità, pneumonite/interstiziopatia, tossicità cutanea e oculare. Formulazione e via sottocutanea non trasferibili automaticamente ad altri prodotti. Stato italiano non verificato.",
+      "url": "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-amivantamab-and-hyaluronidase-lpuj-recurrent-or-metastatic-head-and",
+      "trial": "NCT06385080",
+      "reviewed": "2026-12-07",
+      "access": "Comunicato completo, testo principale righe 60–78. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "jamaoncol-2026-4258",
+      "date": "2026-10-22",
+      "kind": "Trial di fase 2",
+      "publisher": "JAMA Oncology",
+      "title": "I-SPY2.2: il segnale di risposta non dimostra il contributo separato di rilvegostomig",
+      "molecules": [
+        "RILVEGOSTOMIG",
+        "TRASTUZUMAB DERUXTECAN"
+      ],
+      "summary": "Trial neoadiuvante adattativo di fase 2 nel carcinoma mammario precoce HER2 negativo ad alto rischio: 105 persone trattate con rilvegostomig più trastuzumab deruxtecan e 77 controlli nell’analisi modificata intention-to-treat. Le terapie successive dipendevano dalla risposta.",
+      "result": "Dopo il solo blocco iniziale: 21 risposte patologiche complete su 105 trattati. Nei sottogruppi immune-positivi, 34/47 risposte nell’intera sequenza; 21 di questi 34 responder evitarono la chemioterapia successiva.",
+      "limitations": "Le stime modellate dell’intera sequenza non superavano la soglia prevista rispetto al controllo: non è dimostrata superiorità, né equivalenza. Non isola il contributo di rilvegostomig. ILD in 13/105, con un evento di grado 3. Sottogruppi piccoli e pCR come esito precoce; nessuna nuova autorizzazione desunta.",
+      "url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2855652",
+      "trial": "NCT01042379",
+      "reviewed": "2026-12-07",
+      "access": "Abstract PubMed completo; PMC metodi, trattamento, popolazione, risultati dei blocchi A–C e tabelle 1–3, parti della sicurezza, limiti e conclusioni. Articolo parzialmente letto; figure e supplementi non controllati. Non è una revisione clinica indipendente.",
+      "addedAt": "2026-12-07",
+      "theoryId": "fonti-regolazione-evidenza",
+      "doi": "10.1001/jamaoncol.2026.4258",
+      "additionalSources": [
+        "https://pubmed.ncbi.nlm.nih.gov/42911610/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13691915/"
+      ]
     }
   ],
   "currentReview": {
-    "id": "factor-xa-pathways-2026-12-07",
+    "id": "oncology-news-recovery-2026-12-07",
     "addedAt": "2026-12-07",
     "itemIds": [
-      "ema-2026-11-fondaparinux-evumed"
+      "fda-2026-12-03-tirabrutinib-pcnsl",
+      "fda-2026-11-23-giredestrant-adjuvant",
+      "fda-2026-11-16-giredestrant-everolimus",
+      "fda-2026-11-17-neladalkib-alk",
+      "fda-2026-11-13-durvalumab-enfortumab-mibc",
+      "fda-2026-11-10-pimicotinib-tgct",
+      "fda-2026-11-05-amivantamab-hnscc",
+      "jamaoncol-2026-4258"
     ],
-    "note": "Recupero mirato di una notizia verificata il 7 dicembre. Le 15 precedenti conservano fonti e date; non è una rassegna settimanale completa."
+    "note": "Recupero selettivo: sette comunicazioni FDA e un trial oncologico, con eventi dal 22 ottobre al 3 dicembre. Le 16 notizie precedenti restano in archivio. Rassegna generale dell’8 dicembre ancora da completare."
   },
   "relations": [
     {
       "from": "ema-chmp-2026-10-daraxonrasib",
       "to": "aifa-2026-11-26-daraxonrasib-accesso",
       "label": "Dal parere al percorso italiano"
+    },
+    {
+      "from": "fda-2026-11-23-giredestrant-adjuvant",
+      "to": "fda-2026-11-16-giredestrant-everolimus",
+      "label": "Stessa molecola, altra indicazione e popolazione"
     }
   ],
   "lastFullReview": "2026-12-01"
