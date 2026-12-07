@@ -1,0 +1,10 @@
+{
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "moduleHashes": {
+    "elix-pcsk9.js": "c30921c16fb89186c0bc8af36f0830710b119efd25e096a1f8137da761f72b6e",
+    "elix-pcsk9.css": "ca948cb167be69ff045fd03edf25ba1f258d6b6953e24929f1229ea3eed66215",
+    "elix-pcsk9-batch.js": "5dea321823976367c64607829c4d67715cd869aaf3c86a98648716d21c7ca714",
+    "elix-theory-pcsk9.js": "6db55c777dc101abdb727cc006a1ec24eec40f6d0e301f912fb4167b9f4d1f72"
+  }
+}

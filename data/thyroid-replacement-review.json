@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "7e13efa97239a1b988f5b880be219964415ffbe185bcc4c2379da487da2f4104",
+    "elix-targets.js": "5a9935f9e1292eb29c2dfd8fa5f59477810322d8d5741ab53cd70c375a64ba71",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "67046619ad18de7ee0ca1354335da6268d20c2b57f5e8b3f820d5a7105412a13"
+    "receptors.js": "d73a517e0058a18f8631aa149fd8654f1d7d14b96b67ff5204969397dfa9effd"
   },
   "validation": {
     "dataScripts": 69,
@@ -243,6 +243,23 @@
         }
       ],
       "note": "F10 embeds the Xa lab and three existing drug links. Receptor definitions, atomic structures and thyroid content unchanged; structural preservation audit passed."
+    },
+    {
+      "batch": "pcsk9-recycling",
+      "checkedAt": "2026-12-07",
+      "changes": [
+        {
+          "file": "elix-targets.js",
+          "previous": "7e13efa97239a1b988f5b880be219964415ffbe185bcc4c2379da487da2f4104",
+          "current": "5a9935f9e1292eb29c2dfd8fa5f59477810322d8d5741ab53cd70c375a64ba71"
+        },
+        {
+          "file": "receptors.js",
+          "previous": "67046619ad18de7ee0ca1354335da6268d20c2b57f5e8b3f820d5a7105412a13",
+          "current": "d73a517e0058a18f8631aa149fd8654f1d7d14b96b67ff5204969397dfa9effd"
+        }
+      ],
+      "note": "Add PCSK9 protein and RNA targets, drug links and embedded lab only. Previous target definitions and thyroid modules preserved; no renewed scientific review of all targets."
     }
   ],
   "sharedTargetModuleUpdate": {

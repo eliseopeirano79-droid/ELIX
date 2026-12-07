@@ -1,0 +1,257 @@
+{
+  "batch": "pcsk9-recycling",
+  "checkedAt": "2026-12-07",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "fullExtractedTextRead": [
+        722
+      ],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "R",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPages": 935,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "pdfPages": 567,
+      "fullExtractedTextRead": [
+        187
+      ],
+      "visuallyCheckedPages": [
+        187
+      ],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "fullExtractedTextRead": [
+        285,
+        286,
+        287,
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "visuallyCheckedPages": [
+        285,
+        286,
+        289,
+        290,
+        291,
+        292,
+        293
+      ],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "fullExtractedTextRead": [
+        184,
+        185,
+        186,
+        187,
+        188
+      ],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    }
+  ],
+  "sourceIdentity": {
+    "K": "Katzung IX italiana 2014 / XII originale 2012, PDF722/stampa702.",
+    "R": "Rang VIII italiana2016/originale2015: nessuna nuova pagina; riuso PDF455.",
+    "S1": "Serpe FarmacoI2025–26, PDF187/stampa185; figura LDLR/PCSK9 controllata.",
+    "C1": "Collino FarmacoI2025–26: inventario riusato, nessuna nuova pagina letta.",
+    "C2": "Collino FarmacoII, pacchetto2026–27: PDF285–287 e289–293. Testo estratto letto; figure controllate su285,286,289–293. Nessuna lettura integrale del corso.",
+    "FII": "Collino FarmacoII2025–26, lezione11 del20/11/2025: PDF184–188/stampa3–7. Intestazione identificata nel lotto precedente PDF182; figure di queste cinque pagine non dichiarate controllate."
+  },
+  "deduplication": {
+    "manifestsChecked": 154,
+    "method": "Exact source hash and explicit full-text reading arrays in top-level data JSON; not semantic deduplication",
+    "textPages": 15,
+    "previouslyRecorded": 0,
+    "newlyRecorded": 15,
+    "visualPageChecks": 8,
+    "excludedScoutPages": {
+      "S1": [
+        185,
+        186
+      ],
+      "C2": [
+        288
+      ]
+    }
+  },
+  "reuseWithoutRecount": {
+    "readingManifest": "./data/cholesterol-reading.json",
+    "pages": [
+      "K716",
+      "R455"
+    ],
+    "allPreviousChapterSectionsPreserved": true
+  },
+  "officialSources": [
+    {
+      "id": "repatha",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/repatha-epar-product-information_en.pdf",
+      "sha256": "d2505aa52199753458c8b299a339c2c3d9d330c34201edb39c0bf49997f26fba",
+      "automaticallyExtracted": true,
+      "fullTextRead": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        18,
+        19,
+        20
+      ],
+      "candidatePages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        18,
+        19,
+        20
+      ],
+      "figuresChecked": [],
+      "checkedAt": "2026-12-07",
+      "scope": "Selected extracted pages only; no full-document or figure review."
+    },
+    {
+      "id": "leqvio",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/leqvio-epar-product-information_en.pdf",
+      "sha256": "8ca71d1fd7bc5e2a47da2e9fbf75972c9eacf2c37333f4bb35c0e09c5b7316ef",
+      "automaticallyExtracted": true,
+      "fullTextRead": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        12
+      ],
+      "candidatePages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        11,
+        12
+      ],
+      "figuresChecked": [],
+      "checkedAt": "2026-12-07",
+      "scope": "Selected extracted pages only; no full-document or figure review."
+    },
+    {
+      "id": "esc-commentary",
+      "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/",
+      "sections": "LDL-C lowering therapies; conclusions; editorial disclaimer",
+      "checkedAt": "2026-12-07",
+      "limits": "Commento CardioPractice alla linea guida2025. Non lettura integrale della linea guida; nessuna nuova figura controllata."
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "FII185–188",
+      "finding": "Inclisiran chiamato ASO e siRNA; schema generale di Dicer nelle slide.",
+      "resolution": "Distinti siRNA/RISC e antisenso/RNasi H. Nessuna necessità di Dicer attribuita senza prova al prodotto."
+    },
+    {
+      "source": "FII185–186",
+      "finding": "Generalizzazioni su anticorpi umanizzati, assenza di test animali e poche iniezioni annue.",
+      "resolution": "Evolocumab è umano IgG2; il RCP descrive studi animali. Frequenze diverse fra anticorpo e siRNA; nessuna regola di classe."
+    },
+    {
+      "source": "FII184–188",
+      "finding": "Aderenza quasi totale; smistamento del complesso LDL/LDLR/PCSK9 semplificato; costi generalizzati.",
+      "resolution": "Aderenza non dedotta dalla frequenza; distinti carico e destino recettoriale, senza obbligo di legame ternario. Nessun prezzo o coefficiente di efficacia importato."
+    },
+    {
+      "source": "C2287 e pagine EPAR di sintesi",
+      "finding": "Date storiche e indicazioni meno aggiornate del PDF di prodotto consultato.",
+      "resolution": "Riferimento ai PDF EMA con hash e data; parere, autorizzazione e disponibilità italiana separati. Non pubblicata una nuova notizia."
+    },
+    {
+      "source": "Leqvio PDF4–5",
+      "finding": "La frase introduttiva sulle sole reazioni locali non esaurisce la tabella delle reazioni avverse.",
+      "resolution": "Considerata anche ipersensibilità grave dalla tabella. Non affermato rischio limitato al sito di iniezione."
+    },
+    {
+      "source": "Leqvio PDF11",
+      "finding": "Popolazione sperimentale HoFH descritta vicino alla PK.",
+      "resolution": "Non trasformata in indicazione: verificata separatamente la sezione4.1. Limite sugli esiti cardiovascolari conservato."
+    },
+    {
+      "source": "K722/FII187",
+      "finding": "Raccomandazioni storiche su dieta/niacina e affermazioni assolute sulle associazioni.",
+      "resolution": "Non importate. Riutilizzate le sezioni precedenti già riconciliate senza ricontare le letture."
+    },
+    {
+      "source": "ESC CardioPractice",
+      "finding": "Commento ospitato da ESC con clausola di opinione degli autori.",
+      "resolution": "Citato come commento alla linea guida, non lettura integrale né posizione ufficiale indipendente; sezioni LDL rilette selettivamente."
+    }
+  ],
+  "limitations": [
+    "Testi estratti e controlli delle figure distinti. Figure originali non pubblicate.",
+    "Nessuna nuova lettura di D’Avolio; nessun libro/corso letto interamente.",
+    "Nessuna revisione clinica indipendente o disponibilità/rimborsabilità italiana attestata.",
+    "Deduplicazione per hash e intervalli numerici nei154JSONtop-level, non confronto semantico universale.",
+    "Catalogo inclisiran sodico riusato esplicitamente; non creata identità neutra.",
+    "News16conservate; prossima rassegna generale8dicembre."
+  ],
+  "newIdentities": [],
+  "newSummaries": [
+    "evolocumab",
+    "inclisiran"
+  ],
+  "newPKProfiles": [
+    "evolocumab-repatha-eu",
+    "inclisiran-leqvio-eu"
+  ],
+  "newChapters": [],
+  "expandedChapters": [
+    "colesterolo-lipoproteine"
+  ],
+  "newTargets": [
+    "PCSK9",
+    "PCSK9_MRNA"
+  ],
+  "newLabs": [
+    "pcsk9-recycling"
+  ],
+  "newsDelta": 0
+}
