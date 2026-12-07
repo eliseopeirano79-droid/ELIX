@@ -1,17 +1,17 @@
 {
-  "batch": "factor-xa-pathways",
+  "batch": "cholesterol-pathways",
   "status": "candidate_ready_for_ci",
-  "baseCommit": "7aa418e820f3d3211509bb294acd901c09a75eee",
-  "branch": "codex/factor-xa-pathways",
-  "startedAt": "2026-12-07T01:00:02.063290+00:00",
-  "updatedAt": "2026-12-07T01:22:00.840833+00:00",
-  "lastVerifiedRelease": "0.175.0",
+  "baseCommit": "ad06af2a75e35fd60c5ce7605c04211d7c885d65",
+  "branch": "codex/cholesterol-pathways",
+  "updatedAt": "2026-12-07T03:19:56.745648+00:00",
+  "lastVerifiedRelease": "0.176.0",
+  "candidateVersion": "0.177.0",
   "published": false,
   "batchComplete": false,
   "deliveryVerified": false,
-  "scope": "Connect existing factor Xa target to a direct-versus-antithrombin-dependent interactive experiment, expanded apixaban/fondaparinux summaries and product PK, preserving the existing thrombin chapter while adding an Xa comparison. Verify a related November CHMP opinion as a news candidate; no new identity or target.",
+  "scope": "Connect cholesterol synthesis and intestinal sterol uptake to two new summaries/product PK, a new NPC1L1 target, one original interactive lab and one extended chapter. Existing identities only; retain news archive.",
   "reading": {
-    "batch": "factor-xa-pathways",
+    "batch": "cholesterol-pathways",
     "checkedAt": "2026-12-07",
     "fullCorpusRead": false,
     "independentClinicalReview": false,
@@ -22,35 +22,36 @@
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "pdfPages": 1579,
         "fullExtractedTextRead": [
-          699,
-          700,
-          701,
-          702
+          715,
+          716,
+          717,
+          724,
+          725,
+          729,
+          730
         ],
         "visuallyCheckedPages": [
-          699
+          716,
+          717,
+          724,
+          729
         ],
-        "previouslyRecordedPages": [
-          702
-        ]
+        "previouslyRecordedPages": []
       },
       {
         "id": "R",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "pdfPages": 1102,
         "fullExtractedTextRead": [
-          471,
-          472,
-          474
+          455,
+          458,
+          460,
+          461
         ],
         "visuallyCheckedPages": [
-          471
+          455
         ],
-        "previouslyRecordedPages": [
-          471,
-          472,
-          474
-        ]
+        "previouslyRecordedPages": []
       },
       {
         "id": "C1",
@@ -73,16 +74,28 @@
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
         "pdfPages": 560,
         "fullExtractedTextRead": [
-          400,
-          401,
-          402,
-          403,
-          404
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          281,
+          282,
+          283,
+          284
         ],
         "visuallyCheckedPages": [
-          400,
-          401,
-          404
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          281,
+          282,
+          283,
+          284
         ],
         "previouslyRecordedPages": []
       },
@@ -91,160 +104,137 @@
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "pdfPages": 328,
         "fullExtractedTextRead": [
-          120,
-          121,
-          122,
-          123,
-          125,
-          126
+          131,
+          132,
+          133,
+          182,
+          183
         ],
         "visuallyCheckedPages": [
-          120,
-          126
+          131,
+          182
         ],
-        "previouslyRecordedPages": [
-          125,
-          126
-        ]
-      }
-    ],
-    "officialSources": [
-      {
-        "id": "xa-apixaban-eu",
-        "product": "Eliquis · EMA / UE",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/eliquis-epar-product-information_en.pdf",
-        "section": "5.1 PDF19; 5.2 adulti PDF31–32",
-        "sourceVersion": "Informazioni di prodotto EMA aggiornate 10/04/2026 secondo EPAR",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      },
-      {
-        "id": "xa-apixaban-uk",
-        "product": "Eliquis 2.5 mg · UK",
-        "url": "https://www.medicines.org.uk/emc/product/4756/smpc",
-        "section": "4.1; passaggi4.2;4.3;4.4–4.5 selezionati",
-        "sourceVersion": "Testo consultato 07/12/2026; non RCP italiano",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      },
-      {
-        "id": "xa-fondaparinux-eu",
-        "product": "Arixtra 2.5 mg · EMA / UE",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/arixtra-epar-product-information_en.pdf",
-        "section": "PDF14,16,19,21,26–27: indicazioni e rischi selezionati;5.2",
-        "sourceVersion": "Documento corrente consultato 07/12/2026; data revisione non attribuita",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      },
-      {
-        "id": "xa-fondaparinux-uk",
-        "product": "Arixtra 2.5 mg · UK",
-        "url": "https://www.medicines.org.uk/emc/product/3335/smpc",
-        "section": "5.1 meccanismo e4.9",
-        "sourceVersion": "Testo consultato 07/12/2026; non RCP italiano",
-        "checkedAt": "2026-12-07",
-        "language": "en"
+        "previouslyRecordedPages": []
       }
     ],
     "deduplication": {
-      "manifestsChecked": 195,
-      "textPages": 18,
-      "previouslyRecorded": 6,
-      "newlyRecorded": 12,
-      "visualPageChecks": 7,
-      "method": "Exact source hash plus explicit text-reading arrays; no universal semantic deduplication"
+      "manifestsChecked": 152,
+      "method": "Exact hash in same record plus explicit numeric reading arrays; no universal semantic deduplication",
+      "textPages": 26,
+      "previouslyRecorded": 0,
+      "newlyRecorded": 26,
+      "visualPageChecks": 17
     },
     "sourceIdentity": {
-      "K": "Katzung IX italiana2014 / XII originale2012; PDF699–702, stampa679–682",
-      "R": "Rang VIII italiana2016 / originale2015; PDF471,472,474; stampa non mappata",
-      "C2": "Collino FarmacoII2026–27 dal pacchetto lezioni; PDF/slide400–404",
-      "FII": "Sbobina Massimo Collino, lezione7,11/11/2025: identità da intestazionePDF116 già verificata; PDF120–123,125–126/stampa5–8,10–11"
+      "K": "Katzung IX italiana 2014 / XII originale 2012. PDF715–717,724–725,729–730; stampa695–697,704–705,709–710.",
+      "R": "Rang VIII italiana2016/originale2015. PDF455,458,460–461; stampa non mappata.",
+      "C2": "Collino FarmacoII, pacchetto2026–27: PDF/slide249–254,281–284. Testo spesso incorporato in figure: controllate tutte le dieci pagine.",
+      "FII": "Collino, sbobine2025–26: lezione8 del14/11/2025 PDF131–133/stampa1–3; lezione11 del20/11/2025 PDF182–183/stampa1–2. Intestazioni controllate."
     },
+    "officialSources": [
+      {
+        "source": "Crestor UK",
+        "url": "https://www.medicines.org.uk/emc/product/6779/smpc",
+        "version": "30/03/2026",
+        "sections": "4.1;4.3–4.5 selezionati;5.1 meccanismo;5.2"
+      },
+      {
+        "source": "Ezetrol Irlanda HPRA",
+        "url": "https://assets.hpra.ie/products/Human/13701/Licence_PA23198-023-001_18062024110713.pdf",
+        "version": "18/06/2024",
+        "fullExtractedTextRead": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          13,
+          14
+        ],
+        "sectionsUsed": "Indicazioni e rischi selezionati;5.1 meccanismo;5.2. Non letto interamente."
+      },
+      {
+        "source": "ESC CardioPractice",
+        "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/",
+        "sections": "Terapie LDL e ricovero ACS del commento ufficiale al Focused Update2025",
+        "limits": "Articolo di linea guida integrale non accessibile; download slide403. Nessuna tabella/figura ESC riprodotta o dichiarata verificata."
+      }
+    ],
     "conflicts": [
       {
-        "source": "K699/R471/FII120",
-        "finding": "EBPM raggruppate con fondaparinux e attività anti-IIa semplificata; FII120 dichiara rischio HIT nullo.",
-        "resolution": "Pentasaccaride distinto da EBPM; nessun azzeramento del rischio HIT; riscontro EMA selezionato."
+        "source": "K725",
+        "finding": "Vecchia indicazione favorevole a rosuvastatina con ciclosporina.",
+        "resolution": "Esclusa: controindicazione nel prodotto UK attuale; trasportatori distinti dai CYP."
       },
       {
-        "source": "C2 401/FII126/K701–702",
-        "finding": "Monitoraggio negato in modo assoluto; emivite e dosi generalizzate; vecchie affermazioni su antidoti.",
-        "resolution": "Controlli clinici distinti da INR routinario. PK specifica di prodotto; nessuna tabella di dosi o algoritmo di neutralizzazione importati."
+        "source": "K724/C2 253/FII132",
+        "finding": "Proprietà PK di classe e rosuvastatina88%legata.",
+        "resolution": "Contesto CrestorUK:90%; valori delle altre statine non trasferiti."
       },
       {
-        "source": "FII120–123",
-        "finding": "Iperaldosteronismo nel testo contro ipoaldosteronismo nella tabella; semplificazioni di warfarin e INR.",
-        "resolution": "Pagine lette ma contenuti clinici su warfarin/eparina non integrati in questo lotto."
+        "source": "K729/R460",
+        "finding": "Beneficio cardiovascolare di ezetimibe ancora atteso; Tmaxgeneralizzato12–14h.",
+        "resolution": "Contesto aggiornato selettivamente; parent e glucuronide distinti, nessuna nuova meta-analisi dichiarata."
       },
       {
-        "source": "C2 400/404",
-        "finding": "Diagramma con betrixaban e dabigatran etexilato al bersaglio; semafori di vie enterali senza tutte le condizioni.",
-        "resolution": "Nessuna nuova identità o raccomandazione di somministrazione derivata dalla figura."
+        "source": "K729",
+        "finding": "Nessuna interazione significativa con warfarin.",
+        "resolution": "HPRAprevede controlloINR con cumarinici: non affermata assenza di interazioni."
       },
       {
-        "source": "Eliquis EMA vs UK",
-        "finding": "Popolazione pediatrica differente nei testi consultati.",
-        "resolution": "Profilo limitato agli adulti; non affermata assenza universale di indicazioni pediatriche."
+        "source": "FII131–133",
+        "finding": "Sintesi negata come obiettivo, orario serale generalizzato, spiegazioneADP/ubichinone semplificata.",
+        "resolution": "Distinti blocco enzimatico e rispostaLDLR; nessuna regola oraria universale; non importatoADP come meccanismo certo di miopatia."
+      },
+      {
+        "source": "C2283–284/R455",
+        "finding": "Diagrammi riassumono più compartimenti; riduzione assorbimento50%decontestualizzata.",
+        "resolution": "Schema originale separa intestino e fegato; freccia composta esplicitata; nessun coefficiente numerico derivato."
       }
     ],
     "limitations": [
-      "Diciotto testi selezionati letti: sei già registrati riutilizzati, dodici non trovati nei registri confrontati. Sette pagine controllate visivamente; nessun corso completo.",
-      "Nessuna nuova lettura FarmacoI o D’Avolio; riuso dei percorsi di assorbimento/trasporto già consegnati, senza ricontare.",
-      "Non completata una revisione clinica indipendente o di linee guida integrali. Fonte ESC non riaccessibile nel browser: nessuna nuova raccomandazione derivata.",
-      "Notizia mirata dell’arretrato; ultima rassegna generale1dicembre, prossima8dicembre. Nessun atto successivo UE o disponibilità italiana attestati.",
-      "Esperimento qualitativo: rimozione di antitrombina dal modello isolato, non simulazione di deficit nel paziente."
+      "Nessuna nuova lettura FarmacoI o D’Avolio; fonti di base già lette riutilizzate senza ricontare.",
+      "Deduplicazione per hash e array espliciti in152JSONtop-level; nessuna deduplicazione semantica universale.",
+      "Nessun libro/corso letto interamente; nessuna revisione clinica indipendente.",
+      "Disponibilità/rimborsabilità italiane non verificate; versioneHPRA2024 indicata esplicitamente, non proclamata nuova autorizzazione.",
+      "News16conservate; ultima rassegna generale1dicembre, prossimo controllo8dicembre; nessuna nuova notizia in questo lotto."
     ],
     "newIdentities": [],
-    "newSummaries": [],
-    "expandedSummaries": [
-      "apixaban",
-      "fondaparinux"
+    "newSummaries": [
+      "rosuvastatina",
+      "ezetimibe"
     ],
     "newPKProfiles": [
-      "apixaban-tablets-eu",
-      "fondaparinux-sc-25-eu"
+      "rosuvastatin-crestor-uk",
+      "ezetimibe-ezetrol-ie"
     ],
-    "expandedChapters": [
-      "anticoagulanti"
+    "newChapters": [
+      "colesterolo-lipoproteine"
     ],
-    "expandedTargets": [
-      "F10"
+    "newTargets": [
+      "NPC1L1"
     ],
+    "expandedChapters": [],
     "newLabs": [
-      "factor-xa-pathways"
+      "cholesterol-pathways"
     ],
-    "newsDelta": 1
-  },
-  "remaining": [
-    "Candidate CI at exact commit",
-    "Main CI and GitHub Pages deployment",
-    "Online checks, public installed-client update and receipt"
-  ],
-  "nextAction": "Push this candidate, verify both candidate workflows, merge only when green, then verify main CI, deployment, online and installed update. No new batch.",
-  "weeklyNews": {
-    "count": 16,
-    "publishedCount": 15,
-    "newItems": 1,
-    "candidateId": "ema-2026-11-fondaparinux-evumed",
-    "targetedReview": "2026-12-07",
-    "lastFullReview": "2026-12-01",
-    "nextReview": "2026-12-08"
-  },
-  "candidateVersion": "0.176.0",
-  "countsBefore": {
-    "identities": 4226,
-    "summaries": 170,
-    "pkContexts": 95,
-    "pkFields": 570,
-    "targets": 55,
-    "chapters": 68,
-    "extendedChapters": 47,
-    "briefChapters": 21,
-    "cinemaScenarios": 19,
-    "news": 15,
-    "labelWithoutEditorial": 80
+    "newsDelta": 0
   },
   "counts": {
+    "identities": 4226,
+    "summaries": 172,
+    "pkContexts": 99,
+    "pkFields": 594,
+    "targets": 56,
+    "chapters": 69,
+    "extendedChapters": 48,
+    "briefChapters": 21,
+    "cinemaScenarios": 19,
+    "news": 16,
+    "labelWithoutEditorial": 79
+  },
+  "countsBefore": {
     "identities": 4226,
     "summaries": 170,
     "pkContexts": 97,
@@ -259,42 +249,52 @@
   },
   "changes": {
     "newIdentities": 0,
-    "newDrugSummaries": 0,
-    "expandedDrugSummaries": 2,
+    "newDrugSummaries": 2,
+    "expandedDrugSummaries": 0,
     "newPKProfiles": 2,
-    "expandedChapters": 1,
+    "newTargets": 1,
+    "newChapters": 1,
+    "expandedChapters": 0,
     "newLabs": 1,
-    "newNews": 1,
+    "newNews": 0,
     "linkedExistingSummaries": 1
   },
-  "publicationReceiptUnchanged": "0.175.0",
+  "weeklyNews": {
+    "count": 16,
+    "newItems": 0,
+    "lastFullReview": "2026-12-01",
+    "lastTargetedReview": "2026-12-07",
+    "nextReview": "2026-12-08"
+  },
+  "remaining": [
+    "Candidate CI at exact commit",
+    "Main CI and GitHub Pages deployment",
+    "Online checks, public installed-client update and receipt"
+  ],
+  "nextAction": "Push this candidate, verify both candidate workflows, merge only when green, then verify main CI, deployment, online and installed update. No new batch.",
+  "publicationReceiptUnchanged": "0.176.0",
   "localVerification": {
-    "npmTest": true,
-    "preservation": true,
-    "sourcePreservation": true,
-    "installedClientLocalPaths": [
-      "ELIX",
-      "PHARMA",
-      "eli"
-    ],
-    "publicBaseline": "0.175.0 installed in isolated context; waiting for deployment",
-    "browser": "passed",
     "passed": true,
+    "npmTest": true,
     "reports": [
       "browser-local/report.json",
-      "news-local/report.json",
-      "thrombin-local/report.json",
-      "absorption-local/report.json",
       "branding-local/report.json",
-      "product-local/eli-release-browser.json",
       "local-upgrade-report.json",
       "preservation.json",
       "source-preservation.json",
       "visual-local-review.json"
     ],
+    "browserStates": 160,
+    "installedClientLocalPaths": [
+      "ELIX",
+      "PHARMA",
+      "eli"
+    ],
+    "publicBaseline": "0.176.0 installed in isolated context; waiting for deployment",
     "resolvedDuringLocalReview": [
-      "Initial screenshot element detachment: captures use stable full-page screenshots",
-      "Added missing fondaparinux/rivaroxaban navigation entries to F10; complete browser path then passed"
+      "Added missing summary-to-lab links for new summaries and existing atorvastatin",
+      "Added new drugs to target atlas navigation",
+      "Separated SVG arrows from text labels"
     ]
   }
 }

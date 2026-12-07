@@ -1,0 +1,211 @@
+{
+  "batch": "cholesterol-pathways",
+  "checkedAt": "2026-12-07",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "sources": [
+    {
+      "id": "K",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "pdfPages": 1579,
+      "fullExtractedTextRead": [
+        715,
+        716,
+        717,
+        724,
+        725,
+        729,
+        730
+      ],
+      "visuallyCheckedPages": [
+        716,
+        717,
+        724,
+        729
+      ],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "R",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "pdfPages": 1102,
+      "fullExtractedTextRead": [
+        455,
+        458,
+        460,
+        461
+      ],
+      "visuallyCheckedPages": [
+        455
+      ],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "C1",
+      "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
+      "pdfPages": 935,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "S1",
+      "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
+      "pdfPages": 567,
+      "fullExtractedTextRead": [],
+      "visuallyCheckedPages": [],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "pdfPages": 560,
+      "fullExtractedTextRead": [
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        281,
+        282,
+        283,
+        284
+      ],
+      "visuallyCheckedPages": [
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        281,
+        282,
+        283,
+        284
+      ],
+      "previouslyRecordedPages": []
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "pdfPages": 328,
+      "fullExtractedTextRead": [
+        131,
+        132,
+        133,
+        182,
+        183
+      ],
+      "visuallyCheckedPages": [
+        131,
+        182
+      ],
+      "previouslyRecordedPages": []
+    }
+  ],
+  "deduplication": {
+    "manifestsChecked": 152,
+    "method": "Exact hash in same record plus explicit numeric reading arrays; no universal semantic deduplication",
+    "textPages": 26,
+    "previouslyRecorded": 0,
+    "newlyRecorded": 26,
+    "visualPageChecks": 17
+  },
+  "sourceIdentity": {
+    "K": "Katzung IX italiana 2014 / XII originale 2012. PDF715–717,724–725,729–730; stampa695–697,704–705,709–710.",
+    "R": "Rang VIII italiana2016/originale2015. PDF455,458,460–461; stampa non mappata.",
+    "C2": "Collino FarmacoII, pacchetto2026–27: PDF/slide249–254,281–284. Testo spesso incorporato in figure: controllate tutte le dieci pagine.",
+    "FII": "Collino, sbobine2025–26: lezione8 del14/11/2025 PDF131–133/stampa1–3; lezione11 del20/11/2025 PDF182–183/stampa1–2. Intestazioni controllate."
+  },
+  "officialSources": [
+    {
+      "source": "Crestor UK",
+      "url": "https://www.medicines.org.uk/emc/product/6779/smpc",
+      "version": "30/03/2026",
+      "sections": "4.1;4.3–4.5 selezionati;5.1 meccanismo;5.2"
+    },
+    {
+      "source": "Ezetrol Irlanda HPRA",
+      "url": "https://assets.hpra.ie/products/Human/13701/Licence_PA23198-023-001_18062024110713.pdf",
+      "version": "18/06/2024",
+      "fullExtractedTextRead": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        13,
+        14
+      ],
+      "sectionsUsed": "Indicazioni e rischi selezionati;5.1 meccanismo;5.2. Non letto interamente."
+    },
+    {
+      "source": "ESC CardioPractice",
+      "url": "https://www.escardio.org/communities/councils/cardiology-practice/education/cardiopractice/what-is-new-in-the-2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-m/",
+      "sections": "Terapie LDL e ricovero ACS del commento ufficiale al Focused Update2025",
+      "limits": "Articolo di linea guida integrale non accessibile; download slide403. Nessuna tabella/figura ESC riprodotta o dichiarata verificata."
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "K725",
+      "finding": "Vecchia indicazione favorevole a rosuvastatina con ciclosporina.",
+      "resolution": "Esclusa: controindicazione nel prodotto UK attuale; trasportatori distinti dai CYP."
+    },
+    {
+      "source": "K724/C2 253/FII132",
+      "finding": "Proprietà PK di classe e rosuvastatina88%legata.",
+      "resolution": "Contesto CrestorUK:90%; valori delle altre statine non trasferiti."
+    },
+    {
+      "source": "K729/R460",
+      "finding": "Beneficio cardiovascolare di ezetimibe ancora atteso; Tmaxgeneralizzato12–14h.",
+      "resolution": "Contesto aggiornato selettivamente; parent e glucuronide distinti, nessuna nuova meta-analisi dichiarata."
+    },
+    {
+      "source": "K729",
+      "finding": "Nessuna interazione significativa con warfarin.",
+      "resolution": "HPRAprevede controlloINR con cumarinici: non affermata assenza di interazioni."
+    },
+    {
+      "source": "FII131–133",
+      "finding": "Sintesi negata come obiettivo, orario serale generalizzato, spiegazioneADP/ubichinone semplificata.",
+      "resolution": "Distinti blocco enzimatico e rispostaLDLR; nessuna regola oraria universale; non importatoADP come meccanismo certo di miopatia."
+    },
+    {
+      "source": "C2283–284/R455",
+      "finding": "Diagrammi riassumono più compartimenti; riduzione assorbimento50%decontestualizzata.",
+      "resolution": "Schema originale separa intestino e fegato; freccia composta esplicitata; nessun coefficiente numerico derivato."
+    }
+  ],
+  "limitations": [
+    "Nessuna nuova lettura FarmacoI o D’Avolio; fonti di base già lette riutilizzate senza ricontare.",
+    "Deduplicazione per hash e array espliciti in152JSONtop-level; nessuna deduplicazione semantica universale.",
+    "Nessun libro/corso letto interamente; nessuna revisione clinica indipendente.",
+    "Disponibilità/rimborsabilità italiane non verificate; versioneHPRA2024 indicata esplicitamente, non proclamata nuova autorizzazione.",
+    "News16conservate; ultima rassegna generale1dicembre, prossimo controllo8dicembre; nessuna nuova notizia in questo lotto."
+  ],
+  "newIdentities": [],
+  "newSummaries": [
+    "rosuvastatina",
+    "ezetimibe"
+  ],
+  "newPKProfiles": [
+    "rosuvastatin-crestor-uk",
+    "ezetimibe-ezetrol-ie"
+  ],
+  "newChapters": [
+    "colesterolo-lipoproteine"
+  ],
+  "newTargets": [
+    "NPC1L1"
+  ],
+  "expandedChapters": [],
+  "newLabs": [
+    "cholesterol-pathways"
+  ],
+  "newsDelta": 0
+}

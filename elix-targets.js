@@ -1,5 +1,5 @@
 /* Original target explanations. Metabolic relationships remain distinct from pharmacodynamic targets. */
-export const ADDITIONAL_TARGETS = {"ADORA1":{
+export const ADDITIONAL_TARGETS = {"NPC1L1": {"id":"NPC1L1","name":"NPC1L1 · ingresso degli steroli","kind":"Trasportatore di steroli","tissue":"Orletto a spazzola degli enterociti; percorso intestinale illustrato","signal":["Colesterolo alimentare e biliare","NPC1L1","Ingresso nell’enterocita","Apporto al fegato tramite lipoproteine","Risposta dei recettori LDL"],"mechanism":"Ezetimibe riduce l’assorbimento degli steroli intervenendo su NPC1L1. La minore disponibilità epatica contribuisce alla risposta dei recettori LDL: bersaglio intestinale e recettore epatico restano distinti.","insight":"Non è un sequestro degli acidi biliari e non è un blocco generale dell’assorbimento dei nutrienti.","chapter":"colesterolo-lipoproteine"},"ADORA1":{
   "id": "ADORA1",
   "name": "A1 · recettore dell’adenosina",
   "kind": "GPCR · recettore purinergico",
@@ -558,7 +558,7 @@ export const ADDITIONAL_TARGETS = {"ADORA1":{
     ],
     "mechanism": "HMGCR catalizza un passaggio limitante nella sintesi del mevalonato. La sua inibizione con statine riduce sintesi epatica di colesterolo e aumenta il riciclo delle LDL plasmatiche attraverso up-regulation di recettori LDL.",
     "insight": "Il beneficio lipidico non deriva da legame alle LDL nel sangue, ma da una risposta epatica al blocco biosintetico.",
-    "chapter": "metabolismo-diabetico"
+    "chapter": "colesterolo-lipoproteine"
   },
   "PTGS1": {
     "id": "PTGS1",

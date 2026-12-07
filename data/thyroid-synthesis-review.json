@@ -46,9 +46,9 @@
   "moduleSha256": {
     "elix-thyroid-synthesis-batch.js": "53f43bd7abb11a8574a1053a5529328c05e738315913d727b73f70d284946bea",
     "elix-thyroid-synthesis.js": "da5e36e54d0b5bc87a8587ea27dd7b742371a9291689479a0f6e18daf6a48d58",
-    "elix-targets.js": "6952517dc626ef18932db343d9acdc464e8d65159bce5235c546372d67eeab93",
+    "elix-targets.js": "7e13efa97239a1b988f5b880be219964415ffbe185bcc4c2379da487da2f4104",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "c33979403f7b5311a86320e7c826ac2a1cd3ccbcb9de53ce6514caf34a9bba1a"
+    "receptors.js": "67046619ad18de7ee0ca1354335da6268d20c2b57f5e8b3f820d5a7105412a13"
   },
   "runtimeVerified": true,
   "validation": {
@@ -246,5 +246,10 @@
       ],
       "note": "F10 embeds the Xa lab and three existing drug links. Receptor definitions, atomic structures and thyroid content unchanged; structural preservation audit passed."
     }
-  ]
+  ],
+  "sharedTargetModuleUpdate": {
+    "date": "2026-12-07",
+    "batch": "cholesterol-pathways",
+    "changes": "NPC1L1 added; HMGCR links to cholesterol chapter. Existing target content preserved; selective update, not renewed review of all targets. Receptor page embeds new lab for HMGCR/NPC1L1 only. Rosuvastatin/ezetimibe target navigation added."
+  }
 }
