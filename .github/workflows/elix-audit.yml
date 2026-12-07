@@ -16,7 +16,7 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,7 +35,7 @@ jobs:
           npm install --prefix /tmp/elix-audit-deps --no-save playwright@1.56.1
           node /tmp/elix-audit-deps/node_modules/playwright/cli.js install --with-deps chromium
       - name: Run systematic browser audit
-        timeout-minutes: 30
+        timeout-minutes: 40
         run: |
           python3 -m http.server 8765 > /tmp/elix-audit/http.log 2>&1 &
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-systematic-audit.cjs
@@ -127,6 +127,7 @@ jobs:
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/renal-excretion PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-renal-excretion.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/absorption PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-absorption.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/factor-xa PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-factor-xa.cjs
+          ELIX_SCREENSHOT_DIR=/tmp/elix-audit/cholesterol PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-cholesterol.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-nicotinic-cinema.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-thyroid-replacement.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-thyroid-synthesis.cjs

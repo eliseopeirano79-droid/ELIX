@@ -1,0 +1,10 @@
+{
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "moduleHashes": {
+    "elix-cholesterol.js": "c0c5c1ed1b31811338d5265849db4d26a60f8b2957b83ee164b56fc6d02a0193",
+    "elix-cholesterol.css": "cab23b36db5477251bb514394285c8a6350a7892fb82e118dcf0df9a7333dd31",
+    "elix-cholesterol-batch.js": "66e43269065a3df73d156ae7e5477beb5f50828d027cf5995cdee465c7c417b9",
+    "elix-theory-cholesterol.js": "c549005871940d0226308d96eb06e3791e34956bbde6af476d3fcd463b2542ce"
+  }
+}
