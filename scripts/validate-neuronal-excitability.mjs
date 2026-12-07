@@ -18,7 +18,7 @@ for(const mode of ['control','carbamazepina','lamotrigina','levetiracetam']) for
 for(const args of [[-1],[6],[.5],[NaN],['2'],[2,'invalid'],[1,'control','invalid']])assert.throws(()=>neuronalState(...args),RangeError);
 assert.deepEqual(chapter.sections.slice(8),EXPANDED_CHAPTERS.find(c=>c.id===chapter.id).sections);assert.equal(ELIX_CHAPTERS.find(c=>c.id===chapter.id),chapter);assert.equal(chapter.checks.length,6);
 for(const s of chapter.sections.slice(0,8))for(const id of s.refs)assert.ok(chapter.references.some(r=>r.id===id));
-const e=read('data/editorial.json'),p=read('data/pk-reviewed.json');appendAllContentBatches(e,p);assert.equal(e.drugs.length,172);assert.equal(p.profiles.length,99);assert.equal(read('data/catalog.json').molecules.length,4226);assert.equal(NEURONAL_BATCH.drugs.length,2);assert.equal(NEURONAL_BATCH.profiles.length,0);
+const e=read('data/editorial.json'),p=read('data/pk-reviewed.json');appendAllContentBatches(e,p);assert.equal(e.drugs.length,174);assert.equal(p.profiles.length,101);assert.equal(read('data/catalog.json').molecules.length,4226);assert.equal(NEURONAL_BATCH.drugs.length,2);assert.equal(NEURONAL_BATCH.profiles.length,0);
 for(const id of ['CHEMBL108','CHEMBL741','CHEMBL1286'])assert.equal(e.drugs.filter(d=>d.chembl===id).length,1);
 for(const id of ['carbamazepina','lamotrigina','levetiracetam'])assert.ok(renderBatchPharmacology(e.drugs.find(d=>d.id===id),p.sources).includes('#/cinema/NEURONAL_EXCITABILITY'));
 const frozen=JSON.stringify(e);expandNeuronalSummary(e);assert.equal(JSON.stringify(e),frozen);

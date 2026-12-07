@@ -13,7 +13,7 @@ assert.equal(INSULIN_STAGES.length,6);
 for(let n=0;n<6;n++){const s=insulinState(n);if(s.transport)assert.ok(s.glut4&&s.signal&&s.bound);if(s.glut4)assert.ok(s.phosphorylated);assert.equal(s.transport,n===5);assert.equal(s.glut4,n>=4);}
 for(const n of [-1,6,.5,NaN,'2',null])assert.throws(()=>insulinState(n),RangeError);
 assert.match(insulinState(0).text,/già un complesso α₂β₂/);assert.match(insulinState(2).text,/non una tirosin-chinasi/);assert.match(insulinState(5).text,/non attraverso INSR/);
-assert.equal(batch.drugs.length,3);assert.equal(batch.profiles.length,0);assert.equal(e.drugs.length,172);assert.equal(p.profiles.length,99);
+assert.equal(batch.drugs.length,3);assert.equal(batch.profiles.length,0);assert.equal(e.drugs.length,174);assert.equal(p.profiles.length,101);
 for(const d of batch.drugs){assert.equal(e.drugs.filter(x=>x.chembl===d.chembl).length,1);const m=catalog.molecules.find(x=>x.id===d.chembl);assert.ok(m);assert.equal(reviewedProfiles(m,p).length,0);assert.deepEqual(d.targets,['INSR']);assert.ok(d.references.every(r=>batch.sources.some(s=>s.id===r.id)));assert.match(renderBatchPharmacology(d,batch.sources),/#\/cinema\/INSR/);}
 assert.match(batch.drugs.find(d=>d.id==='insulina-glargine').mechanism,/M1/);
 assert.doesNotMatch(renderBatchPharmacology({...batch.drugs[0],learningCinema:[{id:'javascript:alert(1)',label:'bad'}]},batch.sources),/href="#\/cinema\/javascript/);
