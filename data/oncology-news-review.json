@@ -1,0 +1,214 @@
+{
+  "batch": "oncology-news-recovery",
+  "checked": "2026-12-07",
+  "baselineCommit": "e03634860d65709ec18601a793a89f132719bda0",
+  "baselineVersion": "0.179.0",
+  "candidateVersion": "0.180.0",
+  "newIdentities": [
+    "CHEMBL4650316",
+    "CHEMBL6068023",
+    "CHEMBL5314535",
+    "CHEMBL5314706"
+  ],
+  "newNews": [
+    "fda-2026-12-03-tirabrutinib-pcnsl",
+    "fda-2026-11-23-giredestrant-adjuvant",
+    "fda-2026-11-16-giredestrant-everolimus",
+    "fda-2026-11-17-neladalkib-alk",
+    "fda-2026-11-13-durvalumab-enfortumab-mibc",
+    "fda-2026-11-10-pimicotinib-tgct",
+    "fda-2026-11-05-amivantamab-hnscc",
+    "jamaoncol-2026-4258"
+  ],
+  "changes": {
+    "newIdentities": 4,
+    "newNews": 8,
+    "newDrugSummaries": 0,
+    "expandedDrugSummaries": 0,
+    "newPKProfiles": 0,
+    "newChapters": 0,
+    "expandedChapters": 0,
+    "newLabs": 0
+  },
+  "baselineCatalogSha256": "64b5eb7996e090e6799f53eaec6be1f8a07ceaf747b6bcb02613b589ae41ae4f",
+  "baselineNews": [
+    {
+      "id": "ema-2026-11-baxdrostat",
+      "sha256": "d9d83243080a75fe945ff671a172d964444ed3f11f05b29b0237bcc657540fec"
+    },
+    {
+      "id": "ema-2026-11-obinutuzumab-lupus",
+      "sha256": "044475fe9418f5e174a2281d8faa2d90ce4833b666c88875f5558d9fe6e20134"
+    },
+    {
+      "id": "ema-2026-11-tirzepatide-contraception",
+      "sha256": "baa1c7cc7446e9e4a746ac3d477e8300167910d1fa0ca51bfbf188bf30bdc948"
+    },
+    {
+      "id": "jama-2026-21322",
+      "sha256": "646629a3c5edfa5cd4841b732f9b255d15e6b3b9c61df495b96ef8fd6ce3dc52"
+    },
+    {
+      "id": "jama-2026-18471",
+      "sha256": "927a328532ce852d30a62211706fa8fd9325d0f3439de8f870b5f47002231b57"
+    },
+    {
+      "id": "ema-chmp-2026-10-orforglipron",
+      "sha256": "a2668aabe0327e5873c50806d62e5465682c787c739d5762f5b6a889feb9aaec"
+    },
+    {
+      "id": "ema-chmp-2026-10-daraxonrasib",
+      "sha256": "b6b9202e4b74d7d3e90326f3a0c5324d7c6b06a808a5aa3d76fdc2a199a8020e"
+    },
+    {
+      "id": "fda-2026-10-26-talazoparib-mapmns",
+      "sha256": "e91f455d8e67201ec1e4d22eb97bd7da404a79354332696e2a168ae18c74ef25"
+    },
+    {
+      "id": "fda-2026-10-22-pembrolizumab-tmb13",
+      "sha256": "0cd5772d4c3aa63b68667c83050cc08c0acd70c481ddbd6ecc066b0d638fcaa8"
+    },
+    {
+      "id": "jama-2026-18380",
+      "sha256": "143addb5b5fc87f0ff5a207b2d70c2eeb29c36a2d54c6db0c0c93b6676341f66"
+    },
+    {
+      "id": "ema-ama-2026-10-23-ebola-bdbv",
+      "sha256": "ff4616644d642853b69ddbba8ae0c3288c190fc0e33ffe92c1ebe73e17743d80"
+    },
+    {
+      "id": "lancet-2026-01480-7",
+      "sha256": "a505eda30fcae2696b3cc685064edc4e895ebb458837e8486c6d3ae1afaa4db3"
+    },
+    {
+      "id": "aifa-2026-11-26-daraxonrasib-accesso",
+      "sha256": "3c3db23a903383650757254a26d29a4bd4cc8b07a49cff85ca0870c543fb7ea2"
+    },
+    {
+      "id": "fda-2026-11-24-bezuclastinib-gist",
+      "sha256": "7413f5f753c9ccdd9e6bd50315ec9e74c15ccfc72d06617d266ee8b3d5baead8"
+    },
+    {
+      "id": "fda-2026-11-24-bacfenssi-colorectal",
+      "sha256": "5d212873dc3027f248a4ef07bd2c5870e8b52778d511d7885fcd81a1a9fceeb2"
+    },
+    {
+      "id": "ema-2026-11-fondaparinux-evumed",
+      "sha256": "39624dcfa79b994dd82b1a69abb1dd4c55b117dd0a678c4fab3994ae11a91666"
+    }
+  ],
+  "deduplication": {
+    "checked": "2026-12-07",
+    "baselineIdentities": 4226,
+    "scope": "ID, parent, exact InChIKey, punctuation/accent/case-normalized names and aliases; not universal semantic or cross-registry deduplication",
+    "results": [
+      {
+        "id": "CHEMBL6068023",
+        "name": "NELADALKIB",
+        "parent": "CHEMBL6068023",
+        "inchiKey": "FWZSCAQEBTVTOM-GFCCVEGCSA-N",
+        "aliases": [
+          "neladalkib"
+        ],
+        "matches": [],
+        "sourceFile": "neladalkib-search.json",
+        "sha256": "8ae51e9079097e90abc268aa164b390143ee7d54cc2b0708bc0c41933d06687d"
+      },
+      {
+        "id": "CHEMBL4650316",
+        "name": "GIREDESTRANT",
+        "parent": "CHEMBL4650316",
+        "inchiKey": "GQCXHIKRWBIQMD-AKJBCIBTSA-N",
+        "aliases": [
+          "gdc9545",
+          "giredestrant",
+          "ro7197597"
+        ],
+        "matches": [],
+        "sourceFile": "giredestrant.json",
+        "sha256": "def2625b433cf78c459c01a2fda63365381f438e5be6b1f80f4ffb53ffd7ae47"
+      },
+      {
+        "id": "CHEMBL6068433",
+        "name": "PIMICOTINIB HYDROCHLORIDE",
+        "parent": "CHEMBL5314535",
+        "inchiKey": "QZLRVUSCDKEPQY-UHFFFAOYSA-N",
+        "aliases": [
+          "absk021",
+          "absk0210",
+          "asym132018",
+          "pimicotinibhydrochloride"
+        ],
+        "matches": [],
+        "sourceFile": "pimicotinib-search.json",
+        "sha256": "bc26aee5c165061365ef1713bf1e4220aba3aa41df8c251d77f7a85e5babfd9d"
+      },
+      {
+        "id": "CHEMBL5314535",
+        "name": "PIMICOTINIB",
+        "parent": "CHEMBL5314535",
+        "inchiKey": "NXFPMDWYDKHFMM-UHFFFAOYSA-N",
+        "aliases": [
+          "absk0210freebaseanhydrous",
+          "absk0217",
+          "absk021freebaseanhydrous",
+          "absk021nx",
+          "asym133040",
+          "pimicotinib"
+        ],
+        "matches": [],
+        "sourceFile": "pimicotinib-search.json",
+        "sha256": "bc26aee5c165061365ef1713bf1e4220aba3aa41df8c251d77f7a85e5babfd9d"
+      },
+      {
+        "id": "CHEMBL5314706",
+        "name": "RILVEGOSTOMIG",
+        "parent": "CHEMBL5314706",
+        "inchiKey": null,
+        "aliases": [
+          "azd2936",
+          "rilvegostomig"
+        ],
+        "matches": [],
+        "sourceFile": "rilvegostomig.json",
+        "sha256": "0775db150bcae19e87c81af5e27aacfc5cb51269aa179f400c735088b6d09e25"
+      }
+    ]
+  },
+  "readingCounts": {
+    "fdaCompleteCommunications": 7,
+    "journalCompleteAbstracts": 1,
+    "journalFullArticles": 0,
+    "journalPartialFullTexts": 1,
+    "aifaPdfFullReads": 0,
+    "newBookPages": 0,
+    "figuresChecked": 0
+  },
+  "readingLimits": [
+    "Sette comunicati FDA letti nel testo principale completo, non i dossier, RCP completi o articoli dei trial.",
+    "Abstract PubMed completo; PMC metodi, trattamento, popolazione, risultati dei blocchi A–C e tabelle 1–3, parti della sicurezza, limiti e conclusioni. Articolo parzialmente letto; figure e supplementi non controllati.",
+    "AIFA: reperiti pagina della riunione e allegati di ottobre nei risultati del motore; allegati non letti integralmente.",
+    "Nessun nuovo libro, slide o sbobina letto. Nessuna revisione clinica indipendente.",
+    "Stato UE, disponibilità e rimborsabilità italiane non verificati per queste indicazioni FDA."
+  ],
+  "numericReconciliation": {
+    "ispy": {
+      "blockAObservedPCR": 21,
+      "treated": 105,
+      "immunePositive": 47,
+      "fullSequenceImmunePositivePCR": 34,
+      "immunePositiveRespondersAvoidingLaterChemotherapy": 21,
+      "bayesianEstimatesDistinctFromObservedCounts": true,
+      "unresolved": [
+        "79% nei Key Points non riconciliato con i denominatori letti: escluso dalla sintesi.",
+        "Etichetta ERBB2-positive in una riga di tabella 2 discordante con popolazione HER2 negativa: non usata.",
+        "Testo alternativo del diagramma contiene formulazione incongrua: non usato, figura non controllata."
+      ],
+      "decision": "Usare solo conteggi osservati concordanti nel testo e nelle tabelle 2–3; nessuna inferenza di equivalenza o beneficio indipendente del bispecifico."
+    }
+  },
+  "generalWeeklyReviewCompleted": false,
+  "nextGeneralReview": "2026-12-08",
+  "independentClinicalReview": false,
+  "sourceFilesPublished": false
+}

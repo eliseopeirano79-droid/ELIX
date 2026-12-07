@@ -15,4 +15,4 @@ assert.equal(jointExposure('balanced',.5).both,true);assert.equal(jointExposure(
 for(const [same,n] of [[false,8],[true,9]]){const c=jointCohort(same);assert.equal(c.both,n);assert.deepEqual([c.a,c.b],[9,9]);assert.equal(c.rows.filter(r=>r.a&&r.b).length,n);}
 assert.throws(()=>jointExposure('bad',0));assert.throws(()=>jointExposure('balanced',NaN));
 const [ceft,tazo,caz,avi]=JOINT_BATCH.profiles;assert.equal(ceft.metrics.halfLife.values[0].value,3);assert.equal(tazo.metrics.metabolites.summary,'M1 inattivo');assert.equal(caz.metrics.excretion.values[0].timeWindowHours,24);assert.equal(avi.metrics.excretion.values[1].timeWindowHours,12);assert.equal(JOINT_BATCH.profiles.flatMap(x=>Object.values(x.metrics)).filter(x=>x.dataStatus==='not-reported').length,2);
-assert.equal(json('data/news.json').items.length,16);console.log('JOINT_EXPOSURE_PASS: independent curves, marginal/joint distinction, product contexts, preserved avibactam context.');
+assert.equal(json('data/news.json').items.length,24);console.log('JOINT_EXPOSURE_PASS: independent curves, marginal/joint distinction, product contexts, preserved avibactam context.');

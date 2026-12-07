@@ -9,7 +9,7 @@ import {THEORY_THYROID} from '../elix-theory-thyroid.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>JSON.parse(text(f));
 const ed=read('data/editorial.json'),pk=read('data/pk-reviewed.json'),cat=read('data/catalog.json');
 appendAllContentBatches(ed,pk);
-assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4226,174,103]);
+assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4230,174,103]);
 assert.equal(new Set(ed.drugs.map(d=>d.chembl)).size,174);
 assert.deepEqual(b.drugs.map(d=>d.chembl),['CHEMBL1624','CHEMBL1544']);
 for(const d of b.drugs){
@@ -37,5 +37,5 @@ const reading=read('data/thyroid-replacement-reading.json'),review=read('data/th
 assert.equal(reading.newUniqueTextPages,0);assert.equal(reading.fullBooksOrCoursesRead,false);assert.equal(review.independentClinicalReview,false);
 for(const [file,hash]of Object.entries(review.moduleSha256))assert.equal(createHash('sha256').update(text(file)).digest('hex'),hash,file);
 for(const f of ['elix-thyroid-replacement-batch.js','data/thyroid-replacement-reading.json','data/thyroid-replacement-review.json'])assert.ok(text('sw.js').includes('./'+f));
-assert.equal(read('data/news.json').items.length,16);
+assert.equal(read('data/news.json').items.length,24);
 console.log('THYROID_REPLACEMENT_PASS: two existing identities, two summaries, two product PK contexts, one nuclear receptor family, one new section; no salt inheritance or absorption-as-F.');

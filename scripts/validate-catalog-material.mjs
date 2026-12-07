@@ -14,7 +14,7 @@ const catalog=read('data/catalog.json'),editorial=read('data/editorial.json'),pk
 appendContentBatches(editorial,pk);
 const before=structuredClone({editorial,pk});
 const baseline=buildCatalogCoverage({catalog,editorial,pk,index});
-assert.deepEqual([baseline.counts.records,baseline.counts.editorial,baseline.counts.profileContexts,baseline.counts.labelWithoutEditorial],[4226,41,11,135]);
+assert.deepEqual([baseline.counts.records,baseline.counts.editorial,baseline.counts.profileContexts,baseline.counts.labelWithoutEditorial],[4230,41,11,135]);
 appendContentBatches(editorial,pk,ESSENTIAL_BATCH);
 assert.deepEqual(editorial.drugs.slice(0,before.editorial.drugs.length),before.editorial.drugs);
 assert.deepEqual(pk.profiles.slice(0,before.pk.profiles.length),before.pk.profiles);
@@ -24,13 +24,13 @@ assert.throws(()=>appendContentBatches(editorial,pk,ESSENTIAL_BATCH),/duplicata/
 assert.equal(JSON.stringify({editorial,pk}),frozen,'Repeated batch must not mutate anything');
 const report=buildCatalogCoverage({catalog,editorial,pk,index});
 assert.equal(report.rows.length,catalog.molecules.length);
-assert.equal(new Set(report.rows.map(r=>r.id)).size,4226);
+assert.equal(new Set(report.rows.map(r=>r.id)).size,4230);
 assert.equal(report.counts.records,report.counts.parents+report.counts.related);
 assert.deepEqual([report.counts.editorial,report.counts.profileContexts,report.counts.pkFields,report.counts.reviewedIdentities],[53,23,138,26]);
 assert.deepEqual([report.counts.labels,report.counts.labelWithoutEditorial,report.counts.labelWithoutPK],[172,123,151]);
 assert.equal(report.rows.filter(r=>coverageMatches(r,'editorial')).length,53);
 assert.equal(report.rows.filter(r=>coverageMatches(r,'source-to-review')).length,123);
-assert.equal(report.rows.filter(r=>coverageMatches(r,'needs-editorial')).length,4173);
+assert.equal(report.rows.filter(r=>coverageMatches(r,'needs-editorial')).length,4177);
 assert.equal(report.rows.filter(r=>coverageMatches(r,'needs-pk')).length,151);
 assert.equal(coverageMatches(null,'label'),false);
 const originalIds=new Set(catalog.molecules.map(m=>m.id));
@@ -140,4 +140,4 @@ const out=process.env.ELIX_AUDIT_OUTPUT||'/tmp/elix-audit';fs.mkdirSync(out,{rec
 const summary={checkedAt:ESSENTIAL_BATCH.checkedAt,baselineCommit:'30b7ce5f45e2eaa7e6bc7726e5cc66b42538e305',scope:report.scope,before:baseline.counts,after:report.counts,addedDrugs:ESSENTIAL_BATCH.drugs.map(d=>({id:d.chembl,name:d.name})),newFields:fields,numericFields,statusCounts,sourceFilesInspected:sourceFiles,sourceSectionsInspected:sectionCount,shortSourceSections:shortSections,shortSectionNote:'Filtro strutturale (<80 caratteri): possibili titoli o estratti brevi, non diagnosi di errore o incompletezza clinica.',allRoutesChecked:report.rows.length,areas:report.areas,passed:true};
 fs.writeFileSync(path.join(out,'catalog-material-report.json'),JSON.stringify(summary,null,2));
 fs.writeFileSync(path.join(out,'catalog-coverage-all.json'),JSON.stringify({checkedAt:livePK.profiles.map(p=>p.checkedAt).sort().at(-1),...liveReport},null,2));
-console.log('CATALOG_MATERIAL_PASS',JSON.stringify({before:baseline.counts,after:report.counts,newFields:fields,numericFields,statusCounts,sourceFiles,sectionCount,allRoutes:4226}));
+console.log('CATALOG_MATERIAL_PASS',JSON.stringify({before:baseline.counts,after:report.counts,newFields:fields,numericFields,statusCounts,sourceFiles,sectionCount,allRoutes:4230}));
