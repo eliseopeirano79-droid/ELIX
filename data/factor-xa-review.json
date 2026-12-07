@@ -1,0 +1,10 @@
+{
+  "independentClinicalReview": false,
+  "clinicalValidation": false,
+  "moduleHashes": {
+    "elix-factor-xa.js": "c2a3e310547c824aa484e62827e8d3b177960dca5640430e87ca38f6899d4aca",
+    "elix-factor-xa.css": "1548b069acddb058952c7a38f4674c76df1cbec0ed24764a7010a2f908fd7aa5",
+    "elix-factor-xa-batch.js": "cecf32ae32ff6dd1cd3a782982517f2671d5973536e544c482813f7a707f233e",
+    "elix-theory-factor-xa.js": "cfddcc565cf97dcbc7a76a92d016562f17324fdcaadaa77d692ca7838acb3c08"
+  }
+}

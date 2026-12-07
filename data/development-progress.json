@@ -1,16 +1,17 @@
 {
-  "batch": "absorption-bioavailability",
+  "batch": "factor-xa-pathways",
   "status": "candidate_ready_for_ci",
-  "baseCommit": "720add52256cf23ce4e76058e0e45bd5e5e3d617",
-  "branch": "codex/absorption-bioavailability",
-  "startedAt": "2026-12-06T23:44:41.166923+00:00",
-  "updatedAt": "2026-12-06T23:59:11.437949+00:00",
-  "lastVerifiedRelease": "0.174.0",
+  "baseCommit": "7aa418e820f3d3211509bb294acd901c09a75eee",
+  "branch": "codex/factor-xa-pathways",
+  "startedAt": "2026-12-07T01:00:02.063290+00:00",
+  "updatedAt": "2026-12-07T01:22:00.840833+00:00",
+  "lastVerifiedRelease": "0.175.0",
   "published": false,
   "batchComplete": false,
-  "scope": "Expand absorption/distribution chapter; existing rivaroxaban summary with one product-specific PK profile and connected meal/bioavailability lab; preserve existing identities and PK contexts.",
+  "deliveryVerified": false,
+  "scope": "Connect existing factor Xa target to a direct-versus-antithrombin-dependent interactive experiment, expanded apixaban/fondaparinux summaries and product PK, preserving the existing thrombin chapter while adding an Xa comparison. Verify a related November CHMP opinion as a news candidate; no new identity or target.",
   "reading": {
-    "batch": "absorption-bioavailability",
+    "batch": "factor-xa-pathways",
     "checkedAt": "2026-12-07",
     "fullCorpusRead": false,
     "independentClinicalReview": false,
@@ -21,238 +22,216 @@
         "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
         "pdfPages": 1579,
         "fullExtractedTextRead": [
-          66,
-          67,
-          68
+          699,
+          700,
+          701,
+          702
         ],
         "visuallyCheckedPages": [
-          66,
-          68
+          699
         ],
-        "previouslyRecordedPages": [],
-        "status": "bounded_reading_not_whole_lecture"
+        "previouslyRecordedPages": [
+          702
+        ]
       },
       {
         "id": "R",
         "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
         "pdfPages": 1102,
         "fullExtractedTextRead": [
-          180,
-          183,
-          184,
-          185
+          471,
+          472,
+          474
         ],
         "visuallyCheckedPages": [
-          185
+          471
         ],
         "previouslyRecordedPages": [
-          180,
-          183,
-          184
-        ],
-        "status": "bounded_reading_not_whole_lecture"
+          471,
+          472,
+          474
+        ]
       },
       {
         "id": "C1",
         "sha256": "5eb2a8936ae6dafdc5b0334c6148ad70441c33df707c6e5a93636eca0fd1b72b",
         "pdfPages": 935,
-        "fullExtractedTextRead": [
-          153
-        ],
+        "fullExtractedTextRead": [],
         "visuallyCheckedPages": [],
-        "previouslyRecordedPages": [],
-        "status": "bounded_reading_not_whole_lecture"
+        "previouslyRecordedPages": []
       },
       {
         "id": "S1",
         "sha256": "2aa41f52273c94a370c48f7baf801b521912e442c875ceb5dabf0bf634fc9e95",
         "pdfPages": 567,
-        "fullExtractedTextRead": [
-          41,
-          43,
-          48,
-          49,
-          50,
-          57
-        ],
-        "visuallyCheckedPages": [
-          48,
-          49,
-          57
-        ],
-        "previouslyRecordedPages": [],
-        "status": "bounded_reading_not_whole_lecture"
+        "fullExtractedTextRead": [],
+        "visuallyCheckedPages": [],
+        "previouslyRecordedPages": []
       },
       {
         "id": "C2",
         "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
         "pdfPages": 560,
         "fullExtractedTextRead": [
-          483
+          400,
+          401,
+          402,
+          403,
+          404
         ],
         "visuallyCheckedPages": [
-          483
+          400,
+          401,
+          404
         ],
-        "previouslyRecordedPages": [],
-        "status": "bounded_reading_not_whole_lecture"
+        "previouslyRecordedPages": []
       },
       {
         "id": "FII",
         "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
         "pdfPages": 328,
         "fullExtractedTextRead": [
+          120,
+          121,
+          122,
+          123,
           125,
           126
         ],
         "visuallyCheckedPages": [
+          120,
           126
         ],
-        "previouslyRecordedPages": [],
-        "status": "bounded_reading_not_whole_lecture"
+        "previouslyRecordedPages": [
+          125,
+          126
+        ]
+      }
+    ],
+    "officialSources": [
+      {
+        "id": "xa-apixaban-eu",
+        "product": "Eliquis · EMA / UE",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/eliquis-epar-product-information_en.pdf",
+        "section": "5.1 PDF19; 5.2 adulti PDF31–32",
+        "sourceVersion": "Informazioni di prodotto EMA aggiornate 10/04/2026 secondo EPAR",
+        "checkedAt": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": "xa-apixaban-uk",
+        "product": "Eliquis 2.5 mg · UK",
+        "url": "https://www.medicines.org.uk/emc/product/4756/smpc",
+        "section": "4.1; passaggi4.2;4.3;4.4–4.5 selezionati",
+        "sourceVersion": "Testo consultato 07/12/2026; non RCP italiano",
+        "checkedAt": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": "xa-fondaparinux-eu",
+        "product": "Arixtra 2.5 mg · EMA / UE",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/arixtra-epar-product-information_en.pdf",
+        "section": "PDF14,16,19,21,26–27: indicazioni e rischi selezionati;5.2",
+        "sourceVersion": "Documento corrente consultato 07/12/2026; data revisione non attribuita",
+        "checkedAt": "2026-12-07",
+        "language": "en"
+      },
+      {
+        "id": "xa-fondaparinux-uk",
+        "product": "Arixtra 2.5 mg · UK",
+        "url": "https://www.medicines.org.uk/emc/product/3335/smpc",
+        "section": "5.1 meccanismo e4.9",
+        "sourceVersion": "Testo consultato 07/12/2026; non RCP italiano",
+        "checkedAt": "2026-12-07",
+        "language": "en"
       }
     ],
     "deduplication": {
-      "manifestsChecked": 192,
-      "method": "Exact source hash plus named numeric page arrays; not universal semantic deduplication",
-      "textPages": 17,
-      "previouslyRecorded": 3,
-      "visualPageChecks": 8
+      "manifestsChecked": 195,
+      "textPages": 18,
+      "previouslyRecorded": 6,
+      "newlyRecorded": 12,
+      "visualPageChecks": 7,
+      "method": "Exact source hash plus explicit text-reading arrays; no universal semantic deduplication"
     },
-    "officialSources": [
-      {
-        "id": "abs-rivaroxaban-eu",
-        "product": "Xarelto · compresse · EMA / UE",
-        "url": "https://www.ema.europa.eu/en/documents/product-information/xarelto-epar-product-information_en.pdf",
-        "section": "5.2 adulti PDF112–113; confronto selettivo dei dati di assorbimento",
-        "sourceVersion": "Informazioni di prodotto aggiornate 22/09/2026 secondo EPAR; consultazione selettiva 07/12/2026",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      },
-      {
-        "id": "abs-rivaroxaban-uk",
-        "product": "Xarelto 20 mg · Bayer · UK",
-        "url": "https://www.medicines.org.uk/emc/product/2793/smpc",
-        "section": "4.1,4.3; passaggi4.2/4.4;5.2 adulti;10",
-        "sourceVersion": "SmPC14/11/2024; emc27/11/2024; confronto con EMA07/12/2026",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      },
-      {
-        "id": "abs-amlodipine-uk",
-        "product": "Amlodipina 10 mg · Sandoz · UK",
-        "url": "https://www.medicines.org.uk/emc/product/4582/smpc",
-        "section": "5.2 e10",
-        "sourceVersion": "Testo27/07/2026; emc06/10/2026; riscontro07/12/2026",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      },
-      {
-        "id": "abs-ich-m13a",
-        "product": "ICH M13A · EMA",
-        "url": "https://www.ema.europa.eu/system/files/documents/scientific-guideline/ich-m13a-guideline-bioequivalence-immediate-release-solid-oral-dosage-forms_step-5_en.pdf",
-        "section": "2.2.2.2;2.2.3.1;2.2.4",
-        "sourceVersion": "Step5; in vigore UE25/01/2025; riscontro07/12/2026",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      },
-      {
-        "id": "abs-esc-af",
-        "product": "ESC2024 · fibrillazione atriale",
-        "url": "https://www.escardio.org/static-file/Escardio/Guidelines/Products/Essential%20Messages/2024%20EM/Essential%20Messages_2024%20AFib.pdf",
-        "section": "Essential Messages, punto12",
-        "sourceVersion": "Sintesi ufficiale ESC2024; confronto selettivo07/12/2026",
-        "checkedAt": "2026-12-07",
-        "language": "en"
-      }
-    ],
+    "sourceIdentity": {
+      "K": "Katzung IX italiana2014 / XII originale2012; PDF699–702, stampa679–682",
+      "R": "Rang VIII italiana2016 / originale2015; PDF471,472,474; stampa non mappata",
+      "C2": "Collino FarmacoII2026–27 dal pacchetto lezioni; PDF/slide400–404",
+      "FII": "Sbobina Massimo Collino, lezione7,11/11/2025: identità da intestazionePDF116 già verificata; PDF120–123,125–126/stampa5–8,10–11"
+    },
     "conflicts": [
       {
-        "source": "Serpe PDF49 / Rang180",
-        "finding": "Simple AUC ratio omits explicit dose normalization; Rang describes80–125% as applying to all single parameters includingTmax.",
-        "resolution": "Add dose-normalized formula and its assumptions; use ICH M13A selected criteria, not tablet-content tolerance."
+        "source": "K699/R471/FII120",
+        "finding": "EBPM raggruppate con fondaparinux e attività anti-IIa semplificata; FII120 dichiara rischio HIT nullo.",
+        "resolution": "Pentasaccaride distinto da EBPM; nessun azzeramento del rischio HIT; riscontro EMA selezionato."
       },
       {
-        "source": "Serpe PDF57",
-        "finding": "Vd numerator written as dose.",
-        "resolution": "Use amount present; distinguish oral dose and Vd/F."
+        "source": "C2 401/FII126/K701–702",
+        "finding": "Monitoraggio negato in modo assoluto; emivite e dosi generalizzate; vecchie affermazioni su antidoti.",
+        "resolution": "Controlli clinici distinti da INR routinario. PK specifica di prodotto; nessuna tabella di dosi o algoritmo di neutralizzazione importati."
       },
       {
-        "source": "Katzung PDF66",
-        "finding": "OCR says10% digoxin; rendered page says70%.",
-        "resolution": "Visual correction recorded; no historical digoxin value imported."
+        "source": "FII120–123",
+        "finding": "Iperaldosteronismo nel testo contro ipoaldosteronismo nella tabella; semplificazioni di warfarin e INR.",
+        "resolution": "Pagine lette ma contenuti clinici su warfarin/eparina non integrati in questo lotto."
       },
       {
-        "source": "FII PDF125–126 Collino11/11/2025",
-        "finding": "Prose generalizes bioavailability50–60%, once-daily use, weakCYP involvement and misattributes andexanet to dabigatran; table differs.",
-        "resolution": "No class-wide values or reversal advice copied. Rivaroxaban dose/food/age and CYP context follows selected product sources."
+        "source": "C2 400/404",
+        "finding": "Diagramma con betrixaban e dabigatran etexilato al bersaglio; semafori di vie enterali senza tutte le condizioni.",
+        "resolution": "Nessuna nuova identità o raccomandazione di somministrazione derivata dalla figura."
       },
       {
-        "source": "Amlodipine UK versus existing USA PK",
-        "finding": "UK64–80%,97.5%in vitro,35–50h differ from existingUSA64–90%,93%ex vivo,30–50h.",
-        "resolution": "Keep originalUSAprofile unchanged; use qualitative food finding only in comparison."
-      },
-      {
-        "source": "C1 PDF153 / C2 PDF483",
-        "finding": "C1uses bioavailability of dopamine as a broad mechanistic term;C2describes a formulation switch.",
-        "resolution": "C1not used as systemicF definition; no semaglutide dose-conversion or new availability claim integrated."
+        "source": "Eliquis EMA vs UK",
+        "finding": "Popolazione pediatrica differente nei testi consultati.",
+        "resolution": "Profilo limitato agli adulti; non affermata assenza universale di indicazioni pediatriche."
       }
     ],
     "limitations": [
-      "17 selected extracted page texts read; 8 selected rendered pages inspected. No whole book, course or lecture read.",
-      "FII teacher/date from header atPDF116 only, not a full reading of that page. C1PDF153 and C2PDF483 read but not used to recommend therapies.",
-      "No new D’Avolio reading; prior connected nitrate/prodrug/transport chapters reused without recount.",
-      "EMAadultPK andUKclinical sections selected; no completeSmPC or guideline review. Italian availability/reimbursement not checked.",
-      "AUCbars compare conditions only within a fixed product/dose. Amlodipine100 is illustrative normalization of no reportedfood effect.",
-      "No new identities, summaries, targets or news; existingUSAamlodipinePK retained."
+      "Diciotto testi selezionati letti: sei già registrati riutilizzati, dodici non trovati nei registri confrontati. Sette pagine controllate visivamente; nessun corso completo.",
+      "Nessuna nuova lettura FarmacoI o D’Avolio; riuso dei percorsi di assorbimento/trasporto già consegnati, senza ricontare.",
+      "Non completata una revisione clinica indipendente o di linee guida integrali. Fonte ESC non riaccessibile nel browser: nessuna nuova raccomandazione derivata.",
+      "Notizia mirata dell’arretrato; ultima rassegna generale1dicembre, prossima8dicembre. Nessun atto successivo UE o disponibilità italiana attestati.",
+      "Esperimento qualitativo: rimozione di antitrombina dal modello isolato, non simulazione di deficit nel paziente."
     ],
     "newIdentities": [],
     "newSummaries": [],
     "expandedSummaries": [
-      "rivaroxaban"
+      "apixaban",
+      "fondaparinux"
     ],
     "newPKProfiles": [
-      "rivaroxaban-tablets-eu"
+      "apixaban-tablets-eu",
+      "fondaparinux-sc-25-eu"
     ],
     "expandedChapters": [
-      "assorbimento-distribuzione"
+      "anticoagulanti"
+    ],
+    "expandedTargets": [
+      "F10"
     ],
     "newLabs": [
-      "absorption-bioavailability"
+      "factor-xa-pathways"
     ],
-    "newsDelta": 0,
-    "reusedReadingRecords": [
-      "nitrate-cgmp",
-      "prodrug-pathways",
-      "theory-metabolismo-trasportatori"
-    ]
+    "newsDelta": 1
   },
   "remaining": [
     "Candidate CI at exact commit",
     "Main CI and GitHub Pages deployment",
     "Online checks, public installed-client update and receipt"
   ],
-  "weeklyNews": {
-    "nextReview": "2026-12-08",
-    "count": 15,
-    "newItems": 0
-  },
   "nextAction": "Push this candidate, verify both candidate workflows, merge only when green, then verify main CI, deployment, online and installed update. No new batch.",
-  "candidateVersion": "0.175.0",
-  "deliveryVerified": false,
-  "countsBefore": {
-    "identities": 4226,
-    "summaries": 170,
-    "pkContexts": 94,
-    "pkFields": 564,
-    "targets": 55,
-    "chapters": 68,
-    "extendedChapters": 46,
-    "briefChapters": 22,
-    "cinemaScenarios": 19,
-    "news": 15,
-    "labelWithoutEditorial": 80
+  "weeklyNews": {
+    "count": 16,
+    "publishedCount": 15,
+    "newItems": 1,
+    "candidateId": "ema-2026-11-fondaparinux-evumed",
+    "targetedReview": "2026-12-07",
+    "lastFullReview": "2026-12-01",
+    "nextReview": "2026-12-08"
   },
-  "counts": {
+  "candidateVersion": "0.176.0",
+  "countsBefore": {
     "identities": 4226,
     "summaries": 170,
     "pkContexts": 95,
@@ -265,35 +244,57 @@
     "news": 15,
     "labelWithoutEditorial": 80
   },
+  "counts": {
+    "identities": 4226,
+    "summaries": 170,
+    "pkContexts": 97,
+    "pkFields": 582,
+    "targets": 55,
+    "chapters": 68,
+    "extendedChapters": 47,
+    "briefChapters": 21,
+    "cinemaScenarios": 19,
+    "news": 16,
+    "labelWithoutEditorial": 80
+  },
   "changes": {
     "newIdentities": 0,
     "newDrugSummaries": 0,
-    "expandedDrugSummaries": 1,
-    "newPKProfiles": 1,
+    "expandedDrugSummaries": 2,
+    "newPKProfiles": 2,
     "expandedChapters": 1,
     "newLabs": 1,
-    "newNews": 0,
-    "linkedExistingSummaries": 2
+    "newNews": 1,
+    "linkedExistingSummaries": 1
   },
-  "publicationReceiptUnchanged": "0.174.0",
+  "publicationReceiptUnchanged": "0.175.0",
   "localVerification": {
-    "passed": true,
     "npmTest": true,
-    "reports": [
-      "preservation.json",
-      "source-preservation.json",
-      "local-upgrade-report.json",
-      "browser-local/report.json",
-      "regression-renal/report.json",
-      "visual-local-review.json",
-      "branding-local/report.json",
-      "eli-release-browser.json"
-    ],
+    "preservation": true,
+    "sourcePreservation": true,
     "installedClientLocalPaths": [
       "ELIX",
       "PHARMA",
       "eli"
     ],
-    "publicBaseline": "0.174.0 installed in isolated test context; waiting for deployment"
+    "publicBaseline": "0.175.0 installed in isolated context; waiting for deployment",
+    "browser": "passed",
+    "passed": true,
+    "reports": [
+      "browser-local/report.json",
+      "news-local/report.json",
+      "thrombin-local/report.json",
+      "absorption-local/report.json",
+      "branding-local/report.json",
+      "product-local/eli-release-browser.json",
+      "local-upgrade-report.json",
+      "preservation.json",
+      "source-preservation.json",
+      "visual-local-review.json"
+    ],
+    "resolvedDuringLocalReview": [
+      "Initial screenshot element detachment: captures use stable full-page screenshots",
+      "Added missing fondaparinux/rivaroxaban navigation entries to F10; complete browser path then passed"
+    ]
   }
 }
