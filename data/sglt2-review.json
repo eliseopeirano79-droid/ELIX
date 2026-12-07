@@ -1,0 +1,11 @@
+{
+  "batch": "sglt2-transport",
+  "independentClinicalReview": false,
+  "moduleHashes": {
+    "elix-sglt2-batch.js": "5ee08f4a9929b6aa349e7a02a3cf732eaf3a5bc13c337234e90df129e0c12c8a",
+    "elix-theory-sglt2.js": "b13b2eca2205862007a75c55a8302cab0110b3d1b7175d7d44b06731fd415aec",
+    "elix-sglt2.js": "591dce745c1fdc85b10043ab94390107191988aa52ccab6ff5a470e7e2ca641b",
+    "elix-sglt2.css": "cf180875171a421d8bd36243dd45babfc17c505a41000c4e955e6d6ef838f107",
+    "data/sglt2-reading.json": "9f9ebd3bab244ba21688a31b4a6880d09bc1c6aa8e7fa2c0a620f55ee00716ab"
+  }
+}

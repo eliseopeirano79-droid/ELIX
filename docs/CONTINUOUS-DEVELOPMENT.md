@@ -8,32 +8,34 @@ Consegne sostanziali nell’app intera: farmaci, animazioni, teoria e news colle
 
 ## Ultima pubblicazione verificata
 
-0.177.0, cholesterol-pathways, commit 0b78dbe8096556e1424d4243b4b03bda1d102855, PR174. Ricevuta del7dicembre dopo CI candidato/main, Pages, verifica online e aggiornamento pubblico176→177. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
+0.178.0, pcsk9-recycling, commit e1c2c5e7bfa282d60a599638c54a7e37a3e1c995, PR175. Ricevuta del 7 dicembre dopo CI candidato/main, Pages, verifica online e aggiornamento pubblico 177→178. La ricevuta ../../outputs/ELIX-latest-verification.json prevale sul checkpoint preparatorio del medesimo lotto/versione.
 
-Totali pubblicati: 4.226 identità, 172 sintesi, 99 contesti PK /594campi, 56 bersagli, 69capitoli (48estesi/21brevi), 19scenari cinema, 16notizie. Laboratori distinti dagli scenari cinema.
+Totali pubblicati: 4.226 identità, 174 sintesi, 101 contesti PK / 606 campi, 58 bersagli, 69 capitoli (48 estesi/21 brevi), 19 scenari cinema, 16 notizie. Laboratori distinti dagli scenari cinema.
 
-## Lotto in corso: pcsk9-recycling
+## Lotto in corso: sglt2-transport
 
-Candidata0.178.0, branch codex/pcsk9-recycling. Due nuove sintesi per identità già presenti: evolocumab e inclisiran sodico. Due contesti PK con sei campi ciascuno, Repatha e Leqvio UE. Nessuna nuova identità: il sale sodico è esplicito, non viene creato inclisiran neutro. Dati non riportati restano non quantificati; emivita plasmatica distinta dalla durata dell’azione.
+Candidata 0.179.0, branch codex/sglt2-transport. Due sintesi esistenti ampliate: dapagliflozin ed empagliflozin. Due nuovi contesti PK con sei campi ciascuno, Forxiga e Jardiance UE. Nessuna nuova identità, sintesi o bersaglio. Formulazione e sostanza misurata esplicite; nessun trasferimento automatico alla scheda del propanediolo. La biodisponibilità assoluta non riportata resta non quantificata; recupero radioattivo distinto da farmaco immodificato.
 
-Due bersagli distinti: PCSK9 proteina e PCSK9 mRNA. LDLR è a valle; ASGPR appartiene alla consegna epatica. Laboratorio originale con quattro percorsi (riciclo fisiologico, PCSK9, anticorpo, siRNA), cinque tappe e carico separato dal recettore. Movimento solo su richiesta, pausa, arresto su contesto/visibilità/navigazione, tastiera e movimento ridotto. Nessuna simulazione quantitativa, dose o modello atomico.
+Laboratorio originale con tre condizioni (senza inibizione, SGLT2 inibito, minore carico filtrato a glicemia confrontabile), quattro tappe, glucosio e sodio separati. SGLT2 apicale, GLUT2 e Na/K-ATPasi basolaterali. Riassorbimento residuo e compenso a valle espliciti. Movimento su richiesta, pausa, arresto su contesto/visibilità/navigazione, tastiera e movimento ridotto. Nessuna previsione quantitativa, dose o modello atomico.
 
-Capitolo colesterolo ampliato con cinque sezioni e quattro autoverifiche: totale13sezioni/10domande. Otto sezioni e sei domande precedenti conservate, insieme al laboratorio sintesi/assorbimento. Home, schede, bersagli e capitolo collegati. Le precedenti consegne restano nell’archivio della home.
+Il capitolo breve trasportatori-renali diventa esteso: sei sezioni nuove, tre precedenti conservate e sei autoverifiche. Schede, bersaglio SLC5A2, laboratorio, capitolo, ansa di Henle e secrezione renale collegati. Home aggiornata con accessi diretti; precedenti consegne conservate nell’archivio.
 
 ## Letture, riscontri e limiti
 
-Registro data/pcsk9-reading.json: quindici testi estratti di pagine selezionate letti, otto pagine controllate visivamente. Deduplicazione tramite hash e array espliciti in154JSONtop-level: nessuna pagina selezionata già registrata; non deduplicazione semantica universale. Pagine esplorative escluse separate nel registro privato.
+Registro data/sglt2-reading.json: quattordici pagine nuove di testo estratto lette, sei controllate visivamente; quattro pagine già lette riutilizzate senza ricontarle. Deduplicazione tramite hash dei file e registri espliciti, non verifica semantica universale.
 
-Katzung IX italiana2014/XII originale2012: PDF722/stampa702. Serpe FarmacoI2025–26: PDF187/stampa185, figura controllata. Collino FarmacoII, pacchetto2026–27: PDF285–287 e289–293, figure controllate su285,286,289–293. Sbobina Collino FarmacoII2025–26, lezione11 del20/11/2025: PDF184–188/stampa3–7, solo testo estratto. Riutilizzati K716 e Rang455 senza ricontare. Nessuna nuova lettura CollinoI o D’Avolio; nessun libro/corso dichiarato letto interamente.
+Katzung IX italiana 2014/XII originale 2012: PDF874,882 (stampa854,862); riuso PDF301. Rang VIII italiana 2016/originale2015: riuso PDF559–561, senza nuova lettura conteggiata. Collino FarmacoII, pacchetto2026–27: PDF196–199,496–498; figure controllate su196,198,199,496–498. Sbobine Collino FarmacoII, raccolta2025–26: PDF97–99 e250–251; data stampata della lezione13 discordante con la raccolta, conservata e segnalata. Pagine esplorative84,240 escluse dai conteggi di lettura completa. Nessuna nuova lettura CollinoI, D’Avolio o Serpe; nessun intero libro/corso dichiarato letto.
 
-Riscontri selettivi7dicembre: PDF EMA Repatha2–7,18–20 e Leqvio2–6,11–12, hash registrati; nessuna lettura integrale/figure ufficiali. Riletto il commento CardioPractice sulle terapie LDL: ospitato da ESC, con clausola di opinione degli autori; non lettura integrale della linea guida. Nessuna disponibilità o rimborsabilità italiana attestata.
+Confronto selettivo del 7 dicembre: EMA Forxiga PDF2–7,14,35–36; Jardiance PDF2–7,32–34, hash dei documenti registrati. Nessuna lettura integrale dei RCP o verifica delle loro figure. KDIGO2024, riepilogo §3.7 PDF12/stampaS159; aggiornamento2027 distinto come bozza. Il download del PDF integrale KDIGO ha restituito403: usato il riepilogo ufficiale accessibile, senza dichiarare lettura del documento integrale. Nessuna disponibilità o rimborsabilità italiana attestata.
 
-Conflitti registrati: siRNA distinto da ASO/RNasi H; anticorpo umano non sinonimo di assenza di test animali; frequenza non generalizzata fra anticorpi e siRNA; aderenza non dedotta dalla frequenza; PCSK9 non rappresentata come taglio diretto di LDLR; trial e indicazioni distinti; limite sugli esiti cardiovascolari di inclisiran conservato. Sintesi didattica selettiva, non revisione clinica indipendente.
+Conflitti registrati: SGLT2/GLUT2, quota di sodio prossimale non attribuibile tutta a SGLT2, vecchie soglie universali di sospensione, esiti cardiorenali distinti da glicosuria, NHE1 come ipotesi e non spiegazione dimostrata universale, legame proteico empagliflozin UE86% distinto da precedente dato USA86,2%. Sintesi didattica selettiva, non revisione clinica indipendente.
 
-## News e prosecuzione
+## Verifiche e prosecuzione
 
-Sedici notizie conservate, nessuna nuova in questo lotto. Ultima rassegna generale1dicembre; prossima8dicembre con recupero e deduplicazione dell’arretrato. I cinque candidati di ottobre non vengono ricontati. Non riattivare l’aggiornatore separato.
+Prove private in ../../outputs/ELIX-sglt2-transport-2026-12-07/. Totali candidati:174 sintesi,103 contesti PK/618 campi,58 bersagli,69 capitoli (49 estesi/20 brevi). Controllati dati, percorsi, ricerca, tastiera, movimento ridotto, desktop/mobile, temi, offline e aggiornamento locale178→179 sui tre percorsi compatibili. Controllo visivo ha corretto particelle coperte dai riquadri: aggiunta verifica che i marcatori siano effettivamente visibili. Catalogo, precedenti profili, altri68 capitoli, news e stile preservati; verifica hash delle fonti originali superata.
 
-Prove private in ../../outputs/ELIX-pcsk9-recycling-2026-12-07/. Totali candidati:174sintesi,101contestiPK/606campi,58bersagli,69capitoli (48estesi/21brevi). Verifiche locali e stato effettivo nel checkpoint. Prima della consegna servono CI candidato/main, deploy, contenuti online e aggiornamento del client pubblico177→178. Ricevuta resta0.177.0 fino alla verifica post-deploy. Se incompleto riprendere soltanto questo lotto, senza nuova lettura del medesimo intervallo.
+Prima della consegna servono CI candidato/main, deploy, contenuti online e aggiornamento del client pubblico178→179. Ricevuta resta0.178.0 fino alla verifica post-deploy. Se incompleto riprendere soltanto questo lotto senza ricontare le letture.
+
+Sedici notizie conservate, nessuna nuova in questo lotto. Ultima rassegna generale1dicembre; recupero mirato fondaparinux7dicembre già pubblicato in0.176.0. Prossima rassegna8dicembre con recupero/deduplicazione arretrato. I cinque candidati di ottobre non vengono ricontati; non riattivare l’aggiornatore separato. Dopo questo lotto: prima rassegna news; il prossimo intervallo teorico sarà scelto dal registro aggiornato, senza ripartire dalle pagine SGLT2 già consegnate.
 
 Conservare ELIX, stile Isoelettrica, logo trasparente, testata centrata, firma, dati locali e percorsi /PHARMA/ e /eli/. Non modificare ISOELETTRICA.
