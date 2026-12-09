@@ -34,9 +34,9 @@
   ],
   "moduleSha256": {
     "elix-thyroid-replacement-batch.js": "b575738347dd48c2148d8d329d602d80907b0a85b8c353b33fac6adeef89c638",
-    "elix-targets.js": "00595d83366745c12896a703a0c148d00f228dff84bcc5384846b9a0007c0fa8",
+    "elix-targets.js": "2b2059a9e94cfed97990b3c5103960e05d1b1a5a337bcdbdffc31f4be00cd7d7",
     "elix-theory-thyroid.js": "22203aae944eff5aab5829dac0ffd60cd3414824c7647846e4a11762f4b8b92d",
-    "receptors.js": "8ac23aa657796305bf532bd1fd5b700c7fa13d03b691f92dea1ba5e7af4dc532"
+    "receptors.js": "98a71989ddea44e45e307a5d42f43c47aff0393beb6d04b5fa4fb853ce37f53c"
   },
   "validation": {
     "dataScripts": 69,
@@ -283,5 +283,20 @@
     "date": "2026-12-07",
     "batch": "cholesterol-pathways",
     "changes": "NPC1L1 added; HMGCR links to cholesterol chapter. Existing target content preserved; selective update, not renewed review of all targets. Receptor page embeds new lab for HMGCR/NPC1L1 only. Rosuvastatin/ezetimibe target navigation added."
+  },
+  "rasIntegration": {
+    "batch": "ras-access-pathway",
+    "checked": "2026-12-09",
+    "reason": "Added RAS target and inline laboratory; prior target definitions preserved by semantic baseline hash in ras-access-review.",
+    "modules": {
+      "elix-targets.js": {
+        "before": "00595d83366745c12896a703a0c148d00f228dff84bcc5384846b9a0007c0fa8",
+        "after": "2b2059a9e94cfed97990b3c5103960e05d1b1a5a337bcdbdffc31f4be00cd7d7"
+      },
+      "receptors.js": {
+        "before": "8ac23aa657796305bf532bd1fd5b700c7fa13d03b691f92dea1ba5e7af4dc532",
+        "after": "98a71989ddea44e45e307a5d42f43c47aff0393beb6d04b5fa4fb853ce37f53c"
+      }
+    }
   }
 }

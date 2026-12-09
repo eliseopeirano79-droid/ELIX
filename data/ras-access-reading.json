@@ -1,0 +1,121 @@
+{
+  "batch": "ras-access-pathway",
+  "checked": "2026-12-09",
+  "scope": "Original qualitative RAS comparison, selected daraxonrasib summary/PK, dated access chronology and two selected news.",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "readingCounts": {
+    "newBookPages": 0,
+    "newCoursePages": 0,
+    "rcpFullTextPagesInSelectedInterval": 13,
+    "rcpTotalPages": 35,
+    "rcpVisuallyInspectedPages": 4,
+    "rcpFiguresChecked": 2,
+    "gazetteActAndAnnexPagesFullyRead": 2,
+    "gazetteActAndAnnexPagesVisuallyInspected": 2,
+    "completeAifaCommunications": 1,
+    "completeEmaShortageWebpages": 1
+  },
+  "sources": [
+    {
+      "id": "RAS-RCP",
+      "title": "Rasonque EMA product information",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/rasonque-epar-product-information_en.pdf",
+      "sha256": "341d2dd097c42216845f96e2bfc5d4145d709469524b84519c57463b6aea1314",
+      "inventoryPages": 35,
+      "automaticallyExtracted": [
+        2,
+        14
+      ],
+      "fullyReadPdfPages": [
+        2,
+        14
+      ],
+      "visuallyInspectedPdfPages": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "figuresChecked": [
+        "Figure1: updated OS, PDF12",
+        "Figure2: primary PFS, PDF12"
+      ],
+      "tablesVisuallyChecked": [
+        "Table4, PDF11"
+      ],
+      "fullDocumentRead": false,
+      "scope": "Full text of PDF2–14, including selected risks, mechanism and PK; no claim to complete review of all annexes or all figures."
+    },
+    {
+      "id": "RAS-GU",
+      "title": "AIFA determination1752/2026, act26A06434",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/04/283/sg/pdf#page=28",
+      "sha256": "a136a3a9d36c642c650eadbea0b517d6fc5bae1c524b2ef29077aeb5aae06e5e",
+      "inventoryPages": 40,
+      "fullyReadPdfPages": [
+        28,
+        29
+      ],
+      "printedPages": [
+        24,
+        25
+      ],
+      "visuallyInspectedPdfPages": [
+        28,
+        29
+      ],
+      "fullSelectedActAndAnnexRead": true,
+      "fullGazetteRead": false,
+      "signed": "2026-12-03",
+      "published": "2026-12-04",
+      "effective": "2026-12-05"
+    },
+    {
+      "id": "AIFA-ANNOUNCEMENT",
+      "url": "https://www.aifa.gov.it/-/tumore-del-pancreas-via-libera-al-daraxonrasib-a-carico-del-servizio-sanitario-nazionale",
+      "published": "2026-12-03",
+      "mainTextReadComplete": true,
+      "duplicateAttachmentCountedAgain": false
+    },
+    {
+      "id": "EMA-XENPOZYME",
+      "url": "https://www.ema.europa.eu/en/medicines/human/shortages/xenpozyme",
+      "published": "2026-12-07",
+      "mainTextReadComplete": true,
+      "linkedMscReadComplete": false,
+      "forecastStart": "2027-07",
+      "forecastEnd": "mid-2030",
+      "italianLocalAvailabilityVerified": false
+    }
+  ],
+  "identity": {
+    "chembl": "CHEMBL6168538",
+    "chemblSha256": "6ec2d756bdaca6178e90be58c1e31d49b5f17b7d4853aae99026b246160adf34",
+    "pubchemCid": 164726578,
+    "pubchemIdentitySha256": "b2a86b69e7e2b4850cdb86930779f638f438d0c43a95db8b0e64b828bbcae070",
+    "pubchemSynonymsSha256": "d64ebc64b945338e4bbfe0efbb0aa318bc1539ae69fbc80bff792339638ff99b",
+    "sameInchiKey": "FVICRBSEYSHKFY-JYQNNKODSA-N",
+    "note": "ChEMBL pref_name and type null. Name reconciled with PubChem and RCP; limited selected aliases, no automatic import of vendor intermediate names. No regulatory status inferred from max_phase."
+  },
+  "reusedFoundations": {
+    "manifest": "./data/tirosinchinasi-reading.json",
+    "sha256": "a6b2aa84e110285ba7b9685042703da002e313d2825989b732d9321992a82855",
+    "scope": "Katzung, Rang, Clementi/Fumagalli and FarmacoII2025–26 intervals as individually documented in this earlier register. No new reading count and no claim of complete course coverage."
+  },
+  "reconciliation": [
+    "RAS is a monomeric GTPase, not a receptor, kinase or heterotrimeric G protein. GEF exchange is not GDP phosphorylation.",
+    "CypA/drug binary complex binds RAS–GTP noncovalently; effector blockade illustrated, promoted GTP hydrolysis described but not simulated.",
+    "Preclinical breadth across variants is not a clinical indication across all cancers. Indication, trial selection and Italian648 criteria remain distinct.",
+    "RCP absolute bioavailability undetermined; Tmax is not F. Half-life SD is not a confidence interval. Plasma binding is distinct from whole-blood PK.",
+    "November26 access item kept as dated history. December4 publication and December5 legal effect are distinct. Local stock/availability not checked.",
+    "Xenpozyme shortage is forecast for July2027, not ongoing in December2026. MSC guidance not fully read: no dosing advice reproduced."
+  ],
+  "limitations": [
+    "Selected source reconciliation, not independent clinical review.",
+    "No independent full trial/article or EC register decision review.",
+    "No complete weekly AIFA/EMA/FDA/journal review; separate unresolved leads remain private.",
+    "No source PDF, transcript or figure distributed in the app."
+  ],
+  "nextReading": "Complete the remaining weekly primary-source screen. Before any new course interval, deduplicate against all reading registers; previous RTK/SGLT2 intervals stay delivered."
+}

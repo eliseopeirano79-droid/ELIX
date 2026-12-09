@@ -9,8 +9,8 @@ import {ADDITIONAL_TARGETS} from '../elix-targets.js';
 import {THEORY_THYROID as t} from '../elix-theory-thyroid.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>JSON.parse(text(f));
 const e=read('data/editorial.json'),p=read('data/pk-reviewed.json'),cat=read('data/catalog.json');appendAllContentBatches(e,p);
-assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4230,174,103]);
-assert.equal(new Set(e.drugs.map(d=>d.chembl)).size,174);
+assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4231,175,104]);
+assert.equal(new Set(e.drugs.map(d=>d.chembl)).size,175);
 assert.deepEqual(b.drugs.map(d=>d.chembl),['CHEMBL1515','CHEMBL1518','CHEMBL508102']);
 assert.equal(b.profiles.length,1);const pk=b.profiles[0];assert.deepEqual(pk.applicableMoleculeIds,['CHEMBL1518']);
 assert.deepEqual(pk.metrics.halfLife.values[0].range,[1,3]);assert.deepEqual(pk.metrics.bioavailability.values[0].range,[50,75]);assert.equal(pk.metrics.proteinBinding.values[0].value,80);
@@ -26,5 +26,5 @@ assert.equal(t.sections.length,27);assert.equal(t.checks.length,33);assert.equal
 const reading=read('data/thyroid-synthesis-reading.json'),review=read('data/thyroid-synthesis-review.json');assert.equal(reading.newUniqueTextPages,0);assert.equal(reading.fullBooksOrCoursesRead,false);assert.equal(review.independentClinicalReview,false);
 for(const [f,h] of Object.entries(review.moduleSha256))assert.equal(createHash('sha256').update(text(f)).digest('hex'),h,f);
 for(const f of ['elix-thyroid-synthesis.js','elix-thyroid-synthesis-batch.js','elix-thyroid-synthesis.css','data/thyroid-synthesis-reading.json','data/thyroid-synthesis-review.json'])assert.ok(text('sw.js').includes('./'+f));
-assert.equal(read('data/news.json').items.length,24);
+assert.equal(read('data/news.json').items.length,26);
 console.log('THYROID_SYNTHESIS_PASS:32 model states,3 summaries,1 scoped PK,1 enzyme,1 linked chapter extension; store and identity separation.');

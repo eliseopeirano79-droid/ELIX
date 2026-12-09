@@ -42,7 +42,7 @@ assert.equal(studio.search(' PRIMO PASSAGGIO ')[0].link,'#/textbook/first-pass-a
 const targets=new Set(['ADRB1','ADRB2','AGTR1','ADRA2A','ADRA1A',...Object.keys(ADDITIONAL_TARGETS)]);
 for(const chapter of ELIX_CHAPTERS)for(const t of chapter.targets||[])assert.ok(targets.has(t),'Dangling target '+t);
 const rx=createReceptorAtlas({drugs:read('data/editorial.json').drugs,refresh(){}});
-assert.equal(rx.all.length,58);
+assert.equal(rx.all.length,59);
 for(const id of targets)assert.doesNotMatch(rx.route('receptors',id),/Bersaglio non catalogato/);
 assert.match(rx.route('receptors','CYP2D6'),/CPIC/);
 assert.ok(rx.search('CYP2C19').length);
@@ -71,4 +71,4 @@ assert.match(source('app.js'),/preserveReading\(renderPage\)/);
 assert.doesNotMatch(source('app.js'),/'\$\{CASES.length\} casi/);
 for(const file of ['elix-usability.js','elix-audit.css'])assert.ok(source('sw.js').includes(file));
 assert.match(source('sw.js'),/MAX_RUNTIME=120/);
-console.log('AUDIT_PASS',JSON.stringify({moleculeRoutes:4230,chapters:ELIX_CHAPTERS.length,targets:targets.size,quiz:ELIX_QUESTIONS.length,sourceLabels:checkedLabels,sourceSections:checkedSections,baselineAnswerPositions:baselineDistribution,shuffled:true}));
+console.log('AUDIT_PASS',JSON.stringify({moleculeRoutes:4231,chapters:ELIX_CHAPTERS.length,targets:targets.size,quiz:ELIX_QUESTIONS.length,sourceLabels:checkedLabels,sourceSections:checkedSections,baselineAnswerPositions:baselineDistribution,shuffled:true}));

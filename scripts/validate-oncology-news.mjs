@@ -6,10 +6,10 @@ const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'
 const catalog=read('data/catalog.json'), news=read('data/news.json'), review=read('data/oncology-news-review.json');
 const stable=x=>JSON.stringify(x,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const hash=x=>createHash('sha256').update(stable(x)).digest('hex');
-assert.equal(catalog.molecules.length,4230);assert.equal(news.items.length,24);
-assert.equal(hash(catalog.molecules.filter(x=>!review.newIdentities.includes(x.id))),review.baselineCatalogSha256,'All original catalog records and their order remain unchanged');
+assert.equal(catalog.molecules.length,4231);assert.equal(news.items.length,26);
+assert.equal(hash(catalog.molecules.filter(x=>!review.newIdentities.includes(x.id)&&x.id!=='CHEMBL6168538')),review.baselineCatalogSha256,'All original catalog records and their order remain unchanged');
 for(const old of review.baselineNews)assert.equal(hash(news.items.find(x=>x.id===old.id)),old.sha256,'Preserve historical news content and dates');
-assert.deepEqual([...currentNewsIds(news)],review.newNews);assert.equal(selectNews(news,{scope:'current'}).length,8);
+assert.deepEqual([...currentNewsIds(news)],read('data/ras-access-review.json').newNews);for(const id of review.newNews)assert.ok(selectNews(news,{id}).length===1);
 for(const id of review.newIdentities){
  const records=catalog.molecules.filter(m=>m.id===id);assert.equal(records.length,1);const m=records[0];assert.equal(m.parent,id);
  assert.ok(m.provenance.curatedAddition);assert.ok(m.evidenceContext.newsIds.length);
