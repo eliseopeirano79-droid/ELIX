@@ -13,6 +13,7 @@ const stable=x=>JSON.stringify(x,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v
 const hash=x=>createHash('sha256').update(stable(x)).digest('hex');
 const c=read('data/catalog.json'),n=read('data/news.json'),r=read('data/ras-access-review.json'),l=read('data/ras-access-reading.json');
 assert.equal(c.molecules.length,4231);assert.equal(n.items.length,26);
+assert.deepEqual([n.lastReviewed,n.windowStart,n.windowEnd,n.lastFullReview],['2026-12-09','2026-12-02','2026-12-08','2026-12-01']);assert.equal(n.currentReview.addedAt,n.lastReviewed);assert.equal(n.screened.filter(x=>x.outcome.startsWith('9 dicembre:')).length,3);
 assert.equal(hash(c.molecules.filter(x=>x.id!=='CHEMBL6168538')),r.baselineCatalogSha256,'All4230 original records and order preserved');
 assert.equal(r.baselineNews.length,24);for(const old of r.baselineNews)assert.equal(hash(n.items.find(x=>x.id===old.id)),old.sha256);
 assert.deepEqual(r.deduplication.matches,[]);const m=c.molecules.filter(x=>x.id==='CHEMBL6168538');assert.equal(m.length,1);assert.equal(m[0].inchiKey,l.identity.sameInchiKey);assert.equal(m[0].parent,m[0].id);assert.ok(m[0].aliases.includes('RMC-6236'));assert.equal(m[0].firstApproval,null);
