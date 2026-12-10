@@ -35,7 +35,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    await page.goto(base+'#/home');await page.waitForSelector('.eli-coverage dd');await page.locator('[data-act="search-open"]').click();await page.locator('#global-search').fill(query);await page.waitForSelector(`#search-overlay a[href="#/molecule/${id}"]`);await page.locator(`#search-overlay a[href="#/molecule/${id}"]`).first().click();await page.waitForSelector(`[data-ev-section="${id}:mechanism"]`);
   }
   await page.goto(base+'#/home');await page.waitForSelector('.eli-coverage dd');
-  assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(x=>Number(x.replace(/[^0-9]/g,''))),[4232,178,106,79]);
+  assert.deepEqual((await page.locator('.eli-coverage dd').allTextContents()).map(x=>Number(x.replace(/[^0-9]/g,''))),[4232,180,107,79]);
   for(const [width,theme] of [[1440,'dark'],[390,'light']]){await page.setViewportSize({width,height:1000});if(await page.locator('body').getAttribute('data-theme')!==theme)await page.locator('[data-act="theme"]').click();await page.locator('.bl-release').screenshot({path:out+`/home-${width}.png`,style:'.topbar,.elix-skip{visibility:hidden!important}'});}
   for(const drug of batch.drugs){await page.goto(base+'#/home');await page.locator('.bl-release-archive summary').click();await page.locator('.bl-release a[href="#/molecule/'+drug.chembl+'"]').click();await page.waitForSelector('[data-pk-context]');}
   for(const id of ['CHEMBL2103741','CHEMBL1201119']){await page.goto(base+'#/molecule/'+id);await page.locator('[data-ev="expand-all"]').click();assert.equal(await page.locator('[data-reviewed-pk]').count(),0);}

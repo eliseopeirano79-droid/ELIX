@@ -99,6 +99,7 @@ jobs:
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/ras-access PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-ras-access.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/atomoxetine PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-atomoxetine.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/cholinergic PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-cholinergic-evidence.cjs
+          ELIX_SCREENSHOT_DIR=/tmp/elix-audit/omega3 PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-omega3-evidence.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/oxybate PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-oxybate-context.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-inhibitors.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-cephalosporins.cjs

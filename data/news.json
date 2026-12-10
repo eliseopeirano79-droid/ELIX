@@ -8,7 +8,7 @@
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni. Controllo selettivo del 9 dicembre: comunicato AIFA del 3 dicembre e determina con allegato pubblicata in Gazzetta Ufficiale il 4 dicembre letti integralmente; pagina EMA del 7 dicembre sulla carenza prevista di Xenpozyme letta nel testo principale. La finestra 2–8 dicembre resta parzialmente esaminata; ultima rassegna generale completata il 1 dicembre. Disponibilità locale non verificata. Controllo selettivo del10dicembre: lettera FDA ARAYHU completa e intervalli della prescrizione; comunicazione AIFA NovoMix50 e nota allegata complete. Risolta la discordanza con NDA220320/Atoncy. Ultima rassegna generale invariata:1dicembre; nessuna notizia dedotta dai soli indici.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni. Controllo selettivo del 9 dicembre: comunicato AIFA del 3 dicembre e determina con allegato pubblicata in Gazzetta Ufficiale il 4 dicembre letti integralmente; pagina EMA del 7 dicembre sulla carenza prevista di Xenpozyme letta nel testo principale. La finestra 2–8 dicembre resta parzialmente esaminata; ultima rassegna generale completata il 1 dicembre. Disponibilità locale non verificata. Controllo selettivo del10dicembre: lettera FDA ARAYHU completa e intervalli della prescrizione; comunicazione AIFA NovoMix50 e nota allegata complete. Risolta la discordanza con NDA220320/Atoncy. Ultima rassegna generale invariata:1dicembre; nessuna notizia dedotta dai soli indici. Controllo selettivo del10 dicembre: comunicato PFN letto e confrontato con RCP e determina storica Vazkepa. Annuncio distinto dagli atti operativi per AIC, non verificati.",
   "screened": [
     {
       "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
@@ -129,6 +129,11 @@
       "name": "EMA / CE · oxibato175mg/mL",
       "url": "https://www.ema.europa.eu/en/medicines/human/referrals/sodium-oxybate-containing-syrup-oral-solution-alcohol-dependence",
       "outcome": "Decisione CE italiana PDF1–3 e allegati1–12 completi; rapportoEMA1–8,25–32,36–41 e bibliografia33–35. Pagine9–24 non lette. Distinto il ritiro commerciale XyremUE del21settembre2026."
+    },
+    {
+      "name": "AIFA · comunicato44, PFN e omega-3",
+      "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_44-2026.pdf",
+      "outcome": "PDF1–2 letti completamente. Annuncio integrato con decorrenza futura e lacuna sulle AIC operative; nessuna riclassificazione automatica del registro."
     }
   ],
   "items": [
@@ -703,15 +708,36 @@
       "reviewed": "2026-12-10",
       "addedAt": "2026-12-10",
       "theoryId": "benzodiazepine"
+    },
+    {
+      "id": "aifa-2026-12-02-omega3-pfn-announcement",
+      "date": "2026-12-02",
+      "eventDate": "2026-11-30",
+      "dateBasis": "Comunicato AIFA44 del 2 dicembre 2026, aggiornato il 3; CdA del 30 novembre. Decorrenza annunciata: 1° gennaio 2027.",
+      "kind": "Annuncio AIFA · revisione del rimborso",
+      "publisher": "AIFA",
+      "title": "Omega-3 e PFN: riclassificazione annunciata dal 2027, confezioni da verificare",
+      "molecules": [
+        "OMEGA-3-ACID ETHYL ESTERS",
+        "ICOSAPENT ETHYL"
+      ],
+      "summary": "AIFA annuncia l’approvazione della riclassificazione in fascia C di medicinali omega-3 nell’ambito della revisione del Prontuario farmaceutico nazionale. Il comunicato indica efficacia dal 1° gennaio 2027: non descrive un cambiamento già operativo a dicembre.",
+      "result": "È una decisione sul rimborso annunciata dal CdA, non una nuova autorizzazione né un risultato di efficacia. La distinzione fra miscela EPA/DHA e icosapent etile resta necessaria per leggere indicazioni e prove cliniche.",
+      "limitations": "Il comunicato non elenca le AIC. In questa verifica non è stato identificato un atto operativo che consenta di aggiornare ogni confezione: non si presume l’inclusione o l’esclusione di Vazkepa e non si modifica il registro. La determina Vazkepa767/2024 è solo un riferimento storico, non una certificazione del rimborso attuale. Nessuna indicazione a interrompere una terapia.",
+      "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_44-2026.pdf",
+      "access": "Comunicato completo, PDF1–2. Distinti data iniziale, aggiornamento, seduta e decorrenza. Atti operativi e disponibilità locale non verificati.",
+      "reviewed": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "theoryId": "colesterolo-lipoproteine"
     }
   ],
   "currentReview": {
-    "id": "oxybate-context-2026-12-10",
+    "id": "omega3-evidence-2026-12-10",
     "addedAt": "2026-12-10",
     "itemIds": [
-      "ema-2026-12-04-oxybate-review"
+      "aifa-2026-12-02-omega3-pfn-announcement"
     ],
-    "note": "Recupero selettivo del rapporto EMA con attoCE finale verificato.29notizie precedenti conservate; rassegna generale2–8dicembre ancora parziale."
+    "note": "Recupero selettivo del comunicato PFN, con schede e percorso omega-3.30 notizie precedenti conservate. Atti AIC non verificati; rassegna generale2–8 e9–10 dicembre ancora parziale."
   },
   "relations": [
     {

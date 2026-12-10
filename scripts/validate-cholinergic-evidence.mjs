@@ -10,11 +10,11 @@ const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>J
 const stable=x=>JSON.stringify(x,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const hash=x=>createHash('sha256').update(stable(x)).digest('hex');
 const r=read('data/cholinergic-evidence-review.json'),l=read('data/cholinergic-evidence-reading.json'),n=read('data/news.json'),cat=read('data/catalog.json');
-assert.equal(cat.molecules.length,4232);assert.equal(n.items.length,30);
+assert.equal(cat.molecules.length,4232);assert.equal(n.items.length,31);
 const previous=structuredClone(cat);previous.molecules=previous.molecules.filter(x=>x.id!=='CHEMBL130880');previous.meta.curatedAdditions=previous.meta.curatedAdditions.filter(x=>x.id!=='CHEMBL130880');
 assert.equal(hash(previous),r.baselineCatalogSha256,'All4231 preceding identities, their order and metadata preserved');
 const added=cat.molecules.filter(m=>m.id==='CHEMBL130880');assert.equal(added.length,1);assert.equal(added[0].inchiKey,'YLUSMKAJIQOXPV-UHFFFAOYSA-N');assert.equal(added[0].parent,added[0].id);assert.equal(added[0].firstApproval,null);assert.equal(added[0].provenance.maxPhaseReported,'2.0');assert.ok(added[0].aliases.includes('Ipidacrina'));assert.deepEqual(r.deduplication.matches,[]);
-const ed=read('data/editorial.json'),pk=read('data/pk-reviewed.json');appendAllContentBatches(ed,pk);assert.equal(ed.drugs.length,178);assert.equal(pk.profiles.length,106);assert.equal(ed.drugs.filter(d=>d.chembl==='CHEMBL130880').length,1);assert.equal(batch.profiles.length,0);assert.deepEqual(batch.drugs[0].targets,['ACHE','KV_PRESYNAPTIC']);assert.match(batch.drugs[0].review,/PK completa ancora/);
+const ed=read('data/editorial.json'),pk=read('data/pk-reviewed.json');appendAllContentBatches(ed,pk);assert.equal(ed.drugs.length,180);assert.equal(pk.profiles.length,107);assert.equal(ed.drugs.filter(d=>d.chembl==='CHEMBL130880').length,1);assert.equal(batch.profiles.length,0);assert.deepEqual(batch.drugs[0].targets,['ACHE','KV_PRESYNAPTIC']);assert.match(batch.drugs[0].review,/PK completa ancora/);
 for(const mode of Object.keys(CHOLINERGIC_MODES))for(let step=0;step<5;step++){
  const s=cholinergicState(mode,step);assert.equal(s.kv,['amifampridine','ipidacrine'].includes(mode)&&step>=1);assert.equal(s.ache,['pyridostigmine','ipidacrine'].includes(mode)&&step>=2);assert.equal(s.receptor,step>=3);assert.equal(s.evidence,step===4);
 }
