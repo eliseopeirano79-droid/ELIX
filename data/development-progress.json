@@ -1,57 +1,56 @@
 {
-  "batch": "apoc3-clearance-pathway",
-  "version": "0.186.0",
-  "preparedAt": "2026-12-10T11:03:22.791425+00:00",
-  "baseCommit": "7a83a92f22d54797730022e88fa1b7d116d0a2e0",
+  "batch": "t1d-stages-pathway",
+  "version": "0.187.0",
+  "preparedAt": "2026-12-10T12:27:20.734235+00:00",
+  "baseCommit": "df28f2e104dd648ad34f29b41cd7f977071c133e",
   "changes": {
     "newIdentities": 0,
-    "newDrugSummaries": 2,
-    "expandedDrugSummaries": 0,
-    "newPKProfiles": 2,
-    "newPKFields": 12,
+    "newDrugSummaries": 1,
+    "newPKProfiles": 1,
     "newTargets": 1,
     "newLabs": 1,
     "expandedChapters": 1,
+    "newPKFields": 6,
     "newSections": 6,
     "newNews": 1,
-    "correctedRegistryEntries": 1,
-    "correctedCatalogAliases": 1
+    "expandedDrugSummaries": 0
   },
   "counts": {
     "identities": 4232,
-    "summaries": 182,
-    "pkContexts": 109,
-    "pkFields": 654,
-    "targets": 62,
+    "summaries": 183,
+    "pkContexts": 110,
+    "pkFields": 660,
+    "targets": 63,
     "chapters": 69,
     "extendedChapters": 50,
     "briefChapters": 19,
     "cinemaScenarios": 19,
-    "news": 32
+    "news": 33
   },
   "newNews": [
-    "ec-2026-11-13-olezarsen-shtg"
+    "fda-2026-06-12-teplizumab-stage3"
   ],
-  "readingManifest": "./data/apoc3-clearance-reading.json",
-  "reviewManifest": "./data/apoc3-clearance-review.json",
+  "readingManifest": "./data/t1d-stages-reading.json",
+  "reviewManifest": "./data/t1d-stages-review.json",
   "status": "candidate_locally_validated",
   "publicationStatus": "candidate_not_yet_published",
-  "lastVerifiedRelease": "0.185.0",
-  "lastVerifiedCommit": "7a83a92f22d54797730022e88fa1b7d116d0a2e0",
-  "branch": "codex/apoc3-clearance-pathway",
+  "lastVerifiedRelease": "0.186.0",
+  "lastVerifiedCommit": "df28f2e104dd648ad34f29b41cd7f977071c133e",
+  "branch": "codex/t1d-stages-pathway",
   "independentClinicalReview": false,
   "generalWeeklyReviewCompleted": false,
   "remaining": [
     "CI candidato/main, deploy e controlli pubblici"
   ],
-  "nextAction": "Verificare CI e pubblicazione del lotto APOC3; la ricevuta 185 resta valida finché il deploy 186 non è verificato.",
+  "nextAction": "Verificare CI e pubblicazione T1D; la ricevuta186 resta valida finché il deploy187 non è verificato.",
+  "updatedAt": "2026-12-10T12:37:38.329900+00:00",
   "localVerification": {
-    "dataValidators": 103,
+    "dataValidators": 104,
     "browserMatrices": 8,
-    "labStatesChecked": 288,
-    "browserRegressions": 7,
-    "localUpgrade": "185→186, dati e offline preservati",
-    "visualReview": "Desktop e mobile, temi chiaro/scuro; controlli e diagramma leggibili",
+    "labStatesChecked": 400,
+    "browserRegressions": 6,
+    "localUpgrade": "186→187, tre ingressi sicuri, preferiti/studio/tema/percorso e offline preservati",
+    "visualReview": "Desktop e mobile, temi chiaro/scuro; schema ingrandibile e scorribile localmente su telefono",
     "errors": []
   }
 }

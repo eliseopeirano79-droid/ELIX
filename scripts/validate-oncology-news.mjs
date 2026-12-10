@@ -7,7 +7,7 @@ const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'
 const catalog=read('data/catalog.json'), news=read('data/news.json'), review=read('data/oncology-news-review.json');
 const stable=x=>JSON.stringify(x,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const hash=x=>createHash('sha256').update(stable(x)).digest('hex');
-assert.equal(catalog.molecules.length,4232);assert.equal(news.items.length,32);
+assert.equal(catalog.molecules.length,4232);assert.equal(news.items.length,33);
 assert.equal(hash(beforeApoc3Catalog(catalog).molecules.filter(x=>!review.newIdentities.includes(x.id)&&!['CHEMBL6168538','CHEMBL130880'].includes(x.id))),review.baselineCatalogSha256,'All original catalog records and their order remain unchanged');
 for(const old of review.baselineNews)assert.equal(hash(news.items.find(x=>x.id===old.id)),old.sha256,'Preserve historical news content and dates');
 assert.deepEqual([...currentNewsIds(news)],read('data/development-progress.json').newNews);for(const id of review.newNews)assert.ok(selectNews(news,{id}).length===1);

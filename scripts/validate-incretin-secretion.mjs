@@ -17,7 +17,7 @@ for(const glucose of ['low','raised'])for(const agonist of [true,false])for(let 
  if(n===5)assert.equal(s.outcome,glucose==='low'?'attenuated':agonist?'amplified':'glucose-response');
 }
 for(const args of [[-1],[6],[.5],[NaN],['2'],[2,'invalid'],[2,'low',1]])assert.throws(()=>incretinState(...args),RangeError);
-assert.equal(batch.drugs.length,1);assert.equal(batch.profiles.length,0);assert.equal(e.drugs.length,182);assert.equal(p.profiles.length,109);
+assert.equal(batch.drugs.length,1);assert.equal(batch.profiles.length,0);assert.equal(e.drugs.length,183);assert.equal(p.profiles.length,110);
 assert.ok(catalog.molecules.some(m=>m.id===batch.drugs[0].chembl));assert.equal(e.drugs.filter(d=>d.chembl===batch.drugs[0].chembl).length,1);
 for(const id of ['semaglutide','tirzepatide']){const d=e.drugs.find(d=>d.id===id),old=ELI_CLINICAL_BATCH.drugs.find(d=>d.id===id);for(const field of ['mechanism','clinical','critical'])assert.equal(d[field],old[field]);assert.ok(d.learning.body.startsWith(old.learning.body));assert.ok(d.targets.includes('GLP1R'));assert.ok(d.references.some(r=>r.id.endsWith('-eu')));}
 const once=JSON.stringify(e);expandIncretinSummaries(e);assert.equal(JSON.stringify(e),once);

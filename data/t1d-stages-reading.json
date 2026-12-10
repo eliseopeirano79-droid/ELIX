@@ -1,0 +1,242 @@
+{
+  "batch": "t1d-stages-pathway",
+  "checkedAt": "2026-12-10T12:27:20.734235+00:00",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "sources": [
+    {
+      "id": "FII",
+      "title": "Sbobina Farmacologia II",
+      "teacher": "Massimo Collino",
+      "edition": "AA 2025–26",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "originalHashRecheckedAt": "2026-12-10T12:27:20.734235+00:00",
+      "automaticallyExtracted": [
+        194,
+        195,
+        196
+      ],
+      "fullTextRead": [
+        194,
+        195,
+        196
+      ],
+      "fullTextReadNow": [
+        194,
+        195,
+        196
+      ],
+      "newPages": [
+        194,
+        195,
+        196
+      ],
+      "printedPages": [
+        13,
+        14,
+        15
+      ],
+      "figuresChecked": [
+        194,
+        195,
+        196
+      ],
+      "deduplicationMatches": [],
+      "wholeSourceRead": false,
+      "notes": "Lezione 11 del 20 novembre 2025; intestazione già identificata in PDF182."
+    },
+    {
+      "id": "CII",
+      "title": "Slide Farmacologia II",
+      "teacher": "Massimo Collino",
+      "edition": "AA 2026–27",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "originalHashRecheckedAt": "2026-12-10T12:27:20.734235+00:00",
+      "automaticallyExtracted": [
+        429,
+        430
+      ],
+      "fullTextRead": [
+        429,
+        430
+      ],
+      "fullTextReadNow": [
+        429,
+        430
+      ],
+      "newPages": [
+        429,
+        430
+      ],
+      "printedPages": [
+        429,
+        430
+      ],
+      "figuresChecked": [
+        429,
+        430
+      ],
+      "deduplicationMatches": [],
+      "wholeSourceRead": false,
+      "notes": "Estrazione automatica più ampia usata soltanto per individuare le slide; cinque nuove pagine didattiche complessive."
+    },
+    {
+      "name": "eu.pdf",
+      "title": "Teizeild · RCP UE",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/teizeild-epar-product-information_en.pdf",
+      "sha256": "a602de855357a77f5a78b4bee9476a1e2add62dbdd8131dbb7a097ed06bebdd8",
+      "fullTextReadPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "figuresChecked": [
+        11,
+        12
+      ],
+      "wholeSourceRead": false,
+      "notes": "Download del 10 dicembre 2026. Non tutti gli allegati letti. Metadati EMA della pagina e versione del PDF non assunti equivalenti."
+    },
+    {
+      "name": "us.pdf",
+      "title": "Tzield · prescrizione USA",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=e8a39a5f-139c-4510-9777-71cbb00138fa&type=pdf",
+      "sha256": "1118995cd5eadffd5e8e964c8f1365d81cc3eb80ca1c09c5009c0e996e68e3fa",
+      "fullTextReadPdfPages": [
+        4,
+        5,
+        11,
+        12,
+        13,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "figuresChecked": [
+        26
+      ],
+      "wholeSourceRead": false,
+      "notes": "Record DailyMed aggiornato il 6 novembre 2026; modifiche di indicazione giugno2026. Non intera prescrizione letta."
+    }
+  ],
+  "reusedSources": [
+    {
+      "manifest": "./data/insulin-signaling-reading.json",
+      "scope": "Fondamenti INSR e insulina già letti; Katzung IX italiana2014/XII originale2012, Rang VIII italiana2016/originale2015: nessuna nuova lettura conteggiata."
+    },
+    {
+      "manifest": "./data/incretin-secretion-reading.json",
+      "scope": "Fondamenti secretori già integrati: riuso senza nuove pagine contate."
+    }
+  ],
+  "webSources": [
+    {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild",
+      "reading": "Pagina EPAR: parere CHMP13novembre2025, autorizzazione UE8gennaio2026, indicazione stadio2 da8anni."
+    },
+    {
+      "url": "https://ec.europa.eu/health/documents/community-register/html/h1998.htm",
+      "reading": "Record UE: aggiornamento27novembre e variazione26novembre; non tutti gli atti letti."
+    },
+    {
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3",
+      "reading": "Testo principale completo; pubblicazione15giugno, evento12giugno2026. Non novità di dicembre."
+    },
+    {
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-drug-pediatric-stage-3-type-i-diabetes",
+      "reading": "Testo principale completo; PROTECT e autorizzazione accelerata."
+    },
+    {
+      "url": "https://www.ispad.org/static/02e0d796-be31-44a3-ba79af72d00206ba/ICPCG-Chapter-2-2024.pdf",
+      "reading": "Solo pagina PDF2 letta integralmente nel testo; nessun controllo visivo della figura, non intera linea guida."
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/11/13/26A05903/SG",
+      "reading": "Allegato completo; atto principale parziale. Determina1542 del4novembre, GU13novembre; confezione0,5mL AIC052768049 C(nn), RNRL."
+    },
+    {
+      "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_45-2026.pdf",
+      "reading": "Unica pagina letta integralmente; duplicato daraxonrasib già pubblicato181. Nessuna nuova news."
+    }
+  ],
+  "readingCounts": {
+    "newBookPages": 0,
+    "rereadBookPages": 0,
+    "newCoursePages": 5,
+    "coursePagesVisuallyChecked": 5,
+    "regulatoryPagesVisuallyChecked": 3,
+    "newClinicalTrialFullTexts": 0
+  },
+  "deduplication": {
+    "method": "SHA256 file e intervalli confrontati ricorsivamente con i manifest esistenti prima della lettura. Nessuna sovrapposizione nelle cinque nuove pagine. Ripetizione diagramma CD3 slide429/sbobina195 non prova indipendente.",
+    "newIdentities": 0,
+    "fullCrossCorpusDeduplication": false
+  },
+  "conflicts": [
+    {
+      "issue": "GLUT4 chiamato recettore",
+      "resolution": "Trasportatore distinto da INSR."
+    },
+    {
+      "issue": "Autoanticorpi descritti come irrilevanti",
+      "resolution": "Marcatori importanti per riconoscimento e stadiazione; ruolo effettore T distinto."
+    },
+    {
+      "issue": "Immunoterapia contrapposta all’insulina",
+      "resolution": "Nessuna sostituzione clinica o sospensione implicita."
+    },
+    {
+      "issue": "Parere CHMP2025 confuso con autorizzazione UE",
+      "resolution": "CHMP13novembre2025; autorizzazione8gennaio2026."
+    },
+    {
+      "issue": "Slide430 soglia USA8anni e stadio3 sempre sintomatico",
+      "resolution": "Prescrizione2026: stadio2 da1anno, nuovo stadio3 selezionato8–17anni. ISPAD distingue stadio3a asintomatico e3b sintomatico."
+    },
+    {
+      "issue": "TN10 e PROTECT, mediane e C-peptide",
+      "resolution": "Endpoint e trasformazione statistica distinti;0,13 non13%di cellule; nessuna indipendenza dall’insulina dimostrata."
+    },
+    {
+      "issue": "Confezione italiana e accesso",
+      "resolution": "C(nn) non prova rimborso o disponibilità; registro confezioni invariato."
+    },
+    {
+      "issue": "Analoghi insulinici descritti imprecisamente a PDF196",
+      "resolution": "Nuove descrizioni di analoghi non integrate; mantenuti i contenuti precedenti corretti. Nessuna statistica rule-of-halves o costo trasferita."
+    }
+  ],
+  "limits": [
+    "Nessun libro o corso intero dichiarato letto; nessun nuovo trial originale completo.",
+    "Nessuna nuova lettura Farmaco I, D’Avolio o Serpe; riconciliazione restante aperta.",
+    "Consensi ADA/EASD ed europeo 2026 individuati ma testo integrale non accessibile: non dichiarati letti. ISPAD solo definizione degli stadi a PDF2.",
+    "Rassegna generale 2–8 e 9–10 dicembre ancora parziale; ultima generale completata il1dicembre.",
+    "Non attestati rimborso SSN o commercializzazione italiana; nuova confezione C(nn) non equivale a disponibilità.",
+    "Sintesi didattica selettiva, non revisione clinica indipendente. Estratti e rendering privati, solo testo e diagramma originali pubblicati."
+  ],
+  "nextReading": "Prima identificare e deduplicare FarmacoII PDF197–200; non ancora letti. Completare rassegna2–8/9–10dicembre. Approfondimenti T1D: consensi2026 e trial originali completi restano aperti.",
+  "ancillaryInventory": [
+    {
+      "url": "https://www.aifa.gov.it/documents/20142/4011501/Determina-Pres-1132-2026_TEIZEILD.pdf",
+      "sha256": "f330621532f5d9416ac5ba5b6dc078e8682d94745eb9f8c85565b00ebb8d69b4",
+      "stage": "download_and_automatic_extraction",
+      "fullTextRead": false,
+      "figuresChecked": [],
+      "note": "Determina1132 del5agosto2026: cercati soltanto frammenti, non conteggiata come lettura completa."
+    }
+  ]
+}

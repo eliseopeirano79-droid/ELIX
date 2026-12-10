@@ -8,7 +8,7 @@
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni. Controllo selettivo del 9 dicembre: comunicato AIFA del 3 dicembre e determina con allegato pubblicata in Gazzetta Ufficiale il 4 dicembre letti integralmente; pagina EMA del 7 dicembre sulla carenza prevista di Xenpozyme letta nel testo principale. La finestra 2–8 dicembre resta parzialmente esaminata; ultima rassegna generale completata il 1 dicembre. Disponibilità locale non verificata. Controllo selettivo del10dicembre: lettera FDA ARAYHU completa e intervalli della prescrizione; comunicazione AIFA NovoMix50 e nota allegata complete. Risolta la discordanza con NDA220320/Atoncy. Ultima rassegna generale invariata:1dicembre; nessuna notizia dedotta dai soli indici. Controllo selettivo del10 dicembre: comunicato PFN letto e confrontato con RCP e determina storica Vazkepa. Annuncio distinto dagli atti operativi per AIC, non verificati.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni. Controllo selettivo del 9 dicembre: comunicato AIFA del 3 dicembre e determina con allegato pubblicata in Gazzetta Ufficiale il 4 dicembre letti integralmente; pagina EMA del 7 dicembre sulla carenza prevista di Xenpozyme letta nel testo principale. La finestra 2–8 dicembre resta parzialmente esaminata; ultima rassegna generale completata il 1 dicembre. Disponibilità locale non verificata. Controllo selettivo del10dicembre: lettera FDA ARAYHU completa e intervalli della prescrizione; comunicazione AIFA NovoMix50 e nota allegata complete. Risolta la discordanza con NDA220320/Atoncy. Ultima rassegna generale invariata:1dicembre; nessuna notizia dedotta dai soli indici. Controllo selettivo del10 dicembre: comunicato PFN letto e confrontato con RCP e determina storica Vazkepa. Annuncio distinto dagli atti operativi per AIC, non verificati. Recupero del 10 dicembre: comunicato FDA teplizumab di giugno completo, RCP UE PDF2–13 e prescrizione USA PDF4–5,11–13,20–27. Trial originali e intere linee guida non letti. AIFA45/2026 ricontrollato e deduplicato rispetto alla consegna181.",
   "screened": [
     {
       "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
@@ -134,9 +134,34 @@
       "name": "AIFA · comunicato44, PFN e omega-3",
       "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_44-2026.pdf",
       "outcome": "PDF1–2 letti completamente. Annuncio integrato con decorrenza futura e lacuna sulle AIC operative; nessuna riclassificazione automatica del registro."
+    },
+    {
+      "name": "FDA · teplizumab nello stadio 3 pediatrico",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3",
+      "outcome": "Comunicato completo e intervalli della prescrizione letti; evento di giugno, non dicembre."
     }
   ],
   "items": [
+    {
+      "id": "fda-2026-06-12-teplizumab-stage3",
+      "date": "2026-06-15",
+      "eventDate": "2026-06-12",
+      "dateBasis": "Autorizzazione FDA del 12 giugno; comunicato pubblicato il 15 giugno 2026. Recupero storico verificato il 10 dicembre.",
+      "kind": "regolatorio",
+      "publisher": "FDA",
+      "title": "Teplizumab: indicazione USA dopo diagnosi recente di diabete tipo 1",
+      "molecules": [
+        "CHEMBL1743078"
+      ],
+      "summary": "Autorizzazione accelerata di Tzield per rallentare il declino della produzione endogena di insulina negli 8–17 anni con stadio 3 diagnosticato da non oltre otto settimane e ulteriori criteri di selezione.",
+      "result": "PROTECT: 328 partecipanti; endpoint sul C-peptide stimolato a 78 settimane. Il risultato sostiene la preservazione della funzione residua, senza dimostrare indipendenza dall’insulina. È richiesta conferma del beneficio clinico.",
+      "limitations": "Indicazione statunitense: non estesa automaticamente all’UE, dove Teizeild è indicato per lo stadio 2 da 8 anni. La prescrizione USA aggiornata richiama il rischio di riattivazione virale. Trial originale non letto integralmente; disponibilità italiana non attestata.",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3",
+      "access": "Comunicato FDA completo e intervalli della prescrizione USA aggiornati al novembre 2026.",
+      "reviewed": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "theoryId": "metabolismo-diabetico"
+    },
     {
       "id": "ec-2026-11-13-olezarsen-shtg",
       "date": "2026-11-13",
@@ -752,12 +777,12 @@
     }
   ],
   "currentReview": {
-    "id": "apoc3-clearance-2026-12-10",
+    "id": "t1d-stages-2026-12-10",
     "addedAt": "2026-12-10",
     "itemIds": [
-      "ec-2026-11-13-olezarsen-shtg"
+      "fda-2026-06-12-teplizumab-stage3"
     ],
-    "note": "Recupero selettivo dell’atto UE del13novembre, collegato a schede, teoria e laboratorio APOC3.31 notizie precedenti conservate. Rassegna generale2–8 e9–10dicembre ancora parziale."
+    "note": "Recupero storico FDA di giugno collegato al percorso CD3. Le 32 notizie precedenti sono conservate. Rassegna generale 2–8 e 9–10 dicembre ancora parziale."
   },
   "relations": [
     {
