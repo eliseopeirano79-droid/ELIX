@@ -18,7 +18,7 @@ export function isMissingPK(value){return !String(value||'').trim()||/^(?:non si
 export function renderPKContext(molecule,dataset,selectedId){
  const profiles=reviewedProfiles(molecule,dataset),selected=reviewedProfile(molecule,dataset,selectedId);
  if(!selected)return '';
- return `<div class="ev-pk-context" data-pk-context="${esc(selected.id)}"><div>${profiles.length>1?`<label for="ev-pk-formulation">Formulazione dei dati PK<select id="ev-pk-formulation" data-pk-molecule="${esc(molecule.id)}">${profiles.map(profile=>`<option value="${esc(profile.id)}" ${profile.id===selected.id?'selected':''}>${esc(profile.title)}</option>`).join('')}</select></label>`:`<span class="ev-pk-context-label">Dati PK riferiti a</span><strong>${esc(selected.title)}</strong>`}<p>${esc(profileContext(selected))}</p></div><span class="ev-tag green">Fonte controllata · ${esc(date(selected.checkedAt||dataset.checkedAt))}</span></div>`;
+ return `<div class="ev-pk-context" data-pk-context="${esc(selected.id)}"><div>${profiles.length>1?`<label for="ev-pk-formulation">Contesto dei dati PK<select id="ev-pk-formulation" data-pk-molecule="${esc(molecule.id)}">${profiles.map(profile=>`<option value="${esc(profile.id)}" ${profile.id===selected.id?'selected':''}>${esc(profile.title)}</option>`).join('')}</select></label>`:`<span class="ev-pk-context-label">Dati PK riferiti a</span><strong>${esc(selected.title)}</strong>`}<p>${esc(profileContext(selected))}</p></div><span class="ev-tag green">Fonte controllata · ${esc(date(selected.checkedAt||dataset.checkedAt))}</span></div>`;
 }
 
 function renderSources(dataset,metric,profile){

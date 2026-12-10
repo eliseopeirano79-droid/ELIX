@@ -14,7 +14,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
    await p.setViewportSize({width,height:1000});await p.goto(base+'#/textbook/farmacogenomica');await p.waitForSelector('elix-pgx-explorer button');
    if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act="theme"]').click();
-   assert.equal(await p.locator('.ex-reading > section[data-section]').count(),22);assert.equal(await p.locator('.ex-selfcheck details').count(),10);
+   assert.equal(await p.locator('.ex-reading > section[data-section]').count(),26);assert.equal(await p.locator('.ex-selfcheck details').count(),10);
    assert.ok((await p.locator('.ex-reading-meta').textContent()).includes('revisione clinica non completata'));
    for(const role of ['inactivation','activation'])for(const activity of ['low','reference','high']){
     for(const selector of ['[data-pgx-role-button="'+role+'"]','[data-pgx-activity-button="'+activity+'"]']){await p.locator(selector).focus();await p.keyboard.press('Enter');assert.equal(await p.locator(selector).getAttribute('aria-pressed'),'true');}
@@ -29,7 +29,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
    }
    await p.locator('[data-act="theme"]').click();assert.equal(await p.locator('[data-pgx-role-button="activation"]').getAttribute('aria-pressed'),'true');assert.equal(await p.locator('[data-pgx-activity-button="high"]').getAttribute('aria-pressed'),'true');await p.locator('[data-act="theme"]').click();
    if([1440,390].includes(width)){await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:out+'/chapter-'+width+'-'+theme+'.png'});}
-   if(!await p.locator('[data-elix="chapter-jump"]').last().isVisible())await p.locator('.ex-toc summary').click();await p.locator('[data-elix="chapter-jump"]').last().click();assert.equal(await p.evaluate(()=>document.activeElement.parentElement.id),'part-21');
+   if(!await p.locator('[data-elix="chapter-jump"]').last().isVisible())await p.locator('.ex-toc summary').click();await p.locator('[data-elix="chapter-jump"]').last().click();assert.equal(await p.evaluate(()=>document.activeElement.parentElement.id),'part-25');
    await p.locator('#part-21 [data-theory-source="SFI"]').click();assert.equal(await p.evaluate(()=>document.activeElement.id),'source-SFI');
    for(let i=0;i<10;i++){const q=p.locator('.ex-selfcheck details').nth(i);await q.locator('summary').focus();if(await q.getAttribute('open')!==null)await p.keyboard.press('Enter');await p.keyboard.press('Enter');assert.notEqual(await q.getAttribute('open'),null);}
   }
@@ -43,6 +43,6 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   await p.locator('[data-act="search-open"]').click();await p.locator('#global-search').fill('fenoconversione');await p.locator('#global-results a[href="#/textbook/farmacogenomica"]').click();await p.waitForSelector('elix-pgx-explorer');await ctx.close();
   const off=await browser.newContext(),page=await off.newPage();page.on('pageerror',e=>errors.push(e.message));await page.goto(base+'#/textbook/farmacogenomica');await page.waitForSelector('elix-pgx-explorer');await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await off.setOffline(true);await page.reload();await page.waitForSelector('elix-pgx-explorer');await page.locator('[data-pgx-role-button="activation"]').click();await page.locator('[data-pgx-activity-button="low"]').click();assert.equal(await page.locator('.pgx-explanation h4').textContent(),'Può diminuire');
   assert.deepEqual(await page.evaluate(async()=>{const l=await fetch('./data/farmacogenomica-reading.json').then(r=>r.json()),r=await fetch('./data/farmacogenomica-review.json').then(r=>r.json());return [l.chapterId,l.fullCorpusRead,r.outcome]}),['farmacogenomica',false,'pass']);await off.close();
-  assert.deepEqual(errors,[]);fs.writeFileSync(out+'/report.json',JSON.stringify({passed:true,base,configurations:matrix.length,matrix,sections:22,selfChecks:10,catalogLinks:10,legacyAndTargetLinks:6,bothSearches:true,lateCatalogRefreshPreservesChoices:true,themePreservesChoices:true,offlineChapterModelAndRecords:true,errors},null,2));console.log(JSON.stringify({passed:true,configurations:matrix.length,offline:true,errors}));
+  assert.deepEqual(errors,[]);fs.writeFileSync(out+'/report.json',JSON.stringify({passed:true,base,configurations:matrix.length,matrix,sections:26,selfChecks:10,catalogLinks:10,legacyAndTargetLinks:6,bothSearches:true,lateCatalogRefreshPreservesChoices:true,themePreservesChoices:true,offlineChapterModelAndRecords:true,errors},null,2));console.log(JSON.stringify({passed:true,configurations:matrix.length,offline:true,errors}));
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});

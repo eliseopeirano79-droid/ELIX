@@ -14,7 +14,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
    await p.setViewportSize({width,height:1000});await p.goto(base+'#/textbook/formulazioni-sali-bioequivalenza');await p.waitForSelector('elix-bioequivalence-explorer button');
    if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act="theme"]').click();
-   assert.equal(await p.locator('.ex-reading > section[data-section]').count(),25);assert.equal(await p.locator('.ex-selfcheck details').count(),11);
+   assert.equal(await p.locator('.ex-reading > section[data-section]').count(),27);assert.equal(await p.locator('.ex-selfcheck details').count(),11);
    assert.ok((await p.locator('.ex-reading-meta').textContent()).includes('revisione clinica non completata'));
    for(const state of ['contained','imprecise','peak','lower','upper']){
     const selector='[data-be-button="'+state+'"]';await p.locator(selector).focus();await p.keyboard.press('Enter');assert.equal(await p.locator(selector).getAttribute('aria-pressed'),'true');
@@ -43,6 +43,6 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
   await p.locator('[data-act="search-open"]').click();await p.locator('#global-search').fill('biowaiver');await p.locator('#global-results a[href="#/textbook/formulazioni-sali-bioequivalenza"]').click();await p.waitForSelector('elix-bioequivalence-explorer');await ctx.close();
   const off=await browser.newContext(),page=await off.newPage();page.on('pageerror',e=>errors.push(e.message));await page.goto(base+'#/textbook/formulazioni-sali-bioequivalenza');await page.waitForSelector('elix-bioequivalence-explorer');await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await off.setOffline(true);await page.reload();await page.waitForSelector('elix-bioequivalence-explorer');await page.locator('[data-be-button="imprecise"]').click();assert.equal(await page.locator('.be-explanation h4').textContent(),'Criterio non soddisfatto');
   assert.deepEqual(await page.evaluate(async()=>{const l=await fetch('./data/formulazioni-sali-bioequivalenza-reading.json').then(r=>r.json()),r=await fetch('./data/formulazioni-sali-bioequivalenza-review.json').then(r=>r.json());return [l.chapterId,l.fullCorpusRead,r.outcome]}),['formulazioni-sali-bioequivalenza',false,'pass']);await off.close();
-  assert.deepEqual(errors,[]);fs.writeFileSync(out+'/report.json',JSON.stringify({passed:true,base,configurations:matrix.length,matrix,sections:24,selfChecks:10,catalogLinks:5,legacyLinks:3,bothSearches:true,lateCatalogRefreshPreservesChoices:true,themePreservesChoices:true,offlineChapterModelAndRecords:true,errors},null,2));console.log(JSON.stringify({passed:true,configurations:matrix.length,offline:true,errors}));
+  assert.deepEqual(errors,[]);fs.writeFileSync(out+'/report.json',JSON.stringify({passed:true,base,configurations:matrix.length,matrix,sections:27,selfChecks:11,catalogLinks:5,legacyLinks:3,bothSearches:true,lateCatalogRefreshPreservesChoices:true,themePreservesChoices:true,offlineChapterModelAndRecords:true,errors},null,2));console.log(JSON.stringify({passed:true,configurations:matrix.length,offline:true,errors}));
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1});
