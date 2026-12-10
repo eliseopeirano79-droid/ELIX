@@ -7,7 +7,7 @@ import {appendContentBatches} from '../elix-content-batches.js';
 import {reviewedProfiles,renderReviewedPK} from '../elix-pk-reviewed.js';
 const json=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url)));
 const editorial=json('data/editorial.json'),pk=json('data/pk-reviewed.json');appendAllContentBatches(editorial,pk);
-assert.deepEqual([editorial.drugs.length,pk.profiles.length],[177,106]);
+assert.deepEqual([editorial.drugs.length,pk.profiles.length],[178,106]);
 const once=JSON.stringify(editorial);expandLifecycleSummaries(editorial);assert.equal(JSON.stringify(editorial),once);
 for(const id of ['CHEMBL1082','CHEMBL777','CHEMBL1689063'])assert.ok(editorial.drugs.find(d=>d.chembl===id).references.some(r=>r.id.startsWith('lifecycle-')));
 assert.equal(reviewedProfiles({id:'CHEMBL1082'},pk).length,2);assert.equal(reviewedProfiles({id:'CHEMBL777'},pk).length,1);

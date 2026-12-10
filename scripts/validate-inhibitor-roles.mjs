@@ -6,7 +6,7 @@ import {appendAllContentBatches} from '../elix-batch-registry.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(text(f));
 const e=json('data/editorial.json'),p=json('data/pk-reviewed.json'),cat=json('data/catalog.json');appendAllContentBatches(e,p);
-assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4232,177,106]);
+assert.deepEqual([cat.molecules.length,e.drugs.length,p.profiles.length],[4232,178,106]);
 assert.deepEqual(ROLE_BATCH.drugs.map(d=>d.chembl),['CHEMBL403','CHEMBL4298137','CHEMBL4458276']);
 for(const d of ROLE_BATCH.drugs){assert.ok(cat.molecules.some(x=>x.id===d.chembl));assert.equal(e.drugs.filter(x=>x.chembl===d.chembl).length,1);}
 assert.deepEqual(ROLE_BATCH.drugs[0].targets,['PBP_BACTERIAL']);for(const d of ROLE_BATCH.drugs.slice(1))assert.deepEqual(d.targets,[]);
@@ -23,7 +23,7 @@ const [s,d,en]=ROLE_BATCH.profiles;assert.equal(s.metrics.halfLife.values[0].sta
 const metrics=ROLE_BATCH.profiles.flatMap(x=>Object.values(x.metrics));assert.equal(metrics.length,18);assert.equal(metrics.filter(x=>x.dataStatus==='not-reported').length,3);for(const m of metrics)assert.ok(m.context&&m.substance&&m.sourceIds.length);
 assert.deepEqual([c.sections.length,c.checks.length],[47,50]);assert.equal(json('data/inhibitor-lifecycle-review.json').moduleSha256,createHash('sha256').update(text('elix-theory-cell-wall.js')).digest('hex'));
 const l=json('data/inhibitor-roles-reading.json');assert.deepEqual(l.sources[0].fullTextReadPages,[121,122,123,124,125]);assert.equal(l.clinicalValidation,false);
-const n=json('data/news.json');assert.equal(n.items.length,29);const item=n.items.find(x=>x.id==='fda-2026-11-24-bacfenssi-colorectal');assert.match(item.summary,/45 kg/);assert.match(item.summary,/maggiore di 20 cm/);assert.match(item.result,/composito/);assert.match(item.access,/trial e prescrizione completa non riesaminati/);
+const n=json('data/news.json');assert.equal(n.items.length,30);const item=n.items.find(x=>x.id==='fda-2026-11-24-bacfenssi-colorectal');assert.match(item.summary,/45 kg/);assert.match(item.summary,/maggiore di 20 cm/);assert.match(item.result,/composito/);assert.match(item.access,/trial e prescrizione completa non riesaminati/);
 for(const f of ['elix-inhibitor-roles-batch.js','elix-inhibitor-roles.js','elix-inhibitor-roles.css','data/inhibitor-roles-reading.json','data/inhibitor-roles-review.json']){assert.ok(text('sw.js').includes('./'+f));assert.doesNotMatch(text(f),/\/Users\/|D['’]Avolio|Serpe|Collino|sbobin/i);}
 console.log('INHIBITOR_ROLES_PASS: 18 comparisons, 3 summaries, 3 PK contexts with 3 explicit gaps, 3 chapter sections and one news item.');
 

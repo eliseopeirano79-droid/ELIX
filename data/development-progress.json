@@ -1,16 +1,19 @@
 {
   "schemaVersion": 1,
-  "batch": "cholinergic-evidence-pathway",
-  "candidateVersion": "0.183.0",
-  "baseCommit": "ee5704c4b607d605da8abcab3b011a1b459456b1",
-  "updatedAt": "2026-12-10T03:56:33.102201+00:00",
-  "status": "local_validation_passed_candidate_pending_ci",
+  "batch": "oxybate-context-pathway",
+  "candidateVersion": "0.184.0",
+  "baseCommit": "f3621d7ff36ce9b94ba052a637b0fcbc8f932ee4",
+  "updatedAt": "2026-12-10T07:26:32.848470+00:00",
+  "status": "local_validation_passed",
   "published": false,
   "deliveryVerified": false,
   "batchComplete": false,
   "independentClinicalReview": false,
   "generalWeeklyReviewCompleted": false,
-  "baselineCatalogSha256": "8f8cd06d27c028e3ebcde8415bf93cb9c3e13edd1e7248391ec54a0917721596",
+  "lastVerifiedRelease": "0.183.0",
+  "branch": "codex/oxybate-context-pathway",
+  "baselineCatalogSha256": "3e08d62de8b79d31edf660647aaf19fcb5ad4f1401dc38eca8263f4e0f47fe5a",
+  "baselineCatalogFileSha256": "2e8fd234f345ec37fba8ce5e2bde1e1cbf34d157ec8ed45744750f3be0d284ce",
   "baselineNews": [
     {
       "id": "ema-2026-11-baxdrostat",
@@ -123,139 +126,94 @@
     {
       "id": "aifa-2026-12-03-novomix50-cessation",
       "sha256": "bb1873f270d28001dbea25f3c968db8ae417f810fffdbcbe4b7253219eae7dbb"
+    },
+    {
+      "id": "ema-2026-12-04-ipidacrine-review",
+      "sha256": "32f2b02087dad45962046da7ea715e010ad5574251ea828974919713f9caae49"
     }
   ],
-  "deduplication": {
-    "id": "CHEMBL130880",
-    "inchiKey": "YLUSMKAJIQOXPV-UHFFFAOYSA-N",
-    "matches": [],
-    "catalogBefore": 4231
+  "baselineChapterSections": 9,
+  "baselineChapterSectionsSha256": "afde976974d86d579ae803800d581b42b74bb0be106ab774f7d4aa9f68358b6f",
+  "baselineRegistrySha256": "e7dc8bf744753087a0dd651a6dcb6bb6a62902241657d931746e9703444d4961",
+  "baselineRegistryEntry": {
+    "name": "Xyrem",
+    "ingredient": "sodium oxybate",
+    "status": "Authorised",
+    "opinion": "",
+    "id": "EMEA/H/C/000593",
+    "updated": "12/05/2025",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem",
+    "indication": "Treatment of narcolepsy with cataplexy in adult patients."
   },
   "changes": {
-    "newIdentities": 1,
+    "newIdentities": 0,
     "newDrugSummaries": 1,
     "expandedDrugSummaries": 0,
     "newPKProfiles": 0,
     "newPKFields": 0,
-    "newTargets": 0,
+    "newTargets": 1,
     "newLabs": 1,
     "expandedChapters": 1,
-    "newSections": 7,
-    "newNews": 1
+    "newSections": 6,
+    "newNews": 1,
+    "correctedRegistryEntries": 1
   },
   "counts": {
     "identities": 4232,
-    "summaries": 177,
+    "summaries": 178,
     "pkContexts": 106,
     "pkFields": 636,
-    "targets": 60,
+    "targets": 61,
     "chapters": 69,
     "extendedChapters": 50,
     "briefChapters": 19,
     "cinemaScenarios": 19,
-    "news": 29
+    "news": 30
   },
   "newNews": [
-    "ema-2026-12-04-ipidacrine-review"
+    "ema-2026-12-04-oxybate-review"
   ],
-  "lastVerifiedRelease": "0.182.0",
-  "branch": "codex/cholinergic-evidence-pathway",
-  "remaining": [
-    "Candidate CI",
-    "Main CI after merge",
-    "Completed deploy, public content and actual182→183 upgrade checks before receipt"
-  ],
-  "readingManifest": "data/cholinergic-evidence-reading.json",
-  "reviewManifest": "data/cholinergic-evidence-review.json",
-  "nextAction": "Commit and push the verified local candidate; await candidate CI before merging. Receipt remains182 until public verification.",
-  "localChecks": {
-    "data": {
-      "command": "npm test",
-      "scripts": 100,
-      "exitCode": 0,
-      "log": "../../outputs/ELIX-ipidacrine-2026-12-10/npm-complete.log"
-    },
-    "newBrowser": {
-      "passed": true,
-      "report": "../../outputs/ELIX-ipidacrine-2026-12-10/browser-local/report.json",
-      "viewports": [
-        320,
-        390,
-        768,
-        1440
-      ],
-      "themes": [
-        "dark",
-        "light"
-      ],
-      "states": 20,
-      "offlineRoutes": 9,
-      "keyboardAndFocusContrast": true,
-      "reducedMotion": true,
-      "timerCleanup": true
-    },
-    "regressions": [
-      {
-        "script": "browser-atomoxetine",
-        "exitCode": 0
-      },
-      {
-        "script": "browser-ras-access",
-        "exitCode": 0
-      },
-      {
-        "script": "browser-news-evidence",
-        "exitCode": 0
-      },
-      {
-        "script": "browser-elix-branding",
-        "exitCode": 0
-      },
-      {
-        "script": "browser-nmj",
-        "exitCode": 0
-      },
-      {
-        "script": "browser-ache",
-        "exitCode": 0
-      },
-      {
-        "script": "browser-lems",
-        "exitCode": 0
-      },
-      {
-        "script": "browser-catalog-material",
-        "exitCode": 0
-      }
+  "deduplication": {
+    "parent": "CHEMBL1342",
+    "sodiumSalt": "CHEMBL1200682",
+    "existingOtherSalts": [
+      "CHEMBL4594393",
+      "CHEMBL4594394",
+      "CHEMBL4594395"
     ],
-    "visual": {
-      "inspected": [
-        "home-390-light.png",
-        "lab-390-light.png",
-        "lab-1440-dark.png",
-        "drug-mobile.png"
-      ],
-      "finalLabImagesInspected": true,
-      "finding": "ACh marker no longer overlaps receptor border; mobile and desktop readable."
-    },
-    "localUpgrade": {
+    "newIdentities": 0
+  },
+  "remaining": [
+    "CI candidato e main; deploy, contenuti pubblici e aggiornamento183→184"
+  ],
+  "readingManifest": "./data/oxybate-context-reading.json",
+  "reviewManifest": "./data/oxybate-context-review.json",
+  "nextAction": "Verificare il candidato in CI, quindi merge e deploy; ricevuta183 invariata fino ai controlli pubblici.",
+  "localVerification": {
+    "dataValidators": 101,
+    "newBrowser": {
+      "viewportThemeCombinations": 8,
+      "states": 40,
+      "offlineRoutes": 8,
       "passed": true,
-      "from": "0.182.0",
-      "to": "0.183.0",
-      "realServiceWorker": true,
-      "publicDeployment": false,
-      "legacyAccessRedirects": [
-        "/PHARMA/",
-        "/eli/"
+      "actualSVGMovement": true
+    },
+    "regressionsPassed": [
+      "gaba-hypnotics",
+      "cholinergic-evidence",
+      "news-evidence",
+      "branding"
+    ],
+    "upgrade": {
+      "from": "0.183.0",
+      "to": "0.184.0",
+      "entries": [
+        "ELIX",
+        "PHARMA",
+        "eli"
       ],
-      "preserved": [
-        "favorites",
-        "academy progress",
-        "theme",
-        "active route",
-        "existing laboratories"
-      ],
-      "report": "../../outputs/ELIX-ipidacrine-2026-12-10/local-upgrade-report.json"
-    }
+      "passed": true
+    },
+    "visualReview": true
   }
 }
