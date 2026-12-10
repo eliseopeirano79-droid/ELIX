@@ -27,7 +27,7 @@ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.E
   await p.goto(base+'#/receptors/CYP2D6');await p.waitForSelector('a[href="#/lab/atomoxetine-net"]');
   await p.goto(base+'#/textbook/farmacogenomica');await p.waitForSelector('[data-section=atomoxetina-due-proteine] elix-atomoxetine');assert.equal(await p.locator('.ex-reading > section[data-section]').count(),26);
   await p.goto(base+'#/textbook/formulazioni-sali-bioequivalenza');await p.waitForSelector('[data-section=novomix-formulazione-accesso]');assert.equal(await p.locator('.ex-reading > section[data-section]').count(),27);
-  await p.goto(base+'#/news');await p.waitForSelector('#ev-news-scope');await p.locator('#ev-news-scope').selectOption('current');assert.equal(await p.locator('.ev-news-card').count(),1);assert.match(await p.locator('.ev-news-status').innerText(),/28 in archivio/);
+  await p.goto(base+'#/news');await p.waitForSelector('#ev-news-scope');await p.locator('#ev-news-scope').selectOption('current');assert.equal(await p.locator('.ev-news-card').count(),1);assert.match(await p.locator('.ev-news-status').innerText(),/29 in archivio/);
   for(const id of ['fda-2026-12-04-arayhu-atomoxetine','aifa-2026-12-03-novomix50-cessation']){await p.goto(base+'#/news/'+id);await p.waitForSelector(`[data-news-id="${id}"]`);assert.equal(await p.locator('.ev-news-card').count(),1);assert.ok(await p.locator('a[href="#/textbook/formulazioni-sali-bioequivalenza"]').count()>0);}
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));matrix.push({width,theme,states:16,keyboard:true,drugPk:true,targets:true,theory:true,news:true,noOverflow:true});
  }
