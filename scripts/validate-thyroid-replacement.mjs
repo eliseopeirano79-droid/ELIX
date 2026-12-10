@@ -9,8 +9,8 @@ import {THEORY_THYROID} from '../elix-theory-thyroid.js';
 const text=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8'),read=f=>JSON.parse(text(f));
 const ed=read('data/editorial.json'),pk=read('data/pk-reviewed.json'),cat=read('data/catalog.json');
 appendAllContentBatches(ed,pk);
-assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4232,180,107]);
-assert.equal(new Set(ed.drugs.map(d=>d.chembl)).size,180);
+assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4232,182,109]);
+assert.equal(new Set(ed.drugs.map(d=>d.chembl)).size,182);
 assert.deepEqual(b.drugs.map(d=>d.chembl),['CHEMBL1624','CHEMBL1544']);
 for(const d of b.drugs){
  assert.deepEqual(d.targets,['THR']);assert.equal(ed.drugs.filter(x=>x.chembl===d.chembl).length,1);
@@ -44,5 +44,5 @@ const thyroidHTML=createReceptorAtlas({drugs:ed.drugs,refresh(){}}).route('recep
 for(const d of b.drugs)assert.ok(thyroidHTML.includes('#/drug/'+d.id));
 assert.ok(thyroidHTML.includes('#/textbook/'+THEORY_THYROID.id));
 for(const f of ['elix-thyroid-replacement-batch.js','data/thyroid-replacement-reading.json','data/thyroid-replacement-review.json'])assert.ok(text('sw.js').includes('./'+f));
-assert.equal(read('data/news.json').items.length,31);
+assert.equal(read('data/news.json').items.length,32);
 console.log('THYROID_REPLACEMENT_PASS: two existing identities, two summaries, two product PK contexts, one nuclear receptor family, one new section; no salt inheritance or absorption-as-F.');

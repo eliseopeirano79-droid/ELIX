@@ -138,6 +138,26 @@
   ],
   "items": [
     {
+      "id": "ec-2026-11-13-olezarsen-shtg",
+      "date": "2026-11-13",
+      "eventDate": "2026-11-13",
+      "dateBasis": "Decisione della Commissione europea C(2026)8283; parere CHMP del 15 ottobre, registrazione successiva. Recupero dell’arretrato, non evento di dicembre.",
+      "kind": "regolatorio",
+      "publisher": "Commissione europea",
+      "title": "Olezarsen: estensione UE all’ipertrigliceridemia severa",
+      "molecules": [
+        "CHEMBL4650263"
+      ],
+      "summary": "L’allegato sostitutivo aggiunge gli adulti con trigliceridi a digiuno ≥880 mg/dL (10 mmol/L), in aggiunta a dieta e altre terapie ipolipemizzanti. Rimane l’indicazione nella FCS geneticamente confermata.",
+      "result": "CORE e CORE2 sono descritti nel RCP anche nel sottogruppo pertinente alla soglia UE. I dati sulla pancreatite aggregano i bracci da 50 e 80 mg: non sono attribuibili al solo regime da 80 mg. L’effetto sul rischio cardiovascolare resta sconosciuto.",
+      "limitations": "Non confronto diretto con volanesorsen; trial originali non letti integralmente. La vecchia pagina EMA e il PDF del 2025 non includono tutta l’estensione. Nessuna disponibilità o rimborsabilità italiana attestata.",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261113171436/dec_171436_en.pdf",
+      "access": "Atto UE definitivo e RCP aggiornato, fonti primarie pubbliche.",
+      "reviewed": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "theoryId": "colesterolo-lipoproteine"
+    },
+    {
       "id": "ema-2026-11-baxdrostat",
       "date": "2026-11-13",
       "kind": "Parere regolatorio",
@@ -732,12 +752,12 @@
     }
   ],
   "currentReview": {
-    "id": "omega3-evidence-2026-12-10",
+    "id": "apoc3-clearance-2026-12-10",
     "addedAt": "2026-12-10",
     "itemIds": [
-      "aifa-2026-12-02-omega3-pfn-announcement"
+      "ec-2026-11-13-olezarsen-shtg"
     ],
-    "note": "Recupero selettivo del comunicato PFN, con schede e percorso omega-3.30 notizie precedenti conservate. Atti AIC non verificati; rassegna generale2–8 e9–10 dicembre ancora parziale."
+    "note": "Recupero selettivo dell’atto UE del13novembre, collegato a schede, teoria e laboratorio APOC3.31 notizie precedenti conservate. Rassegna generale2–8 e9–10dicembre ancora parziale."
   },
   "relations": [
     {

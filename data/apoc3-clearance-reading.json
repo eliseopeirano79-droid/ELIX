@@ -1,0 +1,247 @@
+{
+  "batch": "apoc3-clearance-pathway",
+  "checkedAt": "2026-12-10",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "sources": [
+    {
+      "id": "C2",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "automaticallyExtracted": [
+        315,
+        316,
+        317,
+        318,
+        320,
+        322,
+        324,
+        326
+      ],
+      "fullTextRead": [
+        320,
+        322,
+        324,
+        326
+      ],
+      "figuresChecked": [
+        320,
+        322,
+        324,
+        326
+      ],
+      "deduplicationMatches": [],
+      "scoutPages": [
+        315,
+        316,
+        317,
+        318
+      ],
+      "originalHashRecheckedAt": "2026-12-10T10:48:31.237932+00:00",
+      "title": "Slide Farmacologia II",
+      "teacher": "Massimo Collino",
+      "edition": "AA2026–27",
+      "wholeSourceRead": false,
+      "fullTextReadNow": [
+        320,
+        322,
+        324,
+        326
+      ],
+      "newPages": [
+        320,
+        322,
+        324,
+        326
+      ],
+      "notes": "PDF/slide320,322,324,326; diagrammi APOC3 ripetuti non prove indipendenti."
+    },
+    {
+      "id": "FII",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "automaticallyExtracted": [
+        192,
+        193
+      ],
+      "fullTextRead": [
+        192,
+        193
+      ],
+      "figuresChecked": [
+        192,
+        193
+      ],
+      "deduplicationMatches": [],
+      "originalHashRecheckedAt": "2026-12-10T10:48:31.237932+00:00",
+      "title": "Sbobina Farmacologia II",
+      "teacher": "Massimo Collino",
+      "edition": "AA2025–26",
+      "wholeSourceRead": false,
+      "fullTextReadNow": [
+        192,
+        193
+      ],
+      "newPages": [
+        192,
+        193
+      ],
+      "notes": "Lezione11,20novembre2025; PDF192–193 = stampate11–12. Intestazione già identificata inPDF182. Mipomersen/ANGPTL3 non ampliati in questo lotto."
+    },
+    {
+      "name": "tryngolza-ec-2026.pdf",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261113171436/anx_171436_en.pdf",
+      "sha256": "fe5d8b9fc1161d92b050d638832c13ebd4ed4b807a0e65e4331000528ef76d2c",
+      "bytes": 345981,
+      "recordedAt": "2026-12-10T10:48:31.237932+00:00",
+      "fullTextReadPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "figuresChecked": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "wholeSourceRead": false,
+      "notes": "RCP sostanziale completo; altri allegati e foglio illustrativo non letti. Versione13novembre2026."
+    },
+    {
+      "name": "tryngolza-decision.pdf",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261113171436/dec_171436_en.pdf",
+      "sha256": "991bc75322e7a3f07eb3d530fcb5b04e48f0380a3abe8738218d0b06f889f6c0",
+      "bytes": 127388,
+      "recordedAt": "2026-12-10T10:48:31.237932+00:00",
+      "fullTextReadPdfPages": [
+        1,
+        2,
+        3
+      ],
+      "figuresChecked": [],
+      "wholeSourceRead": true,
+      "notes": "Decisione completa C(2026)8283 final;13novembre2026."
+    },
+    {
+      "name": "waylivra-ec-2026.pdf",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20260312168998/anx_168998_en.pdf",
+      "sha256": "7df4edc2d87637bb791ea5bc806b7e2110bdacb9312ba48433ff4be9d239c3ec",
+      "bytes": 1163733,
+      "recordedAt": "2026-12-10T10:48:31.237932+00:00",
+      "fullTextReadPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "figuresChecked": [
+        3,
+        12,
+        15
+      ],
+      "wholeSourceRead": false,
+      "notes": "PDF2–16 completi; resto allegato non letto. Tabelle3–4 distinguono medie osservate e LSmeans; nessuna confusione fra+24% e+18% placebo."
+    }
+  ],
+  "reusedSources": [
+    {
+      "manifest": "./data/cholesterol-reading.json",
+      "scope": "KatzungIXitaliana2014/XIIoriginale2012 PDF715–717,724–725,729–730 e RangVIIIitaliana2016/originale2015 PDF455,458,460–461: fondamenti lipidici già integrati, nessuna nuova lettura conteggiata."
+    },
+    {
+      "manifest": "./data/pcsk9-reading.json",
+      "scope": "Katzung722, SerpeI187, CollinoII285–287,289–293, sbobina184–188: distinzione RNA/proteina/recettore di consegna già integrata; nessuna nuova lettura conteggiata."
+    }
+  ],
+  "webSources": [
+    {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza",
+      "reading": "Pagina e metadati consultati: overviewFCS e PI3dicembre2025 precedenti al nuovo attoUE; pagina aggiornata30ottobre2026."
+    },
+    {
+      "url": "https://ec.europa.eu/health/documents/community-register/html/h1969.htm",
+      "reading": "Registro: riga171436, decisione13novembre2026, chiusura16novembre; dati incorporati nella pagina. Non intero registro letto."
+    },
+    {
+      "url": "https://eas-society.org/publications/guidelines/2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-management-of-dyslipidaemias/hypertriglyceridaemia/",
+      "reading": "Pagina tematica e tabella rilette; già registrate nel lotto185. Non linea guida integrale."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41591-021-01634-w",
+      "reading": "Solo passaggio indicizzato della ricerca primaria su olpasiran: identità siRNA controLPA. Non abstract o articolo completo; usato per correggere alias, non esiti clinici."
+    }
+  ],
+  "readingCounts": {
+    "newBookPages": 0,
+    "rereadBookPages": 0,
+    "newCoursePages": 6,
+    "coursePagesVisuallyChecked": 6,
+    "regulatoryPagesVisuallyChecked": 7,
+    "newClinicalTrialFullTexts": 0
+  },
+  "deduplication": {
+    "method": "SHA256 dei due file e confronto delle pagine con i manifest di lettura esistenti prima della lettura. Ripetizioni dei diagrammi slide/sbobina riconosciute, non prove indipendenti. Nessuna deduplicazione semantica integrale.",
+    "newIdentities": 0,
+    "fullCrossCorpusDeduplication": false
+  },
+  "conflicts": [
+    {
+      "issue": "Sbobina192: nome e doppio filamento di olezarsen",
+      "resolution": "Corretto nome; antisenso a singolo filamento che forma duplex conRNA, distinto dal siRNA/RISC."
+    },
+    {
+      "issue": "Slide324 e sbobina: criterio pancreatite e intervallo di volanesorsen abbreviati",
+      "resolution": "RCP: alto rischio, non necessariamente storia come requisito esclusivo; fase iniziale settimanale e monitoraggio specialistico."
+    },
+    {
+      "issue": "MenoapoCIII descritto come aumento generale dellaLPL",
+      "resolution": "Nessuna riparazione dellaLPL; rimozione epatica indipendente esplicita."
+    },
+    {
+      "issue": "EMA2025FCS vs attoUE2026sHTG",
+      "resolution": "Atto13novembre2026 e allegato sostitutivo prevalgono; conservato precedente inregistro."
+    },
+    {
+      "issue": "Percentuali sugli eventi e trial diversi",
+      "resolution": "DistingueTG,pancreatite,esitiCV; COREpancreatite50+80mg, non80mgisolato. Nessun confronto diretto fraantisenso."
+    },
+    {
+      "issue": "AliasOlpasiran sodium nelcatalogoolezarsen",
+      "resolution": "Rimossoaliaserroneo; identità, ordine e altreinformazioni conservati. Fonteprimariaidentificativa eRCPAPOC3."
+    },
+    {
+      "issue": "Recuperourinario24h vscomposizioneoligonucleotidi",
+      "resolution": "Denominatori e finestre distinti; nessun bilancio totaleinventato."
+    }
+  ],
+  "limits": [
+    "Nessun libro, corso o trial originale completo dichiarato letto.",
+    "Riconciliazione didattica selettiva: nessuna nuova lettura FarmacoI, D’Avolio o Serpe; fondamenti Katzung/Rang già presenti riusati senza ricontarli.",
+    "Nessuna attestazione di prezzo, disponibilità o rimborso italiano.",
+    "Rassegna generale2–8 e controllo9–10dicembre ancora parziali; ultima generale conclusa1dicembre.",
+    "Non revisione clinica indipendente; le cifre dei trial derivano dai RCP.",
+    "Originali, estrazioni e rendering privati; soltanto sintesi e schema originale pubblicati."
+  ],
+  "nextReading": "Completare recupero news2–8 e9–10dicembre. Per prosecuzione del corso deduplicare e identificare il tema inFarmacoII PDF194–196 prima di dichiarare lettura; queste pagine non lette qui. ApprofondimentiAPOC3: trialoriginali completi e fontiFarmacoI pertinenti ancora da leggere."
+}
