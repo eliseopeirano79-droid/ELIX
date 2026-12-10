@@ -1,0 +1,269 @@
+{
+  "batch": "omega3-evidence-pathway",
+  "checkedAt": "2026-12-10",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "sources": [
+    {
+      "id": "K",
+      "title": "Katzung, Farmacologia generale e clinica",
+      "edition": "IX italiana 2014 / XII originale 2012",
+      "teacher": null,
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "inventoryCompleteForFile": true,
+      "automaticallyExtracted": [
+        722
+      ],
+      "fullTextReadNow": [
+        722
+      ],
+      "newPages": [],
+      "reusedPages": [
+        722
+      ],
+      "figuresChecked": [],
+      "notes": "PDF722 = stampata702; riletto, già registrato PCSK9.",
+      "wholeSourceRead": false,
+      "originalHashRecheckedAt": "2026-12-10T09:06:26.002243+00:00"
+    },
+    {
+      "id": "R",
+      "title": "Rang & Dale, Farmacologia",
+      "edition": "VIII italiana 2016 / originale 2015",
+      "teacher": null,
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "inventoryCompleteForFile": true,
+      "automaticallyExtracted": [
+        461
+      ],
+      "fullTextReadNow": [
+        461
+      ],
+      "newPages": [],
+      "reusedPages": [
+        461
+      ],
+      "figuresChecked": [],
+      "notes": "PDF461; numero stampato non mappato; riletto, già registrato colesterolo.",
+      "wholeSourceRead": false,
+      "originalHashRecheckedAt": "2026-12-10T09:06:26.002243+00:00"
+    },
+    {
+      "id": "C2",
+      "title": "Slide Farmacologia II",
+      "edition": "AA 2026–27",
+      "teacher": "Massimo Collino",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "inventoryCompleteForFile": true,
+      "automaticallyExtracted": [
+        312,
+        313,
+        314
+      ],
+      "fullTextReadNow": [
+        312,
+        313,
+        314
+      ],
+      "newPages": [
+        312,
+        313,
+        314
+      ],
+      "reusedPages": [],
+      "figuresChecked": [
+        312,
+        313,
+        314
+      ],
+      "notes": "PDF/slide312–314. Diagramma metabolico, prodotto e avviso PRAC; tutte visualizzate.",
+      "wholeSourceRead": false,
+      "originalHashRecheckedAt": "2026-12-10T09:06:26.002243+00:00"
+    },
+    {
+      "id": "FII",
+      "title": "Sbobine Farmacologia II",
+      "edition": "AA 2025–26",
+      "teacher": "Massimo Collino",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "inventoryCompleteForFile": true,
+      "automaticallyExtracted": [
+        191
+      ],
+      "fullTextReadNow": [
+        191
+      ],
+      "newPages": [
+        191
+      ],
+      "reusedPages": [],
+      "figuresChecked": [
+        191
+      ],
+      "notes": "Lezione11 del20 novembre2025; PDF191 = stampata10. Intestazione identificata in PDF182 nel lotto colesterolo. Figura ripetuta dalle slide: non prova indipendente. Continuazione APOC3 in192 non letta.",
+      "wholeSourceRead": false,
+      "originalHashRecheckedAt": "2026-12-10T09:06:26.002243+00:00"
+    },
+    {
+      "id": "vazkepa-it",
+      "url": "https://www.ema.europa.eu/it/documents/product-information/vazkepa-epar-product-information_it.pdf",
+      "bytes": 357094,
+      "sha256": "2c9bd643e147431168c0528d315effcfea53dd2d75a46e15070a721f97b116c7",
+      "retrievedAt": "2026-12-10T08:54:01.702455+00:00",
+      "fullTextReadPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "figuresChecked": [
+        8,
+        9
+      ],
+      "notes": "RCP selettivo: PDF8 tabella2 e PDF9 figura1 controllate; non intero allegato. La figura mostra esito secondario, non primario.",
+      "wholeSourceRead": false
+    },
+    {
+      "id": "vazkepa-determina",
+      "url": "https://www.aifa.gov.it/documents/20142/961234/Determina_767-2024_Vazkepa.pdf",
+      "bytes": 98213,
+      "sha256": "e71f1c231323d7689637fef35b6902e886b4e2fae54d923d7b87d23710a1b714",
+      "retrievedAt": "2026-12-10T08:54:01.607255+00:00",
+      "fullTextReadPdfPages": [
+        3,
+        4
+      ],
+      "figuresChecked": [],
+      "notes": "Articoli1–4 completi; preambolo1–2 non letto integralmente. Determina767/2024, non attestazione del rimborso attuale.",
+      "wholeSourceRead": false
+    },
+    {
+      "id": "omega3-safety",
+      "url": "https://www.ema.europa.eu/en/documents/psusa/omega-3-acid-ethyl-esters-cmdh-scientific-conclusions-grounds-variation-amendments-product-information-timetable-implementation-psusa-00010312-202301_en.pdf",
+      "bytes": 136067,
+      "sha256": "480df9eb76b2e7b3b2d7899e78c1a7ef57d7c9c2b1fb1fbf65f05775ff0b4523",
+      "retrievedAt": "2026-12-10T08:54:01.623868+00:00",
+      "fullTextReadPdfPages": [
+        2,
+        4,
+        6
+      ],
+      "figuresChecked": [],
+      "notes": "Pagine sostanziali: conclusioni, modifiche del testo, calendario. Altre pagine frontespizi.",
+      "wholeSourceRead": false
+    },
+    {
+      "id": "pfn-announcement",
+      "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_44-2026.pdf",
+      "bytes": 189284,
+      "sha256": "c430ff20cfb27f59cece5bfddfb77260d06725c205f148e4f10cd08a18654fcd",
+      "retrievedAt": "2026-12-10T08:54:01.599234+00:00",
+      "fullTextReadPdfPages": [
+        1,
+        2
+      ],
+      "figuresChecked": [],
+      "notes": "Comunicato44,2 dicembre2026 aggiornato3 dicembre. Annuncio del CdA30 novembre con decorrenza1 gennaio2027; AIC operative non verificate. Già esaminato in ricerca privata regolatoria, riletto ora.",
+      "wholeSourceRead": true
+    },
+    {
+      "id": "omacor-ie",
+      "url": "https://assets.hpra.ie/products/Human/24852/Licence_PA1099-001-001_26022024143008.pdf",
+      "bytes": 100000,
+      "sha256": "461078a468d6fef902bb69afc5d709b04a1f486a59e533aac0c4fa74166835af",
+      "retrievedAt": "2026-12-10T08:55:51.229125+00:00",
+      "fullTextReadPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "figuresChecked": [],
+      "notes": "RCP HPRA26 febbraio2024 collegato dal registro corrente. Testo completo5 pagine. Contesto irlandese; non italiano.",
+      "wholeSourceRead": true
+    }
+  ],
+  "webSources": [
+    {
+      "id": "ema2019",
+      "url": "https://www.ema.europa.eu/en/news/ema-confirms-omega-3-fatty-acid-medicines-are-not-effective-preventing-further-heart-problems-after-heart-attack",
+      "date": "2019-03-29",
+      "reading": "Testo principale completo. Riesame storico della miscela1g/die post-infarto; non lettura dell’atto CE finale."
+    },
+    {
+      "id": "eas2025",
+      "url": "https://eas-society.org/publications/guidelines/2025-focused-update-of-the-2019-esc-eas-guidelines-for-the-management-of-dyslipidaemias/hypertriglyceridaemia/",
+      "date": "2025",
+      "reading": "Pagina tematica principale completa e tabella raccomandazioni della pagina generale. Non linea guida integrale né studi integrali."
+    },
+    {
+      "id": "strength",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2773120",
+      "doi": "10.1001/jama.2020.22258",
+      "date": "2020",
+      "reading": "Solo passaggi indicizzati su preparazione EPA/DHA in acidi carbossilici; accesso al testo completo non riuscito. Nessuna lettura completa di abstract/articolo dichiarata; confronto clinico limitato alla sintesi EAS."
+    }
+  ],
+  "readingCounts": {
+    "newBookPages": 0,
+    "rereadBookPages": 2,
+    "newCoursePages": 4,
+    "coursePagesVisuallyChecked": 4,
+    "regulatoryPagesVisuallyChecked": 2,
+    "newClinicalTrialFullTexts": 0
+  },
+  "deduplication": {
+    "method": "SHA256 dei file e confronto delle pagine con i manifest pubblici esistenti, più riconoscimento del diagramma comune slide/sbobina. Nessuna nuova identità nel catalogo. Non attestata deduplicazione semantica dell’intero corpus.",
+    "reusedManifests": [
+      "./data/cholesterol-reading.json",
+      "./data/pcsk9-reading.json"
+    ],
+    "newIdentities": 0,
+    "fullCrossCorpusDeduplication": false
+  },
+  "conflicts": [
+    {
+      "issue": "Proprietà antiaritmiche dei testi storici",
+      "resolution": "Non estese alla sicurezza clinica: RCP e riesame2023 documentano segnale di fibrillazione atriale."
+    },
+    {
+      "issue": "Beneficio omega-3 descritto genericamente nei corsi",
+      "resolution": "Separare preparazioni, popolazioni, endpoint e comparatori; STRENGTH non è un confronto diretto Omacor/Vazkepa."
+    },
+    {
+      "issue": "PPARalpha/GPR120 nei diagrammi didattici",
+      "resolution": "Nessun bersaglio clinico selettivo inventato; rete metabolica qualitativa, peso dei meccanismi sul beneficio non completamente noto."
+    },
+    {
+      "issue": "Data CHMP nelle slide313",
+      "resolution": "Tabella didattica29 gennaio2021; pagina EMA28 gennaio2021. Nessuna delle due equivale all’autorizzazione26 marzo2021."
+    },
+    {
+      "issue": "RCP UK2019 ancora reperibile",
+      "resolution": "Non usato come informazione corrente di sicurezza; RCP HPRA2024 contiene aggiornamento AF."
+    },
+    {
+      "issue": "Annuncio AIFA2026 e determina Vazkepa2024",
+      "resolution": "Nessun elenco AIC operativo verificato; annuncio pubblicabile con limiti, nessuna riclassificazione del registro o attestazione del rimborso2026/2027."
+    },
+    {
+      "issue": "PK EPA totale vs frazione non esterificata",
+      "resolution": "Legame>99% riferito alla frazione non esterificata (<1% del totale); valori non trasferiti alla miscela."
+    }
+  ],
+  "limits": [
+    "RCP italiano completo della miscela non riconciliato; HPRA resta contesto irlandese.",
+    "Nessun trial originale o linea guida integrale dichiarato letto.",
+    "Atti PFN operativi per AIC non verificati; nessuna modifica automatica del registro.",
+    "Zero nuove pagine FarmacoI, D’Avolio o Serpe; riconciliazione restante aperta.",
+    "Ultima rassegna generale1 dicembre; recupero2–8 e controllo9–10 parziali.",
+    "Solo sintesi e visualizzazioni originali pubblicate; PDF, estrazioni e rendering privati."
+  ],
+  "nextReading": "Completare rassegna2–8 e9–10 dicembre; verificare atti PFN/AIC successivi prima di cambiare stato di rimborso. Per approfondimento omega-3, leggere gli studi primari completi; non ricontare gli intervalli qui registrati."
+}
