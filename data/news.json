@@ -124,6 +124,11 @@
       "name": "EMA / CE · ipidacrina",
       "url": "https://www.ema.europa.eu/en/medicines/human/referrals/ipidacrine-containing-medicinal-products",
       "outcome": "10 dicembre: candidato risolto con decisione CE e allegati; una notizia integrata. Non ricontato il parere di settembre come nuova autorizzazione."
+    },
+    {
+      "name": "EMA / CE · oxibato175mg/mL",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/sodium-oxybate-containing-syrup-oral-solution-alcohol-dependence",
+      "outcome": "Decisione CE italiana PDF1–3 e allegati1–12 completi; rapportoEMA1–8,25–32,36–41 e bibliografia33–35. Pagine9–24 non lette. Distinto il ritiro commerciale XyremUE del21settembre2026."
     }
   ],
   "items": [
@@ -677,15 +682,36 @@
       "reviewed": "2026-12-10",
       "addedAt": "2026-12-10",
       "theoryId": "parasimpatico-e-colinergici"
+    },
+    {
+      "id": "ema-2026-12-04-oxybate-review",
+      "date": "2026-12-04",
+      "eventDate": "2026-11-25",
+      "dateBasis": "Rapporto EMA pubblicato il 4 dicembre; parere CHMP17 settembre e decisione CE 25 novembre 2026. Non nuova autorizzazione del 4 dicembre.",
+      "kind": "Riesame UE · studi di efficacia richiesti",
+      "publisher": "EMA / Commissione europea",
+      "title": "Oxibato per dipendenza da alcol: benefici mantenuti con obblighi di nuovi studi",
+      "molecules": [
+        "OXYBATE",
+        "SODIUM OXYBATE"
+      ],
+      "summary": "Il rapporto EMA rende disponibili i dettagli del riesame su sciroppi e soluzioni175 mg/mL. La decisione CE mantiene favorevole il beneficio/rischio con condizioni: nuovi studi per chiarire l’efficacia. Le preparazioni500 mg/mL per narcolessia sono escluse.",
+      "result": "Per l’astinenza acuta è richiesto un confronto randomizzato in doppio cieco con una benzodiazepina; per il mantenimento uno studio controllato con placebo. Rapporti finali entro 31 marzo 2030 e 30 settembre 2031: sono obblighi futuri, non risultati già ottenuti.",
+      "limitations": "Piccoli studi, esiti e margini di equivalenza, abbandoni e analisi esplorative limitano la certezza. Alcover italiano è riferito al trattamento aggiuntivo dell’astinenza acuta; il mantenimento indicato per il prodotto austriaco non è trasferito all’Italia. Rischi di depressione centrale/respiratoria e abuso restano. Nessuna revisione indipendente dei trial o attestazione di disponibilità locale.",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/sodium-oxybate-containing-syrup-oral-solution-alcohol-dependence",
+      "access": "Decisione CE italiana PDF1–3 e allegati1–12 completi; rapportoEMA1–8,25–32,36–41 e bibliografia33–35. Pagine9–24 non lette. Distinto il ritiro commerciale XyremUE del 21 settembre 2026.",
+      "reviewed": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "theoryId": "benzodiazepine"
     }
   ],
   "currentReview": {
-    "id": "cholinergic-evidence-2026-12-10",
+    "id": "oxybate-context-2026-12-10",
     "addedAt": "2026-12-10",
     "itemIds": [
-      "ema-2026-12-04-ipidacrine-review"
+      "ema-2026-12-04-oxybate-review"
     ],
-    "note": "Recupero di un candidato EMA già individuato: rapporto del4 dicembre su decisione del20 novembre, ora verificata sull’atto CE.28notizie precedenti conservate. Rassegna generale2–8dicembre ancora parziale."
+    "note": "Recupero selettivo del rapporto EMA con attoCE finale verificato.29notizie precedenti conservate; rassegna generale2–8dicembre ancora parziale."
   },
   "relations": [
     {

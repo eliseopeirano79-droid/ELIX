@@ -7,7 +7,7 @@ import {appendAllContentBatches} from '../elix-batch-registry.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const text=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(text(f));
 const ed=json('data/editorial.json'),pk=json('data/pk-reviewed.json'),cat=json('data/catalog.json');appendAllContentBatches(ed,pk);
-assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4232,177,106]);
+assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4232,178,106]);
 assert.deepEqual(b.drugs.map(d=>d.chembl),['CHEMBL1727','CHEMBL1095930','CHEMBL3989974']);
 for(const d of b.drugs){assert.ok(cat.molecules.some(m=>m.id===d.chembl));assert.equal(ed.drugs.filter(m=>m.chembl===d.chembl).length,1);for(const r of d.references)assert.ok(b.sources.some(s=>s.id===r.id));}
 assert.deepEqual(b.profiles.map(p=>p.applicableMoleculeIds),[['CHEMBL1095930'],['CHEMBL3989974']]);

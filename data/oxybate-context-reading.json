@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "batch": "oxybate-context-pathway",
+  "checkedAt": "2026-12-10",
+  "stage": "selected_text_and_figures_editorially_reconciled",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "generalWeeklyReviewCompleted": false,
+  "readingCounts": {
+    "newBookPages": 4,
+    "rereadBookPages": 1,
+    "newCoursePages": 0,
+    "newClinicalTrialFullTexts": 0
+  },
+  "books": [
+    {
+      "id": "R",
+      "title": "Rang & Dale · Farmacologia",
+      "edition": "8ª italiana2016",
+      "sha256": "18d77f5ddf4cb1f4eb37463fc21dcd48264c19c5df6616bb10032909f79afc04",
+      "fullTextReadPdfPages": [
+        720,
+        721,
+        722,
+        723
+      ],
+      "newFullTextReadPdfPages": [
+        721,
+        722,
+        723
+      ],
+      "reusedReadPdfPages": [
+        720
+      ],
+      "visuallyInspectedPdfPages": [
+        721
+      ],
+      "figureReview": "Figura38.9 e tabella38.3: architettura B1/B2 e differenza dai canali anionici. Figure non riprodotte.",
+      "printedPages": "Non ricavate dal contatore del PDF; riferimento capitolo38/figura38.9."
+    },
+    {
+      "id": "K",
+      "title": "Katzung · Farmacologia generale e clinica",
+      "edition": "IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullTextReadPdfPages": [
+        434
+      ],
+      "printedPages": [
+        414
+      ],
+      "visuallyInspectedPdfPages": [],
+      "scope": "Testo completo della pagina; GABA-B/GABA-A, calcio/potassio. Non letti qui intero capitolo o pagine adiacenti."
+    }
+  ],
+  "reusedManifests": [
+    "./data/gaba-hypnotics-reading.json",
+    "./data/neuro-reading.json"
+  ],
+  "courses": {
+    "newFullTextPages": 0,
+    "note": "Serpe FarmacoI2025–26 e altri intervalli già documentati riusati secondo i manifesti precedenti; nessuna nuova lettura di Collino/D’Avolio o sbobine dichiarata. Anno da nomefile distinto dalla verifica del docente. Riconciliazione completa aperta."
+  },
+  "sources": [
+    {
+      "id": "oxy-ec-decision",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261125171289/dec_171289_it.pdf",
+      "sha256": "1191fe08c7af0ed9ffb0897a8e7531ec5258d4144f3860cb93401af43d89f6cc",
+      "version": "C(2026)8747 del25novembre2026",
+      "fullTextReadPdfPages": [
+        1,
+        2,
+        3
+      ],
+      "visuallyInspectedPdfPages": [
+        2
+      ]
+    },
+    {
+      "id": "oxy-ec-annexes",
+      "url": "https://ec.europa.eu/health/documents/community-register/2026/20261125171289/anx_171289_it.pdf",
+      "sha256": "7b09690762a370de498702f2e426665718546d2be10bf7e3348fab277a9f9b34",
+      "version": "C(2026)8747 del25novembre2026",
+      "fullTextReadPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "visuallyInspectedPdfPages": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": "oxy-ema-report",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/sodium-oxybate-containing-syrup-oral-solution-alcohol-dependence",
+      "document": "EMADOC-1700519818-3530450",
+      "sha256": "e17efc0922f586c7c67b6f98648e77eb358d3af02df9a7c9bc8d2c94afa40eba",
+      "publicationDate": "2026-12-04",
+      "pages": 41,
+      "priorFullTextReadPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "newFullTextReadPdfPages": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "bibliographyReadPdfPages": [
+        33,
+        34,
+        35
+      ],
+      "notReadPdfPages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "visuallyInspectedPdfPages": []
+    },
+    {
+      "id": "oxy-xyrem-us",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=926eb076-a4a8-45e4-91ef-411f0aa4f3ca",
+      "sha256": "aa9f2b5f029ee7b0566381eb99769f90b1754cc8f518b2e4ee8aaf45c1b75446",
+      "scopeRead": "§§1,3,4,5.1–5.3,12.1;12.3assorbimento,cibo,distribuzione,metabolismo,escrezione e popolazioni speciali selezionate;10.3.5.4parziale. Non labelcompleto.",
+      "checkedAt": "2026-12-10",
+      "entireDocumentRead": false
+    },
+    {
+      "id": "oxy-nice",
+      "url": "https://www.nice.org.uk/guidance/cg100/chapter/recommendations",
+      "sha256": "5335740ab17696e9a795006aeb8a9fdee27d6e5ebab9c9bbee03b5e6c94bdea8",
+      "scopeRead": "1.1.1–1.1.5 complete; nessunalettura completa della guida.",
+      "checkedAt": "2026-12-10",
+      "entireDocumentRead": false
+    },
+    {
+      "id": "oxy-xyrem-eu",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem",
+      "sha256": "ad5932d832e28780cc87f58a7acd9d3813f97fb839bc6ab109bac834ade017fc",
+      "scopeRead": "Overview e stato; ritiro21settembre2026, aggiornamentopagina24novembre.",
+      "checkedAt": "2026-12-10",
+      "entireDocumentRead": false
+    }
+  ],
+  "deduplication": {
+    "catalogParent": "CHEMBL1342",
+    "sodiumSalt": "CHEMBL1200682",
+    "existingOtherSalts": [
+      "CHEMBL4594393",
+      "CHEMBL4594394",
+      "CHEMBL4594395"
+    ],
+    "newIdentities": 0,
+    "books": "Hash verificati sui due originali; ricerca dei registri reading prima della nuova contabilizzazione. R720 già letto, non ricontato; pagine uguali di corsi o altri libri non equiparate.",
+    "news": "29notizie pregresse conservate. Candidatooxibato delregistro privato già individuato, ora integrato come una notizia."
+  },
+  "conflicts": [
+    {
+      "source": "Rang&Dale2016 PDF722–723",
+      "issue": "Assegnazioni storiche GHB/GABA-A e GPR172A oltre a GABA-B.",
+      "resolution": "Non trasferite come nuovi bersagli clinici convalidati; labelUSA dichiara meccanismo della narcolessia incompletamente noto. Modello fisiologico GABA distinto dal farmaco."
+    },
+    {
+      "source": "Pagina EMA referral",
+      "issue": "Passaggio ancora al futuro sull’inoltro allaCommissione.",
+      "resolution": "Prevale attoCE finale25novembre2026 verificato."
+    },
+    {
+      "source": "Registro ELIX XyremUE",
+      "issue": "StatoAuthorised e aggiornamento12maggio2025 precedenti alritiro.",
+      "resolution": "Corretta solo voceXyremUE aWithdrawn; ritirocommerciale21settembre2026. Non esteso adAlcover oUSA."
+    },
+    {
+      "source": "AllegatoCE",
+      "issue": "Indicazioni diverseItalia/Austria e domandaLifspecta inFrancia.",
+      "resolution": "Mantenimento austriaco non attribuito all’Italia; domanda non dichiarata autorizzazione."
+    }
+  ],
+  "limitations": [
+    "RapportoEMA9–24 non letto; nessuna figura del rapporto controllata. Bibliografia letta come elenco, nessuno studio clinico completo dichiarato.",
+    "RCP italiano completo e profiloPK prodotto-specifico ancora da riconciliare;0 nuovi profiliPK.",
+    "NICECG100 letto in1.1.1–1.1.5; altre sezioni e sorveglianza non riesaminate. RaccomandazioniUK non regola italiana.",
+    "Nessuna disponibilità locale o rimborsabilità attestata.",
+    "SitoIUPHAR principale rimanda a login; PDFConciseGuide2023 restituisce403. Non dichiarati letti; fondamentirecettoriali verificati nei libri e annotazioniUniProt indicizzate."
+  ],
+  "publicArtifacts": "Solo sintesi e visualizzazione originale e metadati; PDF, estrazioni e rendering privati.",
+  "nextSourceInterval": "Per completamentoPK: RCPnazionaleAlcover aggiornato e confronto conlabel500mg/mL senza trasferimenti. RapportoEMA9–24 ancora aperto. Recupero generale2–8dicembre: attiPFNomega3 e riviste, senza ricontare notizie pubblicate."
+}

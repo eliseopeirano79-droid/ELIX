@@ -5,7 +5,7 @@ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.E
  const ctx=await b.newContext({reducedMotion:'reduce'}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));
  for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
   await p.setViewportSize({width,height:950});await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act=theme]').click();
-  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4232,177,106,79]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('.bl-release-archive').innerText(),/Segui RAS/);
+  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4232,178,106,79]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('.bl-release-archive').innerText(),/Segui RAS/);
   if([1440,390].includes(width))await p.locator('.bl-release').screenshot({path:out+`/home-${width}-${theme}.png`,style:'.topbar,.elix-skip{visibility:hidden!important}'});
   await p.locator('.bl-release-archive a[href="#/lab/ras-on"]').click();await p.waitForSelector('elix-ras');assert.equal(await p.locator('[data-ras-action=play]').isDisabled(),true);
   for(const mode of ['baseline','daraxonrasib']){await p.locator('[data-ras-mode]').selectOption(mode);for(let step=0;step<4;step++){

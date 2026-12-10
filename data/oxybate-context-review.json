@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "batch": "oxybate-context-pathway",
+  "candidateVersion": "0.184.0",
+  "baseCommit": "f3621d7ff36ce9b94ba052a637b0fcbc8f932ee4",
+  "updatedAt": "2026-12-10T07:26:32.848470+00:00",
+  "status": "local_validation_passed",
+  "published": false,
+  "deliveryVerified": false,
+  "batchComplete": false,
+  "independentClinicalReview": false,
+  "generalWeeklyReviewCompleted": false,
+  "lastVerifiedRelease": "0.183.0",
+  "branch": "codex/oxybate-context-pathway",
+  "baselineCatalogSha256": "3e08d62de8b79d31edf660647aaf19fcb5ad4f1401dc38eca8263f4e0f47fe5a",
+  "baselineCatalogFileSha256": "2e8fd234f345ec37fba8ce5e2bde1e1cbf34d157ec8ed45744750f3be0d284ce",
+  "baselineNews": [
+    {
+      "id": "ema-2026-11-baxdrostat",
+      "sha256": "d9d83243080a75fe945ff671a172d964444ed3f11f05b29b0237bcc657540fec"
+    },
+    {
+      "id": "ema-2026-11-obinutuzumab-lupus",
+      "sha256": "044475fe9418f5e174a2281d8faa2d90ce4833b666c88875f5558d9fe6e20134"
+    },
+    {
+      "id": "ema-2026-11-tirzepatide-contraception",
+      "sha256": "baa1c7cc7446e9e4a746ac3d477e8300167910d1fa0ca51bfbf188bf30bdc948"
+    },
+    {
+      "id": "jama-2026-21322",
+      "sha256": "646629a3c5edfa5cd4841b732f9b255d15e6b3b9c61df495b96ef8fd6ce3dc52"
+    },
+    {
+      "id": "jama-2026-18471",
+      "sha256": "927a328532ce852d30a62211706fa8fd9325d0f3439de8f870b5f47002231b57"
+    },
+    {
+      "id": "ema-chmp-2026-10-orforglipron",
+      "sha256": "a2668aabe0327e5873c50806d62e5465682c787c739d5762f5b6a889feb9aaec"
+    },
+    {
+      "id": "ema-chmp-2026-10-daraxonrasib",
+      "sha256": "b6b9202e4b74d7d3e90326f3a0c5324d7c6b06a808a5aa3d76fdc2a199a8020e"
+    },
+    {
+      "id": "fda-2026-10-26-talazoparib-mapmns",
+      "sha256": "e91f455d8e67201ec1e4d22eb97bd7da404a79354332696e2a168ae18c74ef25"
+    },
+    {
+      "id": "fda-2026-10-22-pembrolizumab-tmb13",
+      "sha256": "0cd5772d4c3aa63b68667c83050cc08c0acd70c481ddbd6ecc066b0d638fcaa8"
+    },
+    {
+      "id": "jama-2026-18380",
+      "sha256": "143addb5b5fc87f0ff5a207b2d70c2eeb29c36a2d54c6db0c0c93b6676341f66"
+    },
+    {
+      "id": "ema-ama-2026-10-23-ebola-bdbv",
+      "sha256": "ff4616644d642853b69ddbba8ae0c3288c190fc0e33ffe92c1ebe73e17743d80"
+    },
+    {
+      "id": "lancet-2026-01480-7",
+      "sha256": "a505eda30fcae2696b3cc685064edc4e895ebb458837e8486c6d3ae1afaa4db3"
+    },
+    {
+      "id": "aifa-2026-11-26-daraxonrasib-accesso",
+      "sha256": "3c3db23a903383650757254a26d29a4bd4cc8b07a49cff85ca0870c543fb7ea2"
+    },
+    {
+      "id": "fda-2026-11-24-bezuclastinib-gist",
+      "sha256": "7413f5f753c9ccdd9e6bd50315ec9e74c15ccfc72d06617d266ee8b3d5baead8"
+    },
+    {
+      "id": "fda-2026-11-24-bacfenssi-colorectal",
+      "sha256": "5d212873dc3027f248a4ef07bd2c5870e8b52778d511d7885fcd81a1a9fceeb2"
+    },
+    {
+      "id": "ema-2026-11-fondaparinux-evumed",
+      "sha256": "39624dcfa79b994dd82b1a69abb1dd4c55b117dd0a678c4fab3994ae11a91666"
+    },
+    {
+      "id": "fda-2026-12-03-tirabrutinib-pcnsl",
+      "sha256": "90da40976febf3a71726900f9511db95b94a2715ebe31340cffe297b5c57c25f"
+    },
+    {
+      "id": "fda-2026-11-23-giredestrant-adjuvant",
+      "sha256": "670bcb325f49b67c5cc843f267f6b835ef00af881f8b0b09529dbd9ea8c8e78c"
+    },
+    {
+      "id": "fda-2026-11-16-giredestrant-everolimus",
+      "sha256": "4492ab1734b895f3c33df1b7107bf341984abe7731bc9b67e6d84e4617a75cf3"
+    },
+    {
+      "id": "fda-2026-11-17-neladalkib-alk",
+      "sha256": "8627c061db34a8c3c74e24d0f6ef81b651ae22023822f1b3b898b87abd9eaaba"
+    },
+    {
+      "id": "fda-2026-11-13-durvalumab-enfortumab-mibc",
+      "sha256": "9bec73aacfe7648eda6baac4d0a0156df35588ffd991552b846652e0887d1e82"
+    },
+    {
+      "id": "fda-2026-11-10-pimicotinib-tgct",
+      "sha256": "84e978fd3ed4e289ffaf4daf02a05d51e3f0c5e1aa4727f2fa7fdda1479f5fd6"
+    },
+    {
+      "id": "fda-2026-11-05-amivantamab-hnscc",
+      "sha256": "2c8e02507072015b737fdd9e0fc5969beaf4630233686d2067dd3427b7b16929"
+    },
+    {
+      "id": "jamaoncol-2026-4258",
+      "sha256": "68761f4254b3738f738233c8a1c46c3c307412bb1db2a463cbfb4d9519d4942d"
+    },
+    {
+      "id": "aifa-2026-12-04-daraxonrasib-648",
+      "sha256": "2537c01ea1e2fb4ce6e87037161e17ba76c30cc9372b37e388d0096150bfaf07"
+    },
+    {
+      "id": "ema-2026-12-07-xenpozyme-shortage",
+      "sha256": "b0d086bd2ccea436e408f1983bace2658e3161360bca87a61fc16f7546fdceb4"
+    },
+    {
+      "id": "fda-2026-12-04-arayhu-atomoxetine",
+      "sha256": "f11b67f7ade16d37d4b6568ca0e2718be74d447e6df996478b8307d0c0a4d097"
+    },
+    {
+      "id": "aifa-2026-12-03-novomix50-cessation",
+      "sha256": "bb1873f270d28001dbea25f3c968db8ae417f810fffdbcbe4b7253219eae7dbb"
+    },
+    {
+      "id": "ema-2026-12-04-ipidacrine-review",
+      "sha256": "32f2b02087dad45962046da7ea715e010ad5574251ea828974919713f9caae49"
+    }
+  ],
+  "baselineChapterSections": 9,
+  "baselineChapterSectionsSha256": "afde976974d86d579ae803800d581b42b74bb0be106ab774f7d4aa9f68358b6f",
+  "baselineRegistrySha256": "e7dc8bf744753087a0dd651a6dcb6bb6a62902241657d931746e9703444d4961",
+  "baselineRegistryEntry": {
+    "name": "Xyrem",
+    "ingredient": "sodium oxybate",
+    "status": "Authorised",
+    "opinion": "",
+    "id": "EMEA/H/C/000593",
+    "updated": "12/05/2025",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xyrem",
+    "indication": "Treatment of narcolepsy with cataplexy in adult patients."
+  },
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 0,
+    "newPKProfiles": 0,
+    "newPKFields": 0,
+    "newTargets": 1,
+    "newLabs": 1,
+    "expandedChapters": 1,
+    "newSections": 6,
+    "newNews": 1,
+    "correctedRegistryEntries": 1
+  },
+  "counts": {
+    "identities": 4232,
+    "summaries": 178,
+    "pkContexts": 106,
+    "pkFields": 636,
+    "targets": 61,
+    "chapters": 69,
+    "extendedChapters": 50,
+    "briefChapters": 19,
+    "cinemaScenarios": 19,
+    "news": 30
+  },
+  "newNews": [
+    "ema-2026-12-04-oxybate-review"
+  ],
+  "deduplication": {
+    "parent": "CHEMBL1342",
+    "sodiumSalt": "CHEMBL1200682",
+    "existingOtherSalts": [
+      "CHEMBL4594393",
+      "CHEMBL4594394",
+      "CHEMBL4594395"
+    ],
+    "newIdentities": 0
+  },
+  "remaining": [
+    "CI candidato e main; deploy, contenuti pubblici e aggiornamento183→184"
+  ],
+  "readingManifest": "./data/oxybate-context-reading.json",
+  "reviewManifest": "./data/oxybate-context-review.json",
+  "nextAction": "Verificare il candidato in CI, quindi merge e deploy; ricevuta183 invariata fino ai controlli pubblici.",
+  "baselineRegistryFileSha256": "a8170f2f18aa196ba5d0bafa217ea26c28368cf8ee3ebadfda583c38e01db5fd",
+  "baselineTargetsSha256": "fd2c9ee27ca6cb5891b220b021e647f69f6c59b9d3628a228b1bcc38d59aa287",
+  "localVerification": {
+    "dataValidators": 101,
+    "newBrowser": {
+      "viewportThemeCombinations": 8,
+      "states": 40,
+      "offlineRoutes": 8,
+      "passed": true,
+      "actualSVGMovement": true
+    },
+    "regressionsPassed": [
+      "gaba-hypnotics",
+      "cholinergic-evidence",
+      "news-evidence",
+      "branding"
+    ],
+    "upgrade": {
+      "from": "0.183.0",
+      "to": "0.184.0",
+      "entries": [
+        "ELIX",
+        "PHARMA",
+        "eli"
+      ],
+      "passed": true
+    },
+    "visualReview": true
+  }
+}
