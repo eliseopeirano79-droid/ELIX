@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-12-09",
+  "lastReviewed": "2026-12-10",
   "windowStart": "2026-12-02",
   "windowEnd": "2026-12-08",
   "schedule": {
@@ -8,7 +8,7 @@
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni. Controllo selettivo del 9 dicembre: comunicato AIFA del 3 dicembre e determina con allegato pubblicata in Gazzetta Ufficiale il 4 dicembre letti integralmente; pagina EMA del 7 dicembre sulla carenza prevista di Xenpozyme letta nel testo principale. La finestra 2–8 dicembre resta parzialmente esaminata; ultima rassegna generale completata il 1 dicembre. Disponibilità locale non verificata.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni. Controllo selettivo del 9 dicembre: comunicato AIFA del 3 dicembre e determina con allegato pubblicata in Gazzetta Ufficiale il 4 dicembre letti integralmente; pagina EMA del 7 dicembre sulla carenza prevista di Xenpozyme letta nel testo principale. La finestra 2–8 dicembre resta parzialmente esaminata; ultima rassegna generale completata il 1 dicembre. Disponibilità locale non verificata. Controllo selettivo del10dicembre: lettera FDA ARAYHU completa e intervalli della prescrizione; comunicazione AIFA NovoMix50 e nota allegata complete. Risolta la discordanza con NDA220320/Atoncy. Ultima rassegna generale invariata:1dicembre; nessuna notizia dedotta dai soli indici.",
   "screened": [
     {
       "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
@@ -104,6 +104,21 @@
       "name": "EMA · Xenpozyme: carenza prevista",
       "url": "https://www.ema.europa.eu/en/medicines/human/shortages/xenpozyme",
       "outcome": "9 dicembre: testo principale completo della pagina; comunicazione agli operatori allegata non letta integralmente, disponibilità italiana locale non verificata."
+    },
+    {
+      "name": "FDA · ARAYHU, NDA221259",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221259Orig1s000ltr.pdf",
+      "outcome": "10 dicembre: lettera completa e prescrizione in17delle37pagine; dettagli e figure nel registro atomoxetine-net."
+    },
+    {
+      "name": "AIFA · NovoMix50",
+      "url": "https://www.aifa.gov.it/-/cessata-commercializzazione-di-novomix-50",
+      "outcome": "10 dicembre: comunicazione e nota concordata complete; presentazione e decorrenza circoscritte."
+    },
+    {
+      "name": "AIFA · esitoCSE3dicembre",
+      "url": "https://www.aifa.gov.it/documents/20142/4326201/Esiti_APA_CSE_straordinaria_03.12.2026.pdf",
+      "outcome": "10 dicembre: pagina unica letta e visualizzata. Parere su daraxonrasib già seguito dalla determina inclusa nella181; nessuna nuova notizia conteggiata."
     }
   ],
   "items": [
@@ -597,16 +612,56 @@
       "reviewed": "2026-12-09",
       "addedAt": "2026-12-09",
       "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "fda-2026-12-04-arayhu-atomoxetine",
+      "date": "2026-12-04",
+      "dateBasis": "Data della lettera FDA, firmata il 4 dicembre; non data dell’annuncio commerciale.",
+      "kind": "Autorizzazione USA · formulazione",
+      "publisher": "FDA",
+      "title": "Atomoxetina: FDA approva ARAYHU in soluzione orale",
+      "molecules": [
+        "ATOMOXETINE"
+      ],
+      "summary": "ARAYHU è una soluzione orale di atomoxetina autorizzata per ADHD negli adulti e nei bambini da 6 anni. La novità riguarda la formulazione di una sostanza già nota, non un nuovo principio attivo.",
+      "result": "La lettera identifica NDA221259 e approva il prodotto dal 4 dicembre 2026. La prescrizione descrive concentrazioni da 4 e 8 mg/mL e un impiego all’interno di un programma complessivo. NET è il bersaglio farmacologico; CYP2D6 contribuisce al metabolismo.",
+      "limitations": "La scheda Drugs@FDA consultata elenca soltanto 4 mg/mL, mentre la prescrizione allegata descrive entrambe le concentrazioni. Non è dimostrata superiorità clinica della soluzione; commercializzazione e disponibilità italiana non verificate. Restano le avvertenze proprie dell’atomoxetina.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221259Orig1s000ltr.pdf",
+      "access": "Lettera PDF1–5 completa; prescrizione PDF2–11,18–19,24–28 e controlli visivi delimitati nel registro. Non letto tutto il dossier.",
+      "reviewed": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "theoryId": "formulazioni-sali-bioequivalenza",
+      "eventDate": "2026-12-04"
+    },
+    {
+      "id": "aifa-2026-12-03-novomix50-cessation",
+      "date": "2026-12-03",
+      "dateBasis": "Data della comunicazione AIFA; cessazione prevista dal 31 dicembre 2026.",
+      "kind": "Cessazione prevista · presentazione",
+      "publisher": "AIFA",
+      "title": "NovoMix 50: cessazione della specifica presentazione dal 31 dicembre",
+      "molecules": [
+        "INSULIN ASPART"
+      ],
+      "summary": "La comunicazione riguarda NovoMix 50, miscela 50/50 di insulina aspart e aspart protamina, 100 unità/mL, 5 penne preriempite (AIC 035563131). La cessazione è prevista dal 31 dicembre 2026 e non deriva da problemi di sicurezza o qualità.",
+      "result": "La nota concordata descrive una transizione guidata dai sanitari, con monitoraggio glicemico e attenzione al dispositivo. La composizione della miscela e la concentrazione sono informazioni diverse: la notizia non riguarda ogni prodotto di insulina aspart.",
+      "limitations": "Non è un richiamo generale dell’insulina né un’istruzione di sostituzione automatica con NovoMix 30 o altri prodotti. Scorte locali non verificate; nessuna conversione di dose viene proposta.",
+      "url": "https://www.aifa.gov.it/-/cessata-commercializzazione-di-novomix-50",
+      "access": "Testo principale completo e comunicazione concordata PDF1–3 letti; pagina1 controllata visivamente.",
+      "reviewed": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "theoryId": "formulazioni-sali-bioequivalenza",
+      "eventDate": "2026-12-31"
     }
   ],
   "currentReview": {
-    "id": "ras-access-2026-12-09",
-    "addedAt": "2026-12-09",
+    "id": "atomoxetine-net-2026-12-10",
+    "addedAt": "2026-12-10",
     "itemIds": [
-      "aifa-2026-12-04-daraxonrasib-648",
-      "ema-2026-12-07-xenpozyme-shortage"
+      "fda-2026-12-04-arayhu-atomoxetine",
+      "aifa-2026-12-03-novomix50-cessation"
     ],
-    "note": "Due aggiornamenti selezionati della finestra 2–8 dicembre: atto AIFA e carenza prevista EMA. Rassegna generale ancora parziale; 24 notizie precedenti conservate."
+    "note": "Due notizie selezionate: formulazione USA e cessazione italiana circoscritta. Rassegna generale2–8dicembre ancora parziale;26notizie precedenti conservate."
   },
   "relations": [
     {

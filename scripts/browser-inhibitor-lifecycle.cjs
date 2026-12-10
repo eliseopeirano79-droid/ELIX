@@ -52,7 +52,7 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
     await ap.waitForSelector('[data-reviewed-pk="'+profile+'"]');assert.equal(await ap.locator('[data-pk-metric]').count(),6);
     if(prior){const options=await ap.locator('#ev-pk-formulation option').evaluateAll(os=>os.map(o=>o.value));assert.equal(options.length,2);await ap.locator('#ev-pk-formulation').selectOption(options.find(o=>o!==profile));await ap.waitForSelector('[data-reviewed-pk]:not([data-reviewed-pk="'+profile+'"])');}
   }
-  for(const [id,sec,n,c]of [['antibiotici-beta-lattamici','inibitori-covalente-reversibile',47,50],['formulazioni-sali-bioequivalenza','associazione-due-quantita',25,11]]){
+  for(const [id,sec,n,c]of [['antibiotici-beta-lattamici','inibitori-covalente-reversibile',47,50],['formulazioni-sali-bioequivalenza','associazione-due-quantita',27,11]]){
     await ap.goto(base+'#/textbook/'+id);await ap.waitForSelector('[data-section="'+sec+'"]');assert.equal(await ap.locator('.ex-reading > section[data-section]').count(),n);assert.equal(await ap.locator('.ex-selfcheck details').count(),c);await ap.locator('[data-section="'+sec+'"] a[href="#/lab/inhibitor-lifecycle"]').click();await ap.waitForSelector('elix-inhibitor-lifecycle');
   }
   await ap.goto(base+'#/home');await ap.locator('.bl-release-archive > summary').click();await ap.locator('.bl-previous a[href="#/lab/joint-exposure"]').click();await ap.waitForSelector('elix-joint-exposure');await app.close();

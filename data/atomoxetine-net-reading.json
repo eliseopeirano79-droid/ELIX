@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "batch": "atomoxetine-net-pathway",
+  "updatedAt": "2026-12-10T01:50:47.368710+00:00",
+  "status": "selected_sources_reconciled_implementation_in_progress",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "sources": [
+    {
+      "file": "arayhu-label.pdf",
+      "sha256": "2cfc421f523337cf90787b22ab64e48295ac520634106afbcbdfff888b7a24a9",
+      "automaticExtraction": "Entire document extracted for navigation only",
+      "fullTextReadPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        18,
+        19,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "visuallyCheckedPdfPages": [
+        3,
+        10,
+        19,
+        25,
+        26,
+        27
+      ],
+      "fullDocumentRead": false,
+      "pageCount": 37,
+      "partialPages": [
+        1
+      ],
+      "figuresChecked": [
+        {
+          "pdfPage": 10,
+          "figure": 1,
+          "panels": 2,
+          "finding": "Open-label studies of another atomoxetine product; weight N203 and height N155, normative comparator. No causal or new-solution trial claim."
+        }
+      ],
+      "tablesChecked": [
+        {
+          "table": 8,
+          "pdfPages": [
+            19
+          ]
+        },
+        {
+          "table": 9,
+          "pdfPages": [
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "file": "arayhu-letter.pdf",
+      "sha256": "9880f37f7ceb3c626ec2fb44e3253347aa9ee4b0374422cffccae475b473457f",
+      "automaticExtraction": "Entire document extracted for navigation only",
+      "fullTextReadPdfPages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "visuallyCheckedPdfPages": [
+        1,
+        5
+      ],
+      "fullDocumentRead": true,
+      "pageCount": 5
+    },
+    {
+      "file": "cpic-atomoxetine-2019.pdf",
+      "sha256": "553f6b854515e6df872406e5dabf6d58f44d44992fb14534a5a1dd341ddeedd7",
+      "automaticExtraction": "Entire document extracted for navigation only",
+      "fullTextReadPdfPages": [
+        1,
+        3,
+        7
+      ],
+      "visuallyCheckedPdfPages": [],
+      "fullDocumentRead": false,
+      "pageCount": 9,
+      "partialPages": [
+        2
+      ],
+      "limit": "2019 article selected pages, not current online dosing table; online guideline redirected to JS-only ClinPGx. No activity-score algorithm adopted."
+    },
+    {
+      "file": "novomix-cessation.pdf",
+      "sha256": "028b176d12b20dbf1622c8cc2d5d05adfe717eb0c0b6541407d8580bf94f3ec8",
+      "automaticExtraction": "Entire document extracted for navigation only",
+      "fullTextReadPdfPages": [
+        1,
+        2,
+        3
+      ],
+      "visuallyCheckedPdfPages": [
+        1
+      ],
+      "fullDocumentRead": true,
+      "pageCount": 3
+    }
+  ],
+  "webRead": [
+    {
+      "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations",
+      "fullSectionsRead": "1.7.7–1.7.23",
+      "wholePageRead": false,
+      "sha256": "0aaba8a99c0e640e2164a92cdd93deed4ab8599f274de427b283c940d2884f56",
+      "limit": "UK recommendations, not Italian prescribing rule; research evidence and surveillance not reviewed."
+    },
+    {
+      "url": "https://www.aifa.gov.it/-/cessata-commercializzazione-di-novomix-50",
+      "mainTextRead": true
+    },
+    {
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221259",
+      "mainTextRead": true
+    }
+  ],
+  "readingCounts": {
+    "newBookPages": 0,
+    "newCoursePages": 0,
+    "labelSelectedFullTextPages": 17,
+    "labelTotalPages": 37,
+    "labelVisualPages": 6,
+    "letterFullTextPages": 5,
+    "letterVisualPages": 2,
+    "cpicSelectedFullTextPages": 3,
+    "cpicPartialPages": 1,
+    "novomixFullTextPages": 3,
+    "novomixVisualPages": 1
+  },
+  "priorReadingReused": [
+    "data/farmacogenomica-reading.json",
+    "data/antidepressivi-reading.json",
+    "data/formulazioni-sali-bioequivalenza-reading.json"
+  ],
+  "priorReadingRule": "Readings remain attributed to the editions, years and intervals in the original manifests. Reuse does not claim new pages read or a new complete course review.",
+  "sourceConflicts": [
+    "La tabella 9 FDA riunisce ultrarapidi, normali e intermedi nel gruppo non-PM. I parametri derivano da studi con capsule, non da nuove misure della soluzione per ogni parametro.",
+    "La 4-idrossiatomoxetina è attiva ma circola a livelli molto inferiori ed è rapidamente glucuronidata. Distinguere oltre 80% della dose come metabolita urinario da meno del 3% immodificato.",
+    "Drugs@FDA elenca 4 mg/mL; la prescrizione allegata descrive 4 e 8 mg/mL. Commercializzazione e disponibilità italiana della soluzione non verificate.",
+    "NICE usa un contesto regolatorio diverso e contempla anche bambini di 5 anni fuori indicazione. FDA ARAYHU riguarda adulti e bambini da 6 anni: non unire le popolazioni."
+  ],
+  "limits": [
+    "Riconciliazione selettiva delle fonti; nessuna revisione clinica indipendente.",
+    "Rassegna generale AIFA/EMA/FDA/riviste non conclusa. Un aggiornamento EPAR non equivale automaticamente a una nuova autorizzazione.",
+    "Articolo CPIC letto solo nelle pagine registrate; tabelle aggiornate online non riesaminate. Nessun algoritmo di dose o punteggio allelico adottato.",
+    "Nessun PDF, trascrizione o figura della fonte incluso nell’app."
+  ]
+}
