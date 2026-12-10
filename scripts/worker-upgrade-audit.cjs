@@ -25,6 +25,15 @@ function fixtureWorker(source,cacheName){
 function previousInstaller(source){
  // This is the only deliberate behavioral mutation, confined to the negative
  // control. The positive scenario retains the actual install/activate/fetch code.
+ // The bounded downloader still needs to bypass a warm HTTP cache. Mutate
+ // only that request option; keep retries, concurrency and activation intact.
+ const boundedReload=/new Request\(file,\{cache:'reload',signal:controller\.signal\}\)/g;
+ const boundedMatches=[...source.matchAll(boundedReload)];
+ if(boundedMatches.length){
+  assert.equal(boundedMatches.length,1,'Negative control must change exactly one request option');
+  return source.replace(boundedReload,"new Request(file,{cache:'default',signal:controller.signal})");
+ }
+ if(source.includes("new Request(file,{cache:'default',signal:controller.signal})"))return source;
  const reloadInstaller=/cache\.addAll\(\s*FILES\.map\(\s*file\s*=>\s*new Request\(\s*file\s*,\s*\{\s*cache\s*:\s*(['"])reload\1\s*\}\s*\)\s*\)\s*\)/g;
  const matches=[...source.matchAll(reloadInstaller)];
  if(matches.length){
