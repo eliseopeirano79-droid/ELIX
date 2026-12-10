@@ -8,7 +8,7 @@ const l=JSON.parse(read('data/menopausa-terapia-ormonale-reading.json')),r=JSON.
 assert.deepEqual(ELIX_CHAPTERS.find(x=>x.id===c.id),c);
 assert.equal(new Set(ELIX_CHAPTERS.map(x=>x.id)).size,69);
 assert.equal(ELIX_CHAPTERS.length,69);
-assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,49);
+assert.equal(ELIX_CHAPTERS.filter(x=>x.format==='extended').length,50);
 assert.equal(c.wordCount,c.sections.map(s=>s.text).join(' ').split(/\s+/).length);
 assert.ok(c.wordCount>=2000);
 assert.equal(new Set(c.sections.map(s=>s.id)).size,c.sections.length);

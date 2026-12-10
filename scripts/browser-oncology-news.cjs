@@ -6,7 +6,7 @@ const review=require('../data/oncology-news-review.json');
  const ctx=await b.newContext({reducedMotion:'reduce'}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));
  for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
   await p.setViewportSize({width,height:950});await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act=theme]').click();
-  assert.match(await p.locator('.bl-release > h2').innerText(),/Stesso bersaglio/);assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4231,176,106,79]);
+  assert.match(await p.locator('.bl-release > h2').innerText(),/Stesso bersaglio/);assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4232,177,106,79]);
   if([1440,390].includes(width))await p.locator('.bl-release').screenshot({path:out+`/home-${width}-${theme}.png`,style:'.topbar,.elix-skip{visibility:hidden!important}'});
   await p.locator('.bl-release-archive').evaluate(e=>e.open=true);await p.locator('.bl-previous > .bl-release-links a[href="#/molecule/CHEMBL4650316"]').click();await p.waitForSelector('[data-curated-context]');assert.equal(await p.locator('[data-curated-context] a[href^="#/news/"]').count(),2);
   await p.locator('[data-curated-context] a[href$="adjuvant"]').focus();await p.keyboard.press('Enter');await p.waitForSelector('[data-news-id="fda-2026-11-23-giredestrant-adjuvant"]');

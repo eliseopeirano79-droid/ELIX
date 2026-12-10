@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "batch": "cholinergic-evidence-pathway",
+  "candidateVersion": "0.183.0",
+  "baseCommit": "ee5704c4b607d605da8abcab3b011a1b459456b1",
+  "updatedAt": "2026-12-10T03:56:33.102201+00:00",
+  "status": "local_validation_passed_candidate_pending_ci",
+  "published": false,
+  "deliveryVerified": false,
+  "batchComplete": false,
+  "independentClinicalReview": false,
+  "generalWeeklyReviewCompleted": false,
+  "baselineCatalogSha256": "8f8cd06d27c028e3ebcde8415bf93cb9c3e13edd1e7248391ec54a0917721596",
+  "baselineNews": [
+    {
+      "id": "ema-2026-11-baxdrostat",
+      "sha256": "d9d83243080a75fe945ff671a172d964444ed3f11f05b29b0237bcc657540fec"
+    },
+    {
+      "id": "ema-2026-11-obinutuzumab-lupus",
+      "sha256": "044475fe9418f5e174a2281d8faa2d90ce4833b666c88875f5558d9fe6e20134"
+    },
+    {
+      "id": "ema-2026-11-tirzepatide-contraception",
+      "sha256": "baa1c7cc7446e9e4a746ac3d477e8300167910d1fa0ca51bfbf188bf30bdc948"
+    },
+    {
+      "id": "jama-2026-21322",
+      "sha256": "646629a3c5edfa5cd4841b732f9b255d15e6b3b9c61df495b96ef8fd6ce3dc52"
+    },
+    {
+      "id": "jama-2026-18471",
+      "sha256": "927a328532ce852d30a62211706fa8fd9325d0f3439de8f870b5f47002231b57"
+    },
+    {
+      "id": "ema-chmp-2026-10-orforglipron",
+      "sha256": "a2668aabe0327e5873c50806d62e5465682c787c739d5762f5b6a889feb9aaec"
+    },
+    {
+      "id": "ema-chmp-2026-10-daraxonrasib",
+      "sha256": "b6b9202e4b74d7d3e90326f3a0c5324d7c6b06a808a5aa3d76fdc2a199a8020e"
+    },
+    {
+      "id": "fda-2026-10-26-talazoparib-mapmns",
+      "sha256": "e91f455d8e67201ec1e4d22eb97bd7da404a79354332696e2a168ae18c74ef25"
+    },
+    {
+      "id": "fda-2026-10-22-pembrolizumab-tmb13",
+      "sha256": "0cd5772d4c3aa63b68667c83050cc08c0acd70c481ddbd6ecc066b0d638fcaa8"
+    },
+    {
+      "id": "jama-2026-18380",
+      "sha256": "143addb5b5fc87f0ff5a207b2d70c2eeb29c36a2d54c6db0c0c93b6676341f66"
+    },
+    {
+      "id": "ema-ama-2026-10-23-ebola-bdbv",
+      "sha256": "ff4616644d642853b69ddbba8ae0c3288c190fc0e33ffe92c1ebe73e17743d80"
+    },
+    {
+      "id": "lancet-2026-01480-7",
+      "sha256": "a505eda30fcae2696b3cc685064edc4e895ebb458837e8486c6d3ae1afaa4db3"
+    },
+    {
+      "id": "aifa-2026-11-26-daraxonrasib-accesso",
+      "sha256": "3c3db23a903383650757254a26d29a4bd4cc8b07a49cff85ca0870c543fb7ea2"
+    },
+    {
+      "id": "fda-2026-11-24-bezuclastinib-gist",
+      "sha256": "7413f5f753c9ccdd9e6bd50315ec9e74c15ccfc72d06617d266ee8b3d5baead8"
+    },
+    {
+      "id": "fda-2026-11-24-bacfenssi-colorectal",
+      "sha256": "5d212873dc3027f248a4ef07bd2c5870e8b52778d511d7885fcd81a1a9fceeb2"
+    },
+    {
+      "id": "ema-2026-11-fondaparinux-evumed",
+      "sha256": "39624dcfa79b994dd82b1a69abb1dd4c55b117dd0a678c4fab3994ae11a91666"
+    },
+    {
+      "id": "fda-2026-12-03-tirabrutinib-pcnsl",
+      "sha256": "90da40976febf3a71726900f9511db95b94a2715ebe31340cffe297b5c57c25f"
+    },
+    {
+      "id": "fda-2026-11-23-giredestrant-adjuvant",
+      "sha256": "670bcb325f49b67c5cc843f267f6b835ef00af881f8b0b09529dbd9ea8c8e78c"
+    },
+    {
+      "id": "fda-2026-11-16-giredestrant-everolimus",
+      "sha256": "4492ab1734b895f3c33df1b7107bf341984abe7731bc9b67e6d84e4617a75cf3"
+    },
+    {
+      "id": "fda-2026-11-17-neladalkib-alk",
+      "sha256": "8627c061db34a8c3c74e24d0f6ef81b651ae22023822f1b3b898b87abd9eaaba"
+    },
+    {
+      "id": "fda-2026-11-13-durvalumab-enfortumab-mibc",
+      "sha256": "9bec73aacfe7648eda6baac4d0a0156df35588ffd991552b846652e0887d1e82"
+    },
+    {
+      "id": "fda-2026-11-10-pimicotinib-tgct",
+      "sha256": "84e978fd3ed4e289ffaf4daf02a05d51e3f0c5e1aa4727f2fa7fdda1479f5fd6"
+    },
+    {
+      "id": "fda-2026-11-05-amivantamab-hnscc",
+      "sha256": "2c8e02507072015b737fdd9e0fc5969beaf4630233686d2067dd3427b7b16929"
+    },
+    {
+      "id": "jamaoncol-2026-4258",
+      "sha256": "68761f4254b3738f738233c8a1c46c3c307412bb1db2a463cbfb4d9519d4942d"
+    },
+    {
+      "id": "aifa-2026-12-04-daraxonrasib-648",
+      "sha256": "2537c01ea1e2fb4ce6e87037161e17ba76c30cc9372b37e388d0096150bfaf07"
+    },
+    {
+      "id": "ema-2026-12-07-xenpozyme-shortage",
+      "sha256": "b0d086bd2ccea436e408f1983bace2658e3161360bca87a61fc16f7546fdceb4"
+    },
+    {
+      "id": "fda-2026-12-04-arayhu-atomoxetine",
+      "sha256": "f11b67f7ade16d37d4b6568ca0e2718be74d447e6df996478b8307d0c0a4d097"
+    },
+    {
+      "id": "aifa-2026-12-03-novomix50-cessation",
+      "sha256": "bb1873f270d28001dbea25f3c968db8ae417f810fffdbcbe4b7253219eae7dbb"
+    }
+  ],
+  "deduplication": {
+    "id": "CHEMBL130880",
+    "inchiKey": "YLUSMKAJIQOXPV-UHFFFAOYSA-N",
+    "matches": [],
+    "catalogBefore": 4231
+  },
+  "changes": {
+    "newIdentities": 1,
+    "newDrugSummaries": 1,
+    "expandedDrugSummaries": 0,
+    "newPKProfiles": 0,
+    "newPKFields": 0,
+    "newTargets": 0,
+    "newLabs": 1,
+    "expandedChapters": 1,
+    "newSections": 7,
+    "newNews": 1
+  },
+  "counts": {
+    "identities": 4232,
+    "summaries": 177,
+    "pkContexts": 106,
+    "pkFields": 636,
+    "targets": 60,
+    "chapters": 69,
+    "extendedChapters": 50,
+    "briefChapters": 19,
+    "cinemaScenarios": 19,
+    "news": 29
+  },
+  "newNews": [
+    "ema-2026-12-04-ipidacrine-review"
+  ],
+  "lastVerifiedRelease": "0.182.0",
+  "branch": "codex/cholinergic-evidence-pathway",
+  "remaining": [
+    "Candidate CI",
+    "Main CI after merge",
+    "Completed deploy, public content and actual182→183 upgrade checks before receipt"
+  ],
+  "baselineCatalogFileSha256": "38a37e8d5eda7e72552bda14089f089ee2ae4a79b0a4d6cd9deab53f98387739",
+  "baselineChapterSections": 13,
+  "baselineChapterSectionsSha256": "df6beef9e6fffeeb78fd64c86e98d68a274d563ef50bc08f6165980054c78c75",
+  "localChecks": {
+    "data": {
+      "command": "npm test",
+      "scripts": 100,
+      "exitCode": 0,
+      "log": "../../outputs/ELIX-ipidacrine-2026-12-10/npm-complete.log"
+    },
+    "newBrowser": {
+      "passed": true,
+      "report": "../../outputs/ELIX-ipidacrine-2026-12-10/browser-local/report.json",
+      "viewports": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "themes": [
+        "dark",
+        "light"
+      ],
+      "states": 20,
+      "offlineRoutes": 9,
+      "keyboardAndFocusContrast": true,
+      "reducedMotion": true,
+      "timerCleanup": true
+    },
+    "regressions": [
+      {
+        "script": "browser-atomoxetine",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-ras-access",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-news-evidence",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-elix-branding",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-nmj",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-ache",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-lems",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-catalog-material",
+        "exitCode": 0
+      }
+    ],
+    "visual": {
+      "inspected": [
+        "home-390-light.png",
+        "lab-390-light.png",
+        "lab-1440-dark.png",
+        "drug-mobile.png"
+      ],
+      "finalLabImagesInspected": true,
+      "finding": "ACh marker no longer overlaps receptor border; mobile and desktop readable."
+    },
+    "localUpgrade": {
+      "passed": true,
+      "from": "0.182.0",
+      "to": "0.183.0",
+      "realServiceWorker": true,
+      "publicDeployment": false,
+      "legacyAccessRedirects": [
+        "/PHARMA/",
+        "/eli/"
+      ],
+      "preserved": [
+        "favorites",
+        "academy progress",
+        "theme",
+        "active route",
+        "existing laboratories"
+      ],
+      "report": "../../outputs/ELIX-ipidacrine-2026-12-10/local-upgrade-report.json"
+    }
+  },
+  "nextAction": "Commit and push the verified local candidate; await candidate CI before merging. Receipt remains182 until public verification."
+}

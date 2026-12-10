@@ -5,7 +5,7 @@ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.E
  const ctx=await b.newContext({reducedMotion:'reduce'}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));
  for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
   await p.setViewportSize({width,height:950});await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act=theme]').click();
-  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4231,176,106,79]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('.bl-release-archive').innerText(),/Segui RAS/);
+  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4232,177,106,79]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('.bl-release-archive').innerText(),/Segui RAS/);
   if([1440,390].includes(width))await p.locator('.bl-release').screenshot({path:out+`/home-${width}-${theme}.png`,style:'.topbar,.elix-skip{visibility:hidden!important}'});
   await p.locator('.bl-release-archive a[href="#/lab/ras-on"]').click();await p.waitForSelector('elix-ras');assert.equal(await p.locator('[data-ras-action=play]').isDisabled(),true);
   for(const mode of ['baseline','daraxonrasib']){await p.locator('[data-ras-mode]').selectOption(mode);for(let step=0;step<4;step++){
@@ -18,7 +18,7 @@ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.E
   await p.goto(base+'#/receptors/RAS_ON');await p.waitForSelector('elix-ras');assert.ok(await p.locator('a[href="#/drug/daraxonrasib"]').count()>0);
   await p.goto(base+'#/textbook/tirosinchinasi');await p.waitForSelector('[data-section=ras-complesso] elix-ras');assert.equal(await p.locator('.ex-reading > section[data-section]').count(),25);
   await p.goto(base+'#/textbook/fonti-regolazione-evidenza');await p.waitForSelector('[data-section=accesso-criteri]');assert.match(await p.locator('[data-section=accesso]').innerText(),/al 5 dicembre/);assert.equal(await p.locator('.ex-reading > section[data-section]').count(),11);
-  await p.goto(base+'#/news');await p.waitForSelector('#ev-news-scope');await p.locator('#ev-news-scope').selectOption('current');assert.equal(await p.locator('.ev-news-card').count(),2);
+  await p.goto(base+'#/news');await p.waitForSelector('#ev-news-scope');await p.locator('#ev-news-scope').selectOption('current');assert.equal(await p.locator('.ev-news-card').count(),1);
   await p.goto(base+'#/news/aifa-2026-12-04-daraxonrasib-648');await p.waitForSelector('[data-news-id="aifa-2026-12-04-daraxonrasib-648"]');await p.locator('.ev-news-path a[href="#/news/aifa-2026-11-26-daraxonrasib-accesso"]').click();await p.waitForSelector('[data-news-id="aifa-2026-11-26-daraxonrasib-accesso"]');assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));matrix.push({width,theme,states:8,keyboard:true,drugPk:true,target:true,theory:true,news:true,noOverflow:true});
  }
  for(const query of ['daraxonrasib','RMC-6236','Rasonque']){await p.goto(base+'#/home');await p.locator('[data-act=search-open]').click();await p.locator('#global-search').fill(query);await p.locator('#search-overlay a[href="#/molecule/CHEMBL6168538"]').first().click();await p.waitForSelector('[data-curated-context="CHEMBL6168538"]');}

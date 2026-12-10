@@ -1,15 +1,16 @@
 {
   "schemaVersion": 1,
-  "batch": "atomoxetine-net-pathway",
-  "candidateVersion": "0.182.0",
-  "baseCommit": "f4d5b55e938a44b3424ca16fa393ec2e7b98b9a6",
-  "updatedAt": "2026-12-10T02:09:11.969453+00:00",
-  "status": "local_validation_complete_awaiting_ci_and_publication",
+  "batch": "cholinergic-evidence-pathway",
+  "candidateVersion": "0.183.0",
+  "baseCommit": "ee5704c4b607d605da8abcab3b011a1b459456b1",
+  "updatedAt": "2026-12-10T03:56:33.102201+00:00",
+  "status": "local_validation_passed_candidate_pending_ci",
   "published": false,
   "deliveryVerified": false,
+  "batchComplete": false,
   "independentClinicalReview": false,
   "generalWeeklyReviewCompleted": false,
-  "baselineCatalogFileSha256": "38a37e8d5eda7e72552bda14089f089ee2ae4a79b0a4d6cd9deab53f98387739",
+  "baselineCatalogSha256": "8f8cd06d27c028e3ebcde8415bf93cb9c3e13edd1e7248391ec54a0917721596",
   "baselineNews": [
     {
       "id": "ema-2026-11-baxdrostat",
@@ -114,65 +115,147 @@
     {
       "id": "ema-2026-12-07-xenpozyme-shortage",
       "sha256": "b0d086bd2ccea436e408f1983bace2658e3161360bca87a61fc16f7546fdceb4"
+    },
+    {
+      "id": "fda-2026-12-04-arayhu-atomoxetine",
+      "sha256": "f11b67f7ade16d37d4b6568ca0e2718be74d447e6df996478b8307d0c0a4d097"
+    },
+    {
+      "id": "aifa-2026-12-03-novomix50-cessation",
+      "sha256": "bb1873f270d28001dbea25f3c968db8ae417f810fffdbcbe4b7253219eae7dbb"
     }
   ],
-  "newsHashConvention": "UTF8 JSON ensure_ascii=false, sorted keys, compact separators",
-  "newNews": [
-    "fda-2026-12-04-arayhu-atomoxetine",
-    "aifa-2026-12-03-novomix50-cessation"
-  ],
   "deduplication": {
-    "parent": "CHEMBL641",
-    "salt": "CHEMBL1702",
-    "existingSelectiveSummaries": 0,
-    "existingPKProfiles": 0,
-    "catalogMutation": false
+    "id": "CHEMBL130880",
+    "inchiKey": "YLUSMKAJIQOXPV-UHFFFAOYSA-N",
+    "matches": [],
+    "catalogBefore": 4231
   },
   "changes": {
-    "newIdentities": 0,
+    "newIdentities": 1,
     "newDrugSummaries": 1,
     "expandedDrugSummaries": 0,
-    "newPKProfiles": 2,
-    "newPKFields": 12,
-    "newTargets": 1,
+    "newPKProfiles": 0,
+    "newPKFields": 0,
+    "newTargets": 0,
     "newLabs": 1,
-    "expandedChapters": 2,
-    "newSections": 6,
-    "newNews": 2
+    "expandedChapters": 1,
+    "newSections": 7,
+    "newNews": 1
   },
   "counts": {
-    "identities": 4231,
-    "summaries": 176,
+    "identities": 4232,
+    "summaries": 177,
     "pkContexts": 106,
     "pkFields": 636,
     "targets": 60,
     "chapters": 69,
-    "extendedChapters": 49,
-    "briefChapters": 20,
+    "extendedChapters": 50,
+    "briefChapters": 19,
     "cinemaScenarios": 19,
-    "news": 28
+    "news": 29
   },
-  "remaining": [
-    "Candidate and main CI",
-    "Completed deployment and public content verification",
-    "Real public client181to182 upgrade; publication receipt only afterward"
+  "newNews": [
+    "ema-2026-12-04-ipidacrine-review"
   ],
-  "branch": "codex/atomoxetine-net-pathway",
-  "lastVerifiedRelease": "0.181.0",
-  "batchComplete": false,
-  "fullCorpusRead": false,
-  "reviewManifest": "./data/atomoxetine-net-review.json",
-  "readingManifest": "./data/atomoxetine-net-reading.json",
-  "nextAction": "Finish this bounded integratedbatch andrequiredchecks beforepublishing. Last verifiedreceipt181 remains authoritative. Do not startanotherbatch.",
-  "scope": "Atomoxetine NET/CYP2D6 pathway, existingidentity summary,2PKcontexts,2chapteraddenda,2datedformulationnews.",
+  "lastVerifiedRelease": "0.182.0",
+  "branch": "codex/cholinergic-evidence-pathway",
+  "remaining": [
+    "Candidate CI",
+    "Main CI after merge",
+    "Completed deploy, public content and actual182→183 upgrade checks before receipt"
+  ],
+  "readingManifest": "data/cholinergic-evidence-reading.json",
+  "reviewManifest": "data/cholinergic-evidence-review.json",
+  "nextAction": "Commit and push the verified local candidate; await candidate CI before merging. Receipt remains182 until public verification.",
   "localChecks": {
-    "npmTest": true,
-    "scripts": 99,
-    "atomoxetineBrowser": true,
-    "visualInspection": true,
-    "localUpgrade181to182": true,
-    "historicalBrowserRegressions": true,
-    "regressionScripts": 11,
-    "focusContrast": true
+    "data": {
+      "command": "npm test",
+      "scripts": 100,
+      "exitCode": 0,
+      "log": "../../outputs/ELIX-ipidacrine-2026-12-10/npm-complete.log"
+    },
+    "newBrowser": {
+      "passed": true,
+      "report": "../../outputs/ELIX-ipidacrine-2026-12-10/browser-local/report.json",
+      "viewports": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "themes": [
+        "dark",
+        "light"
+      ],
+      "states": 20,
+      "offlineRoutes": 9,
+      "keyboardAndFocusContrast": true,
+      "reducedMotion": true,
+      "timerCleanup": true
+    },
+    "regressions": [
+      {
+        "script": "browser-atomoxetine",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-ras-access",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-news-evidence",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-elix-branding",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-nmj",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-ache",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-lems",
+        "exitCode": 0
+      },
+      {
+        "script": "browser-catalog-material",
+        "exitCode": 0
+      }
+    ],
+    "visual": {
+      "inspected": [
+        "home-390-light.png",
+        "lab-390-light.png",
+        "lab-1440-dark.png",
+        "drug-mobile.png"
+      ],
+      "finalLabImagesInspected": true,
+      "finding": "ACh marker no longer overlaps receptor border; mobile and desktop readable."
+    },
+    "localUpgrade": {
+      "passed": true,
+      "from": "0.182.0",
+      "to": "0.183.0",
+      "realServiceWorker": true,
+      "publicDeployment": false,
+      "legacyAccessRedirects": [
+        "/PHARMA/",
+        "/eli/"
+      ],
+      "preserved": [
+        "favorites",
+        "academy progress",
+        "theme",
+        "active route",
+        "existing laboratories"
+      ],
+      "report": "../../outputs/ELIX-ipidacrine-2026-12-10/local-upgrade-report.json"
+    }
   }
 }

@@ -14,7 +14,7 @@ const catalog=read('data/catalog.json'),editorial=read('data/editorial.json'),pk
 appendContentBatches(editorial,pk);
 const before=structuredClone({editorial,pk});
 const baseline=buildCatalogCoverage({catalog,editorial,pk,index});
-assert.deepEqual([baseline.counts.records,baseline.counts.editorial,baseline.counts.profileContexts,baseline.counts.labelWithoutEditorial],[4231,41,11,135]);
+assert.deepEqual([baseline.counts.records,baseline.counts.editorial,baseline.counts.profileContexts,baseline.counts.labelWithoutEditorial],[4232,41,11,135]);
 appendContentBatches(editorial,pk,ESSENTIAL_BATCH);
 assert.deepEqual(editorial.drugs.slice(0,before.editorial.drugs.length),before.editorial.drugs);
 assert.deepEqual(pk.profiles.slice(0,before.pk.profiles.length),before.pk.profiles);
@@ -24,13 +24,13 @@ assert.throws(()=>appendContentBatches(editorial,pk,ESSENTIAL_BATCH),/duplicata/
 assert.equal(JSON.stringify({editorial,pk}),frozen,'Repeated batch must not mutate anything');
 const report=buildCatalogCoverage({catalog,editorial,pk,index});
 assert.equal(report.rows.length,catalog.molecules.length);
-assert.equal(new Set(report.rows.map(r=>r.id)).size,4231);
+assert.equal(new Set(report.rows.map(r=>r.id)).size,4232);
 assert.equal(report.counts.records,report.counts.parents+report.counts.related);
 assert.deepEqual([report.counts.editorial,report.counts.profileContexts,report.counts.pkFields,report.counts.reviewedIdentities],[53,23,138,26]);
 assert.deepEqual([report.counts.labels,report.counts.labelWithoutEditorial,report.counts.labelWithoutPK],[172,123,151]);
 assert.equal(report.rows.filter(r=>coverageMatches(r,'editorial')).length,53);
 assert.equal(report.rows.filter(r=>coverageMatches(r,'source-to-review')).length,123);
-assert.equal(report.rows.filter(r=>coverageMatches(r,'needs-editorial')).length,4178);
+assert.equal(report.rows.filter(r=>coverageMatches(r,'needs-editorial')).length,4179);
 assert.equal(report.rows.filter(r=>coverageMatches(r,'needs-pk')).length,151);
 assert.equal(coverageMatches(null,'label'),false);
 const originalIds=new Set(catalog.molecules.map(m=>m.id));

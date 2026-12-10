@@ -119,6 +119,11 @@
       "name": "AIFA · esitoCSE3dicembre",
       "url": "https://www.aifa.gov.it/documents/20142/4326201/Esiti_APA_CSE_straordinaria_03.12.2026.pdf",
       "outcome": "10 dicembre: pagina unica letta e visualizzata. Parere su daraxonrasib già seguito dalla determina inclusa nella181; nessuna nuova notizia conteggiata."
+    },
+    {
+      "name": "EMA / CE · ipidacrina",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/ipidacrine-containing-medicinal-products",
+      "outcome": "10 dicembre: candidato risolto con decisione CE e allegati; una notizia integrata. Non ricontato il parere di settembre come nuova autorizzazione."
     }
   ],
   "items": [
@@ -652,16 +657,35 @@
       "addedAt": "2026-12-10",
       "theoryId": "formulazioni-sali-bioequivalenza",
       "eventDate": "2026-12-31"
+    },
+    {
+      "id": "ema-2026-12-04-ipidacrine-review",
+      "date": "2026-12-04",
+      "eventDate": "2026-11-20",
+      "dateBasis": "Pubblicazione del rapporto EMA il 4 dicembre; decisione CE 20 novembre 2026 e parere CHMP 17 settembre 2026. Non nuova autorizzazione del 4 dicembre.",
+      "kind": "Riesame UE · variazioni nazionali",
+      "publisher": "EMA / Commissione europea",
+      "title": "Ipidacrina: usi più circoscritti e limiti delle prove nel rapporto EMA",
+      "molecules": [
+        "IPIDACRINE"
+      ],
+      "summary": "Il rapporto pubblicato il 4 dicembre documenta il riesame che ha portato alla decisione CE del 20 novembre. Gli impieghi nazionali sono delimitati come sintomatici o sintomatici aggiuntivi; eliminata l’indicazione generica nelle malattie demielinizzanti.",
+      "result": "La CE dispone la modifica delle autorizzazioni nazionali. Il rapporto distingue segnali positivi in studi prevalentemente osservazionali dal mancato vantaggio sul placebo nell’esito primario del trial sulla radiculopatia lombosacrale. Il meccanismo colinergico non dimostra efficacia in ogni patologia.",
+      "limitations": "Non è un’autorizzazione centralizzata nuova né una raccomandazione di preferire ipidacrina. Le informazioni del prodotto aggiungono cautela per dosi maggiori di 80 mg/die e anomalie epatiche: rischio non confermato non significa rischio escluso. Italia assente nell’elenco del referral; disponibilità e rimborso italiani non attestati. Nessuna revisione indipendente dei trial.",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/ipidacrine-containing-medicinal-products",
+      "access": "Atto CE italiano PDF 1–3 e allegati 1–18 letti integralmente; rapporto EMA 1–10,22–28 e bibliografia 29–36, non 11–21. Controlli visivi e fonti dirette nel registro.",
+      "reviewed": "2026-12-10",
+      "addedAt": "2026-12-10",
+      "theoryId": "parasimpatico-e-colinergici"
     }
   ],
   "currentReview": {
-    "id": "atomoxetine-net-2026-12-10",
+    "id": "cholinergic-evidence-2026-12-10",
     "addedAt": "2026-12-10",
     "itemIds": [
-      "fda-2026-12-04-arayhu-atomoxetine",
-      "aifa-2026-12-03-novomix50-cessation"
+      "ema-2026-12-04-ipidacrine-review"
     ],
-    "note": "Due notizie selezionate: formulazione USA e cessazione italiana circoscritta. Rassegna generale2–8dicembre ancora parziale;26notizie precedenti conservate."
+    "note": "Recupero di un candidato EMA già individuato: rapporto del4 dicembre su decisione del20 novembre, ora verificata sull’atto CE.28notizie precedenti conservate. Rassegna generale2–8dicembre ancora parziale."
   },
   "relations": [
     {
