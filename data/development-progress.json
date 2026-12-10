@@ -1,6 +1,6 @@
 {
   "batch": "t1d-stages-pathway",
-  "version": "0.187.0",
+  "version": "0.187.1",
   "preparedAt": "2026-12-10T12:27:20.734235+00:00",
   "baseCommit": "df28f2e104dd648ad34f29b41cd7f977071c133e",
   "changes": {
@@ -32,18 +32,18 @@
   ],
   "readingManifest": "./data/t1d-stages-reading.json",
   "reviewManifest": "./data/t1d-stages-review.json",
-  "status": "candidate_locally_validated",
-  "publicationStatus": "candidate_not_yet_published",
+  "status": "local_update_recovery_validated",
+  "publicationStatus": "187 deployed; installed-client gate unresolved;187.1 pending",
   "lastVerifiedRelease": "0.186.0",
   "lastVerifiedCommit": "df28f2e104dd648ad34f29b41cd7f977071c133e",
-  "branch": "codex/t1d-stages-pathway",
+  "branch": "codex/t1d-update-recovery",
   "independentClinicalReview": false,
   "generalWeeklyReviewCompleted": false,
   "remaining": [
     "CI candidato/main, deploy e controlli pubblici"
   ],
-  "nextAction": "Verificare CI e pubblicazione T1D; la ricevuta186 resta valida finché il deploy187 non è verificato.",
-  "updatedAt": "2026-12-10T12:37:38.329900+00:00",
+  "nextAction": "Verificare CI, deploy187.1 e aggiornamento pubblico187→187.1 prima della ricevuta. Nessun ulteriore contenuto contato.",
+  "updatedAt": "2026-12-10T14:01:38.641581+00:00",
   "localVerification": {
     "dataValidators": 104,
     "browserMatrices": 8,
@@ -52,5 +52,17 @@
     "localUpgrade": "186→187, tre ingressi sicuri, preferiti/studio/tema/percorso e offline preservati",
     "visualReview": "Desktop e mobile, temi chiaro/scuro; schema ingrandibile e scorribile localmente su telefono",
     "errors": []
+  },
+  "updateRecovery": {
+    "initialPublicAttempt": {
+      "from": "0.186.0",
+      "to": "0.187.0",
+      "result": "no update banner within180seconds; both186 and187 cache names present; active worker version not recorded",
+      "cause": "undetermined"
+    },
+    "correction": "0.187.1, same content batch: six concurrent downloads, three attempts per asset,15second timeout per attempt; discard failed cache and preserve old worker",
+    "localFaultInjection": "transient503 and persistent503 followed by recovery passed",
+    "publicRecheck": "187→187.1 pending",
+    "contentDeltaInPatch": 0
   }
 }
