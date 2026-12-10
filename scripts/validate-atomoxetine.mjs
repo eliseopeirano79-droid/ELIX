@@ -17,7 +17,7 @@ const r=read('data/atomoxetine-net-review.json'),l=read('data/atomoxetine-net-re
 assert.equal(read('data/cholinergic-evidence-review.json').baselineCatalogFileSha256,r.baselineCatalogFileSha256,'Atomoxetine baseline unchanged; later catalog addition is checked by the cholinergic preservation test');
 assert.equal(cat.molecules.length,4232);assert.equal(cat.molecules.find(m=>m.id==='CHEMBL1702').parent,'CHEMBL641');
 const ed=read('data/editorial.json'),pk=read('data/pk-reviewed.json');appendAllContentBatches(ed,pk);
-assert.equal(ed.drugs.length,182);assert.equal(pk.profiles.length,109);
+assert.equal(ed.drugs.length,183);assert.equal(pk.profiles.length,110);
 assert.equal(ed.drugs.filter(d=>['CHEMBL641','CHEMBL1702'].includes(d.chembl)).length,1);
 assert.deepEqual(batch.drugs[0].targets,['SLC6A2']);assert.match(batch.drugs[0].clinical,/NICE.*britannica/);
 assert.equal(batch.profiles.length,2);
@@ -43,7 +43,7 @@ for(const step of [-1,4,0.5,NaN,null,'2'])assert.throws(()=>atomoxetineState('ot
 assert.throws(()=>atomoxetineState('typo',2),RangeError);
 assert.match(atomoxetineState('baseline',3).explanation,/non un modello dell’ADHD/);
 assert.match(atomoxetineState('inhibited',3).explanation,/Non assegniamo automaticamente/);
-assert.equal(hash(stable(Object.fromEntries(Object.entries(ADDITIONAL_TARGETS).filter(([id])=>!['SLC6A2','GABAB','APOC3_MRNA'].includes(id))))),r.baselineTargetsSha256,'Prior targets unchanged');
+assert.equal(hash(stable(Object.fromEntries(Object.entries(ADDITIONAL_TARGETS).filter(([id])=>!['SLC6A2','GABAB','APOC3_MRNA','CD3_TCELL'].includes(id))))),r.baselineTargetsSha256,'Prior targets unchanged');
 assert.match(ADDITIONAL_TARGETS.SLC6A2.kind,/non recettore/);
 for(const [old,added] of [[pgx,4],[formulation,2]]){
  const c=ELIX_CHAPTERS.find(c=>c.id===old.id);assert.deepEqual(c.sections.slice(0,old.sections.length),old.sections);
@@ -53,7 +53,7 @@ for(const [old,added] of [[pgx,4],[formulation,2]]){
  for(const s of c.sections)for(const id of s.refs)assert.ok(c.references.some(r=>r.id===id));
  assert.ok(c.drugs.includes('atomoxetina'));assert.ok(c.targets.includes('SLC6A2'));
 }
-assert.equal(n.items.length,32);assert.equal(r.baselineNews.length,26);
+assert.equal(n.items.length,33);assert.equal(r.baselineNews.length,26);
 for(const old of r.baselineNews)assert.equal(hash(stable(n.items.find(x=>x.id===old.id))),old.sha256,'Historical news unchanged');
 for(const id of r.newNews)assert.ok(n.items.some(x=>x.id===id));
 const arayhu=n.items.find(x=>x.id===r.newNews[0]),novo=n.items.find(x=>x.id===r.newNews[1]);
