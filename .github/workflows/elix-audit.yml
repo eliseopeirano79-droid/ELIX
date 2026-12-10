@@ -98,6 +98,7 @@ jobs:
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-oncology-news.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/ras-access PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-ras-access.cjs
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/atomoxetine PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-atomoxetine.cjs
+          ELIX_SCREENSHOT_DIR=/tmp/elix-audit/cholinergic PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-cholinergic-evidence.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-inhibitors.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-cephalosporins.cjs
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-ceph-pathways.cjs
