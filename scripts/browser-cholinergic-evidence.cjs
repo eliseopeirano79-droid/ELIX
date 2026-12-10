@@ -5,7 +5,7 @@ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.E
  const ctx=await browser.newContext({reducedMotion:'reduce'}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));
  for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
   await p.setViewportSize({width,height:950});await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act=theme]').click();
-  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4232,180,107,79]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('#cho-release').innerText(),/Dal segnale al beneficio/);
+  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4232,182,109,79]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('#cho-release').innerText(),/Dal segnale al beneficio/);
   if([1440,390].includes(width))await p.locator('.bl-release').screenshot({path:out+`/home-${width}-${theme}.png`,style:'.topbar,.elix-skip{visibility:hidden!important}'});
   await p.locator('.bl-release-archive a[href="#/lab/cholinergic-evidence"]').click();await p.waitForSelector('elix-cholinergic');assert.equal(await p.locator('[data-cho-action=play]').isDisabled(),true);
   await p.keyboard.press('Tab');await p.locator('[data-cho-step="0"]').focus();
@@ -20,7 +20,7 @@ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.E
   if(width===390&&theme==='light')await p.screenshot({path:out+'/drug-mobile.png'});
   for(const target of ['ACHE','KV_PRESYNAPTIC']){await p.goto(base+'#/receptors/'+target);await p.waitForSelector('a[href="#/lab/cholinergic-evidence"]');assert.ok(await p.locator('a[href="#/drug/ipidacrina"]').count()>0);}
   await p.goto(base+'#/textbook/parasimpatico-e-colinergici');await p.waitForSelector('[data-section=colinergici-tre-sedi] elix-cholinergic');assert.equal(await p.locator('.ex-reading > section[data-section]').count(),20);
-  await p.goto(base+'#/news');await p.waitForSelector('#ev-news-scope');await p.locator('#ev-news-scope').selectOption('current');assert.equal(await p.locator('.ev-news-card').count(),1);assert.match(await p.locator('.ev-news-status').innerText(),/30 in archivio/);
+  await p.goto(base+'#/news');await p.waitForSelector('#ev-news-scope');await p.locator('#ev-news-scope').selectOption('current');assert.equal(await p.locator('.ev-news-card').count(),1);assert.match(await p.locator('.ev-news-status').innerText(),/31 in archivio/);
   await p.goto(base+'#/news/ema-2026-12-04-ipidacrine-review');await p.waitForSelector('[data-news-id="ema-2026-12-04-ipidacrine-review"]');assert.ok(await p.locator('a[href="#/textbook/parasimpatico-e-colinergici"]').count()>0);assert.ok(await p.locator('a[href="#/molecule/CHEMBL130880"]').count()>0);assert.match(await p.locator('.ev-news-card').innerText(),/20\/11\/2026/);
   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));matrix.push({width,theme,states:20,keyboard:true,drug:true,targets:true,theory:true,news:true,noOverflow:true,focusContrast:contrast});
  }

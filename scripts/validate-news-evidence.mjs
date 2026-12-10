@@ -8,7 +8,7 @@ import {ELIX_CHAPTERS} from '../elix-content.js';
 const c=ELIX_CHAPTERS.find(x=>x.id===original.id);
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(read(f));
 const n=json('data/news.json'),review=json('data/news-evidence-review.json');
-assert.equal(n.items.length,31);assert.equal(new Set(n.items.map(x=>x.id)).size,31);assert.equal(currentNewsIds(n).size,1);
+assert.equal(n.items.length,32);assert.equal(new Set(n.items.map(x=>x.id)).size,32);assert.equal(currentNewsIds(n).size,1);
 const stable=value=>JSON.stringify(value,(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 for(const old of review.baselineNews)assert.equal(createHash('sha256').update(stable(n.items.find(x=>x.id===old.id))).digest('hex'),old.sha256,'Historical news must remain unchanged');
 const sameDay={...n,lastReviewed:'2026-11-30'};assert.equal(selectNews(sameDay,{scope:'current'}).length,1);assert.equal(sameDay.items.filter(x=>x.reviewed===sameDay.lastReviewed).length,10);

@@ -1,0 +1,1376 @@
+{
+  "baselineVersion": "0.185.0",
+  "baselineCommit": "7a83a92f22d54797730022e88fa1b7d116d0a2e0",
+  "baselineCatalogSha256": "3e08d62de8b79d31edf660647aaf19fcb5ad4f1401dc38eca8263f4e0f47fe5a",
+  "baselineRegistrySha256": "45194c2389daa37ec24a0a2f74c1644457715557d5a90a7a9946f2290c374481",
+  "baselineCatalogEntry": {
+    "id": "CHEMBL4650263",
+    "name": "OLEZARSEN SODIUM",
+    "aliases": [
+      "AKCEA-APOCIII-LRx sodium",
+      "IONIS- APOCIII-LRx sodium",
+      "IONIS-APOCIII-LRX, SODIUM",
+      "ISIS 678354 sodium",
+      "ISIS-678354 SODIUM",
+      "Olezarsen sodium",
+      "Olpasiran sodium",
+      "Tryngolza"
+    ],
+    "atc": [],
+    "type": "Oligonucleotide",
+    "formula": null,
+    "mass": null,
+    "smiles": null,
+    "inchiKey": null,
+    "parent": "CHEMBL4650263",
+    "withdrawn": false,
+    "veterinary": false,
+    "polymer": false,
+    "firstApproval": 2024,
+    "mechanisms": []
+  },
+  "baselineRegistryRecord": {
+    "IT": [],
+    "EU": [
+      {
+        "name": "Tryngolza",
+        "ingredient": "olezarsen sodium",
+        "status": "Authorised",
+        "opinion": "",
+        "id": "EMEA/H/C/006477",
+        "updated": "03/12/2025",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tryngolza",
+        "indication": "Tryngolza is indicated as an adjunct to diet in adult patients for the treatment of genetically confirmed familial chylomicronemia syndrome (FCS). "
+      }
+    ],
+    "US": [
+      {
+        "name": "TRYNGOLZA (AUTOINJECTOR)",
+        "ingredient": "OLEZARSEN SODIUM",
+        "status": "Prescription",
+        "id": "NDA218614",
+        "form": "SOLUTION",
+        "route": "SUBCUTANEOUS",
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218614"
+      }
+    ],
+    "ITcounts": {},
+    "ITtotal": 0,
+    "ITstatuses": {},
+    "EUtotal": 1,
+    "EUstatuses": {
+      "Authorised": 1
+    },
+    "UStotal": 1,
+    "USstatuses": {
+      "Prescription": 1
+    }
+  },
+  "baselineDrugs": [
+    {
+      "id": "bisoprololo",
+      "sha256": "cbce86094ebc9d25138bef3f9264e967a35ad9ad46f9f886f42e97ede690495e"
+    },
+    {
+      "id": "metoprololo",
+      "sha256": "a8cf01525af74d7d406ce055aca3328429c4d859d5fdeeb8e2334584052456d7"
+    },
+    {
+      "id": "nebivololo",
+      "sha256": "0af5abe9eed91481bd25d6813a7e80c4502ff404f1321db9e065a8996e353bb0"
+    },
+    {
+      "id": "carvedilolo",
+      "sha256": "22a94f9a70d549730fd66864dd11c2c77f6e0f8ec09898d3c304b3ff2ef0f43d"
+    },
+    {
+      "id": "propranololo",
+      "sha256": "8e08604d97b5ea688980302bc73536efa6e97b0c1d8b42080d63d05234b9b065"
+    },
+    {
+      "id": "atenololo",
+      "sha256": "353e731fcaa2274a06c9540adc7d7652fcead826b07abcebc4bc4012db692029"
+    },
+    {
+      "id": "ramipril",
+      "sha256": "6d31e221f4e02b93011f93f6b50d815cebb18022f5af1392f9eb0af74ceee358"
+    },
+    {
+      "id": "enalapril",
+      "sha256": "78a0c8b783ebdbb2555742c00e5f4403b618715662b655be54d6c1c6733ee1bf"
+    },
+    {
+      "id": "losartan",
+      "sha256": "a6cb052ede7729ad0936b7cdcf0de5f2b604a7885440e89aae87fcebf1c23e5a"
+    },
+    {
+      "id": "valsartan",
+      "sha256": "7de2b471a34431a832aed111a082f98003e117bdfdb046bf2df19f765bb449ab"
+    },
+    {
+      "id": "amlodipina",
+      "sha256": "abc7dbdf5282df0085f1b771d96696aa173d37ab99cf604bc9d7f620459e8187"
+    },
+    {
+      "id": "verapamil",
+      "sha256": "c00dcfebd44a91516a3da1f62e81bddf9bca9209580703f2ce8b0f6a1979c8b7"
+    },
+    {
+      "id": "diltiazem",
+      "sha256": "c1b77ad954d086f459e07dbc65bb8f5b904a91e28b52dd19e2c6dad8236d2bff"
+    },
+    {
+      "id": "furosemide",
+      "sha256": "042e4a7822ebb80f38a463aca876a0855d9b26ade3a3a5eb8b70ea9d30bc7aac"
+    },
+    {
+      "id": "idroclorotiazide",
+      "sha256": "7225369293f063d70a3e8212c6f28594bff715b0a13b7f52cd6a510374ea976e"
+    },
+    {
+      "id": "spironolattone",
+      "sha256": "e960ccae19d4fa3ab84237adb8de725f06e54edb867549026ff635b2f94fbb28"
+    },
+    {
+      "id": "eplerenone",
+      "sha256": "d019aaa64675af6dab56bd5ec93a15d6f95ec7f5ea672918b9b09684db5aab7a"
+    },
+    {
+      "id": "atorvastatina",
+      "sha256": "7ab513f7c03adbe6fc4df29103245e1ab9ca9d64a9437ccc70a9c39b1f22c141"
+    },
+    {
+      "id": "asa",
+      "sha256": "7ff8061dc090454619845bcc8928c8b16b9dcecc87e867946f697254803ae468"
+    },
+    {
+      "id": "clopidogrel",
+      "sha256": "bcca32d0c8cda86e695d90fc1355871ba2b5893d9f9f8f6768d7acd831c58bce"
+    },
+    {
+      "id": "apixaban",
+      "sha256": "ffaf72e6a540da209ef0f2c15413f15fe39031c4b2fe26ba576ac0b6887027e4"
+    },
+    {
+      "id": "warfarin",
+      "sha256": "cecd6d083a12b1de73c5205fa4eae772481cf3631b6be653a3afc32dcacc5e79"
+    },
+    {
+      "id": "digossina",
+      "sha256": "a093f6b6bc6d2bf976d4876b339bc31407333c8308ef9d41a2a30efacd7cb11a"
+    },
+    {
+      "id": "amiodarone",
+      "sha256": "01be7aeea8198e113a82534e776df1ddd559c61df3d4d5e9039928741099e213"
+    },
+    {
+      "id": "noradrenalina",
+      "sha256": "cadb82badf1bfecabb080a20557b1a538e926555b8a444317dbd0b308f42e399"
+    },
+    {
+      "id": "dobutamina",
+      "sha256": "37817ceb8dd340bb3d2f56e112dfc806ec554b1a0450af8262ed405b1746b4bc"
+    },
+    {
+      "id": "nitroglicerina",
+      "sha256": "c572fcd2d4ce68a5735ddde0e28d4a59f44d6a6e1abeaac693245c3e45d14071"
+    },
+    {
+      "id": "ivabradina",
+      "sha256": "21fc4d99fd1c97bea1e9ae196fb8f86592464fbfcd8d5c8231b9c0ebf21815f9"
+    },
+    {
+      "id": "dapagliflozin",
+      "sha256": "c17016e56269832c75c5380db3faf9531cfc6c846f0d65101e1fb44bb520dc8c"
+    },
+    {
+      "id": "salbutamolo",
+      "sha256": "6c606de6e287ca1a3656ef97aad4f0addeae6e3204e1745ed0707fa5bd1f6f60"
+    },
+    {
+      "id": "eparina",
+      "sha256": "545ea3f80e842631ffc8ba1b10e9bc778a0c17553de6dc86e4db86d954c7a470"
+    },
+    {
+      "id": "enoxaparina",
+      "sha256": "55ba80e1ae1ca7352362bc6323f3adb9c28c4e9888aa955165ebb45d8757e2c7"
+    },
+    {
+      "id": "fondaparinux",
+      "sha256": "ccb84a36d62503f1d909b31fa328a04e1c5ea4bec0abb3b11613b8bcd18621ac"
+    },
+    {
+      "id": "rivaroxaban",
+      "sha256": "27a43bd40180a0672878979690cc45f1bafb462c2d6f324a9e9c3740dc68f0ea"
+    },
+    {
+      "id": "edoxaban",
+      "sha256": "e7ea044fac02bdd3c966b23e4c417a6d32124dce6c99ec0c02af6c7aa3cd3e3c"
+    },
+    {
+      "id": "dabigatran",
+      "sha256": "937dc555a809097fde324c110976b88e484388b89bd2d21483c708364bc030cc"
+    },
+    {
+      "id": "empagliflozin",
+      "sha256": "a1450936a1296e9e01950811ad33ed92a45fd06f80f98ea157e180dc77931098"
+    },
+    {
+      "id": "pregabalin",
+      "sha256": "834a502e4eed3176206ebd6cab4cd20cb07805cd112102507f3b42b00857bd0d"
+    },
+    {
+      "id": "gabapentin",
+      "sha256": "54c7d82e7b1057d5184460e344858b29e624d0b810df378ddfc190f69642fa61"
+    },
+    {
+      "id": "duloxetina",
+      "sha256": "082ad2d285c6c6e212c7080b545197410d72a636c17b552e358a882b856e8cf3"
+    },
+    {
+      "id": "sertralina",
+      "sha256": "cad5280fb5cc000ec7b766b49b2ca9706b2d79029623765d845613252125e5b8"
+    },
+    {
+      "id": "metformina",
+      "sha256": "49d125f6d3ddeacab2facdcff42d62dc5d555f791005c826ad2e2013a5fcc8c0"
+    },
+    {
+      "id": "omeprazolo",
+      "sha256": "d44b8a214f8c4112f76c4a73a3e5c6f797cd06a6925e368a012166190171ef02"
+    },
+    {
+      "id": "pantoprazolo",
+      "sha256": "021b07439176a9dc2530089feb6be12e83bb3fcda134994a574373fc88476fe4"
+    },
+    {
+      "id": "ibuprofene",
+      "sha256": "5fd40c053e33d4a9a4bb0926366df7168329c1ab2ed095ea4c7b59037b0e6d5d"
+    },
+    {
+      "id": "paracetamolo",
+      "sha256": "2449655dac71bf17878c8623be26b748dfe9250e07a1fb0c12d097bb1ad6b5b6"
+    },
+    {
+      "id": "amoxicillina",
+      "sha256": "147fea6b831c7714cfb8405ed3f310991533e248c321f022b158cb57c91690c3"
+    },
+    {
+      "id": "ceftriaxone",
+      "sha256": "406bb077fd28079f56769f1ce9f2b0873f84b8bc873015a38de1cb5f4ecbef5d"
+    },
+    {
+      "id": "metronidazolo",
+      "sha256": "9af3281681e9708431002110d16f78ffff78491bf172703fbbdacf94a4562693"
+    },
+    {
+      "id": "fluconazolo",
+      "sha256": "3b3fd7204fd5a65cfab1e2af37d5f75f1c77e1961478d483526c605d3c32650d"
+    },
+    {
+      "id": "aciclovir",
+      "sha256": "0b15dfe4555900ba82f24b4c15dec964aec0dda5e6469fc99951cb64e1664274"
+    },
+    {
+      "id": "cetirizina",
+      "sha256": "a69816c53c98b642ca3f32cb1a6fef35ac7320562f586271c2d9a542d543d166"
+    },
+    {
+      "id": "allopurinolo",
+      "sha256": "eca1933aa623ed1d2d51a4d6438559700ff44821904ab40a3ca7297d1331bc55"
+    },
+    {
+      "id": "abacavir",
+      "sha256": "903d275de66a1734ad1da5110ebfac1cf67950107a80381fdea36b58fc0f93d7"
+    },
+    {
+      "id": "acebutololo",
+      "sha256": "1d1e2ff8e280c2bd7244c907b60f39f28d32ba3cd5dd82f367eb1be6ea147370"
+    },
+    {
+      "id": "acetilcisteina",
+      "sha256": "26b16bcea95452a6ab433f3ba78b4fc6665e9843ce04f39f3861f89d39b051a0"
+    },
+    {
+      "id": "adenosina",
+      "sha256": "ce2aeb14f6f65fda933a4f9e6d59d484c7413db17a24fe5c2af71d496807901c"
+    },
+    {
+      "id": "alfuzosina",
+      "sha256": "32ccf71378d438d77921d37bd2b16b2f9ecf2de7f2ab060a67efbbe6805a2664"
+    },
+    {
+      "id": "acido-alendronico",
+      "sha256": "030c09623bab59201f5e7cf7d6da906833bb1732adec8992602ec9258106d643"
+    },
+    {
+      "id": "amitriptilina",
+      "sha256": "5386d8a06c712106cb827834c3f4caea6880d7de55a3eb6dc36620db7284161e"
+    },
+    {
+      "id": "anastrozolo",
+      "sha256": "de87c24ed94cd92d146c25e10738a7e866eded0265103a5a041d67b2d91b5841"
+    },
+    {
+      "id": "aprepitant",
+      "sha256": "4be15cdef84b64b7de2173de539ef1427059394436f3cf0d573f990aaea516de"
+    },
+    {
+      "id": "aripiprazolo",
+      "sha256": "5645c368fb3023e473d8c1ae4ba7f82f5bdc4aa7ac3efbe864392a58fa675dba"
+    },
+    {
+      "id": "azatioprina",
+      "sha256": "7f334552553e881606194ac4fefb80c5b1199f33617fd0156774f6ae9842b527"
+    },
+    {
+      "id": "baclofene",
+      "sha256": "05caedb93f0acf2dcec690e654df501ecfcbdd653fda7fd67f2513a670cfe487"
+    },
+    {
+      "id": "budesonide",
+      "sha256": "bfe518252b7ec46360632d61f4a6d7f76f193edd5f4c523b3d4b1aebbfea4c18"
+    },
+    {
+      "id": "bupropione",
+      "sha256": "97a7ff247cd021794be2ca287542a3ad80ac627e7f290a22a3284500eca19a0f"
+    },
+    {
+      "id": "buspirone",
+      "sha256": "492b9c5ce5775859dd9d916c6c5383293637dc96363166cc92cb6038c24e5f35"
+    },
+    {
+      "id": "carbamazepina",
+      "sha256": "c2d1ef9fd715dbcacd497cf36e2a16d79efb695d0d5e658bbdb3388eea7a201a"
+    },
+    {
+      "id": "claritromicina",
+      "sha256": "6a1981129743b4ca7435fb9aa22a992966e9dbc4a2392e0ea76d9680b4dada29"
+    },
+    {
+      "id": "clonidina",
+      "sha256": "1be2676711fcc6d98264a48a73a30ea7e7902426e98beed3b4d71575ff6b56c3"
+    },
+    {
+      "id": "diazepam",
+      "sha256": "aeb8411e2432065d9270aca7a9e89c9810c8c5d2ee1f3128bc5da34f79e46f2a"
+    },
+    {
+      "id": "lorazepam",
+      "sha256": "3ffdfc55023ce9173fab29f0756da9dbb35e968ca86a8408b8fbebac8ec3c2a0"
+    },
+    {
+      "id": "midazolam",
+      "sha256": "6a592fffba0776bd0bf4c17feb8666f7306f26b43a03fac8ffc3554c9e78425b"
+    },
+    {
+      "id": "fentanyl",
+      "sha256": "cd40f083254d6c6cb636ae8cb6aceb3a1c6c2dc9119f5597837f29dad79a6900"
+    },
+    {
+      "id": "ketamina",
+      "sha256": "40cca87355cdb48856255d57dcb95937943750658ced94ed633232861576899e"
+    },
+    {
+      "id": "lidocaina",
+      "sha256": "f7ee32363d5ac07690794221d50a3163fceff4e64d174c6bbeb90afbf5d4251d"
+    },
+    {
+      "id": "atropina",
+      "sha256": "ad32ebf5d4fcbdfe66f0c701d2c92d69b491dbdc9422d31d8c36bcc160f34412"
+    },
+    {
+      "id": "adrenalina",
+      "sha256": "98234c822d339164d87d6bb4d4d5f52c17902311c48e8c11590ad29f75a7dc7d"
+    },
+    {
+      "id": "semaglutide",
+      "sha256": "c9622a4d2c8d978bca0e75dbc8d163e957fa2370b859685817cbabc8f570ff2c"
+    },
+    {
+      "id": "tirzepatide",
+      "sha256": "35ab1e78886234905bf5b8029375e4a85da351a6ae6e0b9528d25336bb4d526e"
+    },
+    {
+      "id": "formoterolo",
+      "sha256": "2f8d58103097834b81c44a2ece48f2af81bf1a58bcd08699bb3944a5bf84a53d"
+    },
+    {
+      "id": "tiotropio",
+      "sha256": "b69e798959c97fb50690079cc45a22a94c76fe697f1c9820fdc29b043104c180"
+    },
+    {
+      "id": "ipratropio",
+      "sha256": "24bc5f6042e442690e8abe0804e0624dcbb2367d47c5f34390c960894ed6ede6"
+    },
+    {
+      "id": "montelukast",
+      "sha256": "21a28bf21384d979cd729eb31e0ce325afaf9a205e0b5e58fbc65e975fc83cbe"
+    },
+    {
+      "id": "flumazenil",
+      "sha256": "86b83fc8fb601920ad87c19f8d2bcf9c0a234f02ad3783378173897fb8d5ab79"
+    },
+    {
+      "id": "memantina",
+      "sha256": "357e12b91f9faa35b46e17c72a0b1609348c8eb3d40e344f9bbb8b1b9579e234"
+    },
+    {
+      "id": "rocuronio",
+      "sha256": "1b18027f1ccbd6f3c13e1de38230dbb0bb39eaccac8eb045a443740cc961bbe4"
+    },
+    {
+      "id": "sugammadex",
+      "sha256": "368b4f448b449885dbab9e41a374f322f7decda42f14ef64689a573efcf20edb"
+    },
+    {
+      "id": "neostigmina",
+      "sha256": "e33133107b8e1a782db145634500d9b969894e8de04d6788f421f432e86fa2dd"
+    },
+    {
+      "id": "piridostigmina",
+      "sha256": "6b858b45da73f29a7ba928d7da621ac6990624e247b959b8b1860541603f492b"
+    },
+    {
+      "id": "amifampridina",
+      "sha256": "759ce171d87dbef52fbb1568e3096d03631a1e6ee09ce68321ab2081d39c0823"
+    },
+    {
+      "id": "fampridina",
+      "sha256": "0873542f9b639eeaea9b9472bd44a3b2ea0827faf21a219bf097556314acc718"
+    },
+    {
+      "id": "fingolimod",
+      "sha256": "75af18dbe1b37e2dd5ded023271fe1ba677c379612e433c35d5544145f31694d"
+    },
+    {
+      "id": "siponimod",
+      "sha256": "996f8864cfb7a7cee643b43892eeaf6f4624ba13c605d0e01f2938527f960757"
+    },
+    {
+      "id": "ozanimod",
+      "sha256": "c2435c9681b2a602a9a45ec4c1502a17f65226bae601bc4d439b0f249dbc422c"
+    },
+    {
+      "id": "ponesimod",
+      "sha256": "0efafbb7f70e4cb315aacf85db779c05fc1407cc93f6ea104e0de82d4bcd4746"
+    },
+    {
+      "id": "mirabegron",
+      "sha256": "67f133792b3ccb4e03a3b0a2860503c9fc30119d8cd8026996446c533a1eb7d4"
+    },
+    {
+      "id": "vibegron",
+      "sha256": "fd1a13b600b9fbb57c573f74aaab4ee902c7097c2c50ac57d45a8741075eddd5"
+    },
+    {
+      "id": "solifenacina",
+      "sha256": "1ab94a5908b1502e78b8fd0a9769b6d9fda65598c42f8cc84260fa32dc2d1dda"
+    },
+    {
+      "id": "ampicillina",
+      "sha256": "b5da3f3b869c2e8e6c9a352ef4aade670939ebffe6b36addc0ee296d86d60266"
+    },
+    {
+      "id": "cefazolina",
+      "sha256": "35203cef453bbc3b2729522faffed66b7db1c09d2b90da4dc00fd321109c3753"
+    },
+    {
+      "id": "meropenem",
+      "sha256": "4b396c89b44dffa191b8f209d1465145e9517dde87371592efeaa5d2b9415473"
+    },
+    {
+      "id": "benzilpenicillina",
+      "sha256": "0f24a1298df343f2612b7159520dcd4afd1017659c69a5ad21ef22b703ac964a"
+    },
+    {
+      "id": "fenossimetilpenicillina",
+      "sha256": "e692c76462846adc993c5cd28a25f5f01b4cd85507e2ff2cd182db040d5a680e"
+    },
+    {
+      "id": "flucloxacillina",
+      "sha256": "d7e86d58e246f9fac63043a67148a0903379df5a52b7868537f6df9a1e9bb3a5"
+    },
+    {
+      "id": "piperacillina",
+      "sha256": "a89ad6857269987560ded7ff56d82701a46b729d6a930b80097df30541f086d1"
+    },
+    {
+      "id": "tazobactam",
+      "sha256": "91c368bff76a5bdfa6db5eb4aa1e0eb6e7444151d6132a62f47f946756b04871"
+    },
+    {
+      "id": "acido-clavulanico",
+      "sha256": "84e72cacd1c7a2128dc11c0ae6ddbc98e81c7025c2918a60e99c1fcbc5f2ab15"
+    },
+    {
+      "id": "ceftazidime",
+      "sha256": "476547a1ced407f879a24f087a211f922a818b9ce14bcc75b9b68ac369b42d73"
+    },
+    {
+      "id": "cefepime",
+      "sha256": "ef3cf786162491e203d14b5fbd86e292d1e21994c2354853a52a0297e9487a0a"
+    },
+    {
+      "id": "ceftarolina-fosamil",
+      "sha256": "40788fcaa7d2a35b1fd9756782346c425cfd37829f891871ae5a84c5b1b772cc"
+    },
+    {
+      "id": "cefalexina",
+      "sha256": "6a748234d5484a840fd00e22b149b027fcb79f294ecd51db138957ef1be7ecc1"
+    },
+    {
+      "id": "cefuroxima-axetil",
+      "sha256": "8a415f33b56a2fdf9a94028218258ef2e363cfaa2ea7cdf862a9205ab8786138"
+    },
+    {
+      "id": "cefiderocol",
+      "sha256": "e9baaaf71821aa0001942ad07095b62d21992af2ba06f59e84aeb25f9b9b632f"
+    },
+    {
+      "id": "cefotaxima",
+      "sha256": "43f0da76480dce2b0ce0d48e7443f9f3096e0c9ac83f3eb6933a3d07601a9bb6"
+    },
+    {
+      "id": "ceftobiprole-medocaril",
+      "sha256": "aefa7c96d8841a70f88dffa924e5b1ac5da00c738a322f4daf6bce02f2b84005"
+    },
+    {
+      "id": "cefadroxil",
+      "sha256": "6aad1d97a9ecb23549e9df5c3e2bfa6a8cf6035f8abc3646d327ff6be5d2857c"
+    },
+    {
+      "id": "aztreonam",
+      "sha256": "fe1a44048bfa79969262732b61771f3846094409e633fc695988690f50313207"
+    },
+    {
+      "id": "imipenem",
+      "sha256": "dcb1a7820af8f68148ebea31c96be4437b95adcbf1398b203dcef73425f8bbfa"
+    },
+    {
+      "id": "cilastatina",
+      "sha256": "aa34bd0dfa1852a8c38bf7555fa501c6e7decb8fc3804fe2c1e64729370ede71"
+    },
+    {
+      "id": "relebactam",
+      "sha256": "181e365f60bc6d225642e21f4c0d7159c3e72a9b0d37baf3ec92c27853f5ad68"
+    },
+    {
+      "id": "ertapenem",
+      "sha256": "a39ceeb5bfdddc05b2f3e434cfa51a7397caa94dda68e357d67e9ec161bcac2c"
+    },
+    {
+      "id": "avibactam",
+      "sha256": "1f4fbd58a9b3941871a639b7515775c83b78a77ab3c2b1c7d22c9fed4d21907b"
+    },
+    {
+      "id": "vaborbactam",
+      "sha256": "592ddfb688140c3b2102171663ea98f628a6c98ecdfe58214fc3122a557d3785"
+    },
+    {
+      "id": "sulbactam",
+      "sha256": "fceddbdeef54c41b3ef10f2643ab7d62edf5767ec0467d8a8c8ed26bbe9d0ed5"
+    },
+    {
+      "id": "durlobactam",
+      "sha256": "bfe683476b5440ca2467fd4673149e04d57b60f6a9eab355fa398284808b5064"
+    },
+    {
+      "id": "enmetazobactam",
+      "sha256": "a0750a3485c9745536be5d78e29439b20261ae5eaf16f702b0191d3bc0f5d9a9"
+    },
+    {
+      "id": "ceftolozane",
+      "sha256": "900f66e5b9e7eeea66d8cea558b09dbe815a7b568d0227e6db8a65f5caa3f984"
+    },
+    {
+      "id": "levotiroxina",
+      "sha256": "27a66e76dadef11a8564dad1a0fd96b5cde7cc1af705b0926d65211ce371805b"
+    },
+    {
+      "id": "liotironina",
+      "sha256": "1a41c670f359789af2df86d3a93397f3230418a87a81863725491c2df00489dc"
+    },
+    {
+      "id": "metimazolo",
+      "sha256": "121e3b07e71edb4f02a9ac3a98f039318adfb37bc49b65e736a864535bfbe345"
+    },
+    {
+      "id": "propiltiouracile",
+      "sha256": "cd67c9de8963f20ffce7f113a64b2c1936f4714fe398d428cfa67603180ed53c"
+    },
+    {
+      "id": "carbimazolo",
+      "sha256": "8bbf63e5038506440ea68320c71ca85836b7473a908c92cb6184ff8d81c2e3a9"
+    },
+    {
+      "id": "insulina-umana",
+      "sha256": "d32169c8e11c24d9c236b350759bcd14a04b6d948527d0f61d1315480c047ad2"
+    },
+    {
+      "id": "insulina-lispro",
+      "sha256": "476af1656e887b2c4e875ac6b96694aaf0967e86e51bc453020d91d1cfd3ff3d"
+    },
+    {
+      "id": "insulina-glargine",
+      "sha256": "622a21c15f063c952e217b0fb76a4dc8b8e60e40a08f1667c496b54fa8f44a2c"
+    },
+    {
+      "id": "dulaglutide",
+      "sha256": "73cb5ea4edb9b3f475c4225b4cd60dd8d88c90fcaa62cf8f73645d52f80cf0dd"
+    },
+    {
+      "id": "glimepiride",
+      "sha256": "68c91690e17ace6392892ae0d205baa07d91befebbcb239d7c9762bfdf3770c8"
+    },
+    {
+      "id": "gliclazide",
+      "sha256": "b4b28568d961244fe52b4b5f0e82885b1d6391b7834f09695d28f65c25a71bf0"
+    },
+    {
+      "id": "repaglinide",
+      "sha256": "c6fd15ab3b54a408681bc23f62b23cee5fa5cfa8061c8d0d9e79a9e529a53570"
+    },
+    {
+      "id": "bumetanide",
+      "sha256": "ead778fc1e94a76b3b71af9dd0425ee8327e18d7fdf53237bf93f92aec76d5fe"
+    },
+    {
+      "id": "torasemide",
+      "sha256": "67cc0b2d4df0f3e728653ec160e327dcf6c2cdbd7f4305ef4fa9a09a2af040a8"
+    },
+    {
+      "id": "famotidina",
+      "sha256": "fad8384af1944fa4dd7f56e6978bff1918b303d204abd7f855b11a1c72526632"
+    },
+    {
+      "id": "ticagrelor",
+      "sha256": "afa39baa4898941c28c95b8d62c4fcebccfacd5d664d3ca35d68432a831dad94"
+    },
+    {
+      "id": "prasugrel",
+      "sha256": "70e36f0ff7d1654a27f654800f28f9e7091a5d90fd0967d67d70f50ed6fb6fcf"
+    },
+    {
+      "id": "argatroban",
+      "sha256": "ecfcc69bc2c5ad0ebad0b7e16a7007853f885ad01e524a1e5fa7466bc07b15f6"
+    },
+    {
+      "id": "bivalirudina",
+      "sha256": "a54dc3137c18e91d0b988d30349de0ac5ae8bcb66c836e35946ed7cf032426b1"
+    },
+    {
+      "id": "naprossene",
+      "sha256": "2f00cd05d7a71d98d4dc6c7ca711da594a7bdf3673ad2067b25f58d80379c8a0"
+    },
+    {
+      "id": "celecoxib",
+      "sha256": "30ec3e5103d03826254c7ea81dc22fb97ae7d15b6a7c993fc9c5aada131f7db6"
+    },
+    {
+      "id": "voriconazolo",
+      "sha256": "6d9b5deb7ff98db70f0822f1bf430cc8c12a9a5b32c2d87dcd9ce9af7e6a0f6e"
+    },
+    {
+      "id": "caspofungina",
+      "sha256": "009765a9e3342aa68e72cb02c11ff05808735c0b0b61203b4d53fabab346dc0d"
+    },
+    {
+      "id": "valaciclovir",
+      "sha256": "07bb2e39b681a0135dedbd6a7ea7ae7385998eba671574b26310a0aa3ed6491e"
+    },
+    {
+      "id": "foscarnet",
+      "sha256": "150e47b5d7400e54439d635a4abb872855450e7d4aa980d9d38c4079df2b81a0"
+    },
+    {
+      "id": "lamotrigina",
+      "sha256": "13887f94628e243517cecd4990cbfd1352927be89ec5f85fd476eb956d1aa829"
+    },
+    {
+      "id": "levetiracetam",
+      "sha256": "20ea34d33ccab6a6989b60aaf49cc9306423760f1f7855c59b3bcedd4b358925"
+    },
+    {
+      "id": "captopril",
+      "sha256": "ae9ab2a5aff503fd98ca0a783514b9e04dd156098113b7ffc7084e801731afe7"
+    },
+    {
+      "id": "lisinopril",
+      "sha256": "3a37e6c67e3b0f39a5db9b8088be23d4d5dd944074baac694fbfbe08e686cc5e"
+    },
+    {
+      "id": "isosorbide-dinitrato",
+      "sha256": "7dba3180a8e3ff042ea9edf33a33ed80c15bc0ca533e4fc4033a234bd45063e3"
+    },
+    {
+      "id": "isosorbide-mononitrato",
+      "sha256": "96582fb75e75c7f2ffbc1ecdef12845a66d0e74dbc3fce399a7f547ae4ba7136"
+    },
+    {
+      "id": "sacubitril",
+      "sha256": "d468fa91825a98e58908a11817f51049ac14a2b31738eef311ffc2de9ddb8934"
+    },
+    {
+      "id": "flecainide",
+      "sha256": "4e40a651152e99b2bd02b30f0be644e6f9e8a32b7ca7ff0fb4a81100306923ad"
+    },
+    {
+      "id": "esmololo",
+      "sha256": "1580a7e55a2d1e1f0f120522d772cf6f028dcc3b987eb5183ac04dd60a59dfaf"
+    },
+    {
+      "id": "paclitaxel",
+      "sha256": "59b0c5cc650ea8a5ff8e11f4439c8e8329fe4be2a31ebac4522005ab2fff7ac1"
+    },
+    {
+      "id": "vincristina",
+      "sha256": "4e2dae061904f099e71b9b9552a52661782d5b0bb457e58285fdc3070334cfe2"
+    },
+    {
+      "id": "ipilimumab",
+      "sha256": "aa5117d6b70b1abc67ef85fff413781056d9cd66fd3240339cdc17540fd82deb"
+    },
+    {
+      "id": "nivolumab",
+      "sha256": "afce3f8a9c30ea32f2bd829cc0ba6f12ada17943c3fe7cbd1e32245261fdc86d"
+    },
+    {
+      "id": "zolpidem",
+      "sha256": "77352af9eff680104189a8c19ed7e87f4b9dd470b9d6e212823a08c87f1f1621"
+    },
+    {
+      "id": "enalaprilato",
+      "sha256": "4dff02ebea8582214dcb20e3604636bd54b95ce02d9a7709ecdb4ae20b9c597f"
+    },
+    {
+      "id": "probenecid",
+      "sha256": "9554a4ebfe50d1f39a9ade3e95b354e541ac299e50c1804da62990c11214f9f3"
+    },
+    {
+      "id": "rosuvastatina",
+      "sha256": "2f8d5142da9a2e01acf41f82f8382d1e569a83dffb9e0d72cdae0bfa310a37f1"
+    },
+    {
+      "id": "ezetimibe",
+      "sha256": "c77b2d13edb345097702801a937aaa07e4f1c13c1c8ff9b96077e32b1c23eb84"
+    },
+    {
+      "id": "evolocumab",
+      "sha256": "350ea52104a2d5e93747cd9f479599b61f988de0ab2fde2f20ce7906571b39af"
+    },
+    {
+      "id": "inclisiran",
+      "sha256": "1df53d6bf69b7f756723315902c8f2396604f1c2e27417e70a07e926d3a65dce"
+    },
+    {
+      "id": "daraxonrasib",
+      "sha256": "0196d6537eaa27b7ba279bd9007120aeec63f2680662152861bfb1c705120319"
+    },
+    {
+      "id": "atomoxetina",
+      "sha256": "ee3f456bd45acb9cea1d7c8529ce3686685b77ab0659c0bcee9c09d3cee0d3dc"
+    },
+    {
+      "id": "ipidacrina",
+      "sha256": "826b2d04248dff16c0036244637ecaedb04a64aac9d049f050f6370489d79ebb"
+    },
+    {
+      "id": "sodio-oxibato",
+      "sha256": "6b4de8d03d5a29cd9a920301e15ca1874b7af6a6c1140a9c78a33b7055f239a9"
+    },
+    {
+      "id": "omega3-esteri",
+      "sha256": "506dc808ca5e69fa3c61cfda8f9d40c8e88965925dd4d9870c1302826595066e"
+    },
+    {
+      "id": "icosapent-etile",
+      "sha256": "9d1aa06f7c9a1ef7dbb9fa107ca840bf466c90922571546573a32d057cacc8a6"
+    }
+  ],
+  "baselinePK": [
+    {
+      "id": "metoprolol-succinate-er",
+      "sha256": "c577d8f5011ef451820d1b00b942976d47938bd19045fb469919c61af33b2b21"
+    },
+    {
+      "id": "metoprolol-tartrate-ir",
+      "sha256": "bcc12650b3d2d6a0f579623be014f205b09c5a6f15c240be835c05f2cde6a369"
+    },
+    {
+      "id": "ramipril-oral-capsules",
+      "sha256": "7c0cc3eeefdb0a4372866a59a33853cfee1dee5f997cb9957cb3d7e302f4f645"
+    },
+    {
+      "id": "clopidogrel-oral-bisulfate",
+      "sha256": "7558a4a3da3e2ef3f93e4f9e043263a16ec7d8220e59be98841628df09165857"
+    },
+    {
+      "id": "amlodipine-oral-besylate",
+      "sha256": "4d96a812b60f3c2857f7d443cffae03310fbfac9d05cd3297bf97503318c1d6f"
+    },
+    {
+      "id": "digoxin-oral-tablets",
+      "sha256": "482b3afaa8463df4f659f0520cee858f7ebbdb997436c977188bd78ef66cc024"
+    },
+    {
+      "id": "levetiracetam-oral-immediate",
+      "sha256": "f74accd5e02fd5b5309bc478ebc4e140425185d7955d50fe8fea7655c9064a62"
+    },
+    {
+      "id": "pregabalin-capsule-us",
+      "sha256": "69962f04c774895996354d9f2eff3f07065bfdf2dfebd66fed514db9476ed042"
+    },
+    {
+      "id": "gabapentin-conventional-us",
+      "sha256": "1cd1ec400c4e3658c8b6833de7b8ae8a3ab2431d97d6d7bb5a42378ebac50002"
+    },
+    {
+      "id": "duloxetine-gastroresistant-uk",
+      "sha256": "779cbefff2105862761b3b9fa1e2fee1300259d0771f7792f405e9bb78096b4e"
+    },
+    {
+      "id": "sertraline-tablets-us",
+      "sha256": "7427e076d5655e44f6bda480eeccb538cc5771aa5037446d054cbed1e0363ef1"
+    },
+    {
+      "id": "essential-metformina",
+      "sha256": "82d3f1e904ce8d45e0e9fa8db44060db53a9c5db8a237c9619e164d7ae1f94ea"
+    },
+    {
+      "id": "essential-omeprazolo",
+      "sha256": "dc096e4ef70f5af5d77ae6e18ccfffa5b56fa7bafbf998c896768d41335cd2f3"
+    },
+    {
+      "id": "essential-pantoprazolo",
+      "sha256": "5ad795c1733157eb45a31b9f1ad288a19d4f26b8444f1acb24e1fdbc83258538"
+    },
+    {
+      "id": "essential-ibuprofene",
+      "sha256": "0d1b2a9ccadd89c1d0608a3354581816ea00da2a393ea8e871c617423dbd66e3"
+    },
+    {
+      "id": "essential-paracetamolo",
+      "sha256": "6b73834396b5eebacdfb85510a5c543778fbe3de04914663f4bf3a9167efad16"
+    },
+    {
+      "id": "essential-amoxicillina",
+      "sha256": "7cb7399f0c59dfa580818cfe6a2b70badd7001e8f20b58fd48c3a221c5deb2f0"
+    },
+    {
+      "id": "essential-ceftriaxone",
+      "sha256": "2f87d5f954a58a233a753dc0dd8857c8fe9318d9896e32e6e40be45f8d993961"
+    },
+    {
+      "id": "essential-metronidazolo",
+      "sha256": "f195f2066d1ad89be9599f7231a83d76a80ff92261e557d6b2df6189ff99a28a"
+    },
+    {
+      "id": "essential-fluconazolo",
+      "sha256": "b76ae68cabe9645283bc36cb5fdd03941d17f8c264a79ba771bbdb67819ea495"
+    },
+    {
+      "id": "essential-aciclovir",
+      "sha256": "c3b089a0d08e2a1de5702f99169a48bd25002e8258fe4a09c66847bcf50d5942"
+    },
+    {
+      "id": "essential-cetirizina",
+      "sha256": "59985666499aa3be23ab1228892030f565c27d460896964f8cc8ce50d82e36f2"
+    },
+    {
+      "id": "essential-allopurinolo",
+      "sha256": "f82b16c1376b231b4f72a37f34801f17408b72ada8b4935fd3860b43e7a3ea7f"
+    },
+    {
+      "id": "alphabet-a-abacavir",
+      "sha256": "dc39241fdbad02b430c89a1153aa0027555b1b155e8711fd617b0b4c0394ce41"
+    },
+    {
+      "id": "alphabet-a-acebutololo",
+      "sha256": "d9573d5f6122aae2381883bdab8e0ee4be2fde5a7bb030d4ae6bedb3c72904db"
+    },
+    {
+      "id": "alphabet-a-acetilcisteina",
+      "sha256": "0f91ec6ea29fabf3a5fa503c3b357aacb226cab9bd8c542d9f6025e2b716c99d"
+    },
+    {
+      "id": "alphabet-a-adenosina",
+      "sha256": "c9f1e54aa44693bd43a3c461ba2e39074a8c780d419e8e77c500f41e81a5c500"
+    },
+    {
+      "id": "alphabet-a-alfuzosina",
+      "sha256": "33c59f3fb826af99578eab00d6a41fdd78555c807c4fd896343a14e38f2aaf72"
+    },
+    {
+      "id": "alphabet-a-acido-alendronico",
+      "sha256": "60dfc8f77b336af3b1152a1ff7b69378f8af68c6a14c0e7df6ea4acdf2193603"
+    },
+    {
+      "id": "alphabet-a-amitriptilina",
+      "sha256": "3400ae904876d3bb935e737443a5e6127ac51de5ebb3ff3aa55e32d26f6a330c"
+    },
+    {
+      "id": "alphabet-a-anastrozolo",
+      "sha256": "d04d593958c99183622ae72e4b1b1a0e64fad9dae1d5e2ac411ff1b2d7dd3fbb"
+    },
+    {
+      "id": "alphabet-a-aprepitant",
+      "sha256": "3ebd1e0f00bc98260b8d7ca0dd1f6aabaa75a2806bc8de5d317a1e2e98f6df6f"
+    },
+    {
+      "id": "alphabet-a-aripiprazolo",
+      "sha256": "d141dbd1d4afd2b9fc8d8287597f7b68c09e97fe822796042a61b86ee0bd06d7"
+    },
+    {
+      "id": "abc-azatioprina",
+      "sha256": "3f62651fd89824612f8c1ffe1b93dd9aedd6527997acab44b530cfcc9d6c1194"
+    },
+    {
+      "id": "abc-baclofene",
+      "sha256": "e0e11a32249d0938eae95e2214f0014e57a625c4e2fbe146b82fceae3869f1e5"
+    },
+    {
+      "id": "abc-budesonide",
+      "sha256": "b56e1f7d046f8d34c00fec4e183a2eb11870e7e00231c97e4625486e3927229c"
+    },
+    {
+      "id": "abc-bupropione",
+      "sha256": "20b4365c0c80c40131b779c0a2394721d438a0910efc5ec5a2419dc03235d747"
+    },
+    {
+      "id": "abc-buspirone",
+      "sha256": "5b0a12c11e86e4cb5053554d1578f5481ecebcb6010ed623a1d08a2028cced94"
+    },
+    {
+      "id": "abc-carbamazepina",
+      "sha256": "ad74a516bf3dadf8035771c269c483376370700fadce15089dfe3f149647d997"
+    },
+    {
+      "id": "abc-claritromicina",
+      "sha256": "c343b6e7505cb4a85eaf0a0a1a160bc9aae647b52289c075b3d6ea625bac7a23"
+    },
+    {
+      "id": "abc-clonidina",
+      "sha256": "37398bcc736fbd7ba2943a9bd971772e3b82b28bf709dc3e59a875ff3cbf97a8"
+    },
+    {
+      "id": "eli-clinical-diazepam",
+      "sha256": "81193fe22ecf6145b0c1cd85f4c20e7d56c7080ec25a1ac641c66f69f5cc6119"
+    },
+    {
+      "id": "eli-clinical-lorazepam",
+      "sha256": "423fb5d3393abb2136168d650755152c573ea271e6fad9a382f1a7526d57b3b0"
+    },
+    {
+      "id": "eli-clinical-midazolam",
+      "sha256": "43ba949b43d65f554096296bd5eccfddb0696b29ce60683a8708e7d805fa7016"
+    },
+    {
+      "id": "eli-clinical-fentanyl",
+      "sha256": "03435c0ed8e8aed8c3a19922f850b81a672cb0a01e03649d259249e22c6d7b5b"
+    },
+    {
+      "id": "eli-clinical-ketamina",
+      "sha256": "026edf369d48ddc6771a4738b5f573fb58edf1583e5cc9f8389071406d66c433"
+    },
+    {
+      "id": "eli-clinical-lidocaina",
+      "sha256": "898e7d227dcd30950f54bb46bf897b534c815d82da6c24acea2d06598b6a9f1c"
+    },
+    {
+      "id": "eli-clinical-atropina",
+      "sha256": "21c2089228115e7d9971d42fc6d7f7fc068d7598713305533d9a186c0218d9a4"
+    },
+    {
+      "id": "eli-clinical-adrenalina",
+      "sha256": "de3f855113e7e226ef21eec6b7abf7906e079aa39602e33800640fa05b58eda9"
+    },
+    {
+      "id": "eli-clinical-semaglutide",
+      "sha256": "95039bbf614da3c080772d580185bea5188118184f08f5b379fa0d1d8b72a9b4"
+    },
+    {
+      "id": "eli-clinical-tirzepatide",
+      "sha256": "d35a2aca93e77046e7556a1ed42c56e8f4cf7a21fa056cfe5cbe0fd4db013281"
+    },
+    {
+      "id": "resp-formoterolo",
+      "sha256": "c2baccaa09a2ac16f92c2c9a6a3d64e4a817cff4ac9b6017cfbbf4aaf7783c7d"
+    },
+    {
+      "id": "resp-tiotropio",
+      "sha256": "5e6fc99c4593603b8f8b1463687be06ac28f06e6b12017817dcaa7ad7601d081"
+    },
+    {
+      "id": "resp-ipratropio",
+      "sha256": "37d01f4fb2b95e72dd05367a640d3b15cd53ec2e8c9f48f61d59b43f6ef0f3f3"
+    },
+    {
+      "id": "resp-montelukast",
+      "sha256": "2c0ee78ff4bbd4c8deb964577147e1359ce3a87b92562dad9789e24bd6151274"
+    },
+    {
+      "id": "neuro-flumazenil",
+      "sha256": "475a3204e54564cfb998a2e77f4697430d7f2a8a9d2e6f7adac4161647a98237"
+    },
+    {
+      "id": "neuro-memantina",
+      "sha256": "22ed5d8c299832a97401f7cf99a148a96a77ee81aa0e593cd258bafd3fedef6f"
+    },
+    {
+      "id": "nmj-rocuronio",
+      "sha256": "a1f7c843bd2a87b264d670613aec341f32c5a4117fde28f2b6d876abbb1ff10b"
+    },
+    {
+      "id": "nmj-sugammadex",
+      "sha256": "b685cd021e82fa1d67ae4869273935b9868ad48ffcdb66c1f505bdb7bd8e434f"
+    },
+    {
+      "id": "ache-neostigmina",
+      "sha256": "762e3614924bef8df7a4fdc9f6d089d3c5c3f943674a3fe16d07d41a7ba82b20"
+    },
+    {
+      "id": "ache-piridostigmina",
+      "sha256": "396e2a334da916f549e073c5086a8a87bf1cf39fe31d3847838e1c57c4b3e6a9"
+    },
+    {
+      "id": "lems-amifampridina",
+      "sha256": "41725714ee137bb239d7ed2a42a94ee507956bf92d06fbd9b436764c6594d499"
+    },
+    {
+      "id": "axon-fampridina",
+      "sha256": "5a0ef716f13b779f7939c956049d55d281ca2d4259eb50b201ab8305819031d9"
+    },
+    {
+      "id": "s1p-fingolimod",
+      "sha256": "42077c9432b39a4d33fd83879d0e03e5a3123eefad1e33494cf2a9bc10dd8262"
+    },
+    {
+      "id": "sip-mayzent",
+      "sha256": "9655dbcf52c861755ff32ac05ad6637dd2afe0af4a7ac3aa6c1d5cb2684e885c"
+    },
+    {
+      "id": "oza-zeposia",
+      "sha256": "0583cff4311651f4c66f532826e9da86a1bbc9aa54e4a75b190c49b95721211a"
+    },
+    {
+      "id": "pon-ponvory",
+      "sha256": "038155cff0daf7e66bbcc40ebb237f222dd34d51aab57eef8fe72d261d1c8991"
+    },
+    {
+      "id": "mir-betmiga",
+      "sha256": "0d0bd8c13e0654da339e46b9937f2254ca07b7bc3e79cdf9cf2b17f41cb9e0c6"
+    },
+    {
+      "id": "vib-obgemsa",
+      "sha256": "04ee27092d1e783ea984fb7b9e661c83fdd6560184dcee2ee154251886111323"
+    },
+    {
+      "id": "sol-vesitirim",
+      "sha256": "83253fc18f642fc1e1f68ce0f3346c561c5cf5f2468bf98b54144b1b8c5bd344"
+    },
+    {
+      "id": "pen-v-tablets-uk",
+      "sha256": "a55b1f2fe41a22b7cdd12068e3b436b7fc356b582b12ace9e489b96e8d03ed46"
+    },
+    {
+      "id": "pen-fluclox-capsules-uk",
+      "sha256": "dbc3cd3721bc2c1b0079c00edc958aadd23005eed4da92f06c019d3efd8131cc"
+    },
+    {
+      "id": "path-cefuroxime-axetil-uk",
+      "sha256": "87bf4f73a088c51c500b86e4ce05853c9fa98874d9ad8d7e52590aff014dc43f"
+    },
+    {
+      "id": "path-fetcroja-eu",
+      "sha256": "8e8e2774a39420c5ecf213dd540ee0cae055b31e981e16bb84f7c5dedf39c55f"
+    },
+    {
+      "id": "context-ceftobiprole-uk",
+      "sha256": "82593346f45984c0224bb3c7eb693a0c1b55097b0a6251e6d73ff3c73f972dbb"
+    },
+    {
+      "id": "safety-cefepime-uk",
+      "sha256": "f2b5340e482ea097289325bc6889ab6366002c6b41bb027f61bd2b584bc5253c"
+    },
+    {
+      "id": "carb-meropenem-uk",
+      "sha256": "035cbe1befc4e4d8d2a1e175c87a437b7238aca535b13b252fb97457cf2ccbda"
+    },
+    {
+      "id": "carb-ertapenem-uk",
+      "sha256": "3f58f99e82fe3ec4abe4c389fa69b894e4c37a2a47c6b2a2fec6b8495deb44ca"
+    },
+    {
+      "id": "mono-aztreonam-emblaveo-uk",
+      "sha256": "cc91173c71e6dc5ad2a8834af394bf45512a2aa32026e78a21295d6ed8470eb6"
+    },
+    {
+      "id": "mono-avibactam-emblaveo-uk",
+      "sha256": "70e31c85e6e1840ebe468e4e112d36fea1228e4e978e0a66b280892050758426"
+    },
+    {
+      "id": "roles-sulbactam-xacduro-us",
+      "sha256": "ae69c3f403a0b4ffb9238ed4c06c1236a8b14a90ecfec7641d47b31d6697d446"
+    },
+    {
+      "id": "roles-durlobactam-xacduro-us",
+      "sha256": "2a4c78e93a2fb4a5333d148b4e8ca71742b3359d85bdcbe1fff255fb20f18220"
+    },
+    {
+      "id": "roles-enmetazobactam-exblifep-uk",
+      "sha256": "36f2db9ddbf465cc6ac6f42b885387abb1f69a1abe8b2312ae4d81a91c8c0fff"
+    },
+    {
+      "id": "joint-ceftolozane-zerbaxa-uk",
+      "sha256": "edf609025d0e9b514771a83a42d6f1b15e6e3381a5404cbb2903f15db2d2800d"
+    },
+    {
+      "id": "joint-tazobactam-zerbaxa-uk",
+      "sha256": "6427a21c1d6fed0acd246c9399de3ec7a953d9e4bef7dabdb530ead7bab78242"
+    },
+    {
+      "id": "joint-ceftazidime-zavicefta-uk",
+      "sha256": "c961a26e41d29d184f590e81735be1b5ad64ed50ed6046f896dd20295395ab05"
+    },
+    {
+      "id": "joint-avibactam-zavicefta-uk",
+      "sha256": "926e9b7591430348c669e4884d3bc673076b14cc4b4d5b573e47df00c739d01e"
+    },
+    {
+      "id": "lifecycle-amoxicillina-amoxclav625-uk",
+      "sha256": "350a664200bb144417f064cc2aab6c94dd043337dd98ef058bc666c4f03c0a6f"
+    },
+    {
+      "id": "lifecycle-clavulanato-amoxclav625-uk",
+      "sha256": "11e8c0969e5b9f3add29039be43a8c959af4b32883be6d9ec59d7c87dc4e6c1b"
+    },
+    {
+      "id": "thyroid-lt4-uk",
+      "sha256": "f1e1f878e4d575ed9b376e7648503dc5998e402c10d3a3c79262e18e7b422d15"
+    },
+    {
+      "id": "thyroid-lt3-us",
+      "sha256": "fee8fd3290775bbf4db0d6e581c89c12bcaa9869e70f367f1d5d435af03986a6"
+    },
+    {
+      "id": "thionamide-ptu-uk",
+      "sha256": "23b0b021b798016b23b4d9a5a1290cba0308febcb64ec70209c44592a68ec036"
+    },
+    {
+      "id": "zolpidem-tablets-uk",
+      "sha256": "cebf7e5e313e802e5f8bad8180e6811c2c8ada2f231a32fb204702cd504f9eff"
+    },
+    {
+      "id": "enalapril-tablets-uk",
+      "sha256": "09f23801c94378d6c07a31003a40d2187e7e8abfb69c9fe2414ac7c71290fa56"
+    },
+    {
+      "id": "rivaroxaban-tablets-eu",
+      "sha256": "ed3b3c896d5d7c1f03d7ba8d062b26eb28a3729e991b9f9ede869c4b67a45afd"
+    },
+    {
+      "id": "apixaban-tablets-eu",
+      "sha256": "6d129b8d5cf10c229134eda3ce8fdc8a63647db127a02ba294ad31d8daf286c0"
+    },
+    {
+      "id": "fondaparinux-sc-25-eu",
+      "sha256": "29b9baaaeedc871bbf152bce34910e4b66975e25d36f93a6fb477ddb46fcc9df"
+    },
+    {
+      "id": "rosuvastatin-crestor-uk",
+      "sha256": "0dda8b56539ae884907b51b86d2b34714832d2e0fb083f250d374f62cd7dfc8b"
+    },
+    {
+      "id": "ezetimibe-ezetrol-ie",
+      "sha256": "c730cdad2bcda2aa3d652e012eea4cf0b0822aae7e1480ec70ee7e6689196b5d"
+    },
+    {
+      "id": "evolocumab-repatha-eu",
+      "sha256": "3771fe929957374f27e0a362d3069acec9801b9c2364320456009052bcb96c2d"
+    },
+    {
+      "id": "inclisiran-leqvio-eu",
+      "sha256": "11dcc2705afca696e81ee814383247343081d58101de93b713f68f7d4336de38"
+    },
+    {
+      "id": "dapagliflozin-forxiga-eu",
+      "sha256": "f93b22d03fec7b4e4b192a184fa6c9206d46750a1cd26b8420fba56c89be856a"
+    },
+    {
+      "id": "empagliflozin-jardiance-eu",
+      "sha256": "e96bb8027979b37a1db99f746f10aa6aa1deed42d579457c597dc5bf3b5fbb81"
+    },
+    {
+      "id": "daraxonrasib-rasonque-eu",
+      "sha256": "388a5c62003768020906c43f527801ecadd64a5a88a700f2b5bcbd12e5b99634"
+    },
+    {
+      "id": "atomoxetine-cyp2d6-other",
+      "sha256": "c91d88ae23c82ef2723ef993a6b5f6c7490a60f6f0f51b58ccd906c97b068e97"
+    },
+    {
+      "id": "atomoxetine-cyp2d6-poor",
+      "sha256": "4b26956d09fb3b258d84359b5fdf29b947f94412af67a6b6221c716a0c5df2f4"
+    },
+    {
+      "id": "icosapent-vazkepa-eu",
+      "sha256": "71136e932e6d7def49029758db6c4a66a00d0cc561ad09309dd020fae1051ee7"
+    }
+  ],
+  "baselineNews": [
+    {
+      "id": "ema-2026-11-baxdrostat",
+      "sha256": "d9d83243080a75fe945ff671a172d964444ed3f11f05b29b0237bcc657540fec"
+    },
+    {
+      "id": "ema-2026-11-obinutuzumab-lupus",
+      "sha256": "044475fe9418f5e174a2281d8faa2d90ce4833b666c88875f5558d9fe6e20134"
+    },
+    {
+      "id": "ema-2026-11-tirzepatide-contraception",
+      "sha256": "baa1c7cc7446e9e4a746ac3d477e8300167910d1fa0ca51bfbf188bf30bdc948"
+    },
+    {
+      "id": "jama-2026-21322",
+      "sha256": "646629a3c5edfa5cd4841b732f9b255d15e6b3b9c61df495b96ef8fd6ce3dc52"
+    },
+    {
+      "id": "jama-2026-18471",
+      "sha256": "927a328532ce852d30a62211706fa8fd9325d0f3439de8f870b5f47002231b57"
+    },
+    {
+      "id": "ema-chmp-2026-10-orforglipron",
+      "sha256": "a2668aabe0327e5873c50806d62e5465682c787c739d5762f5b6a889feb9aaec"
+    },
+    {
+      "id": "ema-chmp-2026-10-daraxonrasib",
+      "sha256": "b6b9202e4b74d7d3e90326f3a0c5324d7c6b06a808a5aa3d76fdc2a199a8020e"
+    },
+    {
+      "id": "fda-2026-10-26-talazoparib-mapmns",
+      "sha256": "e91f455d8e67201ec1e4d22eb97bd7da404a79354332696e2a168ae18c74ef25"
+    },
+    {
+      "id": "fda-2026-10-22-pembrolizumab-tmb13",
+      "sha256": "0cd5772d4c3aa63b68667c83050cc08c0acd70c481ddbd6ecc066b0d638fcaa8"
+    },
+    {
+      "id": "jama-2026-18380",
+      "sha256": "143addb5b5fc87f0ff5a207b2d70c2eeb29c36a2d54c6db0c0c93b6676341f66"
+    },
+    {
+      "id": "ema-ama-2026-10-23-ebola-bdbv",
+      "sha256": "ff4616644d642853b69ddbba8ae0c3288c190fc0e33ffe92c1ebe73e17743d80"
+    },
+    {
+      "id": "lancet-2026-01480-7",
+      "sha256": "a505eda30fcae2696b3cc685064edc4e895ebb458837e8486c6d3ae1afaa4db3"
+    },
+    {
+      "id": "aifa-2026-11-26-daraxonrasib-accesso",
+      "sha256": "3c3db23a903383650757254a26d29a4bd4cc8b07a49cff85ca0870c543fb7ea2"
+    },
+    {
+      "id": "fda-2026-11-24-bezuclastinib-gist",
+      "sha256": "7413f5f753c9ccdd9e6bd50315ec9e74c15ccfc72d06617d266ee8b3d5baead8"
+    },
+    {
+      "id": "fda-2026-11-24-bacfenssi-colorectal",
+      "sha256": "5d212873dc3027f248a4ef07bd2c5870e8b52778d511d7885fcd81a1a9fceeb2"
+    },
+    {
+      "id": "ema-2026-11-fondaparinux-evumed",
+      "sha256": "39624dcfa79b994dd82b1a69abb1dd4c55b117dd0a678c4fab3994ae11a91666"
+    },
+    {
+      "id": "fda-2026-12-03-tirabrutinib-pcnsl",
+      "sha256": "90da40976febf3a71726900f9511db95b94a2715ebe31340cffe297b5c57c25f"
+    },
+    {
+      "id": "fda-2026-11-23-giredestrant-adjuvant",
+      "sha256": "670bcb325f49b67c5cc843f267f6b835ef00af881f8b0b09529dbd9ea8c8e78c"
+    },
+    {
+      "id": "fda-2026-11-16-giredestrant-everolimus",
+      "sha256": "4492ab1734b895f3c33df1b7107bf341984abe7731bc9b67e6d84e4617a75cf3"
+    },
+    {
+      "id": "fda-2026-11-17-neladalkib-alk",
+      "sha256": "8627c061db34a8c3c74e24d0f6ef81b651ae22023822f1b3b898b87abd9eaaba"
+    },
+    {
+      "id": "fda-2026-11-13-durvalumab-enfortumab-mibc",
+      "sha256": "9bec73aacfe7648eda6baac4d0a0156df35588ffd991552b846652e0887d1e82"
+    },
+    {
+      "id": "fda-2026-11-10-pimicotinib-tgct",
+      "sha256": "84e978fd3ed4e289ffaf4daf02a05d51e3f0c5e1aa4727f2fa7fdda1479f5fd6"
+    },
+    {
+      "id": "fda-2026-11-05-amivantamab-hnscc",
+      "sha256": "2c8e02507072015b737fdd9e0fc5969beaf4630233686d2067dd3427b7b16929"
+    },
+    {
+      "id": "jamaoncol-2026-4258",
+      "sha256": "68761f4254b3738f738233c8a1c46c3c307412bb1db2a463cbfb4d9519d4942d"
+    },
+    {
+      "id": "aifa-2026-12-04-daraxonrasib-648",
+      "sha256": "2537c01ea1e2fb4ce6e87037161e17ba76c30cc9372b37e388d0096150bfaf07"
+    },
+    {
+      "id": "ema-2026-12-07-xenpozyme-shortage",
+      "sha256": "b0d086bd2ccea436e408f1983bace2658e3161360bca87a61fc16f7546fdceb4"
+    },
+    {
+      "id": "fda-2026-12-04-arayhu-atomoxetine",
+      "sha256": "f11b67f7ade16d37d4b6568ca0e2718be74d447e6df996478b8307d0c0a4d097"
+    },
+    {
+      "id": "aifa-2026-12-03-novomix50-cessation",
+      "sha256": "bb1873f270d28001dbea25f3c968db8ae417f810fffdbcbe4b7253219eae7dbb"
+    },
+    {
+      "id": "ema-2026-12-04-ipidacrine-review",
+      "sha256": "32f2b02087dad45962046da7ea715e010ad5574251ea828974919713f9caae49"
+    },
+    {
+      "id": "ema-2026-12-04-oxybate-review",
+      "sha256": "fcedb8c2cda3bb198d94e0667969953cf6e812d69b566f843a970bc596f38822"
+    },
+    {
+      "id": "aifa-2026-12-02-omega3-pfn-announcement",
+      "sha256": "c560b273ae29835c9e462ffcdd7a3481717104ba4b5038654eb3f5d62540d2a7"
+    }
+  ],
+  "baselineChapterSectionsSha256": "e5011734a6bbe64dd2bc1dbfc50c6053e50cbd19e5750221bfbba789c57cc0a3",
+  "baselineChapterChecksSha256": "cbd6e70cdb06670580fdd5efb531814da68dd9c685c91e3aa497d78ac93f0a05",
+  "batch": "apoc3-clearance-pathway",
+  "candidateVersion": "0.186.0",
+  "preparedAt": "2026-12-10T10:47:40.500244+00:00",
+  "changes": {
+    "newIdentities": 0,
+    "newDrugSummaries": 2,
+    "expandedDrugSummaries": 0,
+    "newPKProfiles": 2,
+    "newPKFields": 12,
+    "newTargets": 1,
+    "newLabs": 1,
+    "expandedChapters": 1,
+    "newSections": 6,
+    "newNews": 1,
+    "correctedRegistryEntries": 1,
+    "correctedCatalogAliases": 1
+  },
+  "newNews": [
+    "ec-2026-11-13-olezarsen-shtg"
+  ],
+  "independentClinicalReview": false,
+  "catalogCorrection": {
+    "id": "CHEMBL4650263",
+    "removedAlias": "Olpasiran sodium",
+    "basis": "Olezarsen RCP §5.1 APOC3; indexed primary article s41591-021-01634-w identifies olpasiran as siRNA against LPA. Only identity distinction used, not clinical outcomes.",
+    "url": "https://www.nature.com/articles/s41591-021-01634-w"
+  }
+}
