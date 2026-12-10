@@ -8,7 +8,7 @@ import {appendAllContentBatches} from '../elix-batch-registry.js';
 import {THEORY_CELL_WALL as c} from '../elix-theory-cell-wall.js';
 const read=f=>readFileSync(new URL('../'+f,import.meta.url),'utf8'),json=f=>JSON.parse(read(f));
 const ed=json('data/editorial.json'),pk=json('data/pk-reviewed.json'),cat=json('data/catalog.json');appendAllContentBatches(ed,pk);
-assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4230,174,103]);assert.equal(new Set(ed.drugs.map(d=>d.chembl)).size,174);
+assert.deepEqual([cat.molecules.length,ed.drugs.length,pk.profiles.length],[4231,175,104]);assert.equal(new Set(ed.drugs.map(d=>d.chembl)).size,175);
 assert.deepEqual(batch.drugs.map(d=>d.chembl),['CHEMBL44354','CHEMBL186','CHEMBL501122']);assert.deepEqual(batch.profiles,[]);
 for(const d of batch.drugs){assert.ok(cat.molecules.some(m=>m.id===d.chembl));assert.equal(ed.drugs.filter(m=>m.chembl===d.chembl).length,1);assert.deepEqual(d.targets,['PBP_BACTERIAL']);for(const id of d.references.map(r=>r.id))assert.ok(batch.sources.some(s=>s.id===id));}
 const prodrug=batch.drugs[2];assert.match(prodrug.mechanism,/profarmaco libera ceftarolina/);assert.match(prodrug.clinical,/assenza di esperienza.*MRSA/);assert.match(prodrug.learning.body,/Pseudomonas aeruginosa non è sensibile/);assert.ok(prodrug.aliases.every(x=>/fosamil/i.test(x)));

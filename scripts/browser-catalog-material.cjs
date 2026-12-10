@@ -48,7 +48,11 @@ assert.throws(()=>recordCount('Nessun risultato'));
    await page.locator('[data-ev="collapse-all"]').click();
   }
   await page.goto(base+'#/coverage');await page.waitForSelector('[data-catalog-audit]');
-  assert.match(await page.locator('[data-catalog-audit]').innerText(),/4.230/);
+  const identityMetric=page.locator('[data-catalog-audit] .ev-metrics>div').filter({hasText:'identità esaminate nei dati'});
+  assert.equal(await identityMetric.count(),1);
+  const displayedTotal=await identityMetric.locator('strong').innerText();
+  assert.match(displayedTotal,/^[\d.\s\u00a0\u202f]+$/,'Visible catalog total is a formatted integer');
+  assert.equal(Number(displayedTotal.replace(/\D/g,'')),live.records,'Displayed catalog total matches the validated catalog');
   assert.ok((await page.locator('[data-catalog-audit]').innerText()).includes(String(live.labelWithoutEditorial)));
   await page.locator('[data-catalog-audit] summary').click();assert.equal(await page.locator('[data-catalog-audit] tbody tr').count(),15);
   await page.setViewportSize({width:1440,height:1000});await page.locator('[data-catalog-audit]').scrollIntoViewIfNeeded();await page.screenshot({path:out+'/catalog-coverage-dark.png'});

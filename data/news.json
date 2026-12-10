@@ -1,14 +1,14 @@
 {
-  "lastReviewed": "2026-12-07",
-  "windowStart": "2026-10-21",
-  "windowEnd": "2026-12-07",
+  "lastReviewed": "2026-12-09",
+  "windowStart": "2026-12-02",
+  "windowEnd": "2026-12-08",
   "schedule": {
     "status": "integrated",
     "description": "Rassegna gestita insieme agli aggiornamenti verificati dell’app; le date indicano controlli effettivi.",
     "automationId": "segui-lo-sviluppo-di-pharma",
     "configured": "2026-11-30"
   },
-  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni.",
+  "method": "Rassegna selettiva: cinque candidati di ottobre ricontrollati sulle fonti primarie e un comunicato AIFA di novembre. I due trial sono sintetizzati dai rispettivi abstract; i quattro comunicati sono stati letti integralmente. Le sette notizie precedenti restano con il controllo originario. Non è una revisione sistematica né una revisione clinica indipendente. Aggiunta successiva: comunicato FDA del24novembre su bezuclastinib letto integralmente; trial e prescrizione completa non riesaminati. Aggiunta del1dicembre: comunicato FDA su doxiciclina locale letto integralmente; formulazione, popolazione ed esiti compositi distinti, trial e prescrizione completa non riesaminati. Controllo mirato del7dicembre: recuperato il parere CHMP su Fondaparinux sodium Evumed; ultima rassegna generale1dicembre, prossima8dicembre. Recupero oncologico del 7 dicembre: sette comunicazioni FDA complete, abstract e sezioni selezionate di I-SPY2.2; denominatori osservati distinti dalle stime modellate. Quattro identità parentali aggiunte dopo deduplicazione ChEMBL, senza nuove monografie o profili PK. Stato italiano non verificato per le nuove indicazioni. Controllo selettivo del 9 dicembre: comunicato AIFA del 3 dicembre e determina con allegato pubblicata in Gazzetta Ufficiale il 4 dicembre letti integralmente; pagina EMA del 7 dicembre sulla carenza prevista di Xenpozyme letta nel testo principale. La finestra 2–8 dicembre resta parzialmente esaminata; ultima rassegna generale completata il 1 dicembre. Disponibilità locale non verificata.",
   "screened": [
     {
       "name": "FDA · Talazoparib più enzalutamide: nuova indicazione USA nel carcinoma prostatico",
@@ -89,6 +89,21 @@
       "name": "JAMA Oncology · I-SPY2.2: il segnale di risposta non dimostra il contributo separato di rilvegostomig",
       "url": "https://jamanetwork.com/journals/jamaoncology/fullarticle/2855652",
       "outcome": "Abstract PubMed completo; PMC metodi, trattamento, popolazione, risultati dei blocchi A–C e tabelle 1–3, parti della sicurezza, limiti e conclusioni. Articolo parzialmente letto; figure e supplementi non controllati."
+    },
+    {
+      "name": "AIFA · Daraxonrasib a carico del SSN",
+      "url": "https://www.aifa.gov.it/-/tumore-del-pancreas-via-libera-al-daraxonrasib-a-carico-del-servizio-sanitario-nazionale",
+      "outcome": "9 dicembre: comunicato completo; attuazione territoriale e scorte non verificate."
+    },
+    {
+      "name": "Gazzetta Ufficiale · Determina AIFA 1752/2026 e allegato",
+      "url": "https://www.gazzettaufficiale.it/eli/gu/2026/12/04/283/sg/pdf",
+      "outcome": "9 dicembre: atto e allegato letti integralmente e controllati visivamente alle pagine stampate 24–25, PDF 28–29; non letti gli altri atti del fascicolo."
+    },
+    {
+      "name": "EMA · Xenpozyme: carenza prevista",
+      "url": "https://www.ema.europa.eu/en/medicines/human/shortages/xenpozyme",
+      "outcome": "9 dicembre: testo principale completo della pagina; comunicazione agli operatori allegata non letta integralmente, disponibilità italiana locale non verificata."
     }
   ],
   "items": [
@@ -544,22 +559,54 @@
         "https://pubmed.ncbi.nlm.nih.gov/42911610/",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC13691915/"
       ]
+    },
+    {
+      "id": "aifa-2026-12-04-daraxonrasib-648",
+      "date": "2026-12-04",
+      "dateBasis": "Pubblicazione in GU della determina del3 dicembre; efficacia5 dicembre 2026.",
+      "kind": "Accesso SSN · legge 648",
+      "publisher": "AIFA · Gazzetta Ufficiale",
+      "title": "Daraxonrasib: inclusione nella legge 648 efficace dal 5 dicembre",
+      "molecules": [
+        "DARAXONRASIB"
+      ],
+      "summary": "La determina AIFA 1752/2026 dispone l’accesso a carico del SSN per adulti con adenocarcinoma pancreatico metastatico già trattato, alle condizioni dell’allegato. Aggiorna il percorso ancora in definizione descritto il26 novembre.",
+      "result": "L’atto è del3 dicembre, la pubblicazione in GU 283 del4 dicembre e l’efficacia del 5 dicembre. L’allegato definisce inclusioni, esclusioni e monitoraggio; richiede un test documentato dello stato mutazionale RAS, senza imporre in generale una positività G12C.",
+      "limitations": "Non è un elenco completo di eleggibilità né conferma di scorte o somministrazione in ogni centro. L’accesso secondo la legge 648/1996 resta distinto dalla negoziazione ordinaria di prezzo e rimborso.",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=26A06434&atto.dataPubblicazioneGazzetta=2026-12-04&elenco30giorni=false",
+      "access": "Atto e allegato completi letti: GU stampate 24–25/PDF 28–29; controllo visivo di entrambe le pagine.",
+      "reviewed": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "theoryId": "fonti-regolazione-evidenza"
+    },
+    {
+      "id": "ema-2026-12-07-xenpozyme-shortage",
+      "date": "2026-12-07",
+      "dateBasis": "Prima pubblicazione della pagina EMA; inizio della carenza previsto da luglio 2027.",
+      "kind": "Carenza prevista",
+      "publisher": "EMA",
+      "title": "Xenpozyme: carenza prevista da luglio 2027",
+      "molecules": [
+        "OLIPUDASE ALFA"
+      ],
+      "summary": "EMA segnala una carenza prevista di olipudase alfa, terapia enzimatica per manifestazioni non neurologiche del deficit di sfingomielinasi acida. Il periodo indicato va da luglio 2027 a metà 2030 nei Paesi UE/SEE dove il medicinale è disponibile.",
+      "result": "La causa indicata riguarda capacità produttiva e domanda, non un difetto di qualità, sicurezza o efficacia. La comunicazione anticipa un problema di approvvigionamento: non descrive una carenza già iniziata nel dicembre 2026.",
+      "limitations": "Disponibilità attuale in Italia e nei singoli centri non verificata. La pagina rimanda a indicazioni professionali dedicate; nessuna modifica individuale della dose viene suggerita qui.",
+      "url": "https://www.ema.europa.eu/en/medicines/human/shortages/xenpozyme",
+      "access": "Pagina EMA letta nel testo completo; comunicazione tecnica collegata non letta integralmente.",
+      "reviewed": "2026-12-09",
+      "addedAt": "2026-12-09",
+      "theoryId": "fonti-regolazione-evidenza"
     }
   ],
   "currentReview": {
-    "id": "oncology-news-recovery-2026-12-07",
-    "addedAt": "2026-12-07",
+    "id": "ras-access-2026-12-09",
+    "addedAt": "2026-12-09",
     "itemIds": [
-      "fda-2026-12-03-tirabrutinib-pcnsl",
-      "fda-2026-11-23-giredestrant-adjuvant",
-      "fda-2026-11-16-giredestrant-everolimus",
-      "fda-2026-11-17-neladalkib-alk",
-      "fda-2026-11-13-durvalumab-enfortumab-mibc",
-      "fda-2026-11-10-pimicotinib-tgct",
-      "fda-2026-11-05-amivantamab-hnscc",
-      "jamaoncol-2026-4258"
+      "aifa-2026-12-04-daraxonrasib-648",
+      "ema-2026-12-07-xenpozyme-shortage"
     ],
-    "note": "Recupero selettivo: sette comunicazioni FDA e un trial oncologico, con eventi dal 22 ottobre al 3 dicembre. Le 16 notizie precedenti restano in archivio. Rassegna generale dell’8 dicembre ancora da completare."
+    "note": "Due aggiornamenti selezionati della finestra 2–8 dicembre: atto AIFA e carenza prevista EMA. Rassegna generale ancora parziale; 24 notizie precedenti conservate."
   },
   "relations": [
     {
@@ -571,6 +618,11 @@
       "from": "fda-2026-11-23-giredestrant-adjuvant",
       "to": "fda-2026-11-16-giredestrant-everolimus",
       "label": "Stessa molecola, altra indicazione e popolazione"
+    },
+    {
+      "from": "aifa-2026-11-26-daraxonrasib-accesso",
+      "to": "aifa-2026-12-04-daraxonrasib-648",
+      "label": "Dalla proposta all’inclusione648 efficace5dicembre"
     }
   ],
   "lastFullReview": "2026-12-01"
