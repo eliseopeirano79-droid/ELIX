@@ -150,6 +150,7 @@ jobs:
           PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-abc-continuation.cjs
           python3 -c 'import json; assert json.load(open("/tmp/elix-audit/abc-continuation-browser.json"))["passed"] is True'
           ELIX_SCREENSHOT_DIR=/tmp/elix-audit/t1d-stages PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-t1d-stages.cjs
+          ELIX_SCREENSHOT_DIR=/tmp/elix-audit/update-recovery PLAYWRIGHT_MODULE=/tmp/elix-audit-deps/node_modules/playwright node scripts/browser-update-recovery.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
