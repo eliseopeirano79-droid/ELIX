@@ -1,68 +1,57 @@
 {
-  "batch": "t1d-stages-pathway",
-  "version": "0.187.1",
-  "preparedAt": "2026-12-10T12:27:20.734235+00:00",
-  "baseCommit": "df28f2e104dd648ad34f29b41cd7f977071c133e",
-  "changes": {
-    "newIdentities": 0,
-    "newDrugSummaries": 1,
-    "newPKProfiles": 1,
-    "newTargets": 1,
-    "newLabs": 1,
-    "expandedChapters": 1,
-    "newPKFields": 6,
-    "newSections": 6,
-    "newNews": 1,
-    "expandedDrugSummaries": 0
-  },
+  "batch": "insulin-formulation-pathway",
+  "version": "0.188.0",
+  "status": "local_validated_pending_ci_deploy",
+  "lastVerifiedRelease": "0.187.1",
+  "baseCommit": "8fa86ba7b379b5f8714d7d4825a86990f0b84e49",
   "counts": {
-    "identities": 4232,
-    "summaries": 183,
-    "pkContexts": 110,
-    "pkFields": 660,
+    "identities": 4233,
+    "summaries": 186,
+    "pkContexts": 112,
+    "pkFields": 672,
     "targets": 63,
     "chapters": 69,
     "extendedChapters": 50,
     "briefChapters": 19,
     "cinemaScenarios": 19,
-    "news": 33
+    "news": 35
+  },
+  "changes": {
+    "newIdentities": 1,
+    "newDrugSummaries": 3,
+    "newPKProfiles": 2,
+    "newPKFields": 12,
+    "newTargets": 0,
+    "newLabs": 1,
+    "expandedChapters": 1,
+    "newSections": 6,
+    "newNews": 2
   },
   "newNews": [
-    "fda-2026-06-12-teplizumab-stage3"
+    "fda-2026-09-23-efsitora",
+    "fda-2026-12-11-orforglipron-t2d"
   ],
-  "readingManifest": "./data/t1d-stages-reading.json",
-  "reviewManifest": "./data/t1d-stages-review.json",
-  "status": "local_update_recovery_validated",
-  "publicationStatus": "187 deployed; installed-client gate unresolved;187.1 pending",
-  "lastVerifiedRelease": "0.186.0",
-  "lastVerifiedCommit": "df28f2e104dd648ad34f29b41cd7f977071c133e",
-  "branch": "codex/t1d-update-recovery",
+  "sourceReadingManifest": "data/insulin-formulation-reading.json",
+  "fullCorpusRead": false,
   "independentClinicalReview": false,
   "generalWeeklyReviewCompleted": false,
-  "remaining": [
-    "CI candidato/main, deploy e controlli pubblici"
-  ],
-  "nextAction": "Verificare CI, deploy187.1 e aggiornamento pubblico187→187.1 prima della ricevuta. Nessun ulteriore contenuto contato.",
-  "updatedAt": "2026-12-10T14:01:38.641581+00:00",
-  "localVerification": {
-    "dataValidators": 104,
-    "browserMatrices": 8,
-    "labStatesChecked": 400,
-    "browserRegressions": 6,
-    "localUpgrade": "186→187, tre ingressi sicuri, preferiti/studio/tema/percorso e offline preservati",
-    "visualReview": "Desktop e mobile, temi chiaro/scuro; schema ingrandibile e scorribile localmente su telefono",
-    "errors": []
-  },
-  "updateRecovery": {
-    "initialPublicAttempt": {
-      "from": "0.186.0",
-      "to": "0.187.0",
-      "result": "no update banner within180seconds; both186 and187 cache names present; active worker version not recorded",
-      "cause": "undetermined"
-    },
-    "correction": "0.187.1, same content batch: six concurrent downloads, three attempts per asset,15second timeout per attempt; discard failed cache and preserve old worker",
-    "localFaultInjection": "transient503 and persistent503 followed by recovery passed",
-    "publicRecheck": "187→187.1 pending",
-    "contentDeltaInPatch": 0
+  "nextAction": "Completare CI candidato/main, deploy, confronto dei contenuti pubblici e aggiornamento reale187.1→188 prima della ricevuta.",
+  "validation": {
+    "validatorsPassed": 105,
+    "newUIStates": 128,
+    "viewports": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "themes": [
+      "dark",
+      "light"
+    ],
+    "offlineRoutes": 12,
+    "priorT1DStates": 400,
+    "visualReview": "Desktop e mobile esaminati; corretta sovrapposizione della particella alla scritta FcRn.",
+    "update": "187.1→188 riuscito su fixture isolate /ELIX/, /PHARMA/, /eli/: preferiti, studio, tema, percorso e offline preservati"
   }
 }

@@ -5,7 +5,7 @@ const base=process.env.ELIX_BASE_URL||'http://127.0.0.1:8765/',out=process.env.E
  const ctx=await browser.newContext({reducedMotion:'reduce'}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));
  for(const width of [1440,768,390,320])for(const theme of ['dark','light']){
   await p.setViewportSize({width,height:950});await p.goto(base+'#/home');await p.waitForSelector('.eli-coverage dd');if(await p.locator('body').getAttribute('data-theme')!==theme)await p.locator('[data-act=theme]').click();
-  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4232,183,110,78]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('#cho-release').innerText(),/Dal segnale al beneficio/);
+  assert.deepEqual((await p.locator('.eli-coverage dd').allTextContents()).map(s=>Number(s.replace(/[^0-9]/g,''))),[4233,186,112,77]);await p.locator('.bl-release-archive > summary').click();assert.match(await p.locator('#cho-release').innerText(),/Dal segnale al beneficio/);
   if([1440,390].includes(width))await p.locator('.bl-release').screenshot({path:out+`/home-${width}-${theme}.png`,style:'.topbar,.elix-skip{visibility:hidden!important}'});
   await p.locator('.bl-release-archive a[href="#/lab/cholinergic-evidence"]').click();await p.waitForSelector('elix-cholinergic');assert.equal(await p.locator('[data-cho-action=play]').isDisabled(),true);
   await p.keyboard.press('Tab');await p.locator('[data-cho-step="0"]').focus();

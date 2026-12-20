@@ -1,0 +1,248 @@
+{
+  "batch": "insulin-formulation-pathway",
+  "checkedAt": "2026-12-20",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "readingCounts": {
+    "newBookPages": 0,
+    "newCoursePages": 7,
+    "coursePagesVisuallyChecked": 7,
+    "regulatoryPagesVisuallyChecked": 2,
+    "newClinicalTrialFullTexts": 0
+  },
+  "sources": [
+    {
+      "id": "FII",
+      "title": "Sbobina Farmacologia II",
+      "teacher": "Massimo Collino",
+      "edition": "AA2025–26, lezione11 del20novembre2025",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "automaticallyExtracted": [
+        197,
+        198,
+        199,
+        200
+      ],
+      "fullTextRead": [
+        197,
+        198,
+        199,
+        200
+      ],
+      "newPages": [
+        197,
+        198,
+        199,
+        200
+      ],
+      "printedPages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "figuresChecked": [
+        197,
+        198,
+        199,
+        200
+      ],
+      "deduplicationMatches": [],
+      "originalHashRecheckedAt": "2026-12-20T12:53:03.552541+00:00",
+      "wholeSourceRead": false
+    },
+    {
+      "id": "CII",
+      "title": "Slide Farmacologia II",
+      "teacher": "Massimo Collino",
+      "edition": "AA2026–27",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "automaticallyExtracted": [
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449
+      ],
+      "fullTextRead": [
+        439,
+        442,
+        443
+      ],
+      "newPages": [
+        439,
+        442,
+        443
+      ],
+      "figuresChecked": [
+        439,
+        442,
+        443
+      ],
+      "deduplicationMatches": [],
+      "originalHashRecheckedAt": "2026-12-20T12:53:03.552541+00:00",
+      "wholeSourceRead": false,
+      "notes": "Estrazione431–449 per orientamento; lettura e figure limitate alle tre pagine. Studi2023 e revisioneFcRn2007 citati nelle slide non letti negli originali. Diagrammi ripetuti nella sbobina non prove indipendenti."
+    },
+    {
+      "id": "aspart",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/novorapid-epar-product-information_en.pdf",
+      "sha256": "596b72a285a1a6a53ef22a3d8e8f5b78afcad8d6266d30dcb5e7e2429eede7f2",
+      "fullTextReadPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "partialTextReadPdfPages": [],
+      "figuresChecked": [],
+      "wholeSourceRead": false,
+      "notes": "Intervalli delimitati; non intero allegato o trial originali. Efsitora: tabella10–11 incompleta, nessun tasso trasferito."
+    },
+    {
+      "id": "degludec",
+      "url": "https://www.ema.europa.eu/en/documents/product-information/tresiba-epar-product-information_en.pdf",
+      "sha256": "b4c099eb5b8b3565c60749a59b5111f9719658ee1e926d19ddcb8806358606fc",
+      "fullTextReadPdfPages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        16
+      ],
+      "partialTextReadPdfPages": [
+        7,
+        8,
+        17
+      ],
+      "figuresChecked": [
+        10
+      ],
+      "wholeSourceRead": false,
+      "notes": "Intervalli delimitati; non intero allegato o trial originali. Efsitora: tabella10–11 incompleta, nessun tasso trasferito."
+    },
+    {
+      "id": "efsitora",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=6e02229e-262c-4e25-9240-9e9de4eb7c1d&type=pdf",
+      "sha256": "572300cf14a1e0bfa9ecd1dd2c03edbc8444d14ab8f44c8a074e30cc021170f9",
+      "fullTextReadPdfPages": [
+        3,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "partialTextReadPdfPages": [],
+      "figuresChecked": [
+        17
+      ],
+      "wholeSourceRead": false,
+      "notes": "Intervalli delimitati; non intero allegato o trial originali. Efsitora: tabella10–11 incompleta, nessun tasso trasferito."
+    }
+  ],
+  "reusedSources": [
+    {
+      "manifest": "data/insulin-signaling-reading.json",
+      "notes": "KatzungIXIT2014/XII2012 PDF856–862, stampate836–842: fondamenti già letti, nessuna nuova lettura conteggiata."
+    },
+    {
+      "manifest": "data/katp-secretagogues-reading.json",
+      "notes": "Distinzione secretagoghi; nessuna pagina ricontata."
+    },
+    {
+      "manifest": "data/incretin-secretion-reading.json",
+      "notes": "GLP1 e secrezione; nessuna pagina ricontata."
+    }
+  ],
+  "webSources": [
+    {
+      "url": "https://www.ema.europa.eu/en/documents/product-information/baqsimi-epar-product-information_en.pdf",
+      "reading": "Testo PDF2–3 completo; non figure o interoRCP."
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/onswik",
+      "reading": "Testo pagina completo; parere25giugno2026. Non usato per inferire decisioneCE, accesso o rimborso italiano."
+    },
+    {
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-oral-glp-1-treatment-type-2-diabetes-mellitus",
+      "reading": "Testo principale completo; data11dicembre dall’indiceFDA."
+    },
+    {
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/notable-approvals-drugs",
+      "reading": "Elenco principale letto; non tutte le schede dei prodotti."
+    },
+    {
+      "url": "https://purplebooksearch.fda.gov/index.cfm?blaNo=761408&event=productdetails",
+      "reading": "Identità e data23settembre nel record indicizzato; non tutte le informazioni del fascicolo."
+    },
+    {
+      "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL5095357.json",
+      "reading": "Record identità completo scaricato; deduplicati ID e sinonimi nel catalogo. First_approval di fonte nullo, anno USA daFDA."
+    }
+  ],
+  "conflicts": [
+    {
+      "source": "FII197 / CII439",
+      "issue": "NPH non più usata e insuline soltantoSC",
+      "resolution": "Nessuna abolizione universale: RCPNovoRapid menzionaNPH e distingue il flaconcinoIV dalle altre presentazioni."
+    },
+    {
+      "source": "FII198 / CII442–443",
+      "issue": "Durata confusa con singolo legame al recettore",
+      "resolution": "Deposito, clearance, FcRn e INSR distinti; nessun cronometro clinico dal modello."
+    },
+    {
+      "source": "FII198",
+      "issue": "Insulina esclusa dalla formazione diADA",
+      "resolution": "Anticorpi anti-farmaco possibili; non stessi marcatori dello stadioT1D. Nessun confronto grezzo dei tassi fra saggi."
+    },
+    {
+      "source": "FII199",
+      "issue": "Foto piede diabetico e ricerca glucosio-sensibile",
+      "resolution": "Complicanza della malattia distinta daADR; formulazioni sperimentali non presentate come autorizzate."
+    },
+    {
+      "source": "FII200",
+      "issue": "Glucagone e autosoccorso; tutti gli antidiabetici sensibilizzanti",
+      "resolution": "Soccorso assistito, via/formulazione e capacità di deglutire distinti; separati secretagoghi, incretine e trasporto renale."
+    }
+  ],
+  "limits": [
+    "Nessuna nuova lettura FarmacoI, D’Avolio o Serpe; riconciliazione restante aperta.",
+    "Nessun trial originale completo o linea guida intera letta. Rassegna generale2–20dicembre parziale.",
+    "DownloadEMA inizialmente429; recuperatiNovoRapid/Tresiba. Baqsimi letto tramiteestrazioneweb; nessun hash locale.",
+    "Confronto qualitativo originale; nessun dato di figura, fotografia o testo originale ripubblicato.",
+    "FDAOnswik comunicato individuato, accesso diretto fallito; notizia sostenuta da etichetta e recordFDA, non dichiarato comunicato completo."
+  ],
+  "nextInterval": "Dopo consegna verificata: identificare e deduplicare FII PDF201–204 prima di scegliere il tema; nuove slide solo dopo riconciliazione. News: Glemway17dicembre, CdAAIFA18dicembre, CHMPdicembre e attioperativiPFN ancora candidati."
+}
