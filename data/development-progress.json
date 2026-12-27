@@ -1,44 +1,44 @@
 {
-  "batch": "insulin-formulation-pathway",
-  "version": "0.188.0",
-  "status": "local_validated_pending_ci_deploy",
-  "lastVerifiedRelease": "0.187.1",
-  "baseCommit": "8fa86ba7b379b5f8714d7d4825a86990f0b84e49",
+  "batch": "metformin-organ-pathway",
+  "version": "0.189.0",
+  "status": "locally_verified_awaiting_ci_and_deploy",
+  "lastVerifiedRelease": "0.188.0",
+  "baseCommit": "2ac5527fdb699e44b173d22ecab88032e3868065",
   "counts": {
     "identities": 4233,
     "summaries": 186,
-    "pkContexts": 112,
-    "pkFields": 672,
+    "pkContexts": 113,
+    "pkFields": 678,
     "targets": 63,
     "chapters": 69,
     "extendedChapters": 50,
     "briefChapters": 19,
     "cinemaScenarios": 19,
-    "news": 35
+    "news": 36
   },
   "changes": {
-    "newIdentities": 1,
-    "newDrugSummaries": 3,
-    "newPKProfiles": 2,
-    "newPKFields": 12,
-    "newTargets": 0,
+    "newIdentities": 0,
+    "newSummaries": 0,
+    "expandedSummaries": 1,
+    "newPKProfiles": 1,
+    "newPKFields": 6,
     "newLabs": 1,
+    "newTargets": 0,
     "expandedChapters": 1,
-    "newSections": 6,
-    "newNews": 2
+    "newChapterSections": 6,
+    "newNews": 1
   },
   "newNews": [
-    "fda-2026-09-23-efsitora",
-    "fda-2026-12-11-orforglipron-t2d"
+    "fda-2026-12-17-glemway"
   ],
-  "sourceReadingManifest": "data/insulin-formulation-reading.json",
+  "sourceReadingManifest": "data/metformin-reading.json",
   "fullCorpusRead": false,
   "independentClinicalReview": false,
   "generalWeeklyReviewCompleted": false,
-  "nextAction": "Completare CI candidato/main, deploy, confronto dei contenuti pubblici e aggiornamento reale187.1→188 prima della ricevuta.",
+  "nextAction": "Verificare CI del candidato e del merge, deploy, contenuti pubblici e aggiornamento reale 188→189; ricevuta188 invariata fino al completamento.",
   "validation": {
-    "validatorsPassed": 105,
-    "newUIStates": 128,
+    "validatorsPassed": 106,
+    "newUIStates": 96,
     "viewports": [
       320,
       390,
@@ -49,9 +49,15 @@
       "dark",
       "light"
     ],
-    "offlineRoutes": 12,
-    "priorT1DStates": 400,
-    "visualReview": "Desktop e mobile esaminati; corretta sovrapposizione della particella alla scritta FcRn.",
-    "update": "187.1→188 riuscito su fixture isolate /ELIX/, /PHARMA/, /eli/: preferiti, studio, tema, percorso e offline preservati"
-  }
+    "offlineRoutes": 8,
+    "visualReview": "Percorso, home e nuova notizia esaminati su desktop e mobile; testi e controlli leggibili, nessuno scorrimento orizzontale nei quattro formati e due temi.",
+    "regressions": [
+      "insulin-formulations",
+      "news-evidence"
+    ],
+    "update": "188→189 riuscito su fixture isolate /ELIX/, /PHARMA/, /eli/: preferiti, studio, tema, percorso e offline preservati",
+    "publicDeploy": "pending"
+  },
+  "updatedAt": "2026-12-27T08:24:35.513442+00:00",
+  "readingManifest": "data/metformin-reading.json"
 }
