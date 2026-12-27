@@ -1,0 +1,263 @@
+{
+  "batch": "metformin-organ-pathway",
+  "checkedAt": "2026-12-27",
+  "fullCorpusRead": false,
+  "independentClinicalReview": false,
+  "readingCounts": {
+    "newBookPages": 2,
+    "newCoursePages": 12,
+    "newCoursePagesIntegratedInScope": 10,
+    "coursePagesReadPendingDifferentTopic": 2,
+    "newTrialFullTexts": 0
+  },
+  "sources": [
+    {
+      "id": "FII",
+      "title": "Sbobina Farmacologia II",
+      "sha256": "cf17e8c73c282a19c6e079c76595ab61b5c1d07fbf320f30ec4ab70c119789a0",
+      "edition": "AA2025–26",
+      "fullTextRead": [
+        201,
+        202,
+        203,
+        204
+      ],
+      "figuresChecked": [
+        201,
+        202,
+        203,
+        204
+      ],
+      "integratedScope": [
+        201,
+        202
+      ],
+      "readPendingFutureIntegration": [
+        203,
+        204
+      ],
+      "teacherIntervals": [
+        {
+          "teacher": "Massimo Collino",
+          "date": "2025-11-20",
+          "lesson": 11,
+          "pdfPages": [
+            201,
+            202
+          ],
+          "printedPages": [
+            20,
+            21
+          ]
+        },
+        {
+          "teacher": "Antonio D’Avolio",
+          "date": "2026-01-08",
+          "lesson": 12,
+          "pdfPages": [
+            203,
+            204
+          ],
+          "printedPages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "newPages": [
+        201,
+        202,
+        203,
+        204
+      ],
+      "originalHashRechecked": true,
+      "wholeSourceRead": false
+    },
+    {
+      "id": "CII",
+      "title": "Slide Farmacologia II",
+      "teacher": "Massimo Collino",
+      "edition": "AA2026–27",
+      "sha256": "8d0d73ec601d03011c038c5d8cef5c164f095f990ce215e4012a7c99bd9e3b06",
+      "automaticallyExtracted": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466
+      ],
+      "fullTextRead": [
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459
+      ],
+      "figuresChecked": [
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459
+      ],
+      "newPages": [
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459
+      ],
+      "imageTextRead": [
+        452,
+        458
+      ],
+      "originalHashRechecked": true,
+      "wholeSourceRead": false,
+      "limits": "Le figure provengono da lavori di anni diversi. Nessuna figura ripubblicata; gli articoli originali citati nelle slide non sono letti integralmente."
+    },
+    {
+      "id": "K",
+      "title": "Katzung · Farmacologia generale e clinica",
+      "edition": "IX italiana2014 / XII originale2012",
+      "sha256": "f3d12192119c4bf1cb79af2a55b139424b2ba2e24dbd0969dcc573702a8ab98d",
+      "fullTextRead": [
+        870,
+        871
+      ],
+      "figuresChecked": [
+        870,
+        871
+      ],
+      "printedPages": [
+        850,
+        851
+      ],
+      "newPages": [
+        870,
+        871
+      ],
+      "originalHashRechecked": true,
+      "wholeSourceRead": false,
+      "integratedScope": "Biguanidi, non nuova integrazione di nateglinide o tiazolidindioni."
+    },
+    {
+      "id": "nice",
+      "url": "https://www.nice.org.uk/guidance/ng28/resources/type-2-diabetes-in-adults-managementpdf-1837338615493",
+      "edition": "18febbraio2026",
+      "sha256": "75b08125ab4c24e698e2280f9ab0ab637863bbffc3f692c9fafa043919f8f569",
+      "fullTextReadPdfPages": [
+        1,
+        32,
+        33
+      ],
+      "otherPassagesRead": [
+        3,
+        13,
+        21
+      ],
+      "figuresChecked": [],
+      "wholeSourceRead": false,
+      "limits": "Altri intervalli sono stati estratti automaticamente, non dichiarati letti. Confronto selettivo del contestoUK, non revisione della linea guida intera."
+    }
+  ],
+  "webSources": [
+    {
+      "url": "https://www.medicines.org.uk/emc/product/987/smpc",
+      "revision": "novembre2025; eMC22dicembre2025",
+      "sectionsRead": [
+        "4.1",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.7",
+        "4.8",
+        "5.1",
+        "5.2"
+      ],
+      "partialSections": [
+        "4.2"
+      ],
+      "wholeDocumentRead": false
+    },
+    {
+      "url": "https://www.gov.uk/drug-safety-update/metformin-and-reduced-vitamin-b12-levels-new-advice-for-monitoring-patients-at-risk",
+      "date": "2022-06-20",
+      "reading": "Testo principale completo, raccomandazioni e fattori di rischio."
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/news/use-metformin-treat-diabetes-now-expanded-patients-moderately-reduced-kidney-function",
+      "reading": "Conclusioni e informazioni per pazienti; documento storico2016 ricontrollato, non notizia2026."
+    },
+    {
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+      "date": "2026-12-17",
+      "reading": "Testo principale completo; data da indiceFDA. Trial e prescrizione completa non letti."
+    }
+  ],
+  "deduplication": {
+    "method": "SHA256 dei file originali e confronto degli intervalli nei91registri data/*reading.json. Controllo specifico K870–871 e CII452–459: nessuna lettura precedente. FII201–204: nessun duplicato. RiletturaK869 di orientamento non conteggiata.",
+    "newDrugIdentities": 0,
+    "newDrugSummaries": 0,
+    "expandedDrugSummaries": [
+      "metformina"
+    ],
+    "newPKContexts": [
+      "metformin-conventional-uk"
+    ],
+    "newNews": [
+      "fda-2026-12-17-glemway"
+    ],
+    "preservedNews": 35
+  },
+  "conflicts": [
+    {
+      "source": "K870–871",
+      "issue": "Controindicazione renale generica, emivita1,5–3h e controlliB12 annuali",
+      "resolution": "Distinte classi di funzione renale dal riesameEMA; emivitaUKterminale mantenuta nel proprio contesto; controlliB12 secondo sintomi/rischiMHRA, senza media fra dati eterogenei."
+    },
+    {
+      "source": "FII201–202 / CII452–456",
+      "issue": "AMPK come spiegazione unica; frecce discordanti sull’ossidazione lipidica e complessi mitocondriali",
+      "resolution": "Nessuna mappa molecolare copiata. Rete qualitativa, passaggi dipendenti/indipendenti daAMPK e limiti di tessuto/concentrazione."
+    },
+    {
+      "source": "CII457–459 / FII202",
+      "issue": "Prima scelta universale, calo ponderale, steatosi e senolitico",
+      "resolution": "ConfrontoNICE2026UK circoscritto; nessuna indicazioneobesità/MASH/antiaging dedotta. Geroprotezione e senolisi distinte."
+    },
+    {
+      "source": "FII203–204",
+      "issue": "Dose espressa in grammi come prova di indice terapeutico e rischio delle infezioni territoriali minimizzato",
+      "resolution": "Pagine lette ma non integrate: da riconciliare nel futuro lotto antibiotici, senza trasferire queste generalizzazioni."
+    }
+  ],
+  "limits": [
+    "Nessuna nuova lettura FarmacoI, Rang o Serpe in questo lotto; riconciliazione restante aperta.",
+    "D’Avolio203–204 già letti ma riservati al successivo tema.",
+    "Nessun trial completo, RCP italiano o stato di disponibilità italiana verificato.",
+    "Rassegna generale2–27dicembre ancora parziale; ultima completa1dicembre.",
+    "Fonti originali, figure e trascrizioni conservate soltanto negli output privati."
+  ],
+  "nextInterval": "Terminare metformin-organ-pathway e verificarne la consegna. Per il successivo tema antibiotici riusare FII203–204 senza ricontare; nuove pagine da205 dopo deduplica."
+}
